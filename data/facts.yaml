@@ -196,7 +196,7 @@
   hook: Can you see the Great Wall from space?
   fact: Not with the naked eye. It is long but narrow, and lower contrast than surrounding terrain.
   receipt: NASA astronaut statements; orbital imagery.
-  turn: "Visible from space" is not a compliment. It is a test that many things fail.
+  turn: 'The phrase "visible from space" is not a compliment. It is a test that many things fail.'
   tier: A
   status: draft
 
@@ -288,7 +288,7 @@
   hook: Was Xerxes a tyrant?
   fact: Persia was an empire, but by the standards of its time it was relatively tolerant of local religion and custom. The Cyrus Cylinder records the return of exiles.
   receipt: Cyrus Cylinder, British Museum; Herodotus, Histories.
-  turn: "Tyrant" is a Greek word about Persians. It is not a neutral description.
+  turn: '"Tyrant" is a Greek word about Persians. It is not a neutral description.'
   tier: B
   status: draft
 
@@ -974,7 +974,7 @@
   book: receipts
   chapter: Coups and Client States
   hook: What did Nixon say about Chile's economy?
-  fact: "Make the economy scream," according to CIA Director Richard Helms's handwritten notes.
+  fact: '"Make the economy scream," according to CIA Director Richard Helms''s handwritten notes.'
   receipt: Helms notes, declassified.
   turn: The phrase is the policy in plain language.
   tier: A
