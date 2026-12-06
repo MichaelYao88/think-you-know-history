@@ -1,0 +1,1241 @@
+# Fact repository
+# tier A = documented | B = contested, frame carefully | C = cut
+# status: draft | verified | cut
+
+# ============================================================
+# BOOK 1 — STOCKING STUFFER
+# ============================================================
+
+# --- Chapter 1: Party Tricks ---
+
+- id: SS-001
+  book: stocking
+  chapter: Party Tricks
+  hook: How long did the Ottoman Empire last?
+  fact: Until 1922. That is the same year the BBC was founded.
+  receipt: Abolition of the Ottoman sultanate, 1 Nov 1922; BBC founded 18 Oct 1922.
+  turn: Two things you file under different centuries were neighbours.
+  tier: A
+  status: draft
+
+- id: SS-002
+  book: stocking
+  chapter: Party Tricks
+  hook: How old is Nintendo?
+  fact: Founded in 1889, making playing cards in Kyoto. It did not make a video game until the 1970s.
+  receipt: Nintendo company history, 1889.
+  turn: The oldest name in video games started as a card company.
+  tier: A
+  status: draft
+
+- id: SS-003
+  book: stocking
+  chapter: Party Tricks
+  hook: Which came first, the fax machine or the American Civil War?
+  fact: The fax machine. Alexander Bain patented a facsimile device in 1843.
+  receipt: Bain patent, 1843.
+  turn: The office machine is older than the country it was used in.
+  tier: A
+  status: draft
+
+- id: SS-004
+  book: stocking
+  chapter: Party Tricks
+  hook: When did France stop using the guillotine?
+  fact: 1977. The last execution was Hamida Djandoubi.
+  receipt: French Ministry of Justice records, 1977.
+  turn: The device is not medieval. It is nearly contemporary.
+  tier: A
+  status: draft
+
+- id: SS-005
+  book: stocking
+  chapter: Party Tricks
+  hook: Were mammoths still alive when the pyramids were built?
+  fact: Yes. A dwarf mammoth population survived on Wrangel Island until about 2000 BCE; Giza was built around 2560 BCE.
+  receipt: Vartanyan et al., Nature, 1993; Wrangel Island radiocarbon dates.
+  turn: The pyramid is not the oldest thing in the story.
+  tier: A
+  status: draft
+
+- id: SS-006
+  book: stocking
+  chapter: Party Tricks
+  hook: Who lived closer to the Moon landing, Cleopatra or the pyramid builders?
+  fact: Cleopatra. The Great Pyramid is about 2,500 years older than her; the Moon landing is about 2,000 years after her.
+  receipt: Standard chronologies, 2560 BCE / 69-30 BCE / 1969 CE.
+  turn: Ancient history is not one block. It has its own deep past.
+  tier: A
+  status: draft
+
+- id: SS-007
+  book: stocking
+  chapter: Party Tricks
+  hook: Was Oxford older than the Aztec Empire?
+  fact: Yes. Teaching at Oxford dates to about 1096; the Aztec Empire was founded in 1428.
+  receipt: Oxford university records; standard Mesoamerican chronology.
+  turn: Medieval Europe and the Aztecs are not as far apart as the map suggests.
+  tier: A
+  status: draft
+
+- id: SS-008
+  book: stocking
+  chapter: Party Tricks
+  hook: How many people have walked on the Moon?
+  fact: Twelve. All American, all between 1969 and 1972.
+  receipt: NASA Apollo mission records.
+  turn: The most famous feat of the space age has a very small alumni club.
+  tier: A
+  status: draft
+
+- id: SS-009
+  book: stocking
+  chapter: Party Tricks
+  hook: Was Woodstock held in Woodstock?
+  fact: No. It was on Max Yasgur's dairy farm in Bethel, New York, about 60 miles away.
+  receipt: Bethel Woods Center for the Arts; contemporary permits.
+  turn: The name outlived the place.
+  tier: A
+  status: draft
+
+- id: SS-010
+  book: stocking
+  chapter: Party Tricks
+  hook: Did the first Super Bowl sell out?
+  fact: No. It is the only Super Bowl that did not. The most expensive tickets were $12.
+  receipt: NFL records, Super Bowl I, January 1967.
+  turn: The biggest event in American sport began as a hard sell.
+  tier: A
+  status: draft
+
+- id: SS-011
+  book: stocking
+  chapter: Party Tricks
+  hook: Which country drinks the most tea?
+  fact: Turkey, per person. By total volume it is China or India.
+  receipt: International Tea Committee data.
+  turn: Per-person and total are different questions. Most rankings do not say which they mean.
+  tier: A
+  status: draft
+
+- id: SS-012
+  book: stocking
+  chapter: Party Tricks
+  hook: Are fortune cookies Chinese?
+  fact: No. They are American, traced to Japanese immigrants in California. They are rare in China.
+  receipt: Japanese American National Museum; Makoto Hagiwara, Golden Gate Park, c. 1914.
+  turn: The most Chinese thing in an American restaurant is not Chinese.
+  tier: A
+  status: draft
+
+# --- Chapter 2: School Was Wrong ---
+
+- id: SS-013
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did Columbus prove the Earth was round?
+  fact: No. Educated Europeans knew it was a sphere. The argument was about distance, not shape.
+  receipt: Eratosthenes' circumference measurement, c. 240 BCE.
+  turn: The myth makes the past stupider than it was.
+  tier: A
+  status: draft
+
+- id: SS-014
+  book: stocking
+  chapter: School Was Wrong
+  hook: Do you use only 10% of your brain?
+  fact: No. You use virtually all of it, and most of it is active most of the time.
+  receipt: Standard neuroscience; no peer-reviewed source supports the 10% figure.
+  turn: A myth can survive for a century if it flatters the listener.
+  tier: A
+  status: draft
+
+- id: SS-015
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did Einstein fail math?
+  fact: No. He was strong at it. The story is a fabrication.
+  receipt: Einstein's school records; biographies.
+  turn: The "late bloomer" story is more appealing than the truth.
+  tier: A
+  status: draft
+
+- id: SS-016
+  book: stocking
+  chapter: School Was Wrong
+  hook: Does your brain stop developing at 25?
+  fact: No. The "25" figure comes from a misreading of prefrontal myelination studies. Development is gradual and lifelong.
+  receipt: Somerville, Frontiers for Young Minds, 2016; neuroscience literature.
+  turn: A number designed for a study became a rule about human beings.
+  tier: A
+  status: draft
+
+- id: SS-017
+  book: stocking
+  chapter: School Was Wrong
+  hook: Was Napoleon short?
+  fact: No. He was about 5'6"-5'7", average for his time. The "short" image is British cartoon propaganda and a units mix-up.
+  receipt: Napoleon's autopsy record; contemporary uniforms.
+  turn: The caricature outlived the man.
+  tier: A
+  status: draft
+
+- id: SS-018
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did Vikings wear horned helmets?
+  fact: No. The horned helmet is 19th-century opera costume, popularised by Wagner's Ring cycle. The only complete Viking helmet found, at Gjermundbu, has no horns.
+  receipt: Gjermundbu helmet, Museum of Cultural History, Oslo; Wagner, Das Rheingold, 1876.
+  turn: The image outlived the artifact. This is the whole book in one helmet.
+  tier: A
+  status: draft
+
+- id: SS-019
+  book: stocking
+  chapter: School Was Wrong
+  hook: Can you see the Great Wall from space?
+  fact: Not with the naked eye. It is long but narrow, and lower contrast than surrounding terrain.
+  receipt: NASA astronaut statements; orbital imagery.
+  turn: "Visible from space" is not a compliment. It is a test that many things fail.
+  tier: A
+  status: draft
+
+- id: SS-020
+  book: stocking
+  chapter: School Was Wrong
+  hook: True or false — accused witches in Salem were burned at the stake.
+  fact: False. Nineteen were hanged, and Giles Corey was pressed to death with stones. Burning at the stake is the European pattern, especially in Germany and Scotland.
+  receipt: Salem court records, 1692-93.
+  turn: The American myth borrowed a European image.
+  tier: A
+  status: draft
+
+- id: SS-021
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did Marie Antoinette say "let them eat cake"?
+  fact: There is no evidence she said it. The line was attributed to her long after the fact and appears in earlier forms about other royals.
+  receipt: Rousseau, Confessions (written 1760s) attributes a similar line to an unnamed princess.
+  turn: A quote can be a weapon with no author.
+  tier: A
+  status: draft
+
+- id: SS-022
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did the Spanish flu start in Spain?
+  fact: No. Spain was neutral and did not censor its press, so its cases were reported first. The origin is still debated.
+  receipt: Historical epidemiology literature.
+  turn: The country that tells the truth gets the blame.
+  tier: B
+  status: draft
+
+- id: SS-023
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did medieval Europe use iron maidens?
+  fact: No. The iron maiden is a 19th-century fabrication, built for display. No medieval example exists.
+  receipt: Museum analyses of surviving "iron maidens."
+  turn: The torture device is a Victorian invention about the Middle Ages.
+  tier: A
+  status: draft
+
+- id: SS-024
+  book: stocking
+  chapter: School Was Wrong
+  hook: Did Columbus ever set foot in the United States?
+  fact: No. His voyages reached the Bahamas, the Caribbean, and the coasts of Central and South America.
+  receipt: Columbus voyage logs and landfall scholarship.
+  turn: The man who "discovered America" never saw it.
+  tier: A
+  status: draft
+
+# --- Chapter 3: The Ancients Were Stranger ---
+
+- id: SS-025
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Were the pyramids built by slaves?
+  fact: No. The workers were paid, fed, and housed. Excavations at Giza found a workers' village, bakeries, and medical care.
+  receipt: Lehner, Giza workers' village excavations; workers' cemetery.
+  turn: The "slaves" story is older than the evidence, and harder to kill.
+  tier: A
+  status: draft
+
+- id: SS-026
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: What was a vomitorium?
+  fact: A passage or exit in a Roman building. Not a room for vomiting.
+  receipt: Roman architectural texts; Pompeii plans.
+  turn: The Latin word describes a doorway, not a habit.
+  tier: A
+  status: draft
+
+- id: SS-027
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Who were the helots?
+  fact: State-owned enslaved people in Sparta, ritually humiliated and killed in the krypteia. Spartan citizenship rested on controlling them.
+  receipt: Plutarch, Life of Lycurgus; Thucydides, Book 4.
+  turn: The "Spartan" ideal was built on a permanent underclass.
+  tier: B
+  status: draft
+
+- id: SS-028
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Was Xerxes a tyrant?
+  fact: Persia was an empire, but by the standards of its time it was relatively tolerant of local religion and custom. The Cyrus Cylinder records the return of exiles.
+  receipt: Cyrus Cylinder, British Museum; Herodotus, Histories.
+  turn: "Tyrant" is a Greek word about Persians. It is not a neutral description.
+  tier: B
+  status: draft
+
+- id: SS-029
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Could Athens exile you by vote?
+  fact: Yes. Ostracism let citizens vote to banish a person for ten years.
+  receipt: Athenian ostraca; Plutarch, Aristides.
+  turn: The first democracy had an off-switch for individuals.
+  tier: A
+  status: draft
+
+- id: SS-030
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Did gladiators fight to the death?
+  fact: Rarely. Many bouts ended in missio, a release. Death was expensive and bad for business.
+  receipt: Gladiator tomb reliefs; legal and epigraphic evidence.
+  turn: The arena was a business before it was a metaphor.
+  tier: B
+  status: draft
+
+- id: SS-031
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Who was the first Egyptologist?
+  fact: Prince Khaemweset, son of Ramesses II, around 1250 BCE. He restored older monuments and is sometimes called the first Egyptologist.
+  receipt: Khaemweset restoration inscriptions; Serapeum evidence.
+  turn: The study of the past is older than the discipline.
+  tier: B
+  status: draft
+
+- id: SS-032
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Was Cleopatra Egyptian?
+  fact: No. She was Macedonian Greek, a Ptolemy. She was the first of her line to learn Egyptian.
+  receipt: Plutarch, Life of Antony; Ptolemaic genealogy.
+  turn: The most famous Egyptian ruler was not Egyptian.
+  tier: A
+  status: draft
+
+- id: SS-033
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Did the Library of Alexandria burn down in one fire?
+  fact: No single fire destroyed it. Its decline was gradual, through budget cuts, neglect, and repeated damage.
+  receipt: Scholarship on the Mouseion and Serapeum.
+  turn: The dramatic version is easier to remember and less true.
+  tier: B
+  status: draft
+
+- id: SS-034
+  book: stocking
+  chapter: The Ancients Were Stranger
+  hook: Did Romans have toilets?
+  fact: Yes. Public latrines, shared sponges, and sewer systems. The Cloaca Maxima still drains part of Rome.
+  receipt: Roman latrine remains, Ostia and Rome; Cloaca Maxima.
+  turn: The "unsanitary past" is more complicated than the joke.
+  tier: A
+  status: draft
+
+# --- Chapter 4: The Movies Lied ---
+
+- id: SS-035
+  book: stocking
+  chapter: The Movies Lied
+  hook: Was the hero of Argo white?
+  fact: No. Tony Mendez was Mexican-American. Ben Affleck cast himself in the role.
+  receipt: Mendez, The Master of Disguise; contemporary interviews.
+  turn: The rescue was real. The casting was a choice.
+  tier: A
+  status: draft
+
+- id: SS-036
+  book: stocking
+  chapter: The Movies Lied
+  hook: Was the MIT blackjack team white?
+  fact: Largely Asian-American. The film's leads were whitewashed.
+  receipt: Ben Mezrich, Bringing Down the House; team members' accounts.
+  turn: The film kept the math and dropped the faces.
+  tier: A
+  status: draft
+
+- id: SS-037
+  book: stocking
+  chapter: The Movies Lied
+  hook: Did medieval Scots wear kilts?
+  fact: Not in the way Braveheart shows. Kilts are a 16th-century development, and primae noctis is a myth.
+  receipt: Scottish dress history; legal history of primae noctis.
+  turn: The film's costume is a later invention about an earlier past.
+  tier: A
+  status: draft
+
+- id: SS-038
+  book: stocking
+  chapter: The Movies Lied
+  hook: Who captured the Enigma machine?
+  fact: The British, in 1941, from U-110. Not Americans in 1942.
+  receipt: HMS Bulldog action, May 1941; Bletchley Park records.
+  turn: U-571 moved the credit across the Atlantic.
+  tier: A
+  status: draft
+
+- id: SS-039
+  book: stocking
+  chapter: The Movies Lied
+  hook: Was Commodus killed in the arena?
+  fact: No. He was strangled in his bath in 192 CE.
+  receipt: Cassius Dio, Roman History; Historia Augusta.
+  turn: The film needed a duel. History gave it a bath.
+  tier: A
+  status: draft
+
+- id: SS-040
+  book: stocking
+  chapter: The Movies Lied
+  hook: Who starred in The Great Wall?
+  fact: Matt Damon, as the lead in a Chinese story. The film was widely criticised for it.
+  receipt: 2016 film; press coverage.
+  turn: The white saviour is a casting decision, not a historical fact.
+  tier: A
+  status: draft
+
+- id: SS-041
+  book: stocking
+  chapter: The Movies Lied
+  hook: Was The Patriot's hero real?
+  fact: No. Benjamin Martin is a composite. Several of the film's atrocities are invented or reassigned.
+  receipt: Film historical consultants' notes; Revolutionary War scholarship.
+  turn: The composite hero lets the film have it both ways.
+  tier: B
+  status: draft
+
+- id: SS-042
+  book: stocking
+  chapter: The Movies Lied
+  hook: Could Jack have fit on the door in Titanic?
+  fact: MythBusters found it could support both. The film's physics are dramatic, not decisive.
+  receipt: MythBusters, 2012; naval architecture analyses.
+  turn: A film can be wrong about physics and right about grief.
+  tier: B
+  status: draft
+
+- id: SS-043
+  book: stocking
+  chapter: The Movies Lied
+  hook: Did the von Trapps escape over the Alps?
+  fact: No. They took a train to Italy. The film's mountain escape is invented.
+  receipt: Maria von Trapp, The Story of the Trapp Family Singers.
+  turn: The real escape was less cinematic and more plausible.
+  tier: B
+  status: draft
+
+- id: SS-044
+  book: stocking
+  chapter: The Movies Lied
+  hook: Was Pearl Harbor as shown?
+  fact: No. The film compresses timelines and invents characters and events.
+  receipt: Pearl Harbor histories; film production notes.
+  turn: The spectacle is real. The sequence is not.
+  tier: B
+  status: draft
+
+# --- Chapter 5: That Quote Is Fake ---
+
+- id: SS-045
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Sherlock Holmes ever say "Elementary, my dear Watson"?
+  fact: No. The phrase does not appear in Doyle's canon.
+  receipt: Conan Doyle, complete Sherlock Holmes.
+  turn: The most famous line is the one the author never wrote.
+  tier: A
+  status: draft
+
+- id: SS-046
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Kirk ever say "Beam me up, Scotty"?
+  fact: Not in that form. The closest variants never match the line people remember.
+  receipt: Star Trek episode transcripts.
+  turn: A catchphrase can be manufactured by the audience.
+  tier: A
+  status: draft
+
+- id: SS-047
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Vader say "Luke, I am your father"?
+  fact: No. The line is "No. I am your father."
+  receipt: The Empire Strikes Back, 1980.
+  turn: The misquote is more famous than the line.
+  tier: A
+  status: draft
+
+- id: SS-048
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Bogart say "Play it again, Sam"?
+  fact: No. The line is "Play it once, Sam."
+  receipt: Casablanca, 1942.
+  turn: Memory edits for rhythm.
+  tier: A
+  status: draft
+
+- id: SS-049
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Does the Bible say money is the root of all evil?
+  fact: No. 1 Timothy 6:10 says the love of money is a root of all kinds of evil.
+  receipt: 1 Timothy 6:10.
+  turn: The misquote turns a warning about desire into a warning about objects.
+  tier: A
+  status: draft
+
+- id: SS-050
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Gandhi say "First they ignore you..."?
+  fact: There is no reliable source. The line is a modern paraphrase, often misattributed.
+  receipt: Gandhi scholarship; no citation in his collected works.
+  turn: The internet attributes its own values to the dead.
+  tier: A
+  status: draft
+
+- id: SS-051
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Machiavelli write "the ends justify the means"?
+  fact: No. The phrase is a paraphrase of his argument, not a quote.
+  receipt: Machiavelli, The Prince; concordances.
+  turn: The summary replaced the text.
+  tier: A
+  status: draft
+
+- id: SS-052
+  book: stocking
+  chapter: That Quote Is Fake
+  hook: Did Edmund Burke say "the only thing necessary for the triumph of evil..."?
+  fact: No. The attribution is unsourced and appears long after his death.
+  receipt: Burke scholarship; no citation in his works.
+  turn: A good line finds a famous name.
+  tier: A
+  status: draft
+
+# --- Chapter 6: She Did It First ---
+
+- id: SS-053
+  book: stocking
+  chapter: She Did It First
+  hook: Who took Photo 51?
+  fact: Rosalind Franklin. Her data was central to the DNA structure, used without her consent. She died before the Nobel.
+  receipt: Franklin, Nature, 1953; Watson, The Double Helix; Maddox, Rosalind Franklin.
+  turn: The photograph was the evidence. The credit went elsewhere.
+  tier: A
+  status: draft
+
+- id: SS-054
+  book: stocking
+  chapter: She Did It First
+  hook: Who worked out nuclear fission?
+  fact: Lise Meitner, with Otto Frisch. Otto Hahn took the 1944 Nobel alone.
+  receipt: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.
+  turn: The physics was collaborative. The prize was not.
+  tier: A
+  status: draft
+
+- id: SS-055
+  book: stocking
+  chapter: She Did It First
+  hook: Who discovered pulsars?
+  fact: Jocelyn Bell Burnell, as a PhD student. Hewish and Ryle took the 1974 Nobel.
+  receipt: Bell Burnell, Nature, 1968; Nobel Prize 1974.
+  turn: The discovery was hers. The prize was her supervisor's.
+  tier: A
+  status: draft
+
+- id: SS-056
+  book: stocking
+  chapter: She Did It First
+  hook: Who proved parity violation?
+  fact: Chien-Shiung Wu, experimentally. Lee and Yang took the 1957 Nobel.
+  receipt: Wu et al., Physical Review, 1957; Nobel Prize 1957.
+  turn: The theory got the prize. The experiment got a footnote.
+  tier: A
+  status: draft
+
+- id: SS-057
+  book: stocking
+  chapter: She Did It First
+  hook: Who discovered what stars are made of?
+  fact: Cecilia Payne-Gaposchkin, in her 1925 thesis. Her supervisor dismissed the conclusion; he later published it.
+  receipt: Payne, Stellar Atmospheres, 1925.
+  turn: The finding was right. The authority was wrong.
+  tier: A
+  status: draft
+
+- id: SS-058
+  book: stocking
+  chapter: She Did It First
+  hook: Who discovered the sex chromosomes?
+  fact: Nettie Stevens, in 1905. E.B. Wilson is often credited alongside her.
+  receipt: Stevens, Carnegie Institution, 1905.
+  turn: A small paper, a large omission.
+  tier: A
+  status: draft
+
+- id: SS-059
+  book: stocking
+  chapter: She Did It First
+  hook: Did Mileva Marić do Einstein's math?
+  fact: The popular claim is not supported by historians. There was collaboration and correspondence, but the "she did the work" story is romanticised.
+  receipt: Einstein Papers Project; biographical scholarship.
+  turn: Even the correction has a myth.
+  tier: B
+  status: draft
+
+- id: SS-060
+  book: stocking
+  chapter: She Did It First
+  hook: Who founded the oldest continuously operating university?
+  fact: Fatima al-Fihri, in Fez, in 859. Al-Qarawiyyin is recognised by UNESCO and Guinness.
+  receipt: UNESCO; Guinness World Records.
+  turn: The oldest university was founded by a woman.
+  tier: A
+  status: draft
+
+- id: SS-061
+  book: stocking
+  chapter: She Did It First
+  hook: Who invented frequency hopping?
+  fact: Hedy Lamarr, with George Antheil, in 1942. The patent was classified.
+  receipt: US Patent 2,292,387.
+  turn: The film star was also an inventor.
+  tier: A
+  status: draft
+
+- id: SS-062
+  book: stocking
+  chapter: She Did It First
+  hook: Did Ada Lovelace write the first computer program?
+  fact: She wrote the first published algorithm intended for a machine, in 1843. The "first programmer" framing is contested.
+  receipt: Lovelace, Notes on the Analytical Engine, 1843.
+  turn: The claim is almost right, which is why it needs a caveat.
+  tier: B
+  status: draft
+
+# --- Chapter 7: Your Body Is Lying to You ---
+
+- id: SS-063
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Is the five-second rule real?
+  fact: No. Bacteria transfer is effectively immediate.
+  receipt: Food microbiology studies.
+  turn: The rule is a ritual, not a threshold.
+  tier: A
+  status: draft
+
+- id: SS-064
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Do goldfish have three-second memories?
+  fact: No. They learn and remember for weeks.
+  receipt: Fish cognition studies.
+  turn: The myth says more about us than about fish.
+  tier: A
+  status: draft
+
+- id: SS-065
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Is there a tongue taste map?
+  fact: No. That map is a mistranslation of a 1901 paper. All taste buds detect all tastes.
+  receipt: Hanig, 1901; modern taste biology.
+  turn: A diagram became a fact.
+  tier: A
+  status: draft
+
+- id: SS-066
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Is vein blood blue?
+  fact: No. It is dark red. Veins look blue because of how light interacts with skin.
+  receipt: Standard physiology.
+  turn: The colour you see is not the colour inside.
+  tier: A
+  status: draft
+
+- id: SS-067
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Do hair and nails grow after death?
+  fact: No. Skin retracts as it dehydrates, which makes them look longer.
+  receipt: Forensic pathology.
+  turn: The body shrinks. The hair does not grow.
+  tier: A
+  status: draft
+
+- id: SS-068
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Does cracking knuckles cause arthritis?
+  fact: No consistent evidence. It may annoy people, not joints.
+  receipt: Longitudinal studies on knuckle cracking.
+  turn: The warning was social, not medical.
+  tier: A
+  status: draft
+
+- id: SS-069
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Do humans have five senses?
+  fact: No. Proprioception, balance, temperature, and pain are separate systems. The count depends on how you define a sense.
+  receipt: Standard sensory physiology.
+  turn: The school list was a simplification that became a fact.
+  tier: A
+  status: draft
+
+- id: SS-070
+  book: stocking
+  chapter: Your Body Is Lying to You
+  hook: Does shaving make hair grow back thicker?
+  fact: No. It grows back with a blunt tip, which feels coarser.
+  receipt: Dermatology literature.
+  turn: Texture is not thickness.
+  tier: A
+  status: draft
+
+# --- Chapter 8: The Ones That Make You Think ---
+
+- id: SS-071
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Did the atomic bombs end the war?
+  fact: Not by themselves. A major school of historians argues Soviet entry into Manchuria was the decisive factor, and that the bombs alone would not have forced surrender.
+  receipt: Hasegawa, Racing the Enemy, 2005; Bernstein; Asada and Frank for the opposing view.
+  turn: The official story is one interpretation, not a settled fact.
+  tier: B
+  status: draft
+
+- id: SS-072
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Why do some nations stay poor?
+  fact: Acemoglu and Robinson blame institutions, not luck or geography. Their critics ask what happens when a stronger country overthrows those institutions.
+  receipt: Acemoglu and Robinson, Why Nations Fail, 2012; critiques by Chang and dependency scholars.
+  turn: The theory is about internal rules. The critique is about external power.
+  tier: B
+  status: draft
+
+- id: SS-073
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: When were Confederate monuments built?
+  fact: Most went up in the 1900s-1920s, not right after the war. The "Lost Cause" was a later campaign.
+  receipt: Southern Poverty Law Center monument inventory; historical scholarship.
+  turn: The monuments are evidence of when the story was rewritten.
+  tier: A
+  status: draft
+
+- id: SS-074
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: What happened in Tulsa in 1921?
+  fact: A white mob destroyed the Greenwood district, a thriving Black neighbourhood. It was erased from public memory for decades.
+  receipt: Oklahoma Commission to Study the Tulsa Race Riot, 2001.
+  turn: The forgetting was part of the event.
+  tier: A
+  status: draft
+
+- id: SS-075
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Who was compensated when Britain abolished slavery?
+  fact: The slave owners. £20 million, nothing to the enslaved. The loan was serviced until 2015.
+  receipt: UK Treasury records; UCL Legacies of British Slave-ownership.
+  turn: Abolition was real. So was the bailout.
+  tier: A
+  status: draft
+
+- id: SS-076
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Was MLK popular in his lifetime?
+  fact: No. A 1966 Gallup poll found 63% of Americans viewed him unfavourably.
+  receipt: Gallup, 1966.
+  turn: National heroes are often made after death.
+  tier: A
+  status: draft
+
+- id: SS-077
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: How big is Africa, really?
+  fact: About 14 times the size of Greenland. The Mercator map exaggerates the poles.
+  receipt: Standard geography; Mercator projection maths.
+  turn: The map on the wall is an argument.
+  tier: A
+  status: draft
+
+- id: SS-078
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Where do our numerals come from?
+  fact: India. Arab and Persian scholars, including al-Khwarizmi, carried them west. "Algorithm" comes from his name.
+  receipt: History of mathematics; al-Khwarizmi.
+  turn: The "Arabic" numerals are Indian. The name is Persian.
+  tier: A
+  status: draft
+
+- id: SS-079
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Are Chinese teenagers shorter than American teenagers?
+  fact: Not any more. In 2019, the average 19-year-old Chinese woman was slightly taller than the American average, and Chinese men were within about a centimetre.
+  receipt: NCD-RisC, Lancet, 2020.
+  turn: Height is a nutrition story, not a racial one.
+  tier: A
+  status: draft
+
+- id: SS-080
+  book: stocking
+  chapter: The Ones That Make You Think
+  hook: Which country loses the most money gambling?
+  fact: Australia, per person.
+  receipt: H2 Gambling Capital; national gambling statistics.
+  turn: The measure is losses, not winnings.
+  tier: A
+  status: draft
+
+# ============================================================
+# BOOK 2 — THE RECEIPTS
+# ============================================================
+
+# --- Part I: Empire and the Ledger ---
+
+- id: RB-001
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: Who got paid when Britain freed the enslaved?
+  fact: The owners. £20 million, roughly 40% of annual government spending, to about 46,000 owners. The enslaved got nothing. The debt was serviced until 2015.
+  receipt: UK Treasury records; UCL Legacies of British Slave-ownership.
+  turn: Compensate the asset-holder, never the asset.
+  tier: A
+  status: draft
+
+- id: RB-002
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: What did Haiti pay for independence?
+  fact: France demanded 150 million francs in 1825 for recognition, later reduced to 90 million. Haiti paid into the 1950s.
+  receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.
+  turn: The first Black republic was billed for its own freedom.
+  tier: B
+  status: draft
+
+- id: RB-003
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: What happened in the Congo Free State?
+  fact: Leopold II ran it as a private fief. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary.
+  receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.
+  turn: The atrocity was administrative, not exceptional.
+  tier: B
+  status: draft
+
+- id: RB-004
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: Did a world's fair exhibit Congolese people?
+  fact: Yes. The 1958 Brussels World's Fair included a "human zoo" exhibit of Congolese people.
+  receipt: Contemporary press; Belgian colonial archive.
+  turn: The spectacle was still running after the Holocaust.
+  tier: A
+  status: draft
+
+- id: RB-005
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: How much of the world economy was India?
+  fact: About 23% in 1700, by Angus Maddison's estimates, and about 4% by 1950.
+  receipt: Maddison, The World Economy.
+  turn: The estimate is contested. The direction is not.
+  tier: B
+  status: draft
+
+- id: RB-006
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: Who drew the map of Africa?
+  fact: European powers at the 1884-85 Berlin Conference. No African delegates were present.
+  receipt: Berlin Conference protocols.
+  turn: The borders are a European document.
+  tier: A
+  status: draft
+
+- id: RB-007
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: What happened at Amritsar in 1919?
+  fact: British troops fired on an unarmed crowd. About 379 died officially; other estimates are higher.
+  receipt: Hunter Commission report, 1920.
+  turn: The official count is a floor.
+  tier: A
+  status: draft
+
+- id: RB-008
+  book: receipts
+  chapter: Empire and the Ledger
+  hook: How many died in the Bengal famine?
+  fact: About 3 million, during WWII. Policy and war logistics were major factors.
+  receipt: Famine inquiry commission, 1945; modern scholarship.
+  turn: Famine is usually a distribution problem, not a food problem.
+  tier: A
+  status: draft
+
+# --- Part II: Coups and Client States ---
+
+- id: RB-009
+  book: receipts
+  chapter: Coups and Client States
+  hook: Who overthrew Iran's prime minister in 1953?
+  fact: The CIA and British intelligence, after Mossadegh nationalised oil. The CIA acknowledged its role in 2013.
+  receipt: CIA documents released 2013.
+  turn: The coup was secret until it wasn't.
+  tier: A
+  status: draft
+
+- id: RB-010
+  book: receipts
+  chapter: Coups and Client States
+  hook: What happened to the Anglo-Iranian Oil Company?
+  fact: It became BP.
+  receipt: Corporate history.
+  turn: The company outlasted the government it helped remove.
+  tier: A
+  status: draft
+
+- id: RB-011
+  book: receipts
+  chapter: Coups and Client States
+  hook: Why did the CIA overthrow Guatemala's president in 1954?
+  fact: Arbenz's land reform took unused land from United Fruit. The operation was code-named PBSuccess.
+  receipt: CIA declassified history; PBSuccess files.
+  turn: The banana company was a foreign policy actor.
+  tier: A
+  status: draft
+
+- id: RB-012
+  book: receipts
+  chapter: Coups and Client States
+  hook: What did the Guatemala coup lead to?
+  fact: A civil war that killed an estimated 200,000. Clinton apologised in 1999.
+  receipt: UN truth commission, 1999; Clinton remarks.
+  turn: The coup was the first chapter, not the last.
+  tier: A
+  status: draft
+
+- id: RB-013
+  book: receipts
+  chapter: Coups and Client States
+  hook: Did the US infect Guatemalans with syphilis?
+  fact: Yes. From 1946 to 1948, researchers deliberately infected prisoners, soldiers, and psychiatric patients. The US apologised in 2010.
+  receipt: Presidential Commission for the Study of Bioethical Issues, 2011.
+  turn: The experiment was domestic policy exported.
+  tier: A
+  status: draft
+
+- id: RB-014
+  book: receipts
+  chapter: Coups and Client States
+  hook: What happened in Chile on September 11, 1973?
+  fact: The military overthrew Allende. Some Latin Americans call it "the other 9/11." Under Pinochet, commissions documented more than 3,000 killed or disappeared and tens of thousands tortured.
+  receipt: Rettig and Valech reports.
+  turn: The date is a coincidence. The memory is not.
+  tier: A
+  status: draft
+
+- id: RB-015
+  book: receipts
+  chapter: Coups and Client States
+  hook: What did Nixon say about Chile's economy?
+  fact: "Make the economy scream," according to CIA Director Richard Helms's handwritten notes.
+  receipt: Helms notes, declassified.
+  turn: The phrase is the policy in plain language.
+  tier: A
+  status: draft
+
+- id: RB-016
+  book: receipts
+  chapter: Coups and Client States
+  hook: Who tops the corruption lists?
+  fact: Marcos, Mobutu, and Suharto are consistently at the top of Transparency International-style lists. All three were US-backed.
+  receipt: Transparency International; estimates vary widely.
+  turn: The list is about theft. The pattern is about sponsorship.
+  tier: B
+  status: draft
+
+# --- Part III: War and What It Leaves ---
+
+- id: RB-017
+  book: receipts
+  chapter: War and What It Leaves
+  hook: How many died in the Philippine-American War?
+  fact: About 200,000 Filipino civilians, mostly from famine and disease. Some estimates run much higher.
+  receipt: Standard estimates; scholarship on the war.
+  turn: The war is missing from most US textbooks.
+  tier: B
+  status: draft
+
+- id: RB-018
+  book: receipts
+  chapter: War and What It Leaves
+  hook: What did General Jacob Smith order at Samar?
+  fact: To kill everyone over the age of ten. He was court-martialed and forced to retire, but never imprisoned.
+  receipt: Court-martial record, 1902.
+  turn: The order was punished with a pension.
+  tier: A
+  status: draft
+
+- id: RB-019
+  book: receipts
+  chapter: War and What It Leaves
+  hook: What did soldiers write home about the Philippines?
+  fact: Letters describe rape and violence against civilians. The "sex for food" claim needs a specific scholarly citation before publication.
+  receipt: NEEDS SOURCE — hold.
+  turn: Hold until sourced.
+  tier: C
+  status: cut
+
+- id: RB-020
+  book: receipts
+  chapter: War and What It Leaves
+  hook: How much Agent Orange was sprayed?
+  fact: About 19 million gallons over South Vietnam. Vietnam's Red Cross estimates up to a million people have related health problems.
+  receipt: US military records; Vietnam Red Cross.
+  turn: The estimate is a range. The exposure is documented.
+  tier: B
+  status: draft
+
+- id: RB-021
+  book: receipts
+  chapter: War and What It Leaves
+  hook: What was Tiger Force?
+  fact: A US Army unit in Vietnam implicated in atrocities. The Winter Soldier hearings in 1971 brought testimony from veterans.
+  receipt: Army investigation; Winter Soldier testimony.
+  turn: The testimony was public. The accountability was not.
+  tier: B
+  status: draft
+
+- id: RB-022
+  book: receipts
+  chapter: War and What It Leaves
+  hook: Did US soldiers rape French women in 1944-45?
+  fact: Yes, documented. J. Robert Lilly estimates about 3,500 cases.
+  receipt: Lilly, Taken by Force, 2007.
+  turn: Liberation and occupation can be the same experience.
+  tier: B
+  status: draft
+
+- id: RB-023
+  book: receipts
+  chapter: War and What It Leaves
+  hook: Did Eisenhower think the bomb was necessary?
+  fact: He later wrote that Japan was already defeated and the bomb was unnecessary.
+  receipt: Eisenhower, Mandate for Change.
+  turn: The military consensus was not unanimous.
+  tier: A
+  status: draft
+
+- id: RB-024
+  book: receipts
+  chapter: War and What It Leaves
+  hook: What did Grant say about the Mexican War?
+  fact: He called it one of the most unjust ever waged by a stronger against a weaker nation.
+  receipt: Grant, Personal Memoirs.
+  turn: The general who won it condemned it.
+  tier: A
+  status: draft
+
+- id: RB-025
+  book: receipts
+  chapter: War and What It Leaves
+  hook: What were Lincoln's "Spot Resolutions"?
+  fact: In 1847, Lincoln challenged Polk to name the exact spot where American blood was shed on American soil. The nickname was "Spotty Lincoln."
+  receipt: Congressional Globe, 1847.
+  turn: The question was about geography. The answer was about slavery.
+  tier: A
+  status: draft
+
+# --- Part IV: The Machinery of Denial ---
+
+- id: RB-026
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Why did doctors blame toilet seats for gonorrhoea in girls?
+  fact: Because the alternative was admitting that fathers were infecting their daughters. From the 1890s to about 1944, fomite transmission was the primary explanation.
+  receipt: Sacco, Unspeakable, Johns Hopkins, 2009.
+  turn: The myth was a medical decision.
+  tier: A
+  status: draft
+
+- id: RB-027
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Did Freud abandon the seduction theory under pressure?
+  fact: He abandoned it in 1897. Whether social pressure caused it is contested. The "elites threatened him" story is unproven.
+  receipt: Masson, The Assault on Truth; critics of Masson.
+  turn: The real story is a debate, not a conspiracy.
+  tier: B
+  status: draft
+
+- id: RB-028
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: How old was Aisha when she married Muhammad?
+  fact: The traditional hadith says six and nine. A leading DPhil argues all versions trace to an 8th-century Iraqi transmitter and may be fabricated; other scholars defend the reports.
+  receipt: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.
+  turn: Handle with extreme care. Consider cutting.
+  tier: B
+  status: draft
+
+- id: RB-029
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Why is Jesus depicted as a white European?
+  fact: The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
+  receipt: Art history; early Christian iconography.
+  turn: The image is a European self-portrait.
+  tier: A
+  status: draft
+
+- id: RB-030
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Who was Pocahontas?
+  fact: Matoaka, daughter of Powhatan. Kidnapped by the English in 1613, converted, married John Rolfe, died in England around 1617. The John Smith rescue story is disputed.
+  receipt: Early Virginia records; Smith's later account.
+  turn: The Disney version is a later invention.
+  tier: A
+  status: draft
+
+- id: RB-031
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: How did Squanto learn English?
+  fact: He was kidnapped, taken to England, later captured and sold in Spain, escaped, and returned. He translated for the Pilgrims.
+  receipt: Early colonial records.
+  turn: The helpful native was a survivor of the slave trade.
+  tier: A
+  status: draft
+
+- id: RB-032
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Was "let he who is without sin" in the original Bible?
+  fact: No. The Pericope Adulterae (John 7:53-8:11) is absent from the earliest manuscripts and is a later addition.
+  receipt: Textual criticism; earliest Gospel manuscripts.
+  turn: The most quoted verse is an edit.
+  tier: A
+  status: draft
+
+- id: RB-033
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Was Satan always God's enemy?
+  fact: No. In the Hebrew Bible, ha-satan is "the accuser," a prosecutor in God's heavenly court.
+  receipt: Job 1-2; Zechariah 3.
+  turn: The devil is a later character.
+  tier: A
+  status: draft
+
+- id: RB-034
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: Was Israel always monotheistic?
+  fact: No. Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst.
+  receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions.
+  turn: The exile did not invent monotheism. It sharpened it.
+  tier: B
+  status: draft
+
+- id: RB-035
+  book: receipts
+  chapter: The Machinery of Denial
+  hook: When was hell invented?
+  fact: The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
+  receipt: 1 Enoch; Daniel 12; 2 Maccabees.
+  turn: Say "developed," not "invented."
+  tier: B
+  status: draft
+
+# --- Part V: Numbers That Don't Add Up ---
+
+- id: RB-036
+  book: receipts
+  chapter: Numbers That Don't Add Up
+  hook: How many prisoners does the US have?
+  fact: About 5% of the world's people and about 20% of its prisoners. China has fewer despite four times the population.
+  receipt: World Prison Brief; Bureau of Justice Statistics.
+  turn: The rate is the story, not the total.
+  tier: A
+  status: draft
+
+- id: RB-037
+  book: receipts
+  chapter: Numbers That Don't Add Up
+  hook: Were a quarter of cowboys Black?
+  fact: Historians estimate as many as one in four on the big drives. Many were also Mexican. Hollywood mostly left them out.
+  receipt: Texas cattle-drive scholarship; Bass Reeves records.
+  turn: The estimate is a range. The erasure is not.
+  tier: B
+  status: draft
+
+- id: RB-038
+  book: receipts
+  chapter: Numbers That Don't Add Up
+  hook: When did the Liberty Bell get its name?
+  fact: In the 1830s, when abolitionists adopted it as a symbol. Not in 1776.
+  receipt: Liberty Bell history; abolitionist publications.
+  turn: The name is a political act.
+  tier: A
+  status: draft
+
+# ============================================================
+# CUT LIST — kept for the record
+# ============================================================
+
+- id: CUT-001
+  book: none
+  chapter: none
+  hook: Did Asian American women vote for Trump more than Asian American men?
+  fact: One exit poll suggested it. Better data (Catalist, AAPI survey) shows the opposite.
+  receipt: NBC exit poll 2024 vs Catalist What Happened 2024.
+  turn: Artifact of a small subsample. Do not publish.
+  tier: C
+  status: cut
+
+- id: CUT-002
+  book: none
+  chapter: none
+  hook: Are European penalties for child rape under three years?
+  fact: No. Statutory maximums are 10-15 years or life. The "sub-3 years" figure likely comes from a close-in-age exception or from imposed sentences.
+  receipt: Van Koppen et al., VU Amsterdam sentencing study.
+  turn: Distortion. Do not publish.
+  tier: C
+  status: cut
