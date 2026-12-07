@@ -124,7 +124,7 @@ Run ~1 in 5 entries as a **True or False?** quiz to make it browsable.
 64. You have more than five senses.
 65. Shaving doesn't make hair grow back thicker.
 
-## Chapter 9 — The Ones That Make You Think (10)
+## Chapter 9 — The Ones That Make You Think (11)
 
 66. The atom bomb: Hasegawa argues Soviet entry, not the bombs, drove the surrender.
 67. *Why Nations Fail* blames institutions — and its critics ask who overthrows them.
@@ -136,6 +136,7 @@ Run ~1 in 5 entries as a **True or False?** quiz to make it browsable.
 73. "Arabic" numerals came from India; "algorithm" is al-Khwarizmi's name.
 74. Chinese 19-year-olds caught up to American height by 2019.
 75. Australia has the highest gambling losses per person.
+76. US child homicide: high for a rich country, unremarkable next to Latin America, with a vast internal gap.
 
 > 87 entries drafted. At 6 × 9 / 120 pages, that is roughly the full book. Trim ~7 if you want 80.
 
