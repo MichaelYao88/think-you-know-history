@@ -89,3 +89,43 @@ When Europeans encountered the tropical fruit in the Americas, they called it a 
 Most other languages use a form of "ananas," from the Tupi word *nanas* by way of Portuguese *ananás*. English is the odd one out.
 
 *Receipt: Oxford English Dictionary; Tupi/Portuguese etymology.*
+
+## "Candidate" meant someone in a white toga
+
+It comes from Latin *candidatus*, from *candidus*, "bright white." Roman men running for office wore a specially bleached white toga — the *toga candida* — when they appeared in the forum. The whiteness signalled purity and public visibility.
+
+The word stuck to the person, not the garment. We still call them candidates, even though nobody is wearing the toga.
+
+*Receipt: Oxford English Dictionary; Roman electoral practice.*
+
+## "Sinister" started as "left"
+
+Latin *sinister* meant "left." It also carried a sense of "unlucky" or "wrong" because Roman augurs read omens from the left. The association hardened in English: left-handedness became suspicious, and "sinister" became the word for evil.
+
+The linguistic bias is still there: "left" is sinister, "right" is right.
+
+*Receipt: Oxford English Dictionary; Roman augury.*
+
+## "Vaccine" comes from cows
+
+It comes from Latin *vaccinus*, "of a cow," from *vacca*, "cow." Edward Jenner used cowpox — *variolae vaccinae* — to protect people against smallpox in 1796. The material came from cows, so the method took the name.
+
+Louis Pasteur later extended "vaccine" to other immunisations, and the cow connection faded from view.
+
+*Receipt: Oxford English Dictionary; Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae, 1798.*
+
+## To boycott someone is to treat them like Captain Boycott
+
+In 1880, Irish tenants in County Mayo organised a campaign of shunning against Charles Boycott, a land agent for Lord Erne. Boycott refused to reduce rents, and the Land League told neighbours to cut him off: no labour, no service, no conversation.
+
+The campaign worked. Boycott's name became the word for the tactic, and it spread to other languages. He is one of the few people whose name became a verb because his neighbours refused to speak to him.
+
+*Receipt: Oxford English Dictionary; Land League records; contemporaneous press.*
+
+## "Literally" has been used figuratively for centuries
+
+The complaint that people are ruining "literally" is much newer than the usage. Writers including Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain used it as hyperbole.
+
+The word has always had a tendency to intensify rather than to mean "exactly." The literal sense is still there; the figurative sense is not a recent corruption.
+
+*Receipt: Oxford English Dictionary; citations in Austen, Brontë, Dickens, and Twain.*
