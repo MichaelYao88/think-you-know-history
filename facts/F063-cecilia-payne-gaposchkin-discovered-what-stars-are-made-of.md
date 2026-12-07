@@ -12,4 +12,4 @@ In her 1925 thesis, she concluded that stars are mostly hydrogen. Her supervisor
 
 She was right. The field took a while to catch up. Her thesis was called "the most brilliant PhD thesis ever written in astronomy" by a later astronomer, which is the kind of compliment that arrives too late.
 
-The finding was right. The authority was wrong. Authority won for a while.
+The finding was right. The authority was wrong.

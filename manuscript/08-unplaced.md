@@ -64,8 +64,6 @@ International drug surveys consistently put Canada near the top for cannabis use
 
 *Receipt: UNODC World Drug Report; national household surveys.*
 
-"Most" depends on what you measure and who answers the questionnaire.
-
 ### S9. Immigrants are less likely to be convicted than citizens — in Texas
 
 A Cato Institute analysis of Texas Department of Public Safety data (2015–2019) found legal immigrants had the lowest conviction rates, undocumented immigrants next, and native-born citizens the highest.
@@ -92,7 +90,7 @@ Most scholars read it as a coded critique of the Roman Empire — "Babylon," the
 
 *Receipt: Revelation scholarship; historical-critical commentaries.*
 
-It was about the empire that killed its author, not the one you voted in.
+It was about the empire that killed its author.
 
 ### S12. The Trinity is not stated in the Bible
 

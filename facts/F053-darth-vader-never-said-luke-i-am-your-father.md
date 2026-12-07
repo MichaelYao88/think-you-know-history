@@ -10,6 +10,6 @@ sources: The Empire Strikes Back, 1980.
 
 He said, "No. I am your father."
 
-The misquote changes the meaning. "Luke, I am your father" is an announcement. "No. I am your father" is a correction — Luke has just said Vader killed his father, and Vader is denying it. The real line is better. Memory flattened it.
+The misquote changes the meaning. "Luke, I am your father" is an announcement. "No. I am your father" is a correction - Luke has just said Vader killed his father, and Vader is denying it. The real line is better.
 
-The misquote is more famous than the line. Memory edits for rhythm.
+The misquote is more famous than the line.

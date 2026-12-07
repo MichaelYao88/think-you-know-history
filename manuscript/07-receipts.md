@@ -230,8 +230,6 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 
 *Receipt: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.*
 
-If you cannot explain both sides fairly, do not use it.
-
 ### R28. Why Jesus is depicted as a white European
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.

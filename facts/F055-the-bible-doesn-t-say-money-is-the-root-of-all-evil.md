@@ -12,4 +12,4 @@ It says the *love* of money is a root of all kinds of evil. The misquote turns a
 
 The difference matters. One version condemns rich people. The other condemns everyone who wants to be rich, which is a much larger group, and a much more uncomfortable one.
 
-The misquote is more useful to preachers and less useful to bankers. Funny, that.
+The misquote is more useful to preachers and less useful to bankers.

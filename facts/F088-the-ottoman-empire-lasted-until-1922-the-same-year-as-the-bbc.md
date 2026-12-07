@@ -12,6 +12,4 @@ The sultanate was abolished in November 1922. The BBC was founded in October 192
 
 The empire that besieged Vienna, that ruled Jerusalem for four centuries, that at its height stretched from Budapest to Basra, ended in the same news cycle as a radio service.
 
-It was not a medieval relic at the end. It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
-
-Two things you file under different centuries were, briefly, contemporaries.
+It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.

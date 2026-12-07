@@ -12,4 +12,4 @@ On the Mercator map, Greenland looks roughly the size of Africa. In reality, Afr
 
 The Mercator projection exaggerates the poles, because it was designed for navigation, not for comparing land areas. It stretches the top and bottom of the map to make compass bearings work. The cost is that the global south looks small, and the global north looks big.
 
-The map on the wall is an argument. It is not a neutral window.
+The map on the wall is an argument.

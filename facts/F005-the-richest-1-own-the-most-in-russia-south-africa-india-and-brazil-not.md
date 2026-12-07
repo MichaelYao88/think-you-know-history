@@ -17,4 +17,4 @@ In the 2024 data, the top 1% share is about 14% in the Netherlands, 21% in the U
 
 Why the spread? The usual answers are asset composition (property and equities versus pensions), the strength of progressive taxation, and the concentration of resource rents. In Russia, a small number of people own the resource companies. In South Africa, the legacy of apartheid still shapes who owns what. In India, a small elite owns a disproportionate share of a fast-growing economy.
 
-The US is an outlier among rich democracies. It is not the world champion. That title is contested, and the contenders are not the countries Americans expect.
+The US is an outlier among rich democracies. It is not the world champion.

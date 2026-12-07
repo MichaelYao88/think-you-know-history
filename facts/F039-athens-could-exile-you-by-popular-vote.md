@@ -12,4 +12,4 @@ Ostracism let Athenian citizens vote to banish a person for ten years. You did n
 
 The procedure was a safety valve: if a man seemed to be getting too powerful, the city could remove him without a trial. It was democracy with an ejector seat.
 
-The first democracy had an off-switch for individuals. It is worth remembering when people romanticise Athens.
+The first democracy had an off-switch for individuals.

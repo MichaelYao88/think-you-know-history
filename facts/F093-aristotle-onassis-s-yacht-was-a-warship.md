@@ -12,4 +12,4 @@ The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the 
 
 The guest list read like a mid-century history book: Churchill, the Kennedys, Grace Kelly, Greta Garbo.
 
-The pleasure boat was a warship. Most luxury is a conversion.
+The pleasure boat was a warship.

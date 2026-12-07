@@ -14,4 +14,4 @@ The argument Columbus had was not about shape. It was about distance. The Portug
 
 If the Americas had not existed, Columbus and his crew would have run out of food and water somewhere in the Atlantic, and the story would be a footnote about a stubborn Genoese navigator who miscalculated.
 
-The myth makes the past stupider than it was. Medieval people did not think the world was flat. They thought it was big.
+Medieval people did not think the world was flat. They thought it was big.

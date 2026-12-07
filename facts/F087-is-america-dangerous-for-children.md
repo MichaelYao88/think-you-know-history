@@ -17,4 +17,4 @@ And the average hides a gap. UNICEF notes that Black adolescent boys in the US a
 
 The number is not a single number. It is a map, and the map has holes in it.
 
-The average hides the map, and the neighbourhood. "America" is not one risk. It is several, distributed by postcode.
+The average hides the map. "America" is not one risk. It is several, distributed by postcode.

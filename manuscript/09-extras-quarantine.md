@@ -40,7 +40,7 @@ In 1843 she published an algorithm intended for Charles Babbage's Analytical Eng
 
 *Receipt: Lovelace, Notes on the Analytical Engine, 1843.*
 
-The claim is almost right, which is why it needs a caveat.
+The claim is almost right and needs a caveat.
 
 ---
 

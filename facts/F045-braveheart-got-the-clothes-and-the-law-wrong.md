@@ -12,4 +12,4 @@ Kilts, as most people picture them, are a sixteenth-century development. *Primae
 
 The film is a great piece of storytelling and a terrible piece of history. It also compresses events, invents characters, and turns a complex war into a revenge plot. None of that makes it bad cinema. It makes it bad evidence.
 
-The film's costume is a later invention about an earlier past. That is the whole genre in one kilt.
+The film's costume is a later invention about an earlier past.

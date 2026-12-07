@@ -12,4 +12,4 @@ The map — sweet at the tip, bitter at the back — is a mistranslation of a 19
 
 The original study found slight differences in sensitivity around the tongue. A later diagram turned that into a hard map, and the map became a fact. It is one of the most successful mistranslations in the history of science education.
 
-A diagram became a fact. Diagrams are very good at that.
+A diagram became a fact.

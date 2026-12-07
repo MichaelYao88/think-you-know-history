@@ -8,11 +8,9 @@ The sultanate was abolished in November 1922. The BBC was founded in October 192
 
 The empire that besieged Vienna, that ruled Jerusalem for four centuries, that at its height stretched from Budapest to Basra, ended in the same news cycle as a radio service.
 
-It was not a medieval relic at the end. It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
+It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
 
 *Receipt: abolition of the sultanate, 1 November 1922; BBC founded 18 October 1922.*
-
-Two things you file under different centuries were, briefly, contemporaries.
 
 ## Nintendo was founded in 1889
 
@@ -22,7 +20,7 @@ The company is older than the zipper, older than the radio, older than the Sovie
 
 *Receipt: Nintendo company history.*
 
-The oldest name in video games started as a card company. It survived by changing what it sold.
+The oldest name in video games started as a card company.
 
 ## The fax machine was patented in 1843
 
@@ -32,8 +30,6 @@ The idea — scan an image, send it down a wire, print it at the other end — w
 
 *Receipt: Bain patent, 1843.*
 
-It is a Victorian idea that took a hundred years to find its market.
-
 ## The first Super Bowl didn't sell out
 
 Super Bowl I, January 1967, is the only one that didn't. The most expensive tickets were twelve dollars.
@@ -41,8 +37,6 @@ Super Bowl I, January 1967, is the only one that didn't. The most expensive tick
 The game was played in the Los Angeles Memorial Coliseum, which seated about 93,000. It drew about 62,000. It was not yet the Super Bowl. It was the AFL-NFL World Championship Game, a merger experiment between two rival leagues.
 
 *Receipt: NFL records, Super Bowl I.*
-
-Nothing is inevitable. Not even the Super Bowl.
 
 ## The Guinness brewery signed a 9,000-year lease
 
@@ -52,8 +46,6 @@ The lease is still, technically, running. The brewery became one of the most suc
 
 *Receipt: Guinness archive; the original lease.*
 
-The beer outlasted the empire that taxed it.
-
 ## Aristotle Onassis's yacht was a warship
 
 The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the Second World War. Onassis bought it, converted it, and turned it into the most famous private yacht in the world.
@@ -62,7 +54,7 @@ The guest list read like a mid-century history book: Churchill, the Kennedys, Gr
 
 *Receipt: Christina O history; naval records.*
 
-The pleasure boat was a warship. Most luxury is a conversion.
+The pleasure boat was a warship.
 
 ## Howard Hughes left his fortune to a medical institute — and everyone sued
 
@@ -81,8 +73,6 @@ He spent his later years building libraries, universities, and a foundation that
 About 2,500 libraries, plus Carnegie Hall, the Peace Palace at The Hague, and a pile of universities and pensions.
 
 *Receipt: Carnegie Corporation; biographies.*
-
-The library is the monument. The steel is the footnote.
 
 ## John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
 

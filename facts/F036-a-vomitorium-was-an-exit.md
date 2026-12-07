@@ -10,6 +10,6 @@ sources: Roman architectural texts; Pompeii plans.
 
 It was a passage in a Roman building, usually an amphitheatre or theatre, that let crowds pour out. It had nothing to do with vomiting.
 
-The Latin word describes a doorway, not a habit. The English misreading did the rest. It is a useful reminder that a word can be true to its own language and false in ours.
+The Latin word describes a doorway, not a habit. The English misreading did the rest.
 
 The Latin word describes a doorway, not a habit.

@@ -11,5 +11,3 @@ sources: Carnegie Corporation; biographies.
 He spent his later years building libraries, universities, and a foundation that still exists. He wrote an essay called "The Gospel of Wealth" arguing that the rich have a duty to distribute their money in their lifetime, and then he tried to practise it.
 
 About 2,500 libraries, plus Carnegie Hall, the Peace Palace at The Hague, and a pile of universities and pensions.
-
-The library is the monument. The steel is the footnote.

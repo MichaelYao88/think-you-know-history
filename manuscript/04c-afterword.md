@@ -12,11 +12,7 @@ This is not a book about how everything you know is a lie. That book would be ex
 
 Every entry has a receipt. That is the difference between this and the fact books that give you 1,572 bullet points and no way to check a single one. If I tell you the Vikings had no horns, I tell you where the helmet is. If I tell you who got paid when Britain abolished slavery, I tell you where the ledger is. You should be able to hand this book to the most annoying person you know and say: check it.
 
-Here is the honest part.
-
-Most of this book is fun. It is the kind of thing you read in a bathroom, or out loud at a barbecue, or send to your brother. It is designed to make you say *huh*.
-
-The ninth chapter is different. It is still facts — receipts and dates and numbers — but the facts are arranged to make a point, and the point is not flattering to the version of history most of us were handed. You may disagree with the point. You may think the arrangement is unfair. Good. Argue with it. But check the receipts first, because they are real, and they are the reason the chapter exists.
+The ninth chapter is different. It is still facts — receipts and dates and numbers — but the facts are arranged to make a point about the version of history most of us were handed.
 
 I put this at the end instead of the beginning because a book should be honest about what it is doing, and because the helmet is a better goodbye than a hello. A lot of history books pretend to be neutral and then arrange the facts to flatter the reader. This one arranges the facts to bother him. At least you know.
 

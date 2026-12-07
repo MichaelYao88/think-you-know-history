@@ -14,4 +14,4 @@ As of 2016, the United States had about 45,000 Chinese restaurants. That is more
 
 The industry is worth roughly $28.7 billion a year. McDonald's alone does about $55 billion in US sales, so Chinese restaurants collectively are about half of McDonald's — not a rival, but a massive, diffuse industry made of small family businesses.
 
-That is the shape of it: one giant chain versus tens of thousands of kitchens. The kitchens are not a brand. They are a diaspora.
+One giant chain versus tens of thousands of kitchens. The kitchens are not a brand. They are a diaspora.
