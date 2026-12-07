@@ -6,61 +6,63 @@
 
 The garlic-heavy Italian food most Americans know is southern Italian, and it spread through Italian-American immigration. Northern Italy — the more populous half — uses relatively little garlic.
 
-*Receipt: Italian regional cookery; immigration history.*
+Northern cooking leans on butter, cream, rice, and polenta. Southern cooking leans on olive oil, tomatoes, and garlic. The immigrants who built Italian-American restaurants in New York and Chicago mostly came from the south, so their food became "Italian" in America.
 
-Italian-American food is a regional cuisine frozen in transit.
+*Receipt: Italian regional cookery; immigration history.*
 
 ### S2. Betsy Ross probably didn't make the first flag
 
 There is no contemporary evidence. The story was made public in 1870 by her grandson, William Canby, nearly a century after the fact.
 
-*Receipt: Canby's 1870 account; flag scholarship.*
+Canby told the story to the Historical Society of Pennsylvania. It was repeated during the 1876 centennial and became a national myth. The flag Ross is said to have made — the circle of thirteen stars — is one of several designs from the period.
 
-A family story became a national fact. That is how most national facts are made.
+*Receipt: Canby's 1870 account; flag scholarship.*
 
 ### S3. "In God We Trust" became the motto in 1956
 
 It first appeared on paper money in 1957. It is not a founding-era motto.
 
-*Receipt: US Treasury; congressional record, 1956.*
+The phrase had appeared on coins since the Civil War, but it became the official national motto in 1956, at the height of the Cold War, as a contrast to "godless communism." The Knights of Columbus lobbied for it. The same era added "under God" to the Pledge.
 
-The motto is a Cold War artifact.
+*Receipt: US Treasury; congressional record, 1956.*
 
 ### S4. The Pledge of Allegiance was written in 1892
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
-*Receipt: Bellamy's original text; 1954 congressional record.*
+Bellamy wrote it for a children's magazine campaign to sell flags to schools. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War.
 
-The pledge is younger than the phonograph.
+*Receipt: Bellamy's original text; 1954 congressional record.*
 
 ### S5. The national anthem is set to a drinking song
 
 "The Star-Spangled Banner" was written by Francis Scott Key in 1814, but it did not become the national anthem until 1931. The tune is "To Anacreon in Heaven," from a London gentlemen's club.
 
-*Receipt: Key's text; 1931 congressional record.*
+The song was popular as a patriotic tune for a century before Congress made it official. It is notoriously hard to sing because the melody was written for a trained club singer, not a stadium crowd.
 
-The anthem is a club song with new words.
+*Receipt: Key's text; 1931 congressional record.*
 
 ### S6. Cinco de Mayo is not Mexican Independence Day
 
 Independence Day is 16 September. Cinco de Mayo marks the 1862 victory over the French at the Battle of Puebla. It is celebrated far more in the United States than in most of Mexico — really only in Puebla.
 
-*Receipt: standard Mexican history.*
+The victory was real but temporary: the French took Mexico City a year later. The holiday became a Mexican-American celebration in the US in the twentieth century, and beer companies helped popularise it.
 
-The export is bigger than the original.
+*Receipt: standard Mexican history.*
 
 ### S7. Texas and California were Mexico
 
 Mexico abolished slavery in 1829. American settlers in Texas wanted to keep enslaved people, and that was one of several tensions behind the Texas Revolution. "Mexico didn't want white people to have slaves" is the crude version; the accurate version is that Mexico had already abolished it and the settlers resisted.
 
-*Receipt: Mexican abolition decree, 1829; Texas Revolution scholarship.*
+Texas won independence in 1836 and joined the US in 1845. The Mexican-American War followed. California and the Southwest were taken in the peace of 1848.
 
-The war was about several things. Slavery was one of them.
+*Receipt: Mexican abolition decree, 1829; Texas Revolution scholarship.*
 
 ### S8. Canada tops cannabis; Australia tops cocaine
 
 International drug surveys consistently put Canada near the top for cannabis use and Australia near the top for cocaine. The rankings depend on the survey and the year.
+
+Canada legalised cannabis in 2018, which makes self-reporting more reliable and use more visible. Australia's cocaine use is concentrated in cities and among young adults. The surveys measure self-reported use, so culture and legality shape the numbers.
 
 *Receipt: UNODC World Drug Report; national household surveys.*
 
@@ -68,58 +70,54 @@ International drug surveys consistently put Canada near the top for cannabis use
 
 A Cato Institute analysis of Texas Department of Public Safety data (2015–2019) found legal immigrants had the lowest conviction rates, undocumented immigrants next, and native-born citizens the highest.
 
-It measures convictions, not all crime, and Cato is an advocacy-adjacent source. Cite it as such.
+It measures convictions, not all crime, and Cato is an advocacy-adjacent source. The finding is consistent with other studies, but the framing matters.
 
 *Receipt: Cato Institute analysis of Texas DPS data.*
-
-The result is real. The framing is doing work.
 
 ### S10. China's population is projected to roughly halve by 2100
 
 The UN's medium variant puts China at about 770 million by 2100, down from about 1.4 billion. The low variant goes below half. Japan is projected at about 74 million, down from about 125 million.
 
-"Ghost town" is hyperbole. "Depopulating fast" is not.
+The cause is a fertility rate well below replacement, a legacy of the one-child policy, and rising living costs. India has already passed China as the most populous country.
 
 *Receipt: UN World Population Prospects.*
-
-Name the variant, or the number is meaningless.
 
 ### S11. Revelation is apocalyptic literature about Rome
 
 Most scholars read it as a coded critique of the Roman Empire — "Babylon," the seven hills — not a modern news forecast.
 
-*Receipt: Revelation scholarship; historical-critical commentaries.*
+Apocalyptic literature uses visions, beasts, and numbers to describe political reality. "Babylon" was a code for Rome; the beast was the empire; the number 666 may refer to Nero. The book was written after a persecution, for a community under pressure.
 
-It was about the empire that killed its author.
+*Receipt: Revelation scholarship; historical-critical commentaries.*
 
 ### S12. The Trinity is not stated in the Bible
 
 It is a fourth-century formulation: Nicaea in 325, Constantinople in 381.
 
-*Receipt: Nicene and Constantinopolitan creeds.*
+The councils were called to settle the Arian controversy — whether the Son was co-eternal with the Father. The Nicene Creed answered yes, and added the Holy Spirit at Constantinople. The doctrine is a theological construction, not a biblical sentence.
 
-The doctrine is older than the denominations and younger than the texts.
+*Receipt: Nicene and Constantinopolitan creeds.*
 
 ### S13. The canon was contested
 
 The books of the Bible were argued over for centuries. Enoch was hugely influential and is quoted in Jude, but it did not make most canons.
 
-*Receipt: canon history; Jude 14–15.*
+The canon emerged through use, councils, and argument. Different churches accepted different books. The Ethiopian Orthodox canon still includes Enoch. The Protestant canon dropped the deuterocanonical books in the Reformation.
 
-The table of contents is a historical document.
+*Receipt: canon history; Jude 14–15.*
 
 ### S14. There is no "original" Bible
 
 We have copies of copies. The oldest complete Hebrew Bible, the Leningrad Codex, dates to about 1008 CE.
 
-*Receipt: Leningrad Codex; textual criticism.*
+The Dead Sea Scrolls pushed the earliest Hebrew manuscripts back to about 200 BCE, but they are fragmentary. The text was copied by hand for centuries, and the copies differ. Textual criticism is the discipline of comparing them.
 
-The book is a library with a very long edit history.
+*Receipt: Leningrad Codex; textual criticism.*
 
 ### S15. December 25 is not in the Bible
 
 The date of Jesus's birth is not given. December 25 was settled centuries later, for reasons that are still argued about.
 
-*Receipt: early Christian calendars; liturgical history.*
+One theory ties it to Sol Invictus, the Roman sun god, whose feast was on December 25. Another ties it to Saturnalia. A third argues it was calculated from the date of the Annunciation. The earliest record of December 25 as Christmas is from the fourth century.
 
-The date is a tradition, not a text.
+*Receipt: early Christian calendars; liturgical history.*

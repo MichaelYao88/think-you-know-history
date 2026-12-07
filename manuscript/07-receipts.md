@@ -12,43 +12,45 @@ The debt was refinanced into government bonds and not fully settled until 2015.
 
 *Receipt: UK Treasury records; UCL Legacies of British Slave-ownership.*
 
-Abolition was real. So was the bailout. Compensate the asset-holder, never the asset.
-
 ### R2. Haiti was billed for its own freedom
 
 In 1825, France demanded 150 million francs from Haiti for diplomatic recognition — later reduced to 90 million. Haiti borrowed to pay it and spent generations servicing the debt, finishing only in the 1950s.
 
-*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
+The demand came with a French fleet off the coast. Haiti had won independence in 1804 after a slave revolt, and France wanted compensation for the plantation owners who had lost their property. The young republic had no choice but to borrow from French banks at ruinous rates.
 
-The first Black republic was charged for the crime of existing.
+The payments starved the state. Roads, schools, and courts went unfunded for a century. The 2010 earthquake hit a country that had already been drained for 150 years.
+
+*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
 
 ### R3. Leopold II ran the Congo as a private fief
 
 The Congo Free State was, for a time, the personal property of the Belgian king. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary widely.
 
-*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
+Leopold got the territory at the Berlin Conference of 1884–85 by promising to suppress the slave trade and open the region to free trade. Instead, his agents set rubber quotas. Villages that missed them were burned; people who resisted were killed or had their hands cut off. The severed hands were sometimes used as proof that bullets had been spent.
 
-The atrocity was administrative. That is what makes it modern.
+The Congo Reform Association and writers like Mark Twain and Arthur Conan Doyle publicised the evidence. Belgium annexed the territory in 1908, but the extraction continued.
+
+*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
 
 ### R4. The 1958 Brussels World's Fair had a "human zoo"
 
 The fair included a Congolese village exhibit, with Congolese people on display. It was not a medieval curiosity. It happened after the Holocaust, in a European capital, at a world's fair.
 
-*Receipt: contemporary press; Belgian colonial archive.*
+The exhibit was presented as an educational display of "authentic" Congolese life. Visitors threw coins. The Congolese participants were housed in a compound and told to perform. Belgium was still ruling the Congo, and the fair was a showcase for the empire.
 
-The spectacle was still running. Nobody called it that.
+It was not unique: similar displays had been part of European expositions since the nineteenth century. What made 1958 notable was the timing — the year before the Congo's independence movement forced the issue.
+
+*Receipt: contemporary press; Belgian colonial archive.*
 
 ### R5. India produced about a quarter of the world economy in 1700
 
 By Angus Maddison's estimates, India accounted for roughly 23% of world output in 1700 and about 4% by 1950, after two centuries of British rule.
 
-In 1700 India was the world's largest textile producer. Indian cotton cloth — muslin, calico, chintz — was sold from the Red Sea to Japan. Dhaka muslin was so fine that travellers called it "woven air." The country also made silk, high-carbon wootz steel, saltpetre, indigo, and ships. Surat and Masulipatnam were major ports. Bengal was the richest province in the Mughal Empire, and the Mughal Empire was one of the largest economies on earth.
+In 1700 India was the world's largest textile producer. Indian cotton cloth — muslin, calico, chintz — was sold from the Red Sea to Japan. Dhaka muslin was so fine that travellers called it "woven air." The country also made silk, high-carbon wootz steel, saltpetre, indigo, and ships. Surat and Masulipatnam were major ports. Bengal was the richest province in the Mughal Empire.
 
 The East India Company was founded in 1600 largely to get Indian cloth. For a century and a half, Europe bought Indian goods and paid for them in silver.
 
-Then the relationship reversed.
-
-The Battle of Plassey in 1757 gave the Company control of Bengal. It took the revenue, monopolised trade, and used Indian taxes to buy Indian goods. The Industrial Revolution gave Britain machine-made cloth. Britain protected its own market and, in India, imposed duties on Indian cloth while letting British cloth in. Indian weavers were undersold and put out of work. India was converted from a manufacturer into a supplier of raw cotton and a market for British goods.
+Then the relationship reversed. The Battle of Plassey in 1757 gave the Company control of Bengal. It took the revenue, monopolised trade, and used Indian taxes to buy Indian goods. The Industrial Revolution gave Britain machine-made cloth. Britain protected its own market and, in India, imposed duties on Indian cloth while letting British cloth in. Indian weavers were undersold and put out of work. India was converted from a manufacturer into a supplier of raw cotton and a market for British goods.
 
 The drain was financial as well as industrial. Dadabhai Naoroji estimated that Britain extracted a large share of India's income through "home charges," pensions, and profits. Famines followed: Bengal in 1770 killed perhaps ten million people; there were major famines in 1876–78, 1896–97, and 1943. Railways and irrigation were built, but for extraction and administration, not balanced development.
 
@@ -62,25 +64,31 @@ The Maddison estimates are contested. The direction is not.
 
 The Berlin Conference of 1884–85 carved up the continent among European powers. No African delegates were present.
 
-*Receipt: Berlin Conference protocols.*
+The conference was called by Bismarck to manage rival claims and avoid a European war over Africa. The delegates drew spheres of influence and agreed on rules for annexation. They did not draw precise borders — those came later, on the ground, often with a ruler.
 
-The borders are a European document. People still live inside them.
+The borders cut through kingdoms, trade routes, and ethnic groups. They survive today because the Organisation of African Unity chose in 1964 to keep them rather than reopen the disputes.
+
+*Receipt: Berlin Conference protocols.*
 
 ### R7. Amritsar, 1919
 
 British troops fired on an unarmed crowd. About 379 died officially; other estimates are higher.
 
-*Receipt: Hunter Commission report, 1920.*
+The crowd had gathered in the Jallianwala Bagh, a walled enclosure, to protest the Rowlatt Act, which allowed detention without trial. General Reginald Dyer ordered his men to fire without warning. They fired for about ten minutes, until the ammunition ran low. The wounded were left where they fell, and a curfew kept help out.
 
-The official count is a floor, not a ceiling.
+Dyer was removed from command but not prosecuted. The Hunter Commission criticised him; the House of Lords voted to support him. The massacre turned many moderate Indian nationalists into supporters of independence.
+
+*Receipt: Hunter Commission report, 1920.*
 
 ### R8. The Bengal famine killed about three million people
 
 It happened during the Second World War. Policy and war logistics were major factors.
 
-*Receipt: Famine inquiry commission, 1945; modern scholarship.*
+The Japanese had taken Burma, cutting off rice imports. The British colonial government prioritised military needs and the cities. Rice was diverted, hoarded, and priced out of reach. Cyclones and crop failures made it worse. People died in the streets of Calcutta and in the villages.
 
-Famine is usually a distribution problem, not a food problem.
+Winston Churchill's government refused repeated requests for food relief. The famine was not a natural disaster. It was a distribution failure with a body count.
+
+*Receipt: Famine inquiry commission, 1945; modern scholarship.*
 
 ## Part II — Coups and Client States
 
@@ -88,65 +96,79 @@ Famine is usually a distribution problem, not a food problem.
 
 The CIA and British intelligence organised a coup against Prime Minister Mohammad Mossadegh after he nationalised the oil industry. The CIA publicly acknowledged its role in documents released in 2013.
 
-*Receipt: CIA documents released 2013.*
+Mossadegh had nationalised the Anglo-Iranian Oil Company in 1951. Britain imposed an embargo and pressured other countries to follow. The economy collapsed. The CIA and MI6 funded protests, bribed officials, and helped install General Fazlollah Zahedi. The Shah, who had fled, returned.
 
-The coup was secret until it wasn't.
+The coup restored the Shah's autocratic rule for 26 years and became a founding grievance of the 1979 revolution.
+
+*Receipt: CIA documents released 2013.*
 
 ### R10. The oil company became BP
 
 The Anglo-Iranian Oil Company that Mossadegh nationalised later changed its name. You know it as BP.
 
-*Receipt: corporate history.*
+It was originally the Anglo-Persian Oil Company, founded in 1909. It became Anglo-Iranian in 1935, then British Petroleum in 1954, after the coup and the settlement that returned Iranian oil to a consortium. The company's history is the history of the coup in corporate form.
 
-The company outlasted the government it helped remove.
+*Receipt: corporate history.*
 
 ### R11. Guatemala, 1954
 
 The CIA overthrew elected president Jacobo Árbenz after his land reform took unused land from the United Fruit Company. The operation was code-named PBSuccess.
 
-*Receipt: CIA declassified history; PBSuccess files.*
+Árbenz had legalised the Communist Party and redistributed uncultivated land, including United Fruit's holdings. The company lobbied Washington; the Eisenhower administration saw a Soviet foothold. The CIA trained and supplied a small exile force, ran propaganda, and bombed the capital. Árbenz resigned.
 
 The banana company was a foreign policy actor.
+
+*Receipt: CIA declassified history; PBSuccess files.*
 
 ### R12. The coup led to a civil war that killed about 200,000
 
 Guatemala's civil war lasted decades. In 1999, President Bill Clinton said US support for the Guatemalan military had been "wrong."
 
-*Receipt: UN truth commission, 1999; Clinton remarks.*
+The war pitted the military and paramilitary groups against leftist guerrillas and, often, Mayan villages. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. A UN truth commission found that the state committed acts of genocide against the Maya.
 
 The coup was the first chapter, not the last.
+
+*Receipt: UN truth commission, 1999; Clinton remarks.*
 
 ### R13. The US infected Guatemalans with syphilis
 
 From 1946 to 1948, US government researchers deliberately infected hundreds of Guatemalan prisoners, soldiers, and psychiatric patients with syphilis and gonorrhoea. The US formally apologised in 2010.
 
-*Receipt: Presidential Commission for the Study of Bioethical Issues, 2011.*
+The experiments were run by the US Public Health Service, with the cooperation of the Guatemalan government. The subjects were not told what was being done. Some were treated; many were not. The records were hidden for decades.
 
-The experiment was domestic policy exported.
+The apology came after a historian found the files. A presidential commission called the experiments "abhorrent."
+
+*Receipt: Presidential Commission for the Study of Bioethical Issues, 2011.*
 
 ### R14. Chile, 1973
 
 The military overthrew Salvador Allende on 11 September 1973 — "the other 9/11" to some Latin Americans. Under Pinochet, commissions documented more than 3,000 killed or disappeared and tens of thousands tortured.
 
-*Receipt: Rettig and Valech reports.*
+Allende was a democratically elected socialist. The Nixon administration opposed him, funded opposition groups, and encouraged the military. The coup installed General Augusto Pinochet, who ruled until 1990. The stadium in Santiago became a detention and torture centre.
 
 The date is a coincidence. The memory is not.
+
+*Receipt: Rettig and Valech reports.*
 
 ### R15. Nixon: "make the economy scream"
 
 According to CIA Director Richard Helms's handwritten notes, Nixon ordered the CIA to squeeze Chile's economy after Allende won the 1970 election.
 
-*Receipt: Helms notes, declassified.*
+The notes record Nixon's instructions after a meeting with Helms and Henry Kissinger. The CIA funded strikes, propaganda, and opposition parties. The economy destabilised, and the military moved in.
 
 The phrase is the policy in plain language.
+
+*Receipt: Helms notes, declassified.*
 
 ### R16. The corruption list and its sponsors
 
 Marcos, Mobutu, and Suharto are consistently at the top of Transparency International-style lists of leaders who stole the most. All three were US-backed.
 
-*Receipt: Transparency International; estimates vary widely.*
+Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates of their stolen wealth vary wildly — tens of billions in some accounts. All three were Cold War allies.
 
 The list is about theft. The pattern is about sponsorship.
+
+*Receipt: Transparency International; estimates vary widely.*
 
 ## Part III — War and What It Leaves
 
@@ -154,65 +176,79 @@ The list is about theft. The pattern is about sponsorship.
 
 The war ran from 1899 to 1902. Most of the dead were civilians, killed by famine and disease. Some estimates run much higher.
 
-*Receipt: standard estimates; scholarship on the war.*
+The US annexed the Philippines after the Spanish-American War, paying Spain $20 million. Emilio Aguinaldo's forces had already declared independence and fought the Spanish; they turned on the Americans. The war became a guerrilla conflict, and the US response included village burnings, reconcentration camps, and torture.
 
 The war is missing from most US textbooks.
+
+*Receipt: standard estimates; scholarship on the war.*
 
 ### R18. "Kill everyone over ten"
 
 General Jacob Smith ordered his troops on Samar to kill everyone over the age of ten. He was court-martialled and forced to retire, but never imprisoned.
 
-*Receipt: court-martial record, 1902.*
+The order came after the Balangiga massacre, in which Filipino fighters killed dozens of US soldiers. Smith told his men that Samar was to be turned into a "howling wilderness." His subordinates carried out killings and burnings. The court-martial found him guilty and recommended dismissal; the army forced him to retire.
 
 The order was punished with a pension.
+
+*Receipt: court-martial record, 1902.*
 
 ### R19. Agent Orange
 
 The US military sprayed an estimated 19 million gallons of herbicides over South Vietnam to destroy crops and jungle cover. Vietnam's Red Cross estimates that up to a million people have disabilities or health problems linked to it.
 
-*Receipt: US military records; Vietnam Red Cross.*
+The spraying was part of Operation Ranch Hand. The herbicide was contaminated with dioxin, which persists in soil and in the food chain. Vietnamese and US veterans have both claimed health effects; the US has paid some veterans and cleaned up some sites, but the civilian claims remain contested.
 
-The estimate is a range. The exposure is documented.
+*Receipt: US military records; Vietnam Red Cross.*
 
 ### R20. Tiger Force and the Winter Soldier hearings
 
 Tiger Force was a US Army unit in Vietnam implicated in atrocities. The Winter Soldier hearings in 1971 brought testimony from veterans.
 
-*Receipt: Army investigation; Winter Soldier testimony.*
+The unit operated in the Song Ve valley in 1967. Its men killed civilians, cut ears and scalps from bodies, and burned villages. The Army investigated, but the case was closed without charges. The story resurfaced in a 2003 Toledo Blade investigation.
 
-The testimony was public. The accountability was not.
+The Winter Soldier hearings were organised by Vietnam Veterans Against the War. John Kerry testified before the Senate. The testimony was public; the accountability was not.
+
+*Receipt: Army investigation; Winter Soldier testimony; Toledo Blade, 2003.*
 
 ### R21. US soldiers and French women, 1944–45
 
 J. Robert Lilly estimates about 3,500 cases of rape by US soldiers in France during the liberation. It is documented history, not a claim about national character.
 
-*Receipt: Lilly, Taken by Force, 2007.*
+The rapes occurred during the advance after D-Day, often in rural areas. Many were committed by soldiers who were not caught; courts-martial were rare, and punishments were light. Lilly's estimate comes from military records and local archives.
 
 Liberation and occupation can be the same experience.
+
+*Receipt: Lilly, Taken by Force, 2007.*
 
 ### R22. Eisenhower thought the bomb was unnecessary
 
 He later wrote that Japan was already defeated and that using the bomb was unnecessary.
 
-*Receipt: Eisenhower, Mandate for Change.*
+Eisenhower was Supreme Allied Commander in Europe, not in the Pacific, but he was briefed on the bomb. In *Mandate for Change*, he recalled telling Stimson that Japan was already defeated and that dropping the bomb was unnecessary. His view was moral and military: the surrender was inevitable.
 
 The military consensus was not unanimous.
+
+*Receipt: Eisenhower, Mandate for Change.*
 
 ### R23. Grant on the Mexican War
 
 Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation."
 
-*Receipt: Grant, Personal Memoirs.*
+Grant served under Zachary Taylor and later wrote that the war was a land grab driven by slavery. The US annexed Texas, provoked a border clash, and took California and the Southwest. Grant's memoirs are one of the most quoted indictments of the war by a participant.
 
 The general who won it condemned it.
+
+*Receipt: Grant, Personal Memoirs.*
 
 ### R24. Lincoln's "Spot Resolutions"
 
 In 1847, a young congressman named Abraham Lincoln challenged President Polk to name the exact "spot" where American blood had been shed on American soil. The nickname was "Spotty Lincoln."
 
-*Receipt: Congressional Globe, 1847.*
+Polk had claimed that Mexico attacked US troops on US soil. Lincoln's resolutions demanded the evidence. The spot was disputed — the US had moved troops into contested territory. Lincoln's opposition to the war cost him politically at the time.
 
 The question was about geography. The answer was about slavery.
+
+*Receipt: Congressional Globe, 1847.*
 
 ## Part IV — The Machinery of Denial
 
@@ -222,15 +258,15 @@ In the 1890s, doctors confronted an epidemic of gonorrhoea in young girls. The a
 
 *Receipt: Sacco, Unspeakable, Johns Hopkins, 2009.*
 
-The myth was a medical decision.
-
 ### R26. Freud's seduction theory
 
 Freud's early theory held that his patients had been sexually abused. He abandoned it in 1897. Whether social pressure caused the abandonment is contested; the "elites threatened him" story is unproven.
 
-*Receipt: Masson, The Assault on Truth; critics of Masson.*
+Freud presented the seduction theory in 1896. Within a year he had dropped it, writing to a friend that he no longer believed his patients' accounts. Jeffrey Masson argued in *The Assault on Truth* (1984) that Freud caved to professional pressure. Critics say Freud had genuine scientific doubts and that Masson overstated the case.
 
 The real story is a debate, not a conspiracy.
+
+*Receipt: Masson, The Assault on Truth; critics of Masson.*
 
 ### R27. Aisha's age
 
@@ -244,9 +280,9 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
 
-*Receipt: art history; early Christian iconography.*
+Early Christian art showed Jesus with dark hair and a beard, in the style of a Mediterranean man. The European image hardened in the Middle Ages and spread with European colonialism. The image is a European self-portrait.
 
-The image is a European self-portrait.
+*Receipt: art history; early Christian iconography.*
 
 ### R29. Pocahontas was kidnapped, held for ransom, and never returned
 
@@ -272,41 +308,51 @@ That gap is the point. The written record was kept by the captors. It records th
 
 Tisquantum was kidnapped, taken to England, later captured and sold in Spain, escaped, and made his way back. He translated for the Pilgrims.
 
-*Receipt: early colonial records.*
+He was taken by English explorers in 1605 and again in 1614. The second time he was sold into slavery in Spain; he escaped to England, then returned to New England in 1619. By then, a epidemic had killed most of his people. He was one of the last Patuxet.
 
 The helpful native was a survivor of the slave trade.
+
+*Receipt: early colonial records.*
 
 ### R31. "Let he who is without sin" is a later addition
 
 The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
 
-*Receipt: textual criticism; earliest Gospel manuscripts.*
+The story of the woman caught in adultery does not appear in the oldest Greek manuscripts. It shows up in later copies, and Augustine complained that it was being added by scribes. It became canonical in the West, but its textual status is disputed.
 
 The most quoted verse is an edit.
+
+*Receipt: textual criticism; earliest Gospel manuscripts.*
 
 ### R32. Satan was a prosecutor
 
 In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
 
-*Receipt: Job 1–2; Zechariah 3.*
+He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. The dualistic devil — God's enemy, ruler of hell — develops later, partly under Persian influence during and after the exile.
 
 The devil is a later character.
+
+*Receipt: Job 1–2; Zechariah 3.*
 
 ### R33. Israel was not always monotheistic
 
 Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
 
-*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions.*
+Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon. The exile sharpened the idea that Yahweh was the only god, not just the national one.
 
 The exile did not invent monotheism. It sharpened it.
+
+*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions.*
 
 ### R34. Hell developed later
 
 The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
 
-*Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
+Sheol is a shadowy place where the dead go, good and bad alike. The idea of a place of punishment for the wicked appears in texts like 1 Enoch, Daniel, and 2 Maccabees, and develops further in the New Testament. Gehenna, the valley outside Jerusalem, became a metaphor for it.
 
 Say "developed," not "invented."
+
+*Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
 
 ## Part V — Numbers That Don't Add Up
 
@@ -314,22 +360,26 @@ Say "developed," not "invented."
 
 The United States has about 5% of the world's people and about 20% of its prisoners. China has fewer prisoners despite four times the population.
 
-*Receipt: World Prison Brief; Bureau of Justice Statistics.*
+The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums, and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
 
 The rate is the story, not the total.
+
+*Receipt: World Prison Brief; Bureau of Justice Statistics.*
 
 ### R36. A quarter of cowboys may have been Black
 
 Historians estimate as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood mostly left them out. Bass Reeves, born enslaved, became a deputy US marshal and reportedly arrested thousands.
 
-*Receipt: Texas cattle-drive scholarship; Bass Reeves records.*
-
 The estimate is a range. The erasure is not.
+
+*Receipt: Texas cattle-drive scholarship; Bass Reeves records.*
 
 ### R37. The Liberty Bell got its name from abolitionists
 
 It was not called the Liberty Bell in 1776. The name was adopted in the 1830s by abolitionists, who made it a symbol of the fight against slavery.
 
-*Receipt: Liberty Bell history; abolitionist publications.*
+The bell had been rung for the Declaration of Independence, according to legend. In the 1830s, the American Anti-Slavery Society adopted it and printed it on pamphlets. The name stuck. It toured the country in 1915 and became a national icon.
 
 The name is a political act.
+
+*Receipt: Liberty Bell history; abolitionist publications.*

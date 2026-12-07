@@ -92,7 +92,9 @@ If a single person today held 1.5% of American GDP, it would be an almost incomp
 
 She and Otto Frisch explained the physics. Otto Hahn, her long-time collaborator, received the 1944 Nobel Prize alone. Meitner, who was Jewish, had fled Germany.
 
-She continued the collaboration by letter from exile. The Nobel committee has never explained the omission.
+Meitner was born in Vienna in 1878 and became one of the first women to earn a physics doctorate there. She moved to Berlin to work with Hahn, and the two collaborated for decades. When the Nazis annexed Austria, she fled to Sweden.
+
+In 1938, Hahn wrote to her about a strange result: bombarding uranium produced barium. Meitner and her nephew Frisch worked out that the nucleus had split, and calculated the energy release. They published the explanation in *Nature* in 1939. Hahn received the Nobel alone.
 
 *Receipt: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.*
 
@@ -100,7 +102,9 @@ She continued the collaboration by letter from exile. The Nobel committee has ne
 
 Her supervisor, Antony Hewish, and Martin Ryle received the 1974 Nobel Prize. Bell Burnell was not included.
 
-She noticed the regular radio signal in data she had helped collect. It was the first pulsar.
+She was born in Northern Ireland in 1943 and built a radio telescope at Cambridge for her PhD. In 1967 she noticed a regular signal in the data — a pulse every 1.3 seconds. It was the first pulsar, a rapidly rotating neutron star.
+
+Hewish and Ryle shared the Nobel. In 2018, Bell Burnell received the Breakthrough Prize and donated the $3 million to support underrepresented students in physics.
 
 *Receipt: Bell Burnell, Nature, 1968; Nobel Prize 1974.*
 
@@ -108,7 +112,9 @@ She noticed the regular radio signal in data she had helped collect. It was the 
 
 In her 1925 thesis, she concluded that stars are mostly hydrogen. Her supervisor, Henry Norris Russell, dismissed the conclusion. A few years later, he published the same conclusion.
 
-Her thesis was later called the most brilliant PhD thesis ever written in astronomy.
+Payne was born in England in 1900 and moved to Harvard because Cambridge would not grant a woman a degree. Her thesis, *Stellar Atmospheres*, showed that hydrogen was far more abundant in stars than anyone had assumed. Russell told her the result was impossible; later he agreed.
+
+She spent her career at Harvard, eventually becoming a professor and then department chair.
 
 *Receipt: Payne, Stellar Atmospheres, 1925.*
 
@@ -116,13 +122,17 @@ Her thesis was later called the most brilliant PhD thesis ever written in astron
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
 
-She worked with mealworms, and her breeding experiments showed the pattern.
+Stevens was born in 1861 and studied at Stanford and Bryn Mawr. She worked with mealworms and found that males had a different chromosome pair from females. Her 1905 paper described the XY system.
+
+Wilson reached similar conclusions around the same time. History has been kinder to Wilson.
 
 *Receipt: Stevens, Carnegie Institution, 1905.*
 
 ## The "Mileva Marić did Einstein's math" story isn't supported
 
 There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics.
+
+Mileva Marić was a gifted physics student at Zurich Polytechnic, where she met Einstein. They married in 1903. Their letters show a shared intellectual life and a troubled marriage. The claim that she co-wrote the 1905 papers is a modern invention, not a documented fact.
 
 The letters show a shared intellectual life, not a ghostwritten physics.
 
@@ -132,6 +142,8 @@ The letters show a shared intellectual life, not a ghostwritten physics.
 
 The film star and George Antheil patented a frequency-hopping system in 1942. The patent was classified.
 
-The idea was to make radio signals hard to jam by hopping between frequencies. It later mattered for secure communications.
+Lamarr was born in Vienna in 1914 and became a Hollywood actress. During the Second World War, she and the composer Antheil designed a system that switched radio frequencies to make signals harder to jam. The Navy classified the patent and did not use it at the time.
+
+The idea later mattered for secure communications, and Lamarr was inducted into the National Inventors Hall of Fame in 2014.
 
 *Receipt: US Patent 2,292,387.*

@@ -10,6 +10,4 @@ sources: UN World Population Prospects.
 
 The UN's medium variant puts China at about 770 million by 2100, down from about 1.4 billion. The low variant goes below half. Japan is projected at about 74 million, down from about 125 million.
 
-"Ghost town" is hyperbole. "Depopulating fast" is not.
-
-Name the variant, or the number is meaningless.
+The cause is a fertility rate well below replacement, a legacy of the one-child policy, and rising living costs. India has already passed China as the most populous country.

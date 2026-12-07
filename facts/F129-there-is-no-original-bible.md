@@ -10,4 +10,4 @@ sources: Leningrad Codex; textual criticism.
 
 We have copies of copies. The oldest complete Hebrew Bible, the Leningrad Codex, dates to about 1008 CE.
 
-The book is a library with a very long edit history.
+The Dead Sea Scrolls pushed the earliest Hebrew manuscripts back to about 200 BCE, but they are fragmentary. The text was copied by hand for centuries, and the copies differ. Textual criticism is the discipline of comparing them.

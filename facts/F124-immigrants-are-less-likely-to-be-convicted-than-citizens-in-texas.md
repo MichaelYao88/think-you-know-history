@@ -10,6 +10,4 @@ sources: Cato Institute analysis of Texas DPS data.
 
 A Cato Institute analysis of Texas Department of Public Safety data (2015–2019) found legal immigrants had the lowest conviction rates, undocumented immigrants next, and native-born citizens the highest.
 
-It measures convictions, not all crime, and Cato is an advocacy-adjacent source. Cite it as such.
-
-The result is real. The framing is doing work.
+It measures convictions, not all crime, and Cato is an advocacy-adjacent source. The finding is consistent with other studies, but the framing matters.

@@ -10,4 +10,4 @@ sources: scholarship on the Mouseion and the Serapeum.
 
 There was no single catastrophic fire. Its decline was gradual: budget cuts, neglect, the loss of royal patronage, and repeated damage over centuries.
 
-The dramatic version is easier to remember and less true.
+The library was part of the Mouseion, a research institution attached to the royal court. It collected scrolls, employed scholars, and produced work in astronomy, geography, and mathematics. It declined as the Ptolemies declined, and it was damaged in the fighting between Caesar and Pompey, in the third century, and again in later conflicts. The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE.

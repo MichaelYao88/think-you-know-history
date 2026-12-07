@@ -10,4 +10,6 @@ sources: Stevens, Carnegie Institution, 1905.
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
 
-She worked with mealworms, and her breeding experiments showed the pattern.
+Stevens was born in 1861 and studied at Stanford and Bryn Mawr. She worked with mealworms and found that males had a different chromosome pair from females. Her 1905 paper described the XY system.
+
+Wilson reached similar conclusions around the same time. History has been kinder to Wilson.

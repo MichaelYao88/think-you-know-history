@@ -10,4 +10,6 @@ sources: Transparency International; estimates vary widely.
 
 Marcos, Mobutu, and Suharto are consistently at the top of Transparency International-style lists of leaders who stole the most. All three were US-backed.
 
+Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates of their stolen wealth vary wildly — tens of billions in some accounts. All three were Cold War allies.
+
 The list is about theft. The pattern is about sponsorship.

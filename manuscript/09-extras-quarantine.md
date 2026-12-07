@@ -6,41 +6,41 @@
 
 There was no single catastrophic fire. Its decline was gradual: budget cuts, neglect, the loss of royal patronage, and repeated damage over centuries.
 
-*Receipt: scholarship on the Mouseion and the Serapeum.*
+The library was part of the Mouseion, a research institution attached to the royal court. It collected scrolls, employed scholars, and produced work in astronomy, geography, and mathematics. It declined as the Ptolemies declined, and it was damaged in the fighting between Caesar and Pompey, in the third century, and again in later conflicts. The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE.
 
-The dramatic version is easier to remember and less true.
+*Receipt: scholarship on the Mouseion and the Serapeum.*
 
 ### X2. Romans had public toilets
 
 Public latrines, shared sponges on sticks, and sewer systems. The Cloaca Maxima still drains part of Rome.
 
-*Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.*
+The latrines were social: stone benches with holes, no partitions, and running water underneath. The sponge on a stick was rinsed in a channel of water after use. The Cloaca Maxima, built around the sixth century BCE, was a major engineering achievement.
 
-The "unsanitary past" is more complicated than the joke.
+*Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.*
 
 ### X3. The Titanic door could have held both of them
 
 *MythBusters* tested it and found it could support two people. Naval-architecture analyses have reached similar conclusions.
 
-*Receipt: MythBusters, 2012; naval architecture analyses.*
+The real question is buoyancy. The panel was a piece of wood that could have supported two people if they had stayed out of the water and distributed their weight. The film's physics were dramatic, not decisive. The real Titanic had plenty of other failures.
 
-A film can be wrong about physics and right about grief.
+*Receipt: MythBusters, 2012; naval architecture analyses.*
 
 ### X4. Pearl Harbor compressed and invented its timeline
 
 The film invents characters and events, and squeezes months into a tidy narrative.
 
-*Receipt: Pearl Harbor histories; film production notes.*
+The 2001 film centres on a love triangle and uses the attack as a backdrop. The real attack was a surprise strike on 7 December 1941, lasting about two hours, killing more than 2,400 Americans. The film compresses the lead-up and invents personal stories to explain the war.
 
-The spectacle is real. The sequence is not.
+*Receipt: Pearl Harbor histories; film production notes.*
 
 ### X5. Ada Lovelace wrote the first published algorithm — with a caveat
 
 In 1843 she published an algorithm intended for Charles Babbage's Analytical Engine. The "first computer programmer" framing is contested, because the machine was never built and the definition of "programmer" is doing a lot of work.
 
-*Receipt: Lovelace, Notes on the Analytical Engine, 1843.*
+Her Notes translated and expanded a French article on the Analytical Engine. They included a method for calculating Bernoulli numbers — a sequence of operations that looks like a program. Babbage had the idea of the machine; Lovelace saw what it could do beyond arithmetic.
 
-The claim is almost right and needs a caveat.
+*Receipt: Lovelace, Notes on the Analytical Engine, 1843.*
 
 ---
 
