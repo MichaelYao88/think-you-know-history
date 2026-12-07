@@ -67,3 +67,15 @@ The noun sense "that which is material or not abstract" is from the 1520s. The s
 So the philosophical sense came first, and the stuff you pour came last. "Abstract" is the older partner: it entered English in the late 1300s too, from Latin *abstrahere*, "to draw away."
 
 *Receipt: Oxford English Dictionary; Merriam-Webster; Etymonline.*
+
+## Porcupine means "spine pig"
+
+It comes from Old French *porc espin* and Italian *porcospino*, from Latin *porcus* (pig) and *spina* (thorn, spine). The animal is a rodent, not a pig. The name is a description: a spiny, pig-like creature.
+
+*Receipt: Oxford English Dictionary.*
+
+## Mortgage means "death pledge"
+
+It comes from Old French *mort gaige*, "dead pledge," from Latin *mortuum vadium*. The pledge was "dead" because it ended — either when the debt was paid or when the property was forfeited. The word is a legal fossil.
+
+*Receipt: Oxford English Dictionary.*

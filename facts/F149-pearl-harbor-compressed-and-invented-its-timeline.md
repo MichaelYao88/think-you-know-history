@@ -1,0 +1,13 @@
+---
+code: F149
+title: Pearl Harbor compressed and invented its timeline
+chapter: Part One B — Stocking Extras
+book: extras
+order: 149
+tier: A
+sources: Pearl Harbor histories; film production notes.
+---
+
+The film invents characters and events, and squeezes months into a tidy narrative.
+
+The 2001 film centres on a love triangle and uses the attack as a backdrop. The real attack was a surprise strike on 7 December 1941, lasting about two hours, killing more than 2,400 Americans. The film compresses the lead-up and invents personal stories to explain the war.
