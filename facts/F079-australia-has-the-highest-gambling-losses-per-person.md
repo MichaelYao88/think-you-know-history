@@ -5,9 +5,12 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 79
 tier: A
-sources: H2 Gambling Capital; national gambling statistics.
+sources: H2 Gambling Capital; national gambling statistics; Australian Gambling Research
+  Centre.
 ---
 
 By a wide margin. The measure is losses, not winnings, which is the only measure that matters.
 
-Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The result is that the house wins more per person there than anywhere else. The pokies are the biggest source: they are in almost every pub and club.
+Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The pokies are the biggest source. They were legalised state by state from the 1950s onward, and they are now in almost every pub and club. The machines are designed to be fast, immersive, and hard to leave.
+
+The result is that the house wins more per person there than anywhere else. Reform campaigns have repeatedly tried to limit pokies, with limited success.

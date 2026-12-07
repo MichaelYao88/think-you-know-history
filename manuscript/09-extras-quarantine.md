@@ -14,7 +14,9 @@ The library was part of the Mouseion, a research institution attached to the roy
 
 Public latrines, shared sponges on sticks, and sewer systems. The Cloaca Maxima still drains part of Rome.
 
-The latrines were social: stone benches with holes, no partitions, and running water underneath. The sponge on a stick was rinsed in a channel of water after use. The Cloaca Maxima, built around the sixth century BCE, was a major engineering achievement.
+The latrines were social: stone benches with holes, no partitions, and running water underneath. The sponge on a stick was rinsed in a channel of water after use. The Cloaca Maxima, built around the sixth century BCE, was a major engineering achievement — a covered sewer that drained the Forum and still carries water today.
+
+Public latrines were often attached to baths. They were places to meet, gossip, and do business. The Romans had a word for the sponge stick, but not much shame about the setting.
 
 *Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.*
 
@@ -22,7 +24,9 @@ The latrines were social: stone benches with holes, no partitions, and running w
 
 *MythBusters* tested it and found it could support two people. Naval-architecture analyses have reached similar conclusions.
 
-The real question is buoyancy. The panel was a piece of wood that could have supported two people if they had stayed out of the water and distributed their weight. The film's physics were dramatic, not decisive. The real Titanic had plenty of other failures.
+The panel was a piece of the door frame, not the whole door. In the film, Rose lies on it and Jack stays in the water. The show built a replica and found that two people could stay afloat if they kept their bodies out of the water and distributed their weight.
+
+The real question is buoyancy, not romance. The film's physics were dramatic, not decisive. The real Titanic had plenty of other failures.
 
 *Receipt: MythBusters, 2012; naval architecture analyses.*
 
@@ -30,7 +34,7 @@ The real question is buoyancy. The panel was a piece of wood that could have sup
 
 The film invents characters and events, and squeezes months into a tidy narrative.
 
-The 2001 film centres on a love triangle and uses the attack as a backdrop. The real attack was a surprise strike on 7 December 1941, lasting about two hours, killing more than 2,400 Americans. The film compresses the lead-up and invents personal stories to explain the war.
+The 2001 film centres on a love triangle between two pilots and a nurse, and uses the attack as a backdrop. The real attack was a surprise strike on 7 December 1941, lasting about two hours, killing more than 2,400 Americans. The film compresses the lead-up, invents personal stories, and puts characters in places they could not have been.
 
 *Receipt: Pearl Harbor histories; film production notes.*
 

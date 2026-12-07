@@ -10,4 +10,4 @@ sources: Nicene and Constantinopolitan creeds.
 
 It is a fourth-century formulation: Nicaea in 325, Constantinople in 381.
 
-The councils were called to settle the Arian controversy — whether the Son was co-eternal with the Father. The Nicene Creed answered yes, and added the Holy Spirit at Constantinople. The doctrine is a theological construction, not a biblical sentence.
+The councils were called to settle the Arian controversy — whether the Son was co-eternal with the Father. Arius said the Son was created; the council said he was *homoousios*, of the same substance. The Nicene Creed answered the question, and Constantinople added the Holy Spirit. The doctrine is a theological construction, not a biblical sentence.

@@ -10,4 +10,4 @@ sources: Revelation scholarship; historical-critical commentaries.
 
 Most scholars read it as a coded critique of the Roman Empire — "Babylon," the seven hills — not a modern news forecast.
 
-Apocalyptic literature uses visions, beasts, and numbers to describe political reality. "Babylon" was a code for Rome; the beast was the empire; the number 666 may refer to Nero. The book was written after a persecution, for a community under pressure.
+It was written near the end of the first century, probably by a Christian named John, on the island of Patmos. The audience was a community under pressure from Rome. Apocalyptic literature uses visions, beasts, and numbers to describe political reality: "Babylon" was a code for Rome, the beast was the empire, and 666 may refer to Nero.

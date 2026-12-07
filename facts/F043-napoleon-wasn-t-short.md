@@ -5,9 +5,11 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 43
 tier: A
-sources: Napoleon's autopsy record; contemporary uniforms.
+sources: Napoleon's autopsy record; French revolutionary units; British cartoons.
 ---
 
-He was about 5'6" to 5'7", which was average for a Frenchman of his time. The "short Napoleon" image comes from British cartoons and a confusion between French and British inches.
+He was about 5'6" to 5'7", which was average for a Frenchman of his time.
 
-The cartoonists drew him small because they wanted him small — a comic tyrant, a little Corsican upstart. The image was propaganda, and it worked so well that two centuries later people still believe it.
+The confusion comes from units. His autopsy recorded 5 feet 2 inches in French *pouces*, which were longer than British inches. Converted, he was about 5'6". British cartoonists — Gillray, Cruikshank — drew him as a tiny, raging figure because they wanted him small: a comic tyrant, a little Corsican upstart.
+
+The image was propaganda, and it worked so well that two centuries later people still believe it.

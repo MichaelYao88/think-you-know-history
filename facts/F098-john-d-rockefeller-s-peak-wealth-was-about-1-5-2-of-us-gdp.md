@@ -5,9 +5,11 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 98
 tier: A
-sources: historical wealth estimates; US GDP series.
+sources: historical wealth estimates; US GDP series; Standard Oil records.
 ---
 
 Estimates vary, because measuring historical wealth is guesswork dressed as arithmetic. But the range is roughly there.
 
-If a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum. Rockefeller got there through Standard Oil, which at one point controlled most of the refining in the United States.
+Rockefeller built Standard Oil in the 1870s and 1880s by refining crude into kerosene, buying rivals, and negotiating rebates from the railroads. At its peak, Standard Oil controlled most of the refining in the United States. The Supreme Court broke it up in 1911.
+
+If a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum.

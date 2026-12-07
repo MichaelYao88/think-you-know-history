@@ -52,7 +52,9 @@ The two leagues merged in 1970, and the championship became the Super Bowl. The 
 
 Arthur Guinness took the lease on the St. James's Gate brewery in Dublin in 1759. The term was 9,000 years. The rent was £45 a year.
 
-The lease is still, technically, running. Guinness wanted to lock in the water rights and the site, and 9,000 years was a legal way of saying forever.
+Why 9,000 years? Because it was a legal way of saying "forever," and because Guinness wanted to lock in the water rights and the site. The brewery sat on a good supply of water, which matters when you are brewing beer.
+
+The lease is still, technically, running. Guinness became one of the largest drinks companies in the world, and the original site is still the centre of the operation.
 
 *Receipt: Guinness archive; the original lease.*
 
@@ -60,15 +62,19 @@ The lease is still, technically, running. Guinness wanted to lock in the water r
 
 The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the Second World War. Onassis bought it, converted it, and turned it into the most famous private yacht in the world.
 
-The guest list read like a mid-century history book: Churchill, the Kennedys, Grace Kelly, Greta Garbo. Onassis was a shipping magnate who built his fortune on tankers.
+Onassis was a Greek shipping magnate who built his fortune on tankers, often by exploiting flags of convenience and tax rules. He bought the frigate in 1954 and spent millions converting it. The guest list read like a mid-century history book: Churchill, the Kennedys, Grace Kelly, Greta Garbo.
 
-*Receipt: Christina O history; naval records.*
+The pleasure boat was a warship. Most luxury is a conversion.
+
+*Receipt: Christina O history; naval records; Onassis biographies.*
 
 ## Howard Hughes left his fortune to a medical institute — and everyone sued
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
-Hughes was an aviator, filmmaker, and industrialist who became a recluse. The estate took years to settle. The institute became one of the largest medical philanthropies in the world.
+Hughes was an aviator, filmmaker, and industrialist who became a recluse. He set records flying around the world, ran TWA, and built a reputation for eccentricity. His estate was vast and his affairs were tangled. The institute became one of the largest medical philanthropies in the world.
+
+The would-be heirs mostly did not.
 
 *Receipt: Hughes estate records; contemporaneous reporting.*
 
@@ -84,9 +90,11 @@ He made the money in steel, using the Bessemer process and vertical integration.
 
 Estimates vary, because measuring historical wealth is guesswork dressed as arithmetic. But the range is roughly there.
 
-If a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum. Rockefeller got there through Standard Oil, which at one point controlled most of the refining in the United States.
+Rockefeller built Standard Oil in the 1870s and 1880s by refining crude into kerosene, buying rivals, and negotiating rebates from the railroads. At its peak, Standard Oil controlled most of the refining in the United States. The Supreme Court broke it up in 1911.
 
-*Receipt: historical wealth estimates; US GDP series.*
+If a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum.
+
+*Receipt: historical wealth estimates; US GDP series; Standard Oil records.*
 
 ## Lise Meitner worked out nuclear fission — and didn't get the Nobel
 
@@ -122,7 +130,7 @@ She spent her career at Harvard, eventually becoming a professor and then depart
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
 
-Stevens was born in 1861 and studied at Stanford and Bryn Mawr. She worked with mealworms and found that males had a different chromosome pair from females. Her 1905 paper described the XY system.
+Stevens was born in 1861 and studied at Stanford and Bryn Mawr. She worked with mealworms and found that males had a different chromosome pair from females. Her 1905 paper described the XY system. She died in 1912, before the significance of the work was fully recognised.
 
 Wilson reached similar conclusions around the same time. History has been kinder to Wilson.
 
@@ -133,8 +141,6 @@ Wilson reached similar conclusions around the same time. History has been kinder
 There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics.
 
 Mileva Marić was a gifted physics student at Zurich Polytechnic, where she met Einstein. They married in 1903. Their letters show a shared intellectual life and a troubled marriage. The claim that she co-wrote the 1905 papers is a modern invention, not a documented fact.
-
-The letters show a shared intellectual life, not a ghostwritten physics.
 
 *Receipt: Einstein Papers Project; biographical scholarship.*
 
