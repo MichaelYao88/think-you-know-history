@@ -822,6 +822,128 @@
   tier: A
   status: draft
 
+# --- Chapter 9: Rich People Are Weird ---
+
+- id: SS-081
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: Where does the richest man in Omaha live?
+  fact: Warren Buffett still lives in the same Omaha house he bought in 1958 for $31,500.
+  receipt: Buffett shareholder letters; property records.
+  turn: The fortune moved. The address did not.
+  tier: A
+  status: draft
+
+- id: SS-082
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: What was Warren Buffett's marriage?
+  fact: His first wife Susan moved to San Francisco in 1977 and introduced him to Astrid Menks, who became his companion. The three were a close, well-known trio for decades. He married Astrid in 2006, after Susan died.
+  receipt: Buffett biographies; Susan Buffett obituaries, 2004.
+  turn: The arrangement lasted longer than most marriages.
+  tier: A
+  status: draft
+
+- id: SS-083
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: When did Buffett make his money?
+  fact: The overwhelming majority of his fortune came after age 50.
+  receipt: Buffett net-worth trackers; Berkshire filings.
+  turn: Compounding is a retirement plan.
+  tier: B
+  status: draft
+
+- id: SS-084
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: What was the longest lease in history?
+  fact: Arthur Guinness signed a 9,000-year lease on the St. James's Gate brewery in 1759, at £45 a year.
+  receipt: Guinness archive; the original lease.
+  turn: The beer outlasted the empire that taxed it.
+  tier: A
+  status: draft
+
+- id: SS-085
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: What was Aristotle Onassis's yacht before it was a yacht?
+  fact: A Canadian WWII frigate. He bought and converted it.
+  receipt: Christina O history; naval records.
+  turn: The pleasure boat was a warship.
+  tier: A
+  status: draft
+
+- id: SS-086
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: Who inherited Howard Hughes's fortune?
+  fact: He left it to a medical institute. The will was immediately contested by people claiming to be heirs, including a Mormon gas-station owner.
+  receipt: Hughes estate records; contemporaneous reporting.
+  turn: A billionaire's will is a lottery ticket for strangers.
+  tier: A
+  status: draft
+
+- id: SS-087
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: How much did Andrew Carnegie give away?
+  fact: Roughly 90% of his fortune.
+  receipt: Carnegie Corporation; biographies.
+  turn: The library is the monument.
+  tier: A
+  status: draft
+
+- id: SS-088
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: How rich was Rockefeller, really?
+  fact: At his peak, roughly 1.5-2% of US GDP. Estimates vary.
+  receipt: Historical wealth estimates; GDP series.
+  turn: Wealth is easier to measure as a share of everything.
+  tier: B
+  status: draft
+
+- id: SS-089
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: How many cars does the Sultan of Brunei have?
+  fact: Reportedly about 7,000.
+  receipt: Press reporting; palace disclosures.
+  turn: A collection is a storage problem with a title.
+  tier: B
+  status: draft
+
+- id: SS-090
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: Did one man crash the gold market?
+  fact: Mansa Musa, the 14th-century Mali emperor, gave away so much gold on his hajj that Cairo's gold market reportedly collapsed for years.
+  receipt: Al-Umari; Ibn Battuta; standard accounts of the hajj.
+  turn: Generosity can be inflationary.
+  tier: B
+  status: draft
+
+- id: SS-091
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: Does Bill Gates's pool have a sound system?
+  fact: Yes. Speakers are mounted underwater.
+  receipt: Architectural press; Gates estate coverage.
+  turn: The house is a flex you can hear.
+  tier: A
+  status: draft
+
+- id: SS-092
+  book: stocking
+  chapter: Rich People Are Weird
+  hook: Did a rock make someone a millionaire?
+  fact: Yes. The Pet Rock, 1975.
+  receipt: Gary Dahl; 1975 press.
+  turn: The product was the packaging.
+  tier: A
+  status: draft
+
 # ============================================================
 # BOOK 2 — THE RECEIPTS
 # ============================================================
