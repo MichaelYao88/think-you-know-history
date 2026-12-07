@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" font-family="Georgia, serif">
+  <rect width="680" height="380" fill="#fbf9f4"/>
+  <text x="24" y="34" font-size="20" font-weight="bold" fill="#1a1a1a">Total testosterone in older men</text>
+  <text x="24" y="56" font-size="13" fill="#666">Age-adjusted mean, ng/ml; men aged 65+</text>
+  <g font-size="13" fill="#222">
+    <text x="24" y="96">Hong Kong</text>
+    <text x="24" y="134">Japan</text>
+    <text x="24" y="172">US Black</text>
+    <text x="24" y="210">US White</text>
+    <text x="24" y="248">Sweden</text>
+    <text x="24" y="286">Tobago</text>
+    <text x="24" y="324">US Asian</text>
+  </g>
+  <g>
+    <rect x="150" y="82"  width="370" height="20" fill="#c9353a"/>
+    <rect x="150" y="120" width="364" height="20" fill="#9aa7b8"/>
+    <rect x="150" y="158" width="330" height="20" fill="#9aa7b8"/>
+    <rect x="150" y="196" width="318" height="20" fill="#9aa7b8"/>
+    <rect x="150" y="234" width="318" height="20" fill="#9aa7b8"/>
+    <rect x="150" y="272" width="318" height="20" fill="#9aa7b8"/>
+    <rect x="150" y="310" width="309" height="20" fill="#9aa7b8"/>
+  </g>
+  <g font-size="12" fill="#333" font-variant-numeric="tabular-nums">
+    <text x="530" y="97" font-weight="bold">5.29</text>
+    <text x="524" y="135">5.20</text>
+    <text x="490" y="173">4.71</text>
+    <text x="478" y="211">4.54</text>
+    <text x="478" y="249">4.54</text>
+    <text x="478" y="287">4.54</text>
+    <text x="469" y="325">4.41</text>
+  </g>
+  <line x1="150" y1="72" x2="150" y2="336" stroke="#ccc" stroke-width="1"/>
+  <text x="24" y="362" font-size="10.5" fill="#777">Source: Orwoll et al., J Clin Endocrinol Metab, 2010 (PMC3050097).</text>
+</svg>

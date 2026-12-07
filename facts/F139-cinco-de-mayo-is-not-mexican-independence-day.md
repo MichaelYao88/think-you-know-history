@@ -1,0 +1,13 @@
+---
+code: F139
+title: Cinco de Mayo is not Mexican Independence Day
+chapter: Part Three — Spare Facts
+book: spare
+order: 139
+tier: A
+sources: standard Mexican history.
+---
+
+Independence Day is 16 September. Cinco de Mayo marks the 1862 victory over the French at the Battle of Puebla. It is celebrated far more in the United States than in most of Mexico — really only in Puebla.
+
+The export is bigger than the original.
