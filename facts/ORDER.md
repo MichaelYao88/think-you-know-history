@@ -152,16 +152,17 @@
 150. F150 — Texas and California were Mexico
 151. F151 — Canada tops cannabis; Australia tops cocaine
 152. F152 — Immigrants are less likely to be convicted than citizens — in Texas
-153. F153 — China's population is projected to roughly halve by 2100
-154. F154 — Revelation is apocalyptic literature about Rome
-155. F155 — The Trinity is not stated in the Bible
-156. F156 — The canon was contested
-157. F157 — There is no "original" Bible
-158. F158 — December 25 is not in the Bible
-159. F159 — The Library of Alexandria did not burn in one fire
-160. F160 — Romans had public toilets
-161. F161 — The Titanic door could have held both of them
-162. F162 — Pearl Harbor compressed and invented its timeline
-163. F163 — Ada Lovelace wrote the first published algorithm — with a caveat
-164. F164 — Did Asian American women vote for Trump more than Asian American men?
-165. F165 — Samar: the "sex for food" claim
+153. F153 — S9b. Immigrants commit less crime than native-born people — in most rich countries
+154. F154 — China's population is projected to roughly halve by 2100
+155. F155 — Revelation is apocalyptic literature about Rome
+156. F156 — The Trinity is not stated in the Bible
+157. F157 — The canon was contested
+158. F158 — There is no "original" Bible
+159. F159 — December 25 is not in the Bible
+160. F160 — The Library of Alexandria did not burn in one fire
+161. F161 — Romans had public toilets
+162. F162 — The Titanic door could have held both of them
+163. F163 — Pearl Harbor compressed and invented its timeline
+164. F164 — Ada Lovelace wrote the first published algorithm — with a caveat
+165. F165 — Did Asian American women vote for Trump more than Asian American men?
+166. F166 — Samar: the "sex for food" claim

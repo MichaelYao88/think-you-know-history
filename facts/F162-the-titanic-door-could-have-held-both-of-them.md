@@ -1,9 +1,9 @@
 ---
-code: F161
+code: F162
 title: The Titanic door could have held both of them
 chapter: Part One B — Stocking Extras
 book: extras
-order: 161
+order: 162
 tier: A
 sources: MythBusters, 2012; naval architecture analyses.
 ---

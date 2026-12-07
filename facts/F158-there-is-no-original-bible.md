@@ -1,9 +1,9 @@
 ---
-code: F157
+code: F158
 title: There is no "original" Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 157
+order: 158
 tier: A
 sources: Leningrad Codex; Dead Sea Scrolls; textual criticism.
 ---

@@ -1,9 +1,9 @@
 ---
-code: F159
+code: F160
 title: The Library of Alexandria did not burn in one fire
 chapter: Part One B — Stocking Extras
 book: extras
-order: 159
+order: 160
 tier: A
 sources: scholarship on the Mouseion and the Serapeum.
 ---

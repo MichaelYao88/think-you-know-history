@@ -1,9 +1,9 @@
 ---
-code: F155
+code: F156
 title: The Trinity is not stated in the Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 155
+order: 156
 tier: A
 sources: Nicene and Constantinopolitan creeds.
 ---

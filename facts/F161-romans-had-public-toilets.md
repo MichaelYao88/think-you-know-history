@@ -1,9 +1,9 @@
 ---
-code: F160
+code: F161
 title: Romans had public toilets
 chapter: Part One B — Stocking Extras
 book: extras
-order: 160
+order: 161
 tier: A
 sources: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.
 ---

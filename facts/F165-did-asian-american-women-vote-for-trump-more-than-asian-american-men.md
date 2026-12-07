@@ -1,9 +1,9 @@
 ---
-code: F164
+code: F165
 title: Did Asian American women vote for Trump more than Asian American men?
 chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
-order: 164
+order: 165
 tier: A
 sources: NBC exit poll 2024; Catalist, What Happened 2024; AAPI post-election survey,
   2025.

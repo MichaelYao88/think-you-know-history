@@ -1,9 +1,9 @@
 ---
-code: F165
+code: F166
 title: 'Samar: the "sex for food" claim'
 chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
-order: 165
+order: 166
 tier: A
 sources: needs source. Hold.
 ---

@@ -1,9 +1,9 @@
 ---
-code: F154
+code: F155
 title: Revelation is apocalyptic literature about Rome
 chapter: Part Three — Spare Facts
 book: spare
-order: 154
+order: 155
 tier: A
 sources: Revelation scholarship; historical-critical commentaries.
 ---

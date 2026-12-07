@@ -1,9 +1,9 @@
 ---
-code: F163
+code: F164
 title: Ada Lovelace wrote the first published algorithm — with a caveat
 chapter: Part One B — Stocking Extras
 book: extras
-order: 163
+order: 164
 tier: A
 sources: Lovelace, Notes on the Analytical Engine, 1843.
 ---

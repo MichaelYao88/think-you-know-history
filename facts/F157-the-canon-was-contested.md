@@ -1,9 +1,9 @@
 ---
-code: F156
+code: F157
 title: The canon was contested
 chapter: Part Three — Spare Facts
 book: spare
-order: 156
+order: 157
 tier: A
 sources: canon history; Athanasius's 367 letter; Jude 14–15.
 ---

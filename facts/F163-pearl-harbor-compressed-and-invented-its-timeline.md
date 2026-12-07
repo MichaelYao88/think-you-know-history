@@ -1,9 +1,9 @@
 ---
-code: F162
+code: F163
 title: Pearl Harbor compressed and invented its timeline
 chapter: Part One B — Stocking Extras
 book: extras
-order: 162
+order: 163
 tier: A
 sources: Pearl Harbor histories; film production notes.
 ---

@@ -1,9 +1,9 @@
 ---
-code: F158
+code: F159
 title: December 25 is not in the Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 158
+order: 159
 tier: A
 sources: early Christian calendars; liturgical history.
 ---
