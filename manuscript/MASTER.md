@@ -79,37 +79,47 @@ The image outlived the artifact. Let's go find out why.
 
 The Great Pyramid was finished around 2560 BCE. Cleopatra died in 30 BCE. The Moon landing was in 1969.
 
-Do the subtraction: about 2,500 years separate the pyramid from Cleopatra, and about 2,000 separate her from us. She is closer to the Apollo program than to the builders.
+Do the subtraction. About 2,500 years separate the pyramid from Cleopatra. About 2,000 separate her from us. She is closer to the Apollo program than to the builders.
+
+This is not a trick of dating. It is a fact about how we file the past. We put "ancient Egypt" and "Cleopatra" on the same shelf, as if they were neighbours. They were not. By the time Cleopatra was born, the Great Pyramid was already older than the Roman Republic would ever be. There were tourist guides at Giza in her lifetime. People climbed it. Someone had already carved graffiti inside it.
+
+The ancient world is not one block. It has its own deep past, its own medieval period, its own forgotten empires. We flatten all of it into a single "then," and in doing so we make the past feel smaller and stranger than it was.
 
 *Receipt: standard chronology, 2560 BCE / 30 BCE / 1969 CE.*
 
-The ancient world is not one block. It has its own deep past, and we flatten all of it into a single "then." Cleopatra was already ancient history to the Romans.
+Cleopatra was already ancient history to the Romans. That is the sentence to keep.
 
 ## 2. Oxford was teaching before the Aztec Empire existed
 
 Teaching at Oxford dates to roughly 1096. The Aztec Empire was founded in 1428.
 
-That is not a trick of dates. It means that when the Aztecs were building Tenochtitlan into one of the largest cities on earth, there were already dons in Oxford arguing about Aristotle.
+That is not a trick of dates. It means that when the Aztecs were building Tenochtitlan into one of the largest cities on earth — with canals, aqueducts, markets, and a population that may have topped 200,000 — there were already dons in Oxford arguing about Aristotle, copying manuscripts by hand, and charging students for the privilege.
+
+The two worlds did not know about each other. That is the part that is hard to hold in your head. They were contemporaneous and invisible to one another, like two ships passing in the night on an ocean neither had mapped.
 
 *Receipt: Oxford university records; standard Mesoamerican chronology.*
 
-"Medieval Europe" and "the Aztecs" feel like different shelves. They were neighbours.
+"Medieval Europe" and "the Aztecs" feel like different shelves. They were neighbours in time, and strangers in fact.
 
 ## 3. The Ottoman Empire lasted until 1922 — the same year as the BBC
 
 The sultanate was abolished in November 1922. The BBC was founded in October 1922.
 
-The empire that besieged Vienna, that ruled Jerusalem for four centuries, that was the great rival of Habsburg Europe, ended in the same news cycle as a radio service.
+The empire that besieged Vienna, that ruled Jerusalem for four centuries, that was the great rival of Habsburg Europe, that at its height stretched from Budapest to Basra, ended in the same news cycle as a radio service.
+
+It is not that the empire was "medieval." It was a modern state with railways, telegraphs, and a parliament. It fought in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
 
 *Receipt: abolition of the sultanate, 1 November 1922; BBC founded 18 October 1922.*
 
-Two things you file under different centuries were, briefly, contemporaries.
+Two things you file under different centuries were, briefly, contemporaries. The past is not a ladder. It is a crowd.
 
 ## 4. Woolly mammoths were still alive when the Great Pyramid was built
 
 A dwarf population of mammoths survived on Wrangel Island, off Siberia, until about 2000 BCE. The Great Pyramid was built around 2560 BCE.
 
-That means the pyramid is older than the last mammoths. Not by a little. By five centuries.
+That means the pyramid is older than the last mammoths. Not by a little. By five centuries. For the entire life of the Old Kingdom, there were still mammoths walking around on an island in the Arctic.
+
+We think of mammoths as Ice Age animals, and the Ice Age as impossibly remote. But the Ice Age and the pyramids overlap. The last mammoths died out around the same time as the first cities of the Indus Valley. The boundary between "prehistory" and "history" is not a wall. It is a fading line.
 
 *Receipt: Vartanyan et al., Nature, 1993; radiocarbon dates from Wrangel Island.*
 
@@ -119,81 +129,87 @@ The stone is not the oldest thing in the story. The animal is.
 
 All twelve were American. All of them walked between 1969 and 1972.
 
-No one has been back since 1972. The most famous feat of the space age has a smaller alumni club than most high-school graduating classes.
+No one has been back since 1972. The most famous feat of the space age has a smaller alumni club than most high-school graduating classes, and it happened in a four-year window that ended more than half a century ago.
+
+There were six landings. Apollo 11, 12, 14, 15, 16, 17. Apollo 13 never landed. The program was cancelled because it was expensive and the political point had been made. The last man on the Moon, Gene Cernan, died in 2017.
 
 *Receipt: NASA Apollo mission records.*
 
-We talk about "the space age" as if it is still happening. The Moon part lasted three years.
+We talk about "the space age" as if it is still happening. The Moon part lasted three years. The rest is satellites and paperwork.
 
 ## 6. Woodstock wasn't in Woodstock
 
 The 1969 festival was held on Max Yasgur's dairy farm in Bethel, New York — about sixty miles from the town of Woodstock.
 
-The town lent its name. The farm did the work.
+The town lent its name because the organisers originally wanted to hold it there, and the name stuck. The farm did the work. Half a million people showed up. The roads clogged. It rained. It became a legend.
 
 *Receipt: Bethel Woods Center for the Arts; contemporary permits and press.*
 
-The name outlived the place. That is a pattern in this book.
+The name outlived the place. That is a pattern in this book. The label travels; the thing stays put.
 
 ## 7. The first Super Bowl didn't sell out
 
-Super Bowl I, January 1967, is the only one that didn't. The most expensive tickets were twelve dollars.
+Super Bowl I, January 1967, is the only one that didn't. The most expensive tickets were twelve dollars. The game was played in the Los Angeles Memorial Coliseum, which seated about 93,000. It drew about 62,000.
 
-The biggest event in American sport began as a hard sell.
+The Super Bowl was not yet the Super Bowl. It was the AFL-NFL World Championship Game, a merger experiment between two rival leagues, and a lot of people did not know or care.
 
 *Receipt: NFL records, Super Bowl I.*
 
-Nothing is inevitable. Not even the Super Bowl.
+Nothing is inevitable. Not even the Super Bowl. The biggest event in American sport began as a hard sell with empty seats.
 
 ## 8. Fortune cookies are American
 
 They are not Chinese. They were popularised by Japanese immigrants in California — most accounts point to Makoto Hagiwara at the Japanese Tea Garden in Golden Gate Park around 1914 — and were later adopted by Chinese restaurants.
 
-They are rare in China. When an American manufacturer tried selling them there in the 1990s, they were reportedly judged "too American."
+They are rare in China. When an American manufacturer tried selling them there in the 1990s, they were reportedly judged "too American." The fortune cookie is a California invention with a Chinese costume.
 
 *Receipt: Japanese American National Museum; Golden Gate Park records.*
 
-The most Chinese thing in an American restaurant is not Chinese.
+The most Chinese thing in an American restaurant is not Chinese. It is a Japanese-American thing wearing a Chinese hat.
 
 ## 9. Turkey drinks the most tea — per person
 
-By total volume, China and India dwarf everyone. By cups per person, Turkey wins.
+By total volume, China and India dwarf everyone. By cups per person, Turkey wins, by a wide margin.
 
-The distinction matters, because most rankings do not tell you which one they are measuring.
+Turkey grows tea on the wet Black Sea coast around Rize, and tea is woven into daily life: the tulip-shaped glass, the endless refills, the offer of tea as a social obligation. The country drinks more tea per head than the United Kingdom, which is saying something.
+
+The distinction matters, because most rankings do not tell you which one they are measuring. "The most tea" can mean the biggest country or the thirstiest one.
 
 *Receipt: International Tea Committee data.*
 
-Whenever someone says "the most," ask: most in total, or most per person? The answer is often different.
+Whenever someone says "the most," ask: most in total, or most per person? The answer is often different, and sometimes opposite.
 
 ## 10. Nintendo was founded in 1889
 
 It made playing cards in Kyoto. It did not make a video game until the 1970s.
 
-The company is older than the zipper, older than the radio, older than the Soviet Union.
+The company is older than the zipper, older than the radio, older than the Soviet Union. It survived two world wars, the collapse of its original market, and several failed diversions — including a chain of love hotels — before it found video games.
 
 *Receipt: Nintendo company history.*
 
-The oldest name in video games started as a card company. It survived by changing what it sold.
+The oldest name in video games started as a card company. It survived by changing what it sold. That is the whole trick.
 
 ## 11. The fax machine was patented in 1843
 
 Alexander Bain patented a facsimile device before the American Civil War.
 
-The office machine is older than the country it was used in. It is older than the telephone.
+The office machine is older than the country it was used in. It is older than the telephone. The idea — scan an image, send it down a wire, print it at the other end — was Victorian. It just took a century of infrastructure to make it useful.
 
 *Receipt: Bain patent, 1843.*
 
-We think of the fax as a 1980s office relic. It is a Victorian idea that took a century to find its market.
+We think of the fax as an 1980s office relic. It is a Victorian idea that took a hundred years to find its market.
 
 ## 12. France used the guillotine until 1977
 
 The last execution by guillotine was Hamida Djandoubi, in 1977.
 
-The device is not medieval. It is nearly contemporary. People who used fax machines were alive when France was still using the guillotine.
+The device is not medieval. It was designed in the late eighteenth century as a supposedly humane method — a quick, mechanical death, equal for rich and poor. It was used for nearly two centuries.
+
+People who used fax machines were alive when France was still using the guillotine. The past is not as far away as the costume suggests.
 
 *Receipt: French Ministry of Justice records.*
 
-The past is not as far away as the costume suggests.
+The guillotine is not a medieval relic. It is a modern machine with a very long career.
 
 ---
 
@@ -203,7 +219,9 @@ The past is not as far away as the costume suggests.
 
 He bought it for $31,500. He still lives there.
 
-The house is in Omaha, Nebraska. It has been described, by people who have visited, as unremarkable.
+The house is in Omaha, Nebraska. It has been described, by people who have visited, as unremarkable. It is not a compound, not a mansion, not a monument. It is a house on a street, with a fence and a driveway and neighbours who presumably have opinions about the security.
+
+He has said he likes it because it is close to the office and he has everything he needs. He also owns a private jet, so the asceticism has limits.
 
 *Receipt: Buffett shareholder letters; property records.*
 
@@ -213,7 +231,9 @@ The fortune moved. The address did not. There is a whole philosophy in that, and
 
 In 1977, Susan Buffett moved from Omaha to San Francisco. She did not divorce him. She introduced him to Astrid Menks, a waitress at a French café, who became his companion.
 
-For decades, the three were a close, well-known trio. Susan and Astrid were friendly. Susan reportedly approved of the arrangement. When Susan died in 2004, Buffett married Astrid in 2006, in a small private ceremony.
+For decades, the three were a close, well-known trio. Susan and Astrid were friendly. Susan reportedly approved of the arrangement. The three of them sent Christmas cards together. When Susan died in 2004, Buffett married Astrid in 2006, in a small private ceremony.
+
+It is easy to make this sound like a tabloid story, and the tabloids certainly tried. But the striking thing is how ordinary it seems from the inside: three adults, a long marriage, a long companionship, a lot of money, and a set of arrangements that the people involved seem to have agreed on.
 
 Call it what you like. It lasted longer than most marriages, and it was conducted in the open, which is more than can be said for most arrangements among the very rich.
 
@@ -225,6 +245,8 @@ The strangest thing about the super-rich is not the money. It is how differently
 
 The overwhelming majority of his fortune arrived after his fiftieth birthday. Compounding is not a sprint. It is a very long, very boring magic trick.
 
+The math is simple and brutal. A sum that doubles every decade becomes enormous if you leave it alone for fifty years. Most people cannot leave it alone. They sell, they panic, they chase a hotter stock, they need the money. Buffett's real edge was not stock-picking. It was patience, and a structure that let him be patient.
+
 *Receipt: Buffett net-worth trackers; Berkshire Hathaway filings.*
 
 The lesson is not "get rich slowly." It is that time in the market beats almost everything, and almost nobody has the patience for it.
@@ -233,15 +255,19 @@ The lesson is not "get rich slowly." It is that time in the market beats almost 
 
 Arthur Guinness took the lease on the St. James's Gate brewery in Dublin in 1759. The term was 9,000 years. The rent was £45 a year.
 
-The lease is still, technically, running. The beer outlasted the empire that taxed it.
+The lease is still, technically, running. The brewery became one of the most successful drinks companies in the world, and the original site is still the centre of the operation.
+
+Someone in 1759 made a bet on permanence. It worked.
 
 *Receipt: Guinness archive; the original lease.*
 
-Someone in 1759 made a bet on permanence. It worked.
+The beer outlasted the empire that taxed it.
 
 ## 17. Aristotle Onassis's yacht was a warship
 
 The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the Second World War. Onassis bought it, converted it, and turned it into the most famous private yacht in the world.
+
+The guest list read like a mid-century history book: Churchill, the Kennedys, Grace Kelly, Greta Garbo. The bar stools were upholstered in whale foreskin, which is the kind of detail that tells you everything about the era and the man.
 
 *Receipt: Christina O history; naval records.*
 
@@ -251,7 +277,7 @@ The pleasure boat was a warship. Most luxury is a conversion.
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
-The estate took years to settle. The institute became one of the largest medical philanthropies in the world.
+The estate took years to settle. The institute became one of the largest medical philanthropies in the world. The would-be heirs mostly did not.
 
 *Receipt: Hughes estate records; contemporaneous reporting.*
 
@@ -259,7 +285,9 @@ A billionaire's will is a lottery ticket for strangers.
 
 ## 19. Andrew Carnegie gave away about ninety percent of his fortune
 
-He spent his later years building libraries, universities, and a foundation that still exists.
+He spent his later years building libraries, universities, and a foundation that still exists. He wrote an essay called "The Gospel of Wealth" arguing that the rich have a duty to distribute their money in their lifetime, and then he tried to practise it.
+
+He did not give it away because he was nice. He gave it away because he believed a man who dies rich dies disgraced. It is a strange, stern kind of generosity, and it built a lot of libraries.
 
 *Receipt: Carnegie Corporation; biographies.*
 
@@ -269,13 +297,15 @@ The library is the monument. The steel is the footnote.
 
 Estimates vary, because measuring historical wealth is guesswork dressed as arithmetic. But the range is roughly there.
 
+To put that in perspective: if a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum. Rockefeller got there through Standard Oil, which at one point controlled most of the refining in the United States, and through a talent for vertical integration that made him both rich and hated.
+
 *Receipt: historical wealth estimates; US GDP series.*
 
 Wealth is easier to understand as a share of everything than as a number.
 
 ## 21. The Sultan of Brunei reportedly owns about 7,000 cars
 
-The collection is said to include custom Rolls-Royces, Ferraris, and at least one gold-plated Rolls.
+The collection is said to include custom Rolls-Royces, Ferraris, and at least one gold-plated Rolls. The palace has its own repair shops.
 
 *Receipt: press reporting; palace disclosures.*
 
@@ -285,13 +315,15 @@ A collection is a storage problem with a title.
 
 Mansa Musa, the fourteenth-century emperor of Mali, made the hajj to Mecca with a caravan so large — and so much gold — that when he passed through Cairo, he gave away and spent so much of it that the price of gold reportedly collapsed for years.
 
+He was not trying to destabilise Egypt. He was being generous, the way a very rich man is generous when he is far from home and wants to be remembered well. The market did the rest.
+
 *Receipt: al-Umari; Ibn Battuta; standard accounts of the hajj.*
 
 Generosity can be inflationary. It is one of the few economic crashes caused by a nice man.
 
 ## 23. Bill Gates's pool has underwater speakers
 
-The house, outside Seattle, was built with an underwater sound system in the pool.
+The house, outside Seattle, was built with an underwater sound system in the pool. It also had a trampoline room and a library with a dome.
 
 *Receipt: architectural press; coverage of the Gates estate.*
 
@@ -300,6 +332,8 @@ The house is a flex you can hear.
 ## 24. A rock made a man a millionaire
 
 The Pet Rock, launched in 1975 by Gary Dahl, was a stone in a box with a manual. It sold over a million units in a few months.
+
+The joke was the packaging. The rock was a rock. The manual explained how to care for it — feed it, walk it, teach it tricks. People bought the bit.
 
 *Receipt: Gary Dahl; 1975 press coverage.*
 
@@ -312,9 +346,11 @@ The product was the packaging. It always is.
 
 ## 25. Columbus didn't prove the Earth was round
 
-Educated Europeans had known the Earth was a sphere since at least the Greeks. Eratosthenes measured its circumference around 240 BCE, and got it roughly right, using shadows and geometry.
+Educated Europeans had known the Earth was a sphere since at least the Greeks. Eratosthenes measured its circumference around 240 BCE, and got it roughly right, using shadows and geometry. He was off by a few percent. He did it with a stick and a well.
 
 The argument Columbus had was not about shape. It was about distance. The Portuguese thought the westward route to Asia was too long. They were right. Columbus thought it was short. He was wrong, and he got lucky: there was a continent in the way.
+
+If the Americas had not existed, Columbus and his crew would have run out of food and water somewhere in the Atlantic, and the story would be a footnote about a stubborn Genoese navigator who miscalculated.
 
 *Receipt: Eratosthenes' measurement; Columbus's own writings.*
 
@@ -322,9 +358,9 @@ The myth makes the past stupider than it was. Medieval people did not think the 
 
 ## 26. You don't use only ten percent of your brain
 
-You use virtually all of it. Most of it is active most of the time, even when you are asleep.
+You use virtually all of it. Most of it is active most of the time, even when you are asleep. The brain is metabolically expensive; it would be bizarre for evolution to build a machine that runs at ten percent.
 
-There is no peer-reviewed source for the ten-percent figure. It appears to be a twentieth-century self-help invention that refused to die.
+There is no peer-reviewed source for the ten-percent figure. It appears to be a twentieth-century self-help invention that refused to die. It survives because it is flattering: it implies you have hidden potential, a locked room, a reserve tank.
 
 *Receipt: standard neuroscience; no supporting peer-reviewed study.*
 
@@ -334,6 +370,8 @@ A myth survives for a century if it flatters the listener. "You have hidden pote
 
 He was strong at it. The story is a fabrication, probably because the idea of a genius who flunked school is more appealing than the truth, which is that he was very good at school and then spent years working in a patent office.
 
+The patent office was not a failure, either. It gave him steady hours, a view of the new electrical technologies, and enough distance from academic fashion to think about time and space in his own way. He was not a dropout. He was a well-educated man with a boring job and a good imagination.
+
 *Receipt: Einstein's school records; biographies.*
 
 The late-bloomer story is more appealing than the truth. That is why it spread.
@@ -342,7 +380,7 @@ The late-bloomer story is more appealing than the truth. That is why it spread.
 
 The "25" figure comes from a misreading of studies on prefrontal cortex myelination. Those studies found that one process — the insulation of certain nerve fibres — continues into the mid-twenties. They did not find a switch that flips off.
 
-Brain development is gradual and lifelong. You are not "done" at 25. You are just old enough to be embarrassed about the things you did at 22.
+Brain development is gradual and lifelong. The brain changes with learning, with injury, with practice, with age. You are not "done" at 25. You are just old enough to be embarrassed about the things you did at 22.
 
 *Receipt: Somerville, Frontiers for Young Minds, 2016; developmental neuroscience literature.*
 
@@ -352,6 +390,8 @@ A number designed for a study became a rule about human beings. That is how most
 
 He was about 5'6" to 5'7", which was average for a Frenchman of his time. The "short Napoleon" image comes from British cartoons and a confusion between French and British inches.
 
+The cartoonists drew him small because they wanted him small. A little Corsican upstart, a comic tyrant, a man with a big hat and a bad temper. The image was propaganda, and it worked so well that two centuries later people still believe it.
+
 *Receipt: Napoleon's autopsy record; contemporary uniforms.*
 
 The caricature outlived the man. The British drew him small because they wanted him small.
@@ -360,13 +400,17 @@ The caricature outlived the man. The British drew him small because they wanted 
 
 The horned helmet is nineteenth-century opera costume. Carl Emil Doepler designed it for the 1876 premiere of Wagner's *Ring* cycle. No horned helmet has ever been excavated from the Viking Age. The only complete Viking helmet, from Gjermundbu in Norway, has no horns.
 
+This is the book's central joke, so it is worth being precise. Vikings did wear helmets. They did not wear horned ones. The horns were added by a costume designer working from romantic nationalism and a desire to make the chorus look fierce.
+
 *Receipt: Gjermundbu helmet, Museum of Cultural History, Oslo; Wagner, Das Rheingold, 1876.*
 
 The image outlived the artifact. This is the whole book in one helmet, which is why it is the introduction.
 
 ## 31. The Great Wall isn't visible from space with the naked eye
 
-It is long, but it is narrow, and it has less contrast with the surrounding terrain than people imagine. Astronauts have said they couldn't see it.
+It is long, but it is narrow, and it has less contrast with the surrounding terrain than people imagine. Astronauts have said they couldn't see it. Some have said they could see it with binoculars or a long lens, which is a different claim.
+
+The myth probably comes from early space-age enthusiasm: the idea that human engineering was so vast it could be seen from another world. It is a nice idea. It is not true.
 
 *Receipt: NASA astronaut statements; orbital imagery.*
 
@@ -376,7 +420,7 @@ It is long, but it is narrow, and it has less contrast with the surrounding terr
 
 Nineteen people were hanged in 1692–93. One man, Giles Corey, was pressed to death with stones. Nobody was burned.
 
-Burning at the stake is the European pattern, especially in Germany and Scotland. The American imagination borrowed the image and attached it to the wrong trial.
+Burning at the stake is the European pattern, especially in Germany and Scotland. The American imagination borrowed the image and attached it to the wrong trial. The result is a memory that is more gothic than the record.
 
 *Receipt: Salem court records, 1692–93.*
 
@@ -386,7 +430,7 @@ The American myth borrowed a European image. That is how myths travel: they take
 
 There is no evidence she said it. A similar line appears in Rousseau's *Confessions*, written years earlier, attributed to an unnamed princess.
 
-The line was attached to her later, because she was the most useful villain available.
+The line was attached to her later, because she was the most useful villain available: foreign, extravagant, female, and dead. It is a perfect piece of political shorthand. It says everything the revolution wanted to say about the monarchy, in six words.
 
 *Receipt: Rousseau, Confessions; Marie Antoinette scholarship.*
 
@@ -396,7 +440,7 @@ A quote can be a weapon with no author. All it needs is a target.
 
 Spain was neutral in the First World War and did not censor its press. So Spanish cases were reported first, and the name stuck.
 
-The actual origin is still debated.
+The actual origin is still debated. Candidates include Kansas, France, and China. The one thing the evidence does not support is the name.
 
 *Receipt: historical epidemiology literature.*
 
@@ -406,6 +450,8 @@ The country that tells the truth gets the blame.
 
 No medieval example exists. The surviving "iron maidens" were built for display, often in the 1800s, to satisfy a Victorian appetite for gothic torture.
 
+The Middle Ages had plenty of real violence. It did not need this particular machine. The iron maiden is a Victorian idea about the Middle Ages, which is a different thing from a medieval fact.
+
 *Receipt: museum analyses of surviving iron maidens.*
 
 The torture device is a Victorian invention about the Middle Ages. The Middle Ages did not need it.
@@ -413,6 +459,8 @@ The torture device is a Victorian invention about the Middle Ages. The Middle Ag
 ## 36. Columbus never set foot in the United States
 
 His voyages reached the Bahamas, the Caribbean, and the coasts of Central and South America. He never landed in what is now the continental United States.
+
+The man who "discovered America" never saw the place most Americans mean when they say America. He saw islands, coastlines, and river mouths. He died believing he had found a route to Asia.
 
 *Receipt: Columbus voyage logs; landfall scholarship.*
 
@@ -424,9 +472,9 @@ The man who "discovered America" never saw it.
 
 ## 37. The pyramids were built by paid workers, not slaves
 
-Excavations at Giza found a workers' village, bakeries, breweries, and a cemetery with evidence of medical care. The workers were fed, housed, and buried with respect.
+Excavations at Giza found a workers' village, bakeries, breweries, and a cemetery with evidence of medical care. The workers were fed, housed, and buried with respect. Some were buried near the pyramids they built, which is not the treatment you give a disposable slave.
 
-The "slaves" story goes back to Herodotus, and it has been hard to kill ever since.
+The "slaves" story goes back to Herodotus, and it has been hard to kill ever since. It is a better story: vast monuments, brutal labour, a tyrant. The truth is more interesting: a state that could organise tens of thousands of paid workers, feed them, and bury them.
 
 *Receipt: Lehner, Giza workers' village excavations; workers' cemetery.*
 
@@ -436,15 +484,17 @@ The "slaves" story is older than the evidence, and much easier to remember.
 
 It was a passage in a Roman building, usually an amphitheatre or theatre, that let crowds pour out. It had nothing to do with vomiting.
 
+The Latin word describes a doorway, not a habit. The English misreading did the rest. It is a useful reminder that a word can be true to its own language and false in ours.
+
 *Receipt: Roman architectural texts; Pompeii plans.*
 
-The Latin word describes a doorway, not a habit. The English misreading did the rest.
+The Latin word describes a doorway, not a habit.
 
 ## 39. Sparta ran on enslaved people
 
 The helots were a state-owned enslaved population, bound to the land, ritually humiliated, and killed in the *krypteia* — a secret Spartan initiation that involved hunting them.
 
-Spartan citizenship rested on controlling them. The famous Spartan discipline was, in large part, a system for keeping a majority in fear.
+Spartan citizenship rested on controlling them. The famous Spartan discipline was, in large part, a system for keeping a majority in fear. The men ate in messes, trained for war, and lived off the labour of people they terrorised.
 
 *Receipt: Plutarch, Life of Lycurgus; Thucydides, Book 4.*
 
@@ -454,7 +504,7 @@ The "Spartan" ideal was built on a permanent underclass. The movie forgot to men
 
 The Achaemenid Empire allowed local religions, local elites, and local customs to continue. The Cyrus Cylinder records the return of exiled peoples to their homes.
 
-This is not a claim that Persia was a modern liberal state. It is a claim that "tyrant" was a Greek word about Persians, not a neutral description.
+This is not a claim that Persia was a modern liberal state. It is a claim that "tyrant" was a Greek word about Persians, not a neutral description. The Greeks who fought Xerxes were also a slave society that treated women as property. The comparison is not as clean as the propaganda suggests.
 
 *Receipt: Cyrus Cylinder, British Museum; Herodotus, Histories.*
 
@@ -464,6 +514,8 @@ This is not a claim that Persia was a modern liberal state. It is a claim that "
 
 Ostracism let Athenian citizens vote to banish a person for ten years. You did not need to be convicted of anything. You needed to be unpopular enough.
 
+The procedure was a safety valve: if a man seemed to be getting too powerful, the city could remove him without a trial. It was democracy with an ejector seat.
+
 *Receipt: Athenian ostraca; Plutarch, Aristides.*
 
 The first democracy had an off-switch for individuals. It is worth remembering when people romanticise Athens.
@@ -471,6 +523,8 @@ The first democracy had an off-switch for individuals. It is worth remembering w
 ## 42. Gladiators rarely fought to the death
 
 Many bouts ended in *missio*, a release. Death was expensive, and a dead gladiator was a bad investment.
+
+Gladiators were trained, fed, and housed. They were investments. A promoter who killed his own asset every week would go broke. Some fights were to the death, especially in the late republic and empire, but the standard bout was a display of skill, not an execution.
 
 *Receipt: gladiator tomb reliefs; legal and epigraphic evidence.*
 
@@ -480,6 +534,8 @@ The arena was a business before it was a metaphor.
 
 Prince Khaemweset, son of Ramesses II, restored older monuments and is sometimes called the first Egyptologist. He was studying a past that was already ancient to him.
 
+He restored the Step Pyramid, among other things. He was, in effect, a royal antiquarian: a man with the money and the authority to dig, repair, and label. He was doing to his ancestors what we do to him.
+
 *Receipt: Khaemweset restoration inscriptions; Serapeum evidence.*
 
 The study of the past is older than the discipline. Someone was already doing archaeology before there was a word for it.
@@ -487,6 +543,8 @@ The study of the past is older than the discipline. Someone was already doing ar
 ## 44. Cleopatra was not Egyptian
 
 She was Macedonian Greek, a Ptolemy. She was the first of her line to learn Egyptian.
+
+The Ptolemies were a Greek dynasty ruling Egypt after Alexander. They spoke Greek, married each other, and largely kept themselves apart from the population. Cleopatra was the exception: she learned the language, and she presented herself as a pharaoh.
 
 *Receipt: Plutarch, Life of Antony; Ptolemaic genealogy.*
 
@@ -500,6 +558,8 @@ The most famous Egyptian ruler was not Egyptian. The last pharaoh was a Greek.
 
 Tony Mendez, the CIA officer who ran the Canadian caper, was Mexican-American. Ben Affleck cast himself.
 
+The rescue was real and remarkable. The film's decision to cast a white actor in a role written by a Mexican-American officer is a separate decision, made decades later, in a industry that has done this many times.
+
 *Receipt: Mendez, The Master of Disguise; contemporary interviews.*
 
 The rescue was real. The casting was a choice.
@@ -507,6 +567,8 @@ The rescue was real. The casting was a choice.
 ## 46. 21 whitewashed the blackjack team
 
 The MIT team was largely Asian-American. The film's leads were white.
+
+The real story is full of Asian-American students who were very good at maths and very good at cards. The film kept the maths and dropped the faces.
 
 *Receipt: Ben Mezrich, Bringing Down the House; team members' accounts.*
 
@@ -516,6 +578,8 @@ The film kept the math and dropped the faces.
 
 Kilts, as most people picture them, are a sixteenth-century development. *Primae noctis* — the supposed right of a lord to sleep with a bride on her wedding night — is a myth with no reliable legal basis.
 
+The film is a great piece of storytelling and a terrible piece of history. It also compresses events, invents characters, and turns a complex war into a revenge plot. None of that makes it bad cinema. It makes it bad evidence.
+
 *Receipt: Scottish dress history; legal history of primae noctis.*
 
 The film's costume is a later invention about an earlier past. That is the whole genre in one kilt.
@@ -523,6 +587,8 @@ The film's costume is a later invention about an earlier past. That is the whole
 ## 48. U-571 moved the Enigma capture across the Atlantic
 
 The British captured an Enigma machine and codebooks from U-110 in May 1941. The film gave the job to Americans.
+
+The capture was one of the most important intelligence coups of the war. The film moved it to the US because American audiences were the market. The British were not amused.
 
 *Receipt: HMS Bulldog action, May 1941; Bletchley Park records.*
 
@@ -532,6 +598,8 @@ The credit crossed the Atlantic. The history did not.
 
 Not killed in the arena. He was strangled in 192 CE, in his bath, by a wrestler.
 
+The real story is, if anything, more sordid: a paranoid emperor, a conspiracy, a bath, and a wrestler named Narcissus. The film needed a duel because a duel is cinema. History gave it a bath.
+
 *Receipt: Cassius Dio, Roman History; Historia Augusta.*
 
 The film needed a duel. History gave it a bath.
@@ -539,6 +607,8 @@ The film needed a duel. History gave it a bath.
 ## 50. The Great Wall cast Matt Damon as the lead in a Chinese story
 
 The 2016 film was widely criticised for it. The story is set in China, about Chinese people, defending China.
+
+The film was a co-production designed for a global audience, and the global audience was assumed to want a white face. That assumption is the thing worth examining, more than the film itself.
 
 *Receipt: 2016 film; press coverage.*
 
@@ -548,6 +618,8 @@ The white saviour is a casting decision, not a historical fact.
 
 Benjamin Martin is not a real person. He is a composite of several figures, and several of the film's atrocities are invented or reassigned.
 
+The film also softens the hero's own record and sharpens the British villainy. It is a revenge movie with a revolutionary backdrop, and it works as that. It is not a source.
+
 *Receipt: film historical consultants' notes; Revolutionary War scholarship.*
 
 The composite hero lets the film have it both ways: real enough to feel true, invented enough to avoid the truth.
@@ -555,6 +627,8 @@ The composite hero lets the film have it both ways: real enough to feel true, in
 ## 52. The von Trapps escaped by train
 
 Not over the Alps. They took a train to Italy.
+
+The film's mountain escape is more dramatic and less plausible. The real escape was a train, a border, and a lot of luck. The family also did not sing quite as much as the film suggests, though they did sing.
 
 *Receipt: Maria von Trapp, The Story of the Trapp Family Singers.*
 
@@ -569,6 +643,8 @@ The real escape was less cinematic and more plausible. That is usually the trade
 
 Sherlock Holmes says "elementary" and he says "my dear Watson," but he never says them together in that order. The phrase was assembled later, probably by stage and film adaptations.
 
+It is a small thing, but it illustrates how adaptation works: the screen version becomes the memory, and the memory becomes the "original." Most people who "know" Sherlock Holmes know him from Basil Rathbone or Jeremy Brett, not from the page.
+
 *Receipt: Conan Doyle, the complete Sherlock Holmes canon.*
 
 The most famous line in detective fiction is one the detective never said.
@@ -577,13 +653,17 @@ The most famous line in detective fiction is one the detective never said.
 
 Not in that form. The closest variants in the original series never quite match the line people remember.
 
+The phrase is a compression of several instructions to Scotty about the transporter. It became a cultural shorthand, then a joke, then a fact. The show did not need to write it. The audience wrote it for them.
+
 *Receipt: Star Trek episode transcripts.*
 
-A catchphrase can be manufactured by the audience. The show did not need to write it.
+A catchphrase can be manufactured by the audience.
 
 ## 55. Darth Vader never said "Luke, I am your father"
 
 He said, "No. I am your father."
+
+The misquote changes the meaning. "Luke, I am your father" is an announcement. "No. I am your father" is a correction — Luke has just said Vader killed his father, and Vader is denying it. The real line is better. Memory flattened it.
 
 *Receipt: The Empire Strikes Back, 1980.*
 
@@ -593,6 +673,8 @@ The misquote is more famous than the line. Memory edits for rhythm.
 
 The line in *Casablanca* is "Play it once, Sam." The famous version is a misremembering.
 
+The scene is not about the song. It is about a man trying to relive a moment he cannot have. The misquote turns it into a request for a repeat. The real line is sadder.
+
 *Receipt: Casablanca, 1942.*
 
 We remember the meaning and invent the words. Then the invention becomes the memory.
@@ -600,6 +682,8 @@ We remember the meaning and invent the words. Then the invention becomes the mem
 ## 57. The Bible doesn't say money is the root of all evil
 
 It says the *love* of money is a root of all kinds of evil. The misquote turns a warning about desire into a warning about objects.
+
+The difference matters. One version condemns rich people. The other condemns everyone who wants to be rich, which is a much larger group, and a much more uncomfortable one.
 
 *Receipt: 1 Timothy 6:10.*
 
@@ -609,6 +693,8 @@ The misquote is more useful to preachers and less useful to bankers. Funny, that
 
 There is no reliable source. The line is a modern paraphrase, often misattributed to him, and it does not appear in his collected works.
 
+It is a good line. It has the rhythm of a proverb and the politics of a meme. That is exactly the kind of line that gets attached to a famous name.
+
 *Receipt: Gandhi scholarship; no citation in his collected works.*
 
 The internet attributes its own values to the dead. Gandhi is a popular donor.
@@ -617,6 +703,8 @@ The internet attributes its own values to the dead. Gandhi is a popular donor.
 
 It is a paraphrase of his argument, not a quote. He wrote something more careful and more interesting: that a prince sometimes has to act against conventional virtue to preserve the state.
 
+The paraphrase turns a tense, uncomfortable argument into a slogan. Machiavelli was not saying anything goes. He was saying that the people who hold power face choices that ordinary morality does not prepare them for, and that we should be honest about it.
+
 *Receipt: Machiavelli, The Prince; concordances.*
 
 The summary replaced the text. The summary is also easier to condemn.
@@ -624,6 +712,8 @@ The summary replaced the text. The summary is also easier to condemn.
 ## 60. Edmund Burke probably never said "the only thing necessary for the triumph of evil…"
 
 The attribution is unsourced and appears long after his death. It is a good line in search of a famous name.
+
+The line is usually completed with "is for good men to do nothing." It is a useful sentiment. It is not Burke.
 
 *Receipt: Burke scholarship; no citation in his works.*
 
@@ -637,6 +727,8 @@ A good line finds a famous name. That is how quotation works: accuracy is option
 
 Photo 51, taken in 1952, was central to the discovery of the double helix. Her data was shown to Watson without her knowledge or consent. She died in 1958, before the Nobel.
 
+Franklin was a crystallographer, and her skill was in the painstaking work of getting a clear image from a messy crystal. Photo 51 was the image. Watson and Crick used it. The model they built is one of the great achievements of the century, and it rests on her photograph.
+
 *Receipt: Franklin, Nature, 1953; Watson, The Double Helix; Maddox, Rosalind Franklin.*
 
 The photograph was the evidence. The credit went elsewhere.
@@ -644,6 +736,8 @@ The photograph was the evidence. The credit went elsewhere.
 ## 62. Lise Meitner worked out nuclear fission — and didn't get the Nobel
 
 She and Otto Frisch explained the physics. Otto Hahn, her long-time collaborator, received the 1944 Nobel Prize alone. Meitner, who was Jewish, had fled Germany.
+
+She had worked with Hahn for decades. When she fled, she continued the collaboration by letter. The fission explanation came from her, in exile, walking in the snow with her nephew. Hahn got the prize.
 
 *Receipt: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.*
 
@@ -653,6 +747,8 @@ The physics was collaborative. The prize was not.
 
 Her supervisor, Antony Hewish, and Martin Ryle received the 1974 Nobel Prize. Bell Burnell was not included.
 
+She noticed the signal in data she had helped collect, and she pushed to understand it. The discovery was real. The prize went to her supervisor. In 2018, she was awarded a major physics prize and gave the money away to support underrepresented students.
+
 *Receipt: Bell Burnell, Nature, 1968; Nobel Prize 1974.*
 
 The discovery was hers. The prize was her supervisor's.
@@ -660,6 +756,8 @@ The discovery was hers. The prize was her supervisor's.
 ## 64. Chien-Shiung Wu proved parity violation
 
 Her experiment overturned a fundamental assumption in physics. Lee and Yang, who proposed the theory, received the 1957 Nobel Prize. Wu did not.
+
+The experiment was difficult and decisive. It showed that the universe is not symmetric in the way physicists had assumed. Wu's result changed the field. The prize went to the theorists.
 
 *Receipt: Wu et al., Physical Review, 1957; Nobel Prize 1957.*
 
@@ -669,6 +767,8 @@ The theory got the prize. The experiment got a footnote.
 
 In her 1925 thesis, she concluded that stars are mostly hydrogen. Her supervisor, Henry Norris Russell, dismissed the conclusion. A few years later, he published the same conclusion, and the credit shifted.
 
+She was right. The field took a while to catch up. Her thesis was called "the most brilliant PhD thesis ever written in astronomy" by a later astronomer, which is the kind of compliment that arrives too late.
+
 *Receipt: Payne, Stellar Atmospheres, 1925.*
 
 The finding was right. The authority was wrong. Authority won for a while.
@@ -676,6 +776,8 @@ The finding was right. The authority was wrong. Authority won for a while.
 ## 66. Nettie Stevens identified the sex chromosomes
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her, and sometimes instead of her.
+
+She worked with mealworms, of all things, and her careful breeding experiments showed the pattern. Wilson reached similar conclusions around the same time. History has been kinder to Wilson.
 
 *Receipt: Stevens, Carnegie Institution, 1905.*
 
@@ -685,6 +787,8 @@ A small paper, a large omission.
 
 There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics. The real credit scandals are Franklin, Meitner, Wu, and Bell Burnell.
 
+This one is worth including because it shows how correction can go wrong. The desire to find hidden women in history is good. The desire to find them so badly that you invent one is not. It produces bad history, and it gives the real cases a bad name.
+
 *Receipt: Einstein Papers Project; biographical scholarship.*
 
 Even the correction has a myth. The temptation to overcorrect is strong, and it produces bad history of its own.
@@ -693,6 +797,8 @@ Even the correction has a myth. The temptation to overcorrect is strong, and it 
 
 She founded al-Qarawiyyin in Fez in 859. UNESCO and Guinness recognise it as the oldest continuously operating university in the world.
 
+She used her inheritance to build a mosque and a school, and the school grew into a centre of learning. The institution is still there. The university predates Oxford by about two centuries.
+
 *Receipt: UNESCO; Guinness World Records.*
 
 The oldest university was founded by a woman. That sentence should not be surprising, and it is.
@@ -700,6 +806,8 @@ The oldest university was founded by a woman. That sentence should not be surpri
 ## 69. Hedy Lamarr co-invented frequency hopping
 
 The film star and George Antheil patented a frequency-hopping system in 1942. The patent was classified. The idea later mattered for secure communications.
+
+She was a movie star who liked inventing, and she was treated as a hobbyist. The patent was real. The navy reportedly did not use it at the time. The idea outlived the dismissal.
 
 *Receipt: US Patent 2,292,387.*
 
@@ -714,6 +822,8 @@ The film star was also an inventor. The world preferred the first half of that s
 
 Bacteria transfer is effectively immediate. The amount depends on the surface, the moisture, and the food — not on how fast you pick it up.
 
+Studies have dropped food on various surfaces for various times and measured the transfer. The time matters less than the surface and the moisture. A dry cracker on a dry floor picks up very little. A wet piece of fruit on a wet tile picks up a lot, immediately.
+
 *Receipt: food microbiology studies.*
 
 The rule is a ritual, not a threshold. It exists to make you feel better about the floor.
@@ -721,6 +831,8 @@ The rule is a ritual, not a threshold. It exists to make you feel better about t
 ## 71. Goldfish don't have three-second memories
 
 They learn and remember for weeks. They can be trained to respond to sounds and colours.
+
+The three-second myth is a convenient shorthand for "fish are stupid," which is a comfortable thing for humans to believe. The science does not support it. Fish are not little automatons. They learn.
 
 *Receipt: fish cognition studies.*
 
@@ -730,6 +842,8 @@ The myth says more about us than about fish.
 
 The map — sweet at the tip, bitter at the back — is a mistranslation of a 1901 paper. All taste buds detect all tastes.
 
+The original study found slight differences in sensitivity around the tongue. A later diagram turned that into a hard map, and the map became a fact. It is one of the most successful mistranslations in the history of science education.
+
 *Receipt: Hanig, 1901; modern taste biology.*
 
 A diagram became a fact. Diagrams are very good at that.
@@ -737,6 +851,8 @@ A diagram became a fact. Diagrams are very good at that.
 ## 73. Vein blood isn't blue
 
 It is dark red. Veins look blue because of how light interacts with skin.
+
+The blue appearance comes from the way different wavelengths of light penetrate and scatter in tissue. The blood inside is never blue. If it were, you would be a different kind of animal.
 
 *Receipt: standard physiology.*
 
@@ -746,6 +862,8 @@ The colour you see is not the colour inside. This is true of more than veins.
 
 Skin retracts as it dehydrates, which makes them look longer. The body shrinks. The hair does not grow.
 
+The myth is persistent because it is creepy and because it looks true in the first hours after death. It is a dehydration effect, not growth.
+
 *Receipt: forensic pathology.*
 
 The body shrinks. The story grows.
@@ -753,6 +871,8 @@ The body shrinks. The story grows.
 ## 75. Cracking your knuckles doesn't cause arthritis
 
 No consistent evidence. It may annoy people. It does not wear out your joints.
+
+The pop is gas escaping from the joint fluid. It is not the sound of bone grinding. The studies that have looked for a link have not found one.
 
 *Receipt: longitudinal studies on knuckle cracking.*
 
@@ -762,6 +882,8 @@ The warning was social, not medical.
 
 Proprioception, balance, temperature, and pain are separate systems. The count depends on how you define a sense.
 
+The school list — sight, hearing, smell, taste, touch — is a useful simplification. It is not a census. You can feel your hand in the dark because of proprioception, which is not on the list.
+
 *Receipt: standard sensory physiology.*
 
 The school list was a simplification that became a fact. It is a useful list and a bad census.
@@ -769,6 +891,8 @@ The school list was a simplification that became a fact. It is a useful list and
 ## 77. Shaving doesn't make hair grow back thicker
 
 It grows back with a blunt tip, which feels coarser. The diameter does not change.
+
+The stubble feels rougher because the tip is flat instead of tapered. The hair itself is the same. The myth survives because the sensation is real even though the explanation is wrong.
 
 *Receipt: dermatology literature.*
 
@@ -784,6 +908,8 @@ Not by themselves — or at least, that is what a serious school of historians a
 
 The traditional story is that Hiroshima and Nagasaki forced Japan to surrender. The revisionist case, put most forcefully by Tsuyoshi Hasegawa in *Racing the Enemy*, is that the Soviet declaration of war and the invasion of Manchuria were the decisive shock. Hasegawa argues that the bombs alone would not have forced surrender, and that Soviet entry alone might have ended the war before the planned invasion of Japan.
 
+The argument is not that the bombs did nothing. It is that the timing matters: Japan's leadership was already looking for a way out, and the Soviet entry destroyed the last hope of a mediated peace. The bombs added urgency. The Soviet invasion removed the strategy.
+
 This is not settled history. Asada and Frank argue the bombs mattered more. But the "the bomb ended the war, full stop" version is an interpretation, not a fact.
 
 *Receipt: Hasegawa, Racing the Enemy, 2005; Bernstein; Asada and Frank for the opposing view.*
@@ -794,9 +920,11 @@ The official story is one interpretation. It is a good interpretation. It is not
 
 The most influential recent answer is from Daron Acemoglu and James Robinson: institutions. Countries with inclusive institutions — property rights, rule of law, open politics — prosper. Countries with extractive institutions stay poor.
 
-They explicitly reject the idea that it is luck or geography alone. That is their thesis, and it is a serious one.
+They explicitly reject the idea that it is luck or geography alone. That is their thesis, and it is a serious one. It explains a lot: why some former colonies diverged, why some resource-rich countries stagnate, why some poor countries grow fast when their rules change.
 
 The critique is where it gets interesting. If institutions explain prosperity, what happens when a stronger country overthrows another country's institutions? Iran in 1953. Guatemala in 1954. Chile in 1973. The critics — Ha-Joon Chang and the dependency school, among others — say the theory is too focused on internal rules and too quiet about external power.
+
+Both things can be true. A country's institutions matter, and a foreign power can smash them.
 
 *Receipt: Acemoglu and Robinson, Why Nations Fail, 2012; critiques by Chang and others.*
 
@@ -806,6 +934,8 @@ The theory is about internal rules. The critique is about external power. Both a
 
 Not right after the Civil War. The great wave of monument-building came decades later, during the Jim Crow era and the early civil-rights period. The "Lost Cause" was a later campaign, not a spontaneous grief.
 
+The timing is the argument. If the monuments were about mourning, they would have gone up in the 1860s and 1870s. They went up when the political system was encoding segregation, and when the memory of the war was being rewritten to make the Confederacy noble.
+
 *Receipt: Southern Poverty Law Center monument inventory; historical scholarship.*
 
 The monuments are evidence of when the story was rewritten. They are not evidence of when the war was fought.
@@ -813,6 +943,8 @@ The monuments are evidence of when the story was rewritten. They are not evidenc
 ## 81. Tulsa, 1921
 
 A white mob destroyed the Greenwood district of Tulsa — a thriving Black neighbourhood known as "Black Wall Street." Hundreds were killed; thousands were left homeless. For decades, it was barely mentioned in public memory.
+
+The district was prosperous: businesses, doctors, lawyers, a community built against the odds. It was destroyed in hours. The official response was to blame the victims, and then to forget. The story resurfaced decades later, and the city is still arguing about reparations.
 
 *Receipt: Oklahoma Commission to Study the Tulsa Race Riot, 2001.*
 
@@ -822,7 +954,7 @@ The forgetting was part of the event. A massacre is easier to survive if no one 
 
 The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
 
-The debt was refinanced into government bonds and not fully settled until 2015.
+The debt was refinanced into government bonds and not fully settled until 2015. That is not a metaphor. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this book.
 
 *Receipt: UK Treasury records; UCL Legacies of British Slave-ownership.*
 
@@ -832,7 +964,7 @@ Abolition was real. So was the bailout. Compensate the asset-holder, never the a
 
 In a 1966 Gallup poll, 63% of Americans viewed him unfavourably. About a third viewed him favourably.
 
-He was a controversial figure, disliked by much of the country, and monitored by the FBI. The national holiday came later, after the assassination, after the myth.
+He was a controversial figure, disliked by much of the country, and monitored by the FBI. The national holiday came later, after the assassination, after the myth. The man who is now safe to praise was once dangerous to praise.
 
 *Receipt: Gallup, 1966.*
 
@@ -842,7 +974,7 @@ National heroes are often made after death. It is easier to praise a man who can
 
 On the Mercator map, Greenland looks roughly the size of Africa. In reality, Africa is about fourteen times larger.
 
-The Mercator projection exaggerates the poles, because it was designed for navigation, not for comparing land areas.
+The Mercator projection exaggerates the poles, because it was designed for navigation, not for comparing land areas. It stretches the top and bottom of the map to make compass bearings work. The cost is that the global south looks small, and the global north looks big.
 
 *Receipt: standard geography; Mercator projection mathematics.*
 
@@ -852,6 +984,8 @@ The map on the wall is an argument. It is not a neutral window.
 
 Arab and Persian scholars, including al-Khwarizmi, carried them to the West. The word "algorithm" comes from his name.
 
+The numerals — including the zero — were developed in India and spread through the Islamic world. Europe learned them from Arab scholars, and called them "Arabic" because that is where they came from, not where they were invented.
+
 *Receipt: history of mathematics; al-Khwarizmi.*
 
 The "Arabic" numerals are Indian. The name is Persian. The credit is European. That is a lot of layers for ten symbols.
@@ -860,6 +994,8 @@ The "Arabic" numerals are Indian. The name is Persian. The credit is European. T
 
 In 2019, the average 19-year-old Chinese woman was slightly taller than the average American 19-year-old woman — about 163.5 cm versus 163.3 cm. Chinese men were within about a centimetre of American men.
 
+The change happened in one generation. In 1985, Chinese 19-year-old men were about 167.6 cm; by 2019 they were 175.7 cm. That is the largest gain in the world. It is a nutrition story, not a racial one.
+
 *Receipt: NCD-RisC, Lancet, 2020.*
 
 Height is a nutrition story, not a racial one. Change the food, change the body, in one generation.
@@ -867,6 +1003,8 @@ Height is a nutrition story, not a racial one. Change the food, change the body,
 ## 87. Australia has the highest gambling losses per person
 
 By a wide margin. The measure is losses, not winnings, which is the only measure that matters.
+
+Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The result is that the house wins more per person there than anywhere else.
 
 *Receipt: H2 Gambling Capital; national gambling statistics.*
 
@@ -879,6 +1017,8 @@ For a rich country, unusually.
 The US child homicide rate is about 4 to 5 per 100,000 children aged 0–19 — several times Western Europe's, and well above Russia's or China's. But the hemisphere matters more: Latin America's adolescent homicide rate is about 22 per 100,000. America is an outlier among rich countries and unremarkable next to its neighbours.
 
 And the average hides a gap. UNICEF notes that Black adolescent boys in the US are killed at nearly nineteen times the rate of white adolescent boys. If that rate were applied nationwide, the United States would be one of the ten most deadly countries in the world.
+
+The number is not a single number. It is a map, and the map has holes in it.
 
 *Receipt: UNICEF, A Familiar Face, 2017; WHO Mortality Database, 2026; Our World in Data.*
 
