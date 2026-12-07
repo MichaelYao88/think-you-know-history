@@ -12,4 +12,6 @@ Arab and Persian scholars, including al-Khwarizmi, carried them to the West. The
 
 The numerals — including the zero — were developed in India and spread through the Islamic world. Europe learned them from Arab scholars, and called them "Arabic" because that is where they came from, not where they were invented.
 
+Fibonacci's *Liber Abaci* (1202) helped popularise them in Europe. The zero was the breakthrough: a placeholder that made positional notation work. Before it, arithmetic was done with an abacus or with clumsy Roman numerals.
+
 The zero was the breakthrough: a placeholder that made positional notation work. Without it, arithmetic stays clumsy.

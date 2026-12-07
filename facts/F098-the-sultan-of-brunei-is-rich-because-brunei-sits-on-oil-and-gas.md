@@ -11,6 +11,8 @@ sources: Brunei government and Brunei Shell Petroleum disclosures; press reporti
 
 Brunei is a small country on the South China Sea with large oil and gas reserves. The Seria oilfield was discovered in 1929, and the sultanate became a petro-state.
 
-The royal family controls the government, and the government owns the oil revenue. The Brunei Investment Agency manages the overseas assets — hotels, property, equities. The line between the state's money and the family's money is thin.
+The royal family controls the government, and the government owns the oil revenue. The Seria oilfield, discovered in 1929, made the sultanate rich. The Brunei Investment Agency manages the overseas assets — hotels, property, equities — including the Beverly Hills Hotel.
+
+The line between the state's money and the family's money is thin. The sultan is both the head of state and the head of the family that owns the revenue.
 
 The 7,000 cars are a rounding error on the balance sheet.

@@ -192,7 +192,9 @@ The list is about theft. The pattern is about sponsorship.
 
 The war ran from 1899 to 1902. Most of the dead were civilians, killed by famine and disease. Some estimates run much higher.
 
-The US annexed the Philippines after the Spanish-American War, paying Spain $20 million. Emilio Aguinaldo's forces had already declared independence and fought the Spanish; they turned on the Americans. The war became a guerrilla conflict, and the US response included village burnings, reconcentration camps, and torture.
+The US annexed the Philippines after the Spanish-American War, paying Spain $20 million in the Treaty of Paris (1898). Emilio Aguinaldo's forces had already declared independence and fought the Spanish; they turned on the Americans in 1899. The war became a guerrilla conflict, and the US response included village burnings, reconcentration camps, and torture.
+
+The war was declared over in 1902, but resistance continued for years.
 
 The war is missing from most US textbooks.
 
@@ -202,7 +204,7 @@ The war is missing from most US textbooks.
 
 General Jacob Smith ordered his troops on Samar to kill everyone over the age of ten. He was court-martialled and forced to retire, but never imprisoned.
 
-The order came after the Balangiga massacre, in which Filipino fighters killed dozens of US soldiers. Smith told his men that Samar was to be turned into a "howling wilderness." His subordinates carried out killings and burnings. The court-martial found him guilty and recommended dismissal; the army forced him to retire.
+The order came after the Balangiga massacre of 1901, in which Filipino fighters killed dozens of US soldiers. Smith told his men that Samar was to be turned into a "howling wilderness." His subordinates carried out killings and burnings. The court-martial found him guilty and recommended dismissal; the army forced him to retire.
 
 The order was punished with a pension.
 
@@ -212,7 +214,9 @@ The order was punished with a pension.
 
 The US military sprayed an estimated 19 million gallons of herbicides over South Vietnam to destroy crops and jungle cover. Vietnam's Red Cross estimates that up to a million people have disabilities or health problems linked to it.
 
-The spraying was part of Operation Ranch Hand. The herbicide was contaminated with dioxin, which persists in soil and in the food chain. Vietnamese and US veterans have both claimed health effects; the US has paid some veterans and cleaned up some sites, but the civilian claims remain contested.
+The spraying was part of Operation Ranch Hand, which ran from 1961 to 1971. The herbicide was contaminated with dioxin, which persists in soil and in the food chain. Vietnamese and US veterans have both claimed health effects; the US has paid some veterans and cleaned up some sites, but the civilian claims remain contested.
+
+The Red Cross estimate is a range, not a body count. The science on dioxin and disease is strong; the politics of compensation is not.
 
 *Receipt: US military records; Vietnam Red Cross.*
 
@@ -403,6 +407,8 @@ The exile did not invent monotheism. It sharpened it.
 The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
 
 Sheol is a shadowy place where the dead go, good and bad alike. The idea of a place of punishment for the wicked appears in texts like 1 Enoch, Daniel, and 2 Maccabees, and develops further in the New Testament. Gehenna, the valley outside Jerusalem, became a metaphor for it.
+
+The timeline matters: the Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, Persian dualism.
 
 Say "developed," not "invented."
 

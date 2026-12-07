@@ -10,4 +10,4 @@ sources: Bellamy's original text; 1954 congressional record.
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
-Bellamy wrote it for a children's magazine campaign to sell flags to schools. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus.
+Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Companion* — to sell flags to schools for the 400th anniversary of Columbus. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus.

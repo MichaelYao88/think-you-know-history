@@ -8,6 +8,8 @@ The garlic-heavy Italian food most Americans know is southern Italian, and it sp
 
 Northern cooking leans on butter, cream, rice, and polenta. Southern cooking leans on olive oil, tomatoes, and garlic. The immigrants who built Italian-American restaurants in New York and Chicago mostly came from the south, so their food became "Italian" in America.
 
+The big wave came between 1880 and 1920, mostly from Sicily, Campania, and Calabria — the poorest, most garlic-forward regions.
+
 *Receipt: Italian regional cookery; immigration history.*
 
 ### S2. Betsy Ross probably didn't make the first flag
@@ -32,7 +34,7 @@ The phrase had appeared on coins since the Civil War — on the two-cent piece i
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
-Bellamy wrote it for a children's magazine campaign to sell flags to schools. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus.
+Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Companion* — to sell flags to schools for the 400th anniversary of Columbus. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus.
 
 *Receipt: Bellamy's original text; 1954 congressional record.*
 
@@ -40,7 +42,9 @@ Bellamy wrote it for a children's magazine campaign to sell flags to schools. Th
 
 "The Star-Spangled Banner" was written by Francis Scott Key in 1814, but it did not become the national anthem until 1931. The tune is "To Anacreon in Heaven," from a London gentlemen's club.
 
-The song was popular as a patriotic tune for a century before Congress made it official. It is notoriously hard to sing because the melody was written for a trained club singer, not a stadium crowd.
+The song was popular as a patriotic tune for a century before Congress made it official in 1931. It is notoriously hard to sing because the melody was written for a trained club singer, not a stadium crowd.
+
+Key wrote the words in 1814, after watching the British bombardment of Fort McHenry. The tune is "To Anacreon in Heaven," a drinking song from a London gentlemen's club.
 
 *Receipt: Key's text; 1931 congressional record.*
 
@@ -66,7 +70,9 @@ Texas won independence in 1836 and joined the US in 1845. The Mexican-American W
 
 International drug surveys consistently put Canada near the top for cannabis use and Australia near the top for cocaine. The rankings depend on the survey and the year.
 
-Canada legalised cannabis in 2018, which makes self-reporting more reliable and use more visible. Australia's cocaine use is concentrated in cities and among young adults. The surveys measure self-reported use, so culture and legality shape the numbers.
+Canada legalised cannabis in 2018, which makes self-reporting more reliable and use more visible. Australia's cocaine use is concentrated in cities and among young adults. The UNODC's World Drug Report and national household surveys are the main sources.
+
+The surveys measure self-reported use, so culture and legality shape the numbers. "Most" depends on what you measure and who answers the questionnaire.
 
 *Receipt: UNODC World Drug Report; national household surveys.*
 
