@@ -1,0 +1,15 @@
+---
+code: F045
+title: A woman discovered the universe is left-handed
+chapter: Chapter 7 — She Did It First
+book: stocking
+order: 45
+tier: A
+sources: Wu et al., Physical Review, 1957; Nobel Prize 1957.
+---
+
+In 1956, Chien-Shiung Wu ran an experiment that changed physics. The question was whether the weak force respects mirror symmetry — whether the universe looks the same in a mirror.
+
+Wu took cobalt-60 and cooled it to near absolute zero, aligning the nuclei in a magnetic field. Then she measured where the electrons came out. They came out preferentially in one direction. The mirror image did not match. The universe, at the level of the weak force, is left-handed.
+
+Tsung-Dao Lee and Chen-Ning Yang had proposed the theory. They received the 1957 Nobel Prize. Wu did not.

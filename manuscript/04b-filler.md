@@ -1,12 +1,20 @@
 # Filler, for When You Need It
 
-*These are the facts I cut from the front. They are fine. They are just not the reason anyone buys the book. Use them if the page count runs short.*
+*Facts that work but did not earn a place in the main run.*
+
+## The Sultan of Brunei is rich because Brunei sits on oil and gas
+
+Brunei is a small country on the South China Sea with large oil and gas reserves. The Seria oilfield was discovered in 1929, and the sultanate became a petro-state.
+
+The royal family controls the government, and the government owns the oil revenue. The Brunei Investment Agency manages the overseas assets — hotels, property, equities. The line between the state's money and the family's money is thin.
+
+The 7,000 cars are a rounding error on the balance sheet.
+
+*Receipt: Brunei government and Brunei Shell Petroleum disclosures; press reporting on the sultan's fleet.*
 
 ## The Ottoman Empire lasted until 1922 — the same year as the BBC
 
 The sultanate was abolished in November 1922. The BBC was founded in October 1922.
-
-The empire that besieged Vienna, that ruled Jerusalem for four centuries, that at its height stretched from Budapest to Basra, ended in the same news cycle as a radio service.
 
 It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
 
@@ -19,8 +27,6 @@ It made playing cards in Kyoto. It did not make a video game until the 1970s.
 The company is older than the zipper, older than the radio, older than the Soviet Union. It survived two world wars, the collapse of its original market, and several failed diversions — including a chain of love hotels — before it found video games.
 
 *Receipt: Nintendo company history.*
-
-The oldest name in video games started as a card company.
 
 ## The fax machine was patented in 1843
 
@@ -42,7 +48,7 @@ The game was played in the Los Angeles Memorial Coliseum, which seated about 93,
 
 Arthur Guinness took the lease on the St. James's Gate brewery in Dublin in 1759. The term was 9,000 years. The rent was £45 a year.
 
-The lease is still, technically, running. The brewery became one of the most successful drinks companies in the world.
+The lease is still, technically, running.
 
 *Receipt: Guinness archive; the original lease.*
 
@@ -54,17 +60,13 @@ The guest list read like a mid-century history book: Churchill, the Kennedys, Gr
 
 *Receipt: Christina O history; naval records.*
 
-The pleasure boat was a warship.
-
 ## Howard Hughes left his fortune to a medical institute — and everyone sued
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
-The estate took years to settle. The institute became one of the largest medical philanthropies in the world. The would-be heirs mostly did not.
+The estate took years to settle. The institute became one of the largest medical philanthropies in the world.
 
 *Receipt: Hughes estate records; contemporaneous reporting.*
-
-A billionaire's will is a lottery ticket for strangers.
 
 ## Andrew Carnegie gave away about ninety percent of his fortune
 
@@ -82,4 +84,38 @@ If a single person today held 1.5% of American GDP, it would be an almost incomp
 
 *Receipt: historical wealth estimates; US GDP series.*
 
-Wealth is easier to understand as a share of everything than as a number.
+## Lise Meitner worked out nuclear fission — and didn't get the Nobel
+
+She and Otto Frisch explained the physics. Otto Hahn, her long-time collaborator, received the 1944 Nobel Prize alone. Meitner, who was Jewish, had fled Germany.
+
+*Receipt: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.*
+
+## Jocelyn Bell Burnell discovered pulsars as a PhD student
+
+Her supervisor, Antony Hewish, and Martin Ryle received the 1974 Nobel Prize. Bell Burnell was not included.
+
+*Receipt: Bell Burnell, Nature, 1968; Nobel Prize 1974.*
+
+## Cecilia Payne-Gaposchkin discovered what stars are made of
+
+In her 1925 thesis, she concluded that stars are mostly hydrogen. Her supervisor, Henry Norris Russell, dismissed the conclusion. A few years later, he published the same conclusion.
+
+*Receipt: Payne, Stellar Atmospheres, 1925.*
+
+## Nettie Stevens identified the sex chromosomes
+
+In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
+
+*Receipt: Stevens, Carnegie Institution, 1905.*
+
+## The "Mileva Marić did Einstein's math" story isn't supported
+
+There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics.
+
+*Receipt: Einstein Papers Project; biographical scholarship.*
+
+## Hedy Lamarr co-invented frequency hopping
+
+The film star and George Antheil patented a frequency-hopping system in 1942. The patent was classified.
+
+*Receipt: US Patent 2,292,387.*

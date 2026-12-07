@@ -1,0 +1,11 @@
+---
+code: F024
+title: Disaster means bad star
+chapter: Chapter 1b — Words Are Weird
+book: stocking
+order: 24
+tier: A
+sources: Oxford English Dictionary.
+---
+
+It comes from the Italian *disastro* — *dis-* (bad) plus *astro* (star). A disaster was literally an ill-starred event, blamed on the planets.

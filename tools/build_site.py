@@ -12,6 +12,7 @@ DOCS = ROOT / "docs"
 
 SOURCES = [
     ("01-ch1-2.md", "stocking"),
+    ("01b-words.md", "stocking"),
     ("02-ch3-5.md", "stocking"),
     ("03-ch6-7.md", "stocking"),
     ("04-ch8-9.md", "stocking"),
@@ -189,6 +190,7 @@ def build_site(all_facts, collections):
     (DOCS / "facts").mkdir(parents=True)
     (DOCS / "collections").mkdir(parents=True)
     (DOCS / "style.css").write_text(CSS, encoding="utf-8")
+    (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     charts_src = ROOT / "assets" / "charts"
     if charts_src.exists():
         shutil.copytree(charts_src, DOCS / "assets" / "charts")

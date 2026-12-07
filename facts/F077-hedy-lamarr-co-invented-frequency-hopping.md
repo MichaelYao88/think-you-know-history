@@ -1,0 +1,11 @@
+---
+code: F077
+title: Hedy Lamarr co-invented frequency hopping
+chapter: Filler, for When You Need It
+book: stocking
+order: 77
+tier: A
+sources: US Patent 2,292,387.
+---
+
+The film star and George Antheil patented a frequency-hopping system in 1942. The patent was classified.

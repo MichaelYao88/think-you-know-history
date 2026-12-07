@@ -1,0 +1,13 @@
+---
+code: F021
+title: The sandwich is named after a gambler
+chapter: Chapter 1b — Words Are Weird
+book: stocking
+order: 21
+tier: A
+sources: Oxford English Dictionary; Sandwich family papers.
+---
+
+John Montagu, the fourth Earl of Sandwich, reportedly asked for meat between two slices of bread so he could keep playing cards without stopping to eat. The story is plausible and widely repeated, though the evidence is thin.
+
+The word stuck because the meal was portable, cheap, and easy to order.

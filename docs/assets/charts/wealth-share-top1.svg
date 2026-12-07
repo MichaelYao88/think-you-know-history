@@ -1,40 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" font-family="Georgia, serif">
-  <rect width="680" height="430" fill="#fbf9f4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="470" viewBox="0 0 680 470" font-family="Georgia, serif">
+  <rect width="680" height="470" fill="#fbf9f4"/>
   <text x="24" y="34" font-size="20" font-weight="bold" fill="#1a1a1a">Share of wealth held by the richest 1%</text>
   <text x="24" y="56" font-size="13" fill="#666">Net household wealth, 2024</text>
   <g font-size="13" fill="#222">
     <text x="24" y="96">Netherlands</text>
     <text x="24" y="134">United Kingdom</text>
     <text x="24" y="172">Japan</text>
-    <text x="24" y="210">Germany</text>
-    <text x="24" y="248" font-weight="bold">United States</text>
-    <text x="24" y="286">Brazil</text>
-    <text x="24" y="324">India</text>
-    <text x="24" y="362">Russia</text>
-    <text x="24" y="400">South Africa</text>
+    <text x="24" y="210">South Korea</text>
+    <text x="24" y="248">Germany</text>
+    <text x="24" y="286" font-weight="bold">United States</text>
+    <text x="24" y="324">Brazil</text>
+    <text x="24" y="362">India</text>
+    <text x="24" y="400">Russia</text>
+    <text x="24" y="438">South Africa</text>
   </g>
   <g>
     <rect x="160" y="82"  width="112" height="20" fill="#9aa7b8"/>
     <rect x="160" y="120" width="170" height="20" fill="#9aa7b8"/>
     <rect x="160" y="158" width="197" height="20" fill="#9aa7b8"/>
-    <rect x="160" y="196" width="223" height="20" fill="#9aa7b8"/>
-    <rect x="160" y="234" width="278" height="20" fill="#c9353a"/>
-    <rect x="160" y="272" width="316" height="20" fill="#9aa7b8"/>
-    <rect x="160" y="310" width="321" height="20" fill="#9aa7b8"/>
-    <rect x="160" y="348" width="392" height="20" fill="#9aa7b8"/>
-    <rect x="160" y="386" width="439" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="196" width="209" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="234" width="223" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="272" width="278" height="20" fill="#c9353a"/>
+    <rect x="160" y="310" width="316" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="348" width="321" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="386" width="392" height="20" fill="#9aa7b8"/>
+    <rect x="160" y="424" width="439" height="20" fill="#9aa7b8"/>
   </g>
   <g font-size="12" fill="#333" font-variant-numeric="tabular-nums">
     <text x="280" y="97">14%</text>
     <text x="338" y="135">21%</text>
     <text x="365" y="173">25%</text>
-    <text x="391" y="211">28%</text>
-    <text x="446" y="249" font-weight="bold">35%</text>
-    <text x="484" y="287">39%</text>
-    <text x="489" y="325">40%</text>
-    <text x="560" y="363">49%</text>
-    <text x="607" y="401">55%</text>
+    <text x="377" y="211">26%</text>
+    <text x="391" y="249">28%</text>
+    <text x="446" y="287" font-weight="bold">35%</text>
+    <text x="484" y="325">39%</text>
+    <text x="489" y="363">40%</text>
+    <text x="560" y="401">49%</text>
+    <text x="607" y="439">55%</text>
   </g>
-  <line x1="160" y1="72" x2="160" y2="412" stroke="#ccc" stroke-width="1"/>
-  <text x="24" y="424" font-size="10.5" fill="#777">Source: World Inequality Database, via Our World in Data (2024).</text>
+  <line x1="160" y1="72" x2="160" y2="450" stroke="#ccc" stroke-width="1"/>
+  <text x="24" y="464" font-size="10.5" fill="#777">Source: World Inequality Database, via Our World in Data (2024).</text>
 </svg>
