@@ -47,3 +47,23 @@ The Latin *salarium* was an allowance connected to *sal* (salt). The old story i
 Salt was valuable enough to be a unit of exchange in some places, which is why the story survives.
 
 *Receipt: Oxford English Dictionary; Roman administrative history.*
+
+## "Shrimp" meant the animal first — but the root meant "shrunken"
+
+The crustacean sense is the oldest in English: "shrimp" appears in 1327, in the household accounts of Edward II. The "puny person" sense comes later, in the late 1300s; Chaucer uses it in *The Canterbury Tales*: "We borel men been shrympes."
+
+So the animal came first. But the root of the word is not about the animal. It is probably related to Middle Low German *schrimpen*, "to shrivel," and Old Norse *skreppa*, "a thin person." The word carried smallness and shrinkage before it was attached to the crustacean.
+
+That is why the insult works: the animal is small, and the word already meant "shrunken thing."
+
+*Receipt: Oxford English Dictionary; Chaucer, The Canterbury Tales; Etymonline.*
+
+## "Concrete" meant "real" before it meant the building material
+
+The word entered English in the late 1300s as a logicians' term. "Concrete" meant actual, solid, particular — the opposite of "abstract." It came from the Latin *concretus*, "grown together."
+
+The noun sense "that which is material or not abstract" is from the 1520s. The sense "a mass formed by concretion" is from the 1650s. The building material — cement, sand, gravel, water — is from the 1830s.
+
+So the philosophical sense came first, and the stuff you pour came last. "Abstract" is the older partner: it entered English in the late 1300s too, from Latin *abstrahere*, "to draw away."
+
+*Receipt: Oxford English Dictionary; Merriam-Webster; Etymonline.*
