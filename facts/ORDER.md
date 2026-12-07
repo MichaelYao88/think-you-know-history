@@ -35,106 +35,107 @@
 33. F033 — The Great Wall isn't visible from space with the naked eye
 34. F034 — Salem's witches were hanged, not burned
 35. F035 — The iron maiden is a nineteenth-century fake
-36. F036 — Sparta ran on enslaved people — and trained to prevent a revolt
-37. F037 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
-38. F038 — Gladiators rarely fought to the death
-39. F039 — Argo whitewashed its hero — and the real story is better
-40. F040 — 21 whitewashed the blackjack team — and the real story is better
-41. F041 — "Elementary, my dear Watson" comes from the screen, not the books
-42. F042 — "Beam me up, Scotty" was never said
-43. F043 — Darth Vader never said "Luke, I am your father"
-44. F044 — Machiavelli never wrote "the ends justify the means"
-45. F045 — Rosalind Franklin took the photograph that showed DNA's shape
-46. F046 — A woman discovered the universe is left-handed
-47. F047 — Fatima al-Fihri founded the oldest continuously operating university
-48. F048 — The tongue taste map is fake
-49. F049 — Vein blood isn't blue
-50. F050 — Humans have more than five senses
-51. F051 — Older men in Hong Kong have more testosterone than older men in America
-52. F052 — Did the atomic bombs end the war?
-53. F053 — Why do some nations stay poor?
-54. F054 — Most Confederate monuments went up in the 1900s and 1920s
-55. F055 — Tulsa, 1921
-56. F056 — When Britain abolished slavery, it paid the slave owners
-57. F057 — Martin Luther King Jr. was not a national hero in his lifetime
-58. F058 — Africa is about fourteen times the size of Greenland
-59. F059 — The numerals we call "Arabic" came from India
-60. F060 — Chinese nineteen-year-olds caught up to American height
-61. F061 — Australia has the highest gambling losses per person
-62. F062 — Is America dangerous for children?
-63. F063 — The Sultan of Brunei is rich because Brunei sits on oil and gas
-64. F064 — The Ottoman Empire lasted until 1922 — the same year as the BBC
-65. F065 — Nintendo was founded in 1889
-66. F066 — The fax machine was patented in 1843
-67. F067 — The first Super Bowl didn't sell out
-68. F068 — The Guinness brewery signed a 9,000-year lease
-69. F069 — Aristotle Onassis's yacht was a warship
-70. F070 — Howard Hughes left his fortune to a medical institute — and everyone sued
-71. F071 — Andrew Carnegie gave away about ninety percent of his fortune
-72. F072 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
-73. F073 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
-74. F074 — Jocelyn Bell Burnell discovered pulsars as a PhD student
-75. F075 — Cecilia Payne-Gaposchkin discovered what stars are made of
-76. F076 — Nettie Stevens identified the sex chromosomes
-77. F077 — The "Mileva Marić did Einstein's math" story isn't supported
-78. F078 — Hedy Lamarr co-invented frequency hopping
-79. F079 — When Britain abolished slavery, it paid the slave owners
-80. F080 — Haiti was billed for its own freedom
-81. F081 — Leopold II ran the Congo as a private fief
-82. F082 — The 1958 Brussels World's Fair had a "human zoo"
-83. F083 — India produced about a quarter of the world economy in 1700
-84. F084 — Europe drew the map of Africa without Africans
-85. F085 — Amritsar, 1919
-86. F086 — The Bengal famine killed about three million people
-87. F087 — Iran, 1953
-88. F088 — The oil company became BP
-89. F089 — Guatemala, 1954
-90. F090 — The coup led to a civil war that killed about 200,000
-91. F091 — The US infected Guatemalans with syphilis
-92. F092 — Chile, 1973
-93. F093 — Nixon: "make the economy scream"
-94. F094 — The corruption list and its sponsors
-95. F095 — The Philippine-American War killed about 200,000 civilians
-96. F096 — "Kill everyone over ten"
-97. F097 — Agent Orange
-98. F098 — Tiger Force and the Winter Soldier hearings
-99. F099 — US soldiers and French women, 1944–45
-100. F100 — Eisenhower thought the bomb was unnecessary
-101. F101 — Grant on the Mexican War
-102. F102 — Lincoln's "Spot Resolutions"
-103. F103 — The toilet-seat myth covered for incest
-104. F104 — Freud's seduction theory
-105. F105 — Aisha's age
-106. F106 — Why Jesus is depicted as a white European
-107. F107 — Pocahontas was kidnapped, held for ransom, and never returned
-108. F108 — Squanto
-109. F109 — "Let he who is without sin" is a later addition
-110. F110 — Zoroastrianism gave the world the cosmic duel between good and evil
-111. F111 — Satan was a prosecutor
-112. F112 — Israel was not always monotheistic
-113. F113 — Hell developed later
-114. F114 — The US prison population
-115. F115 — A quarter of cowboys may have been Black
-116. F116 — The Liberty Bell got its name from abolitionists
-117. F117 — Italians use less garlic than you think
-118. F118 — Betsy Ross probably didn't make the first flag
-119. F119 — "In God We Trust" became the motto in 1956
-120. F120 — The Pledge of Allegiance was written in 1892
-121. F121 — The national anthem is set to a drinking song
-122. F122 — Cinco de Mayo is not Mexican Independence Day
-123. F123 — Texas and California were Mexico
-124. F124 — Canada tops cannabis; Australia tops cocaine
-125. F125 — Immigrants are less likely to be convicted than citizens — in Texas
-126. F126 — China's population is projected to roughly halve by 2100
-127. F127 — Revelation is apocalyptic literature about Rome
-128. F128 — The Trinity is not stated in the Bible
-129. F129 — The canon was contested
-130. F130 — There is no "original" Bible
-131. F131 — December 25 is not in the Bible
-132. F132 — The Library of Alexandria did not burn in one fire
-133. F133 — Romans had public toilets
-134. F134 — The Titanic door could have held both of them
-135. F135 — Pearl Harbor compressed and invented its timeline
-136. F136 — Ada Lovelace wrote the first published algorithm — with a caveat
-137. F137 — Did Asian American women vote for Trump more than Asian American men?
-138. F138 — Samar: the "sex for food" claim
+36. F036 — Coca-Cola didn't invent the red-suited Santa
+37. F037 — Sparta ran on enslaved people — and trained to prevent a revolt
+38. F038 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
+39. F039 — Gladiators rarely fought to the death
+40. F040 — Argo whitewashed its hero — and the real story is better
+41. F041 — 21 whitewashed the blackjack team — and the real story is better
+42. F042 — "Elementary, my dear Watson" comes from the screen, not the books
+43. F043 — "Beam me up, Scotty" was never said
+44. F044 — Darth Vader never said "Luke, I am your father"
+45. F045 — Machiavelli never wrote "the ends justify the means"
+46. F046 — Rosalind Franklin took the photograph that showed DNA's shape
+47. F047 — A woman discovered the universe is left-handed
+48. F048 — Fatima al-Fihri founded the oldest continuously operating university
+49. F049 — The tongue taste map is fake
+50. F050 — Vein blood isn't blue
+51. F051 — Humans have more than five senses
+52. F052 — Older men in Hong Kong have more testosterone than older men in America
+53. F053 — Did the atomic bombs end the war?
+54. F054 — Why do some nations stay poor?
+55. F055 — Most Confederate monuments went up in the 1900s and 1920s
+56. F056 — Tulsa, 1921
+57. F057 — When Britain abolished slavery, it paid the slave owners
+58. F058 — Martin Luther King Jr. was not a national hero in his lifetime
+59. F059 — Africa is about fourteen times the size of Greenland
+60. F060 — The numerals we call "Arabic" came from India
+61. F061 — Chinese nineteen-year-olds caught up to American height
+62. F062 — Australia has the highest gambling losses per person
+63. F063 — Is America dangerous for children?
+64. F064 — The Sultan of Brunei is rich because Brunei sits on oil and gas
+65. F065 — The Ottoman Empire lasted until 1922 — the same year as the BBC
+66. F066 — Nintendo was founded in 1889
+67. F067 — The fax machine was patented in 1843
+68. F068 — The first Super Bowl didn't sell out
+69. F069 — The Guinness brewery signed a 9,000-year lease
+70. F070 — Aristotle Onassis's yacht was a warship
+71. F071 — Howard Hughes left his fortune to a medical institute — and everyone sued
+72. F072 — Andrew Carnegie gave away about ninety percent of his fortune
+73. F073 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+74. F074 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
+75. F075 — Jocelyn Bell Burnell discovered pulsars as a PhD student
+76. F076 — Cecilia Payne-Gaposchkin discovered what stars are made of
+77. F077 — Nettie Stevens identified the sex chromosomes
+78. F078 — The "Mileva Marić did Einstein's math" story isn't supported
+79. F079 — Hedy Lamarr co-invented frequency hopping
+80. F080 — When Britain abolished slavery, it paid the slave owners
+81. F081 — Haiti was billed for its own freedom
+82. F082 — Leopold II ran the Congo as a private fief
+83. F083 — The 1958 Brussels World's Fair had a "human zoo"
+84. F084 — India produced about a quarter of the world economy in 1700
+85. F085 — Europe drew the map of Africa without Africans
+86. F086 — Amritsar, 1919
+87. F087 — The Bengal famine killed about three million people
+88. F088 — Iran, 1953
+89. F089 — The oil company became BP
+90. F090 — Guatemala, 1954
+91. F091 — The coup led to a civil war that killed about 200,000
+92. F092 — The US infected Guatemalans with syphilis
+93. F093 — Chile, 1973
+94. F094 — Nixon: "make the economy scream"
+95. F095 — The corruption list and its sponsors
+96. F096 — The Philippine-American War killed about 200,000 civilians
+97. F097 — "Kill everyone over ten"
+98. F098 — Agent Orange
+99. F099 — Tiger Force and the Winter Soldier hearings
+100. F100 — US soldiers and French women, 1944–45
+101. F101 — Eisenhower thought the bomb was unnecessary
+102. F102 — Grant on the Mexican War
+103. F103 — Lincoln's "Spot Resolutions"
+104. F104 — The toilet-seat myth covered for incest
+105. F105 — Freud's seduction theory
+106. F106 — Aisha's age
+107. F107 — Why Jesus is depicted as a white European
+108. F108 — Pocahontas was kidnapped, held for ransom, and never returned
+109. F109 — Squanto
+110. F110 — "Let he who is without sin" is a later addition
+111. F111 — Zoroastrianism gave the world the cosmic duel between good and evil
+112. F112 — Satan was a prosecutor
+113. F113 — Israel was not always monotheistic
+114. F114 — Hell developed later
+115. F115 — The US prison population
+116. F116 — A quarter of cowboys may have been Black
+117. F117 — The Liberty Bell got its name from abolitionists
+118. F118 — Italians use less garlic than you think
+119. F119 — Betsy Ross probably didn't make the first flag
+120. F120 — "In God We Trust" became the motto in 1956
+121. F121 — The Pledge of Allegiance was written in 1892
+122. F122 — The national anthem is set to a drinking song
+123. F123 — Cinco de Mayo is not Mexican Independence Day
+124. F124 — Texas and California were Mexico
+125. F125 — Canada tops cannabis; Australia tops cocaine
+126. F126 — Immigrants are less likely to be convicted than citizens — in Texas
+127. F127 — China's population is projected to roughly halve by 2100
+128. F128 — Revelation is apocalyptic literature about Rome
+129. F129 — The Trinity is not stated in the Bible
+130. F130 — The canon was contested
+131. F131 — There is no "original" Bible
+132. F132 — December 25 is not in the Bible
+133. F133 — The Library of Alexandria did not burn in one fire
+134. F134 — Romans had public toilets
+135. F135 — The Titanic door could have held both of them
+136. F136 — Pearl Harbor compressed and invented its timeline
+137. F137 — Ada Lovelace wrote the first published algorithm — with a caveat
+138. F138 — Did Asian American women vote for Trump more than Asian American men?
+139. F139 — Samar: the "sex for food" claim
