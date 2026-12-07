@@ -93,80 +93,84 @@
 91. F091 — People used to sing all the time — then recordings and radio changed the habit
 92. F092 — How many democracies has the US overthrown since WWII?
 93. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-94. F094 — The Sultan of Brunei is rich because Brunei sits on oil and gas
-95. F095 — The Ottoman Empire lasted until 1922 — the same year as the BBC
-96. F096 — Nintendo was founded in 1889
-97. F097 — The fax machine was patented in 1843
-98. F098 — The first Super Bowl didn't sell out
-99. F099 — The Guinness brewery signed a 9,000-year lease
-100. F100 — Aristotle Onassis's yacht was a warship
-101. F101 — Howard Hughes left his fortune to a medical institute — and everyone sued
-102. F102 — Andrew Carnegie gave away about ninety percent of his fortune
-103. F103 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
-104. F104 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
-105. F105 — Jocelyn Bell Burnell discovered pulsars as a PhD student
-106. F106 — Cecilia Payne-Gaposchkin discovered what stars are made of
-107. F107 — Nettie Stevens identified the sex chromosomes
-108. F108 — The "Mileva Marić did Einstein's math" story isn't supported
-109. F109 — Hedy Lamarr co-invented frequency hopping
-110. F110 — When Britain abolished slavery, it paid the slave owners
-111. F111 — Haiti was billed for its own freedom
-112. F112 — Leopold II ran the Congo as a private fief
-113. F113 — The 1958 Brussels World's Fair had a "human zoo"
-114. F114 — India produced about a quarter of the world economy in 1700
-115. F115 — Europe drew the map of Africa without Africans
-116. F116 — Amritsar, 1919
-117. F117 — The Bengal famine killed about three million people
-118. F118 — Iran, 1953
-119. F119 — The oil company became BP
-120. F120 — Guatemala, 1954
-121. F121 — The coup led to a civil war that killed about 200,000
-122. F122 — The US infected Guatemalans with syphilis
-123. F123 — Chile, 1973
-124. F124 — Nixon: "make the economy scream"
-125. F125 — The corruption list and its sponsors
-126. F126 — The Philippine-American War killed about 200,000 civilians
-127. F127 — "Kill everyone over ten"
-128. F128 — Agent Orange
-129. F129 — Tiger Force and the Winter Soldier hearings
-130. F130 — US soldiers and French women, 1944–45
-131. F131 — Eisenhower thought the bomb was unnecessary
-132. F132 — Grant on the Mexican War
-133. F133 — Lincoln's "Spot Resolutions"
-134. F134 — The toilet-seat myth covered for incest
-135. F135 — Freud's seduction theory
-136. F136 — Aisha's age
-137. F137 — Why Jesus is depicted as a white European
-138. F138 — Pocahontas was kidnapped, held for ransom, and never returned
-139. F139 — Squanto
-140. F140 — "Let he who is without sin" is a later addition
-141. F141 — Zoroastrianism gave the world the cosmic duel between good and evil
-142. F142 — Satan was a prosecutor
-143. F143 — Israel was not always monotheistic
-144. F144 — Hell developed later
-145. F145 — The US prison population
-146. F146 — A quarter of cowboys may have been Black
-147. F147 — The Liberty Bell got its name from abolitionists
-148. F148 — Italians use less garlic than you think
-149. F149 — Betsy Ross probably didn't make the first flag
-150. F150 — "In God We Trust" became the motto in 1956
-151. F151 — The Pledge of Allegiance was written in 1892
-152. F152 — The national anthem is set to a drinking song
-153. F153 — Cinco de Mayo is not Mexican Independence Day
-154. F154 — Texas and California were Mexico
-155. F155 — Canada tops cannabis; Australia tops cocaine
-156. F156 — Immigrants are less likely to be convicted than citizens — in Texas
-157. F157 — Immigrants commit less crime than native-born people — in most rich countries
-158. F158 — China's population is projected to roughly halve by 2100
-159. F159 — Revelation is apocalyptic literature about Rome
-160. F160 — The Trinity is not stated in the Bible
-161. F161 — The canon was contested
-162. F162 — There is no "original" Bible
-163. F163 — December 25 is not in the Bible
-164. F164 — The Library of Alexandria did not burn in one fire
-165. F165 — Romans had public toilets
-166. F166 — The Titanic door could have held both of them
-167. F167 — Pearl Harbor compressed and invented its timeline
-168. F168 — Ada Lovelace wrote the first published algorithm — with a caveat
-169. F169 — Did Asian American women vote for Trump more than Asian American men?
-170. F170 — Samar: the "sex for food" claim
+94. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
+95. F095 — The US drops millions of sterilized flies on Panama every week to keep a flesh-eating pest out
+96. F096 — A grandmother digging for copper cut off Armenia's internet
+97. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
+98. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
+99. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC
+100. F100 — Nintendo was founded in 1889
+101. F101 — The fax machine was patented in 1843
+102. F102 — The first Super Bowl didn't sell out
+103. F103 — The Guinness brewery signed a 9,000-year lease
+104. F104 — Aristotle Onassis's yacht was a warship
+105. F105 — Howard Hughes left his fortune to a medical institute — and everyone sued
+106. F106 — Andrew Carnegie gave away about ninety percent of his fortune
+107. F107 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+108. F108 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
+109. F109 — Jocelyn Bell Burnell discovered pulsars as a PhD student
+110. F110 — Cecilia Payne-Gaposchkin discovered what stars are made of
+111. F111 — Nettie Stevens identified the sex chromosomes
+112. F112 — The "Mileva Marić did Einstein's math" story isn't supported
+113. F113 — Hedy Lamarr co-invented frequency hopping
+114. F114 — When Britain abolished slavery, it paid the slave owners
+115. F115 — Haiti was billed for its own freedom
+116. F116 — Leopold II ran the Congo as a private fief
+117. F117 — The 1958 Brussels World's Fair had a "human zoo"
+118. F118 — India produced about a quarter of the world economy in 1700
+119. F119 — Europe drew the map of Africa without Africans
+120. F120 — Amritsar, 1919
+121. F121 — The Bengal famine killed about three million people
+122. F122 — Iran, 1953
+123. F123 — The oil company became BP
+124. F124 — Guatemala, 1954
+125. F125 — The coup led to a civil war that killed about 200,000
+126. F126 — The US infected Guatemalans with syphilis
+127. F127 — Chile, 1973
+128. F128 — Nixon: "make the economy scream"
+129. F129 — The corruption list and its sponsors
+130. F130 — The Philippine-American War killed about 200,000 civilians
+131. F131 — "Kill everyone over ten"
+132. F132 — Agent Orange
+133. F133 — Tiger Force and the Winter Soldier hearings
+134. F134 — US soldiers and French women, 1944–45
+135. F135 — Eisenhower thought the bomb was unnecessary
+136. F136 — Grant on the Mexican War
+137. F137 — Lincoln's "Spot Resolutions"
+138. F138 — The toilet-seat myth covered for incest
+139. F139 — Freud's seduction theory
+140. F140 — Aisha's age
+141. F141 — Why Jesus is depicted as a white European
+142. F142 — Pocahontas was kidnapped, held for ransom, and never returned
+143. F143 — Squanto
+144. F144 — "Let he who is without sin" is a later addition
+145. F145 — Zoroastrianism gave the world the cosmic duel between good and evil
+146. F146 — Satan was a prosecutor
+147. F147 — Israel was not always monotheistic
+148. F148 — Hell developed later
+149. F149 — The US prison population
+150. F150 — A quarter of cowboys may have been Black
+151. F151 — The Liberty Bell got its name from abolitionists
+152. F152 — Italians use less garlic than you think
+153. F153 — Betsy Ross probably didn't make the first flag
+154. F154 — "In God We Trust" became the motto in 1956
+155. F155 — The Pledge of Allegiance was written in 1892
+156. F156 — The national anthem is set to a drinking song
+157. F157 — Cinco de Mayo is not Mexican Independence Day
+158. F158 — Texas and California were Mexico
+159. F159 — Canada tops cannabis; Australia tops cocaine
+160. F160 — Immigrants are less likely to be convicted than citizens — in Texas
+161. F161 — Immigrants commit less crime than native-born people — in most rich countries
+162. F162 — China's population is projected to roughly halve by 2100
+163. F163 — Revelation is apocalyptic literature about Rome
+164. F164 — The Trinity is not stated in the Bible
+165. F165 — The canon was contested
+166. F166 — There is no "original" Bible
+167. F167 — December 25 is not in the Bible
+168. F168 — The Library of Alexandria did not burn in one fire
+169. F169 — Romans had public toilets
+170. F170 — The Titanic door could have held both of them
+171. F171 — Pearl Harbor compressed and invented its timeline
+172. F172 — Ada Lovelace wrote the first published algorithm — with a caveat
+173. F173 — Did Asian American women vote for Trump more than Asian American men?
+174. F174 — Samar: the "sex for food" claim

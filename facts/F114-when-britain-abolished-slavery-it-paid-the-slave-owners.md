@@ -1,0 +1,17 @@
+---
+code: F114
+title: When Britain abolished slavery, it paid the slave owners
+chapter: Part I — Empire and the Ledger
+book: receipts
+order: 114
+tier: A
+sources: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.
+---
+
+The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
+
+The money was not paid in cash from the treasury. The government borrowed it, largely from the Rothschild family, and issued bonds. The compensation records are still searchable: the UCL Legacies of British Slave-ownership database lists the owners, the estates, and the amounts. Some of the families are still prominent.
+
+The Act also imposed a period of "apprenticeship" on the freed people — a transition that looked a lot like forced labour. It was abolished early, in 1838, after protests.
+
+The debt was refinanced and not fully settled until 2015. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this.
