@@ -43,3 +43,53 @@ The game was played in the Los Angeles Memorial Coliseum, which seated about 93,
 *Receipt: NFL records, Super Bowl I.*
 
 Nothing is inevitable. Not even the Super Bowl.
+
+## The Guinness brewery signed a 9,000-year lease
+
+Arthur Guinness took the lease on the St. James's Gate brewery in Dublin in 1759. The term was 9,000 years. The rent was £45 a year.
+
+The lease is still, technically, running. The brewery became one of the most successful drinks companies in the world.
+
+*Receipt: Guinness archive; the original lease.*
+
+The beer outlasted the empire that taxed it.
+
+## Aristotle Onassis's yacht was a warship
+
+The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the Second World War. Onassis bought it, converted it, and turned it into the most famous private yacht in the world.
+
+The guest list read like a mid-century history book: Churchill, the Kennedys, Grace Kelly, Greta Garbo.
+
+*Receipt: Christina O history; naval records.*
+
+The pleasure boat was a warship. Most luxury is a conversion.
+
+## Howard Hughes left his fortune to a medical institute — and everyone sued
+
+Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
+
+The estate took years to settle. The institute became one of the largest medical philanthropies in the world. The would-be heirs mostly did not.
+
+*Receipt: Hughes estate records; contemporaneous reporting.*
+
+A billionaire's will is a lottery ticket for strangers.
+
+## Andrew Carnegie gave away about ninety percent of his fortune
+
+He spent his later years building libraries, universities, and a foundation that still exists. He wrote an essay called "The Gospel of Wealth" arguing that the rich have a duty to distribute their money in their lifetime, and then he tried to practise it.
+
+About 2,500 libraries, plus Carnegie Hall, the Peace Palace at The Hague, and a pile of universities and pensions.
+
+*Receipt: Carnegie Corporation; biographies.*
+
+The library is the monument. The steel is the footnote.
+
+## John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+
+Estimates vary, because measuring historical wealth is guesswork dressed as arithmetic. But the range is roughly there.
+
+If a single person today held 1.5% of American GDP, it would be an almost incomprehensible sum. Rockefeller got there through Standard Oil, which at one point controlled most of the refining in the United States.
+
+*Receipt: historical wealth estimates; US GDP series.*
+
+Wealth is easier to understand as a share of everything than as a number.
