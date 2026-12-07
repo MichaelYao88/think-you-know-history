@@ -74,7 +74,7 @@ It measures convictions, not all crime, and Cato is an advocacy-adjacent source.
 
 *Receipt: Cato Institute analysis of Texas DPS data.*
 
-### S9b. Immigrants commit less crime than native-born people — in most rich countries
+### Immigrants commit less crime than native-born people — in most rich countries
 
 The pattern shows up again and again: in the US, the UK, Canada, and Australia, immigrants are convicted or incarcerated at lower rates than the native-born population.
 

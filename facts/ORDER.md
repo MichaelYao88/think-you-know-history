@@ -152,7 +152,7 @@
 150. F150 — Texas and California were Mexico
 151. F151 — Canada tops cannabis; Australia tops cocaine
 152. F152 — Immigrants are less likely to be convicted than citizens — in Texas
-153. F153 — S9b. Immigrants commit less crime than native-born people — in most rich countries
+153. F153 — Immigrants commit less crime than native-born people — in most rich countries
 154. F154 — China's population is projected to roughly halve by 2100
 155. F155 — Revelation is apocalyptic literature about Rome
 156. F156 — The Trinity is not stated in the Bible

@@ -1,6 +1,6 @@
 ---
 code: F153
-title: S9b. Immigrants commit less crime than native-born people — in most rich countries
+title: Immigrants commit less crime than native-born people — in most rich countries
 chapter: Part Three — Spare Facts
 book: spare
 order: 153
