@@ -5,9 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 162
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: UN World Population Prospects.
 ---
 

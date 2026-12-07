@@ -5,9 +5,9 @@ chapter: Chapter 5 — The Movies Lied
 book: stocking
 order: 57
 tier: A
-theme: other
+theme: media
 tags:
-- other
+- media
 sources: Ben Mezrich, Bringing Down the House; Jeff Ma interviews; press coverage,
   2008.
 ---

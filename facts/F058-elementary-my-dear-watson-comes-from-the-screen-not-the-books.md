@@ -8,6 +8,7 @@ tier: A
 theme: myths
 tags:
 - myths
+- media
 sources: Conan Doyle, the complete Sherlock Holmes canon; The Return of Sherlock Holmes,
   1929.
 ---

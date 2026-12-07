@@ -24,6 +24,9 @@ SOURCES = [
 
 # slug, title, description, keywords
 THEMES = [
+    ("body", "The Body",
+     "What is actually true about you.",
+     ["tongue taste map", "vein blood", "five senses", "testosterone", "tarrare"]),
     ("myths", "The Story You Were Taught",
      "Myths, corrections, and the version that got edited.",
      ["columbus", "viking", "napoleon", "einstein", "ten percent", "great wall",
@@ -32,7 +35,14 @@ THEMES = [
       "trinity", "canon", "original bible", "revelation", "satan", "hell",
       "monotheistic", "monotheism", "jesus", "pericope", "aisha", "freud",
       "five senses", "tongue taste map", "vein blood", "testosterone", "tarrare",
-      "shaving", "knuckles", "five-second", "goldfish", "hair and nails"]),
+      "shaving", "knuckles", "five-second", "goldfish", "hair and nails",
+      "pocahontas", "squanto", "cinco de mayo"]),
+    ("media", "The Screen",
+     "Movies, quotes, and the lines that were never said.",
+     ["argo", "21 whitewashed", "whitewashed", "movie", "film", "hollywood",
+      "elementary", "beam me up", "luke, i am", "play it again", "titanic",
+      "pearl harbor", "the patriot", "u-571", "braveheart", "gladiator",
+      "great wall cast"]),
     ("empire", "The Record",
      "Empire, coups, and the ledger.",
      ["1833", "haiti", "congo", "human zoo", "india produced", "berlin conference",
@@ -56,10 +66,7 @@ THEMES = [
      "Words and what they used to mean.",
      ["ketchup", "sandwich", "quarantine", "muscle", "disaster", "salary",
       "porcupine", "mortgage", "sinister", "candidate", "vaccine", "boycott",
-      "literally", "pineapple"]),
-    ("body", "The Body",
-     "What is actually true about you.",
-     ["tongue taste map", "vein blood", "five senses", "testosterone", "tarrare"]),
+      "literally", "pineapple", "concrete", "shrimp"]),
     ("ancient", "The Ancient World",
      "Before the modern world.",
      ["egypt", "pyramid", "mammoth", "cleopatra", "oxford", "tenochtitlan",
@@ -69,13 +76,26 @@ THEMES = [
      "The machinery running underneath.",
      ["prison population", "cowboys", "liberty bell", "waffle house", "eruv",
       "oil wells", "armenia", "sterilized flies", "traffic jams", "blue is",
-      "wombats", "serial killer", "sing all the time"]),
+      "wombats", "serial killer", "sing all the time", "mercator", "greenland"]),
     ("us-history", "American History",
      "The American record.",
      ["tulsa", "martin luther king", "confederate monuments", "regime change",
       "dangerous for children", "immigrants", "texas", "green book",
       "founding fathers", "washington ran", "lincoln is the only",
       "cinco de mayo"]),
+]
+
+THEME_BY_SLUG = {t[0]: (t[1], t[2]) for t in THEMES}
+
+CHAPTER_THEME = [
+    ("Chapter 1 —", "money"), ("Chapter 1b", "words"), ("Words Are Weird", "words"),
+    ("Chapter 2 —", "ancient"), ("Chapter 3 —", "myths"), ("Chapter 4 —", "ancient"),
+    ("Chapter 5 —", "media"), ("Chapter 6 —", "words"), ("Chapter 7 —", "myths"),
+    ("Chapter 8 —", "body"), ("Chapter 9 —", "system"),
+    ("Part I —", "empire"), ("Part II —", "empire"), ("Part III —", "war"),
+    ("Part IV —", "myths"), ("Part V —", "system"),
+    ("Filler", "system"), ("Part Three", "myths"), ("Part One B", "myths"),
+    ("Appendix", "myths"),
 ]
 
 def slugify(s):
@@ -138,6 +158,12 @@ def assign_themes(f):
                 matches.append((slug, title, desc))
                 break
     if not matches:
+        for key, slug in CHAPTER_THEME:
+            if key in f["chapter"]:
+                t, d = THEME_BY_SLUG[slug]
+                matches.append((slug, t, d))
+                break
+    if not matches:
         matches = [("other", "Other", "Uncategorised.")]
     return matches
 
@@ -174,19 +200,12 @@ def main():
         encoding="utf-8")
     print("facts:", len(all_facts))
 
-    # theme collections
     theme_cols = []
     for slug, title, desc, keys in THEMES:
         fs = [f for f in all_facts if slug in f["tags"]]
         if fs:
             theme_cols.append({"slug": "theme-" + slug, "title": title,
                                "kind": "Theme", "desc": desc, "facts": fs})
-
-    # special collections
-    def clean_chapter(c):
-        c = re.sub(r"^Chapter\s+\d+\s*[—–-]\s*", "", c)
-        c = re.sub(r"^Part\s+[IVXLC]+\s*[—–-]\s*", "", c)
-        return c.strip()
 
     specials = [
         ("buffett", "Warren Buffett", lambda f: "Buffett" in f["title"]),
@@ -201,7 +220,6 @@ def main():
             special_cols.append({"slug": slug, "title": title, "kind": "Collection",
                                  "desc": "", "facts": fs})
 
-    # tempo order: longest, shortest, second-longest, second-shortest...
     by_len = sorted(all_facts, key=lambda f: f["words"], reverse=True)
     tempo = []
     i, j = 0, len(by_len) - 1
@@ -274,7 +292,6 @@ def build_site(all_facts, collections, tempo):
     if charts_src.exists():
         shutil.copytree(charts_src, DOCS / "assets" / "charts")
 
-    # fact pages
     for i, f in enumerate(all_facts):
         tags = " ".join(f'<a class="tag" href="../collections/theme-{t}.html">{html.escape(t)}</a>' for t in f["tags"])
         body = f'<div class="meta"><span class="code">{f["code"]}</span></div>'
@@ -292,7 +309,6 @@ def build_site(all_facts, collections, tempo):
         body += nav
         (DOCS / "facts" / f"{f['slug']}.html").write_text(page(f'{f["code"]} · {f["title"]}', body, root="..", desc=f["title"]), encoding="utf-8")
 
-    # collection pages
     for c in collections:
         items = "".join(f'<li><span class="c">{x["code"]}</span><a href="../facts/{x["slug"]}.html">{html.escape(x["title"])}</a></li>' for x in c["facts"])
         body = f'<div class="meta"><span class="badge">{c["kind"]}</span></div><h1>{html.escape(c["title"])}</h1>'
@@ -301,16 +317,13 @@ def build_site(all_facts, collections, tempo):
         body += f'<p class="lede">{len(c["facts"])} facts.</p><ul class="list">{items}</ul>'
         (DOCS / "collections" / f'{c["slug"]}.html').write_text(page(c["title"], body, root="..", desc=c["title"]), encoding="utf-8")
 
-    # tempo page
     items = "".join(f'<li><span class="c">{x["code"]}</span><a href="facts/{x["slug"]}.html">{html.escape(x["title"])}</a> <span style="color:var(--muted);font-size:12px">{x["words"]}w</span></li>' for x in tempo)
     body = '<div class="meta"><span class="badge">Reading order</span></div><h1>Tempo</h1>'
     body += '<p class="lede">Long, short, long, short — the order that keeps the pages moving. Longest first, then shortest, working inward.</p>'
     body += f'<ul class="list">{items}</ul>'
     (DOCS / "tempo.html").write_text(page("Tempo — reading order", body, root=".", desc="A long/short reading order."), encoding="utf-8")
 
-    # index
     theme_cols = [c for c in collections if c["kind"] == "Theme"]
-    special_cols = [c for c in collections if c["kind"] != "Theme"]
     cards = "".join(f'<a class="card" href="collections/{c["slug"]}.html"><span class="t">{html.escape(c["title"])}</span><span class="c">{len(c["facts"])} facts</span></a>' for c in theme_cols)
     body = '<h1>Think You Know History</h1><p class="lede">A corpus of facts, organised by theme. Read by interest, by book, or by tempo.</p>'
     body += f'<h2>Themes</h2><div class="grid">{cards}</div>'

@@ -6,9 +6,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 3
 tier: A
-theme: other
+theme: money
 tags:
-- other
+- money
 sources: World Inequality Database, via Our World in Data, 2024.
 ---
 

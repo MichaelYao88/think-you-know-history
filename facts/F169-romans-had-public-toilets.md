@@ -5,9 +5,9 @@ chapter: Part One B — Stocking Extras
 book: extras
 order: 169
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.
 ---
 

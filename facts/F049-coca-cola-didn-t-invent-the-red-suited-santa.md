@@ -5,9 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 49
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Coca-Cola Company history; Snopes; Smithsonian National Museum of American
   History; Thomas Nast, Harper's Weekly, 1863.
 ---

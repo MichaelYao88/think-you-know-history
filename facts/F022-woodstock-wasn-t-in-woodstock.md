@@ -5,9 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 22
 tier: A
-theme: other
+theme: ancient
 tags:
-- other
+- ancient
 sources: Bethel Woods Center for the Arts; contemporary permits and press.
 ---
 

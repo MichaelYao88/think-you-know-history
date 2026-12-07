@@ -5,9 +5,9 @@ chapter: Part One B — Stocking Extras
 book: extras
 order: 171
 tier: A
-theme: other
+theme: media
 tags:
-- other
+- media
 sources: Pearl Harbor histories; film production notes.
 ---
 

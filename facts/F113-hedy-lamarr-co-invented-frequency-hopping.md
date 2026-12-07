@@ -5,9 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 113
 tier: A
-theme: other
+theme: media
 tags:
-- other
+- media
 sources: US Patent 2,292,387.
 ---
 

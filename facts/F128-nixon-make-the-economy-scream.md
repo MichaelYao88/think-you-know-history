@@ -5,9 +5,9 @@ chapter: Part II — Coups and Client States
 book: receipts
 order: 128
 tier: A
-theme: other
+theme: empire
 tags:
-- other
+- empire
 sources: ''
 ---
 

@@ -5,9 +5,9 @@ chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
 order: 174
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: needs source. Hold.
 ---
 

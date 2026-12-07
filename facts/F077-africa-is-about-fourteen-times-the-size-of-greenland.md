@@ -5,9 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 77
 tier: A
-theme: other
+theme: system
 tags:
-- other
+- system
 sources: standard geography; Mercator, 1569; projection mathematics.
 ---
 

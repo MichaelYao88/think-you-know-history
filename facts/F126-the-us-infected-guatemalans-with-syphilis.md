@@ -5,9 +5,9 @@ chapter: Part II — Coups and Client States
 book: receipts
 order: 126
 tier: A
-theme: other
+theme: empire
 tags:
-- other
+- empire
 sources: Presidential Commission for the Study of Bioethical Issues, 2011.
 ---
 

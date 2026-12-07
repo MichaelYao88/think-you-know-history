@@ -5,9 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 109
 tier: A
-theme: other
+theme: system
 tags:
-- other
+- system
 sources: Bell Burnell, Nature, 1968; Nobel Prize 1974.
 ---
 

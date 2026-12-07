@@ -5,9 +5,9 @@ chapter: Chapter 7 — She Did It First
 book: stocking
 order: 62
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Franklin, Nature, 1953; Watson, The Double Helix; Maddox, Rosalind Franklin.
 ---
 

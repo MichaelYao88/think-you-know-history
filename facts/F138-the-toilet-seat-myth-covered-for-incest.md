@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 138
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Sacco, Unspeakable, Johns Hopkins, 2009.
 ---
 

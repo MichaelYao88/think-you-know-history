@@ -5,9 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 9
 tier: A
-theme: other
+theme: ancient
 tags:
-- other
+- ancient
 sources: Lehner, Giza workers' village excavations; workers' cemetery.
 ---
 

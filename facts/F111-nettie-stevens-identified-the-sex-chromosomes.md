@@ -5,9 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 111
 tier: A
-theme: other
+theme: system
 tags:
-- other
+- system
 sources: Stevens, Carnegie Institution, 1905.
 ---
 

@@ -5,8 +5,9 @@ chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
 order: 52
 tier: A
-theme: ancient
+theme: media
 tags:
+- media
 - ancient
 sources: gladiator tomb reliefs; legal and epigraphic evidence.
 ---

@@ -6,9 +6,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 14
 tier: A
-theme: other
+theme: ancient
 tags:
-- other
+- ancient
 sources: NASA Apollo mission records.
 ---
 

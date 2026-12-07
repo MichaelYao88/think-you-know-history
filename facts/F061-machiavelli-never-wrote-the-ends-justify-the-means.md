@@ -5,9 +5,9 @@ chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 61
 tier: A
-theme: other
+theme: words
 tags:
-- other
+- words
 sources: Machiavelli, The Prince and The Discourses; concordances.
 ---
 

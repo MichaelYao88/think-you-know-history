@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 142
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Ralph Hamor, A True Discourse (1615); Samuel Purchas; Encyclopedia Virginia;
   Custalow and Daniel, The True Story of Pocahontas (2007); Mattaponi oral history.
 ---

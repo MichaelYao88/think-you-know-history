@@ -5,9 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 100
 tier: A
-theme: other
+theme: system
 tags:
-- other
+- system
 sources: Nintendo company history.
 ---
 

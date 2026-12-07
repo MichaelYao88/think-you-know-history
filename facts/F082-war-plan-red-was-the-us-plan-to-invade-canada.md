@@ -5,9 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 82
 tier: A
-theme: other
+theme: system
 tags:
-- other
+- system
 sources: US War Department, War Plan Red, declassified 1974; Canadian Defence Scheme
   No. 1.
 ---

@@ -5,10 +5,10 @@ chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 70
 tier: A
-theme: myths
+theme: body
 tags:
-- myths
 - body
+- myths
 sources: Baron Percy's case report; medical literature on polyphagia.
 ---
 

@@ -5,9 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 43
 tier: A
-theme: other
+theme: myths
 tags:
-- other
+- myths
 sources: Somerville, Frontiers for Young Minds, 2016; developmental neuroscience literature.
 ---
 
