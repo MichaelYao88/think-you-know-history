@@ -106,7 +106,7 @@
 104. F104 — Freud's seduction theory
 105. F105 — Aisha's age
 106. F106 — Why Jesus is depicted as a white European
-107. F107 — Pocahontas
+107. F107 — Pocahontas was kidnapped, held for ransom, and never returned
 108. F108 — Squanto
 109. F109 — "Let he who is without sin" is a later addition
 110. F110 — Satan was a prosecutor
