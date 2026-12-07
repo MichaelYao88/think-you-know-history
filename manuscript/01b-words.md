@@ -79,3 +79,13 @@ It comes from Old French *porc espin* and Italian *porcospino*, from Latin *porc
 It comes from Old French *mort gaige*, "dead pledge," from Latin *mortuum vadium*. The pledge was "dead" because it ended — either when the debt was paid or when the property was forfeited. The word is a legal fossil.
 
 *Receipt: Oxford English Dictionary.*
+
+## "Pineapple" first meant "pine cone"
+
+When English speakers first used "pineapple," they meant the cone of a pine tree. The word was a compound: pine + apple, where "apple" meant any fruit or produce.
+
+When Europeans encountered the tropical fruit in the Americas, they called it a pineapple because it looked like a pine cone — the same spiky, segmented shape. The old meaning faded, and the fruit took the word.
+
+Most other languages use a form of "ananas," from the Tupi word *nanas* by way of Portuguese *ananás*. English is the odd one out.
+
+*Receipt: Oxford English Dictionary; Tupi/Portuguese etymology.*
