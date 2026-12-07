@@ -5,6 +5,10 @@ chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 69
 tier: A
+theme: myths
+tags:
+- myths
+- body
 sources: Orwoll et al., J Clin Endocrinol Metab, 2010 (PMC3050097).
 ---
 

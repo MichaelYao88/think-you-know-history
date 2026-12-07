@@ -5,6 +5,9 @@ chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
 order: 54
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Cahokia Mounds State Historic Site; UNESCO; Timothy Pauketat, Cahokia.
 ---
 

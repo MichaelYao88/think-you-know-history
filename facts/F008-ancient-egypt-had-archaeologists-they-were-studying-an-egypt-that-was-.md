@@ -6,6 +6,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 8
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Khaemweset restoration inscriptions; Graffito of Esmet-Akhom, Philae, 394
   AD; standard Egyptian chronology.
 ---

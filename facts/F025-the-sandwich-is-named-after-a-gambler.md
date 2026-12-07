@@ -5,6 +5,10 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 25
 tier: A
+theme: food
+tags:
+- food
+- words
 sources: Oxford English Dictionary; Sandwich family papers.
 ---
 

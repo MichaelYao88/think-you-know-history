@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 10
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Vartanyan et al., Nature, 1993; radiocarbon dates from Wrangel Island.
 ---
 

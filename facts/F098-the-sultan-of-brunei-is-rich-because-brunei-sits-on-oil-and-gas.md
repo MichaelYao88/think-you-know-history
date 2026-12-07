@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 98
 tier: A
+theme: money
+tags:
+- money
 sources: Brunei government and Brunei Shell Petroleum disclosures; press reporting
   on the sultan's fleet.
 ---

@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 41
 tier: A
+theme: myths
+tags:
+- myths
 sources: standard neuroscience; no supporting peer-reviewed study.
 ---
 

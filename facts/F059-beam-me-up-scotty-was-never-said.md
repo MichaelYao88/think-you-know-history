@@ -5,6 +5,9 @@ chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 59
 tier: A
+theme: other
+tags:
+- other
 sources: Star Trek episode transcripts.
 ---
 

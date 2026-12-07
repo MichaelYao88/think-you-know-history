@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 94
 tier: A
+theme: system
+tags:
+- system
 sources: Manhattan Eruv (eruv.nyc); Rabbi Adam Mintz, "The Manhattan Eruv"; JTA, 2025;
   NPR, 2019.
 ---

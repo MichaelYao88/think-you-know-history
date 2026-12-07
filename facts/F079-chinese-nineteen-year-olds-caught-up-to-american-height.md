@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 79
 tier: A
+theme: other
+tags:
+- other
 sources: NCD-RisC, Lancet, 2020.
 ---
 

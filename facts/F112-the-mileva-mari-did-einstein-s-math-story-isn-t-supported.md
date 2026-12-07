@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 112
 tier: A
+theme: myths
+tags:
+- myths
 sources: Einstein Papers Project; biographical scholarship.
 ---
 

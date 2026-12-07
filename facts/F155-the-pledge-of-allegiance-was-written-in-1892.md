@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 155
 tier: A
+theme: myths
+tags:
+- myths
 sources: Bellamy's original text; 1954 congressional record.
 ---
 

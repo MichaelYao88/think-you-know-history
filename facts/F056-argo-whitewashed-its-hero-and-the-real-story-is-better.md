@@ -5,6 +5,9 @@ chapter: Chapter 5 — The Movies Lied
 book: stocking
 order: 56
 tier: A
+theme: other
+tags:
+- other
 sources: Tony Mendez, The Master of Disguise; CIA declassified account; contemporaneous
   interviews.
 ---

@@ -5,6 +5,10 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 15
 tier: A
+theme: food
+tags:
+- food
+- us-history
 sources: Japanese American National Museum; Golden Gate Park records.
 ---
 

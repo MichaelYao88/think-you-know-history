@@ -5,6 +5,11 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 23
 tier: A
+theme: food
+tags:
+- food
+- words
+- us-history
 sources: 'Andrew F. Smith, Hamburger: A Global History; Library of Congress; White
   Castle company history.'
 ---

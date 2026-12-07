@@ -5,6 +5,10 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 121
 tier: A
+theme: empire
+tags:
+- empire
+- words
 sources: Famine Inquiry Commission, 1945; modern scholarship on the Bengal famine.
 ---
 

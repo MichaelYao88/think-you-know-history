@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 114
 tier: A
+theme: empire
+tags:
+- empire
 sources: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.
 ---
 

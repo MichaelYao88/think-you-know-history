@@ -6,6 +6,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 95
 tier: A
+theme: system
+tags:
+- system
 sources: USDA APHIS; COPEG; Congressional Research Service, R49124; Scientific American,
   2026; Snopes, 2026.
 ---

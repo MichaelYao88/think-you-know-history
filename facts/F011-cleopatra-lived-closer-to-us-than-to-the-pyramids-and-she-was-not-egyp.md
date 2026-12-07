@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 11
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: standard chronology, 2560 BCE / 30 BCE / 2026 CE; Plutarch, Life of Antony;
   Ptolemaic genealogy.
 ---

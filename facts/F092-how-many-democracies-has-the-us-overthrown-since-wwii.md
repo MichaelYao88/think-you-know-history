@@ -5,6 +5,10 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 92
 tier: A
+theme: empire
+tags:
+- empire
+- us-history
 sources: William Blum, Killing Hope; Stephen Kinzer, Overthrow; Lindsey O'Rourke,
   Covert Regime Change; The Conversation, 2021.
 ---

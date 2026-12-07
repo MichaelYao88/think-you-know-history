@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 107
 tier: A
+theme: money
+tags:
+- money
 sources: historical wealth estimates; US GDP series; Standard Oil records.
 ---
 

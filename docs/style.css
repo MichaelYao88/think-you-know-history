@@ -6,7 +6,7 @@ a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:780px;margin:0 auto;padding:0 24px}
 header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:40px}
-header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 header.site .brand{font-weight:bold;font-size:18px}
 header.site .brand a{color:var(--ink)}
 header.site nav a{color:var(--muted);font-size:14px;margin-left:16px}
@@ -16,6 +16,7 @@ h3{font-size:18px;margin:28px 0 8px}
 .meta{color:var(--muted);font-size:14px;margin:0 0 28px}
 .code{display:inline-block;font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.08em;background:var(--ink);color:var(--bg);padding:4px 8px;border-radius:4px;vertical-align:middle}
 .badge{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 8px;border-radius:999px;margin-left:8px}
+.tag{display:inline-block;font-size:11px;color:var(--accent);border:1px solid var(--line);padding:3px 8px;border-radius:999px;margin:2px 4px 2px 0}
 article p{font-size:18px}
 article img{max-width:100%;height:auto;display:block;margin:28px auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .receipt{margin:36px 0 0;padding:16px 18px;background:var(--panel);border-left:3px solid var(--accent);font-size:14px;color:var(--muted)}

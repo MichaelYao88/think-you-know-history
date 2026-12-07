@@ -5,6 +5,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 4
 tier: A
+theme: money
+tags:
+- money
 sources: al-Umari; Ibn Battuta; standard accounts of the hajj.
 ---
 

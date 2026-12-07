@@ -5,6 +5,10 @@ chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 67
 tier: A
+theme: myths
+tags:
+- myths
+- body
 sources: standard physiology.
 ---
 

@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 96
 tier: A
+theme: system
+tags:
+- system
 sources: BBC, 2011; Reuters, 2011; contemporaneous reporting.
 ---
 

@@ -5,6 +5,9 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 33
 tier: A
+theme: words
+tags:
+- words
 sources: Oxford English Dictionary.
 ---
 

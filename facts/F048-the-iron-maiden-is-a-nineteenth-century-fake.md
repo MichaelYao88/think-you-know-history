@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 48
 tier: A
+theme: myths
+tags:
+- myths
 sources: museum analyses of surviving iron maidens.
 ---
 

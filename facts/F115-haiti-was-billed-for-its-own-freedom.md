@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 115
 tier: A
+theme: empire
+tags:
+- empire
 sources: Marlene Daut, Haiti's Paper War; French and Haitian archives.
 ---
 

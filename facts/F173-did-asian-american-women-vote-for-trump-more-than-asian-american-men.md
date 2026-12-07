@@ -5,6 +5,9 @@ chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
 order: 173
 tier: A
+theme: other
+tags:
+- other
 sources: NBC exit poll 2024; Catalist, What Happened 2024; AAPI post-election survey,
   2025.
 ---

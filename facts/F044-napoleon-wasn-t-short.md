@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 44
 tier: A
+theme: myths
+tags:
+- myths
 sources: Napoleon's autopsy record; French revolutionary units; British cartoons.
 ---
 

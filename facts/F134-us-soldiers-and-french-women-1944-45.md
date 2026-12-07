@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 134
 tier: A
+theme: war
+tags:
+- war
 sources: Lilly, Taken by Force, 2007.
 ---
 

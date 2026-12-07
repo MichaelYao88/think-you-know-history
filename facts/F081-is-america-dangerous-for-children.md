@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 81
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: UNICEF, A Familiar Face, 2017; WHO Mortality Database, 2026; Our World in
   Data.
 ---

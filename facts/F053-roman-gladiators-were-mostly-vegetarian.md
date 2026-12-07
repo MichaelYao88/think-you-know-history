@@ -5,6 +5,9 @@ chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
 order: 53
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Lösch et al., "Stable Isotope and Trace Element Studies on Gladiators and
   Contemporary Romans from Ephesus," PLOS ONE, 2014.
 ---

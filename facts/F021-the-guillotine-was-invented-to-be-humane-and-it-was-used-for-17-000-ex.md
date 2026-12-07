@@ -6,6 +6,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 21
 tier: A
+theme: other
+tags:
+- other
 sources: French Ministry of Justice; Reign of Terror records; abolition law, 1981.
 ---
 

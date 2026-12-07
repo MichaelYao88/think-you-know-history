@@ -5,6 +5,10 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 93
 tier: A
+theme: words
+tags:
+- words
+- system
 sources: FEMA; Waffle House; Wikipedia, "Waffle House Index."
 ---
 

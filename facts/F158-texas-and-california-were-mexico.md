@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 158
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: Mexican abolition decree, 1829; Texas Revolution scholarship.
 ---
 

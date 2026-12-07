@@ -5,6 +5,10 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 16
 tier: A
+theme: food
+tags:
+- food
+- words
 sources: Canadian Encyclopedia; BBC, 2017; Satellite Restaurant history.
 ---
 

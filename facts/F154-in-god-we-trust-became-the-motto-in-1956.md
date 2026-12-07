@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 154
 tier: A
+theme: myths
+tags:
+- myths
 sources: US Treasury; congressional record, 1956.
 ---
 

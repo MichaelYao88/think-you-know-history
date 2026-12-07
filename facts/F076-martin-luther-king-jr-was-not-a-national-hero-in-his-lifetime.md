@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 76
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: Gallup, 1966.
 ---
 

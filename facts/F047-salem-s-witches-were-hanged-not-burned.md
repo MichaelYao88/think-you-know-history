@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 47
 tier: A
+theme: myths
+tags:
+- myths
 sources: Salem court records, 1692–93.
 ---
 

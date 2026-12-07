@@ -5,6 +5,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 1
 tier: A
+theme: money
+tags:
+- money
 sources: Berkshire Hathaway announcement, 1 Dec 2026; Buffett biographies; Susan Buffett
   obituaries, 2004.
 ---

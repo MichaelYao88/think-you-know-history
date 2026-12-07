@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 120
 tier: A
+theme: empire
+tags:
+- empire
 sources: Hunter Commission report, 1920.
 ---
 

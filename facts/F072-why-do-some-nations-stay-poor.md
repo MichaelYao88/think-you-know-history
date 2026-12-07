@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 72
 tier: A
+theme: empire
+tags:
+- empire
 sources: Acemoglu and Robinson, Why Nations Fail, 2012; critiques by Chang and others.
 ---
 

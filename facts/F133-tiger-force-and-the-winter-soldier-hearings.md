@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 133
 tier: A
+theme: war
+tags:
+- war
 sources: Army investigation; Winter Soldier testimony; Toledo Blade, 2003; PLA discipline
   regulations; Asian Age, 2019.
 ---

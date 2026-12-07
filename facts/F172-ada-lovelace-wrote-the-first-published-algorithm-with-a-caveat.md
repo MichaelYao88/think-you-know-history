@@ -5,6 +5,9 @@ chapter: Part One B — Stocking Extras
 book: extras
 order: 172
 tier: A
+theme: other
+tags:
+- other
 sources: Lovelace, Notes on the Analytical Engine, 1843.
 ---
 

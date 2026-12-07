@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 116
 tier: A
+theme: empire
+tags:
+- empire
 sources: Hochschild, King Leopold's Ghost; Congo reform movement photographs.
 ---
 

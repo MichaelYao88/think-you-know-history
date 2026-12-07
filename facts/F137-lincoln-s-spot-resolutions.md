@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 137
 tier: A
+theme: war
+tags:
+- war
 sources: Congressional Globe, 1847.
 ---
 

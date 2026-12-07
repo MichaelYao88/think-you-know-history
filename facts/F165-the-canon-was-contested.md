@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 165
 tier: A
+theme: myths
+tags:
+- myths
 sources: canon history; Athanasius's 367 letter; councils of Hippo and Carthage.
 ---
 

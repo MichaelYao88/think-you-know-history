@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build one page per fact + collections + static site for GitHub Pages."""
+"""Build one page per fact + theme collections + tempo path for GitHub Pages."""
 import re, shutil, html
 from pathlib import Path
 import yaml
@@ -20,6 +20,62 @@ SOURCES = [
     ("07-receipts.md", "receipts"),
     ("08-unplaced.md", "spare"),
     ("09-extras-quarantine.md", "extras"),
+]
+
+# slug, title, description, keywords
+THEMES = [
+    ("myths", "The Story You Were Taught",
+     "Myths, corrections, and the version that got edited.",
+     ["columbus", "viking", "napoleon", "einstein", "ten percent", "great wall",
+      "salem", "let them eat cake", "spanish flu", "iron maiden", "betsy ross",
+      "pledge of allegiance", "national anthem", "in god we trust", "december 25",
+      "trinity", "canon", "original bible", "revelation", "satan", "hell",
+      "monotheistic", "monotheism", "jesus", "pericope", "aisha", "freud",
+      "five senses", "tongue taste map", "vein blood", "testosterone", "tarrare",
+      "shaving", "knuckles", "five-second", "goldfish", "hair and nails"]),
+    ("empire", "The Record",
+     "Empire, coups, and the ledger.",
+     ["1833", "haiti", "congo", "human zoo", "india produced", "berlin conference",
+      "amritsar", "bengal famine", "iran, 1953", "oil company became bp",
+      "guatemala", "chile, 1973", "nixon:", "corruption list"]),
+    ("war", "War and What It Leaves",
+     "Wars, atrocities, and the aftermath.",
+     ["philippine-american", "kill everyone over ten", "agent orange", "tiger force",
+      "french women", "eisenhower", "grant on the mexican", "spot resolutions",
+      "atomic bombs"]),
+    ("money", "Money and Power",
+     "Who owns what, and how.",
+     ["buffett", "sultan of brunei", "mansa musa", "carnegie", "rockefeller",
+      "howard hughes", "onassis", "aairpass", "richest 1%"]),
+    ("food", "The Table",
+     "Where the food came from.",
+     ["fortune cookies", "hawaiian pizza", "orange chicken", "mongolian beef",
+      "chinese restaurants", "world's number-one tea", "hamburger", "ketchup",
+      "sandwich", "italians use less garlic"]),
+    ("words", "Language",
+     "Words and what they used to mean.",
+     ["ketchup", "sandwich", "quarantine", "muscle", "disaster", "salary",
+      "porcupine", "mortgage", "sinister", "candidate", "vaccine", "boycott",
+      "literally", "pineapple"]),
+    ("body", "The Body",
+     "What is actually true about you.",
+     ["tongue taste map", "vein blood", "five senses", "testosterone", "tarrare"]),
+    ("ancient", "The Ancient World",
+     "Before the modern world.",
+     ["egypt", "pyramid", "mammoth", "cleopatra", "oxford", "tenochtitlan",
+      "cahokia", "inca", "sparta", "xerxes", "gladiator", "roman toilets",
+      "library of alexandria", "first author"]),
+    ("system", "The Hidden System",
+     "The machinery running underneath.",
+     ["prison population", "cowboys", "liberty bell", "waffle house", "eruv",
+      "oil wells", "armenia", "sterilized flies", "traffic jams", "blue is",
+      "wombats", "serial killer", "sing all the time"]),
+    ("us-history", "American History",
+     "The American record.",
+     ["tulsa", "martin luther king", "confederate monuments", "regime change",
+      "dangerous for children", "immigrants", "texas", "green book",
+      "founding fathers", "washington ran", "lincoln is the only",
+      "cinco de mayo"]),
 ]
 
 def slugify(s):
@@ -73,6 +129,18 @@ def parse_file(path, book):
         })
     return facts
 
+def assign_themes(f):
+    text = (f["title"] + " " + f["body"]).lower()
+    matches = []
+    for slug, title, desc, keys in THEMES:
+        for k in keys:
+            if re.search(r"\b" + re.escape(k.lower()) + r"\b", text):
+                matches.append((slug, title, desc))
+                break
+    if not matches:
+        matches = [("other", "Other", "Uncategorised.")]
+    return matches
+
 def main():
     if FACTS.exists():
         shutil.rmtree(FACTS)
@@ -89,11 +157,15 @@ def main():
             f["order"] = n
             f["slug"] = f"{f['code']}-{slugify(f['title'])}"
             f["tier"] = "A"
+            f["words"] = len(re.findall(r"[A-Za-z0-9'’-]+", f["body"]))
+            f["themes"] = assign_themes(f)
+            f["theme"] = f["themes"][0][0]
+            f["tags"] = [t[0] for t in f["themes"]]
             all_facts.append(f)
             fm = {
                 "code": f["code"], "title": f["title"], "chapter": f["chapter"],
                 "book": f["book"], "order": f["order"], "tier": f["tier"],
-                "sources": f["receipt"],
+                "theme": f["theme"], "tags": f["tags"], "sources": f["receipt"],
             }
             text = "---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n\n" + f["body"] + "\n"
             (FACTS / f"{f['slug']}.md").write_text(text, encoding="utf-8")
@@ -102,37 +174,43 @@ def main():
         encoding="utf-8")
     print("facts:", len(all_facts))
 
-    # collections
+    # theme collections
+    theme_cols = []
+    for slug, title, desc, keys in THEMES:
+        fs = [f for f in all_facts if slug in f["tags"]]
+        if fs:
+            theme_cols.append({"slug": "theme-" + slug, "title": title,
+                               "kind": "Theme", "desc": desc, "facts": fs})
+
+    # special collections
     def clean_chapter(c):
         c = re.sub(r"^Chapter\s+\d+\s*[—–-]\s*", "", c)
         c = re.sub(r"^Part\s+[IVXLC]+\s*[—–-]\s*", "", c)
         return c.strip()
 
-    collections = []
-    seen = set()
-    for f in all_facts:
-        key = ("chapter", f["chapter"])
-        if f["chapter"] and key not in seen:
-            seen.add(key)
-            nice = clean_chapter(f["chapter"])
-            collections.append({
-                "slug": "chapter-" + slugify(nice),
-                "title": nice,
-                "kind": "Chapter",
-                "facts": [g for g in all_facts if g["chapter"] == f["chapter"]],
-            })
     specials = [
         ("buffett", "Warren Buffett", lambda f: "Buffett" in f["title"]),
-        ("billionaires", "Billionaires", lambda f: any(k in f["title"] for k in ["Buffett", "Jensen Huang", "Sultan of Brunei", "Mansa Musa", "richest 1%"])),
+        ("billionaires", "Billionaires", lambda f: any(k in f["title"] for k in ["Buffett", "Sultan of Brunei", "Mansa Musa", "richest 1%"])),
         ("egypt", "Ancient Egypt", lambda f: "Egypt" in f["chapter"] or "Egypt" in f["title"] or "pyramid" in f["title"].lower() or "Cleopatra" in f["title"]),
-        ("food-origins", "Food Origins", lambda f: any(k in f["title"].lower() for k in ["fortune cookie", "orange chicken", "mongolian beef", "hamburger", "tea", "coffee"])),
+        ("food-origins", "Food Origins", lambda f: any(k in f["title"].lower() for k in ["fortune cookie", "orange chicken", "mongolian beef", "hamburger", "tea", "coffee", "hawaiian pizza"])),
     ]
+    special_cols = []
     for slug, title, pred in specials:
         fs = [f for f in all_facts if pred(f)]
         if fs:
-            collections.append({"slug": slug, "title": title, "kind": "Collection", "facts": fs})
+            special_cols.append({"slug": slug, "title": title, "kind": "Collection",
+                                 "desc": "", "facts": fs})
 
-    build_site(all_facts, collections)
+    # tempo order: longest, shortest, second-longest, second-shortest...
+    by_len = sorted(all_facts, key=lambda f: f["words"], reverse=True)
+    tempo = []
+    i, j = 0, len(by_len) - 1
+    while i <= j:
+        tempo.append(by_len[i]); i += 1
+        if i <= j:
+            tempo.append(by_len[j]); j -= 1
+
+    build_site(all_facts, theme_cols + special_cols, tempo)
     print("site built")
 
 def md(text):
@@ -146,7 +224,7 @@ a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:780px;margin:0 auto;padding:0 24px}
 header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:40px}
-header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 header.site .brand{font-weight:bold;font-size:18px}
 header.site .brand a{color:var(--ink)}
 header.site nav a{color:var(--muted);font-size:14px;margin-left:16px}
@@ -156,6 +234,7 @@ h3{font-size:18px;margin:28px 0 8px}
 .meta{color:var(--muted);font-size:14px;margin:0 0 28px}
 .code{display:inline-block;font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.08em;background:var(--ink);color:var(--bg);padding:4px 8px;border-radius:4px;vertical-align:middle}
 .badge{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 8px;border-radius:999px;margin-left:8px}
+.tag{display:inline-block;font-size:11px;color:var(--accent);border:1px solid var(--line);padding:3px 8px;border-radius:999px;margin:2px 4px 2px 0}
 article p{font-size:18px}
 article img{max-width:100%;height:auto;display:block;margin:28px auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .receipt{margin:36px 0 0;padding:16px 18px;background:var(--panel);border-left:3px solid var(--accent);font-size:14px;color:var(--muted)}
@@ -180,12 +259,12 @@ def page(title, body, root=".", desc=""):
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="stylesheet" href="{root}/style.css"></head><body>
 <header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
-<nav><a href="{root}/index.html">All facts</a><a href="{root}/collections/buffett.html">Buffett</a><a href="{root}/collections/billionaires.html">Billionaires</a><a href="{root}/collections/food-origins.html">Food origins</a></nav></div></header>
+<nav><a href="{root}/index.html">Themes</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
 </body></html>"""
 
-def build_site(all_facts, collections):
+def build_site(all_facts, collections, tempo):
     if DOCS.exists(): shutil.rmtree(DOCS)
     (DOCS / "facts").mkdir(parents=True)
     (DOCS / "collections").mkdir(parents=True)
@@ -197,8 +276,10 @@ def build_site(all_facts, collections):
 
     # fact pages
     for i, f in enumerate(all_facts):
-        body = f'<div class="meta"><span class="code">{f["code"]}</span> <span class="badge">{html.escape(f["chapter"])}</span></div>'
+        tags = " ".join(f'<a class="tag" href="../collections/theme-{t}.html">{html.escape(t)}</a>' for t in f["tags"])
+        body = f'<div class="meta"><span class="code">{f["code"]}</span></div>'
         body += f"<h1>{html.escape(f['title'])}</h1>"
+        body += f'<div style="margin-bottom:24px">{tags}</div>'
         body += f'<article>{md(f["body"])}</article>'
         if f["receipt"]:
             body += f'<div class="receipt"><strong>Receipts:</strong> {html.escape(f["receipt"])}</div>'
@@ -215,21 +296,37 @@ def build_site(all_facts, collections):
     for c in collections:
         items = "".join(f'<li><span class="c">{x["code"]}</span><a href="../facts/{x["slug"]}.html">{html.escape(x["title"])}</a></li>' for x in c["facts"])
         body = f'<div class="meta"><span class="badge">{c["kind"]}</span></div><h1>{html.escape(c["title"])}</h1>'
+        if c.get("desc"):
+            body += f'<p class="lede">{html.escape(c["desc"])}</p>'
         body += f'<p class="lede">{len(c["facts"])} facts.</p><ul class="list">{items}</ul>'
         (DOCS / "collections" / f'{c["slug"]}.html').write_text(page(c["title"], body, root="..", desc=c["title"]), encoding="utf-8")
 
+    # tempo page
+    items = "".join(f'<li><span class="c">{x["code"]}</span><a href="facts/{x["slug"]}.html">{html.escape(x["title"])}</a> <span style="color:var(--muted);font-size:12px">{x["words"]}w</span></li>' for x in tempo)
+    body = '<div class="meta"><span class="badge">Reading order</span></div><h1>Tempo</h1>'
+    body += '<p class="lede">Long, short, long, short — the order that keeps the pages moving. Longest first, then shortest, working inward.</p>'
+    body += f'<ul class="list">{items}</ul>'
+    (DOCS / "tempo.html").write_text(page("Tempo — reading order", body, root=".", desc="A long/short reading order."), encoding="utf-8")
+
     # index
-    coll_cards = "".join(f'<a class="card" href="collections/{c["slug"]}.html"><span class="t">{html.escape(c["title"])}</span><span class="c">{len(c["facts"])} facts</span></a>' for c in collections)
-    body = '<h1>Think You Know History</h1><p class="lede">Every fact is its own page. Start anywhere, or use a collection.</p>'
-    body += f'<h2>Collections</h2><div class="grid">{coll_cards}</div>'
-    body += '<h2>All facts</h2>'
-    current_book = None
-    for f in all_facts:
-        if f["book"] != current_book:
-            current_book = f["book"]
-            body += f'<h3>{ {"stocking":"The light book","receipts":"The Receipts","spare":"Spare facts","extras":"Extras & disputed"}[current_book] }</h3><ul class="list">'
-        body += f'<li><span class="c">{f["code"]}</span><a href="facts/{f["slug"]}.html">{html.escape(f["title"])}</a></li>'
-    body += '</ul>'
+    theme_cols = [c for c in collections if c["kind"] == "Theme"]
+    special_cols = [c for c in collections if c["kind"] != "Theme"]
+    cards = "".join(f'<a class="card" href="collections/{c["slug"]}.html"><span class="t">{html.escape(c["title"])}</span><span class="c">{len(c["facts"])} facts</span></a>' for c in theme_cols)
+    body = '<h1>Think You Know History</h1><p class="lede">A corpus of facts, organised by theme. Read by interest, by book, or by tempo.</p>'
+    body += f'<h2>Themes</h2><div class="grid">{cards}</div>'
+    body += '<h2>Reading paths</h2><div class="grid">'
+    body += '<a class="card" href="tempo.html"><span class="t">Tempo</span><span class="c">long / short alternation</span></a>'
+    body += '<a class="card" href="collections/buffett.html"><span class="t">Warren Buffett</span><span class="c">collection</span></a>'
+    body += '<a class="card" href="collections/egypt.html"><span class="t">Ancient Egypt</span><span class="c">collection</span></a>'
+    body += '</div>'
+    body += '<h2 id="all">All facts</h2>'
+    for slug, title, desc, keys in THEMES:
+        fs = [f for f in all_facts if slug in f["tags"]]
+        if not fs: continue
+        body += f'<h3>{html.escape(title)} <span style="color:var(--muted);font-size:14px">{len(fs)}</span></h3><ul class="list">'
+        for f in fs:
+            body += f'<li><span class="c">{f["code"]}</span><a href="facts/{f["slug"]}.html">{html.escape(f["title"])}</a></li>'
+        body += '</ul>'
     (DOCS / "index.html").write_text(page("Think You Know History — facts", body, root=".", desc="A fact repository."), encoding="utf-8")
 
 if __name__ == "__main__":

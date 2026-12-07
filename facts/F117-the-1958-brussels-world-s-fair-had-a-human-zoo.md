@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 117
 tier: A
+theme: empire
+tags:
+- empire
 sources: contemporary press; Belgian colonial archive.
 ---
 

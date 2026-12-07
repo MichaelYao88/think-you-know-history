@@ -5,6 +5,9 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 39
 tier: A
+theme: words
+tags:
+- words
 sources: Oxford English Dictionary; citations in Austen, Brontë, Dickens, and Twain.
 ---
 

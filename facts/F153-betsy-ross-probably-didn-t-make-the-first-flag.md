@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 153
 tier: A
+theme: myths
+tags:
+- myths
 sources: Canby's 1870 account; flag scholarship.
 ---
 

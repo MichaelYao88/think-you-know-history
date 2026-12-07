@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 42
 tier: A
+theme: myths
+tags:
+- myths
 sources: Einstein's school records; biographies.
 ---
 

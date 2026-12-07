@@ -5,6 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 141
 tier: A
+theme: myths
+tags:
+- myths
 sources: ''
 ---
 

@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 86
 tier: A
+theme: system
+tags:
+- system
 sources: Yang et al., "The Unique Cube-Shaped Feces of Wombats," Soft Matter, 2018;
   Australian wildlife research.
 ---

@@ -5,6 +5,9 @@ chapter: Part II — Coups and Client States
 book: receipts
 order: 125
 tier: A
+theme: empire
+tags:
+- empire
 sources: UN truth commission, 1999; Clinton remarks.
 ---
 

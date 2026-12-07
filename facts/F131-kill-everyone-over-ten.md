@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 131
 tier: A
+theme: war
+tags:
+- war
 sources: court-martial record, 1902.
 ---
 

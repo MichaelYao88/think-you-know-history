@@ -5,6 +5,9 @@ chapter: Chapter 7 — She Did It First
 book: stocking
 order: 64
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: UNESCO; Guinness World Records.
 ---
 

@@ -5,6 +5,9 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 37
 tier: A
+theme: words
+tags:
+- words
 sources: Oxford English Dictionary; Jenner, An Inquiry into the Causes and Effects
   of the Variolae Vaccinae, 1798.
 ---

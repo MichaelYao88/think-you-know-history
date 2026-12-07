@@ -5,6 +5,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 7
 tier: A
+theme: money
+tags:
+- money
 sources: American Airlines AAirpass; Wikipedia, "AAirpass"; press coverage, 2008–2012.
 ---
 

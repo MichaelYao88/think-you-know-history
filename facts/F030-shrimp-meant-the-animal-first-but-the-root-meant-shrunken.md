@@ -5,6 +5,9 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 30
 tier: A
+theme: other
+tags:
+- other
 sources: Oxford English Dictionary; Chaucer, The Canterbury Tales; Etymonline.
 ---
 

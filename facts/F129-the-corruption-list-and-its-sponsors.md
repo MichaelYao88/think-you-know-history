@@ -5,6 +5,9 @@ chapter: Part II — Coups and Client States
 book: receipts
 order: 129
 tier: A
+theme: empire
+tags:
+- empire
 sources: Transparency International; estimates vary widely.
 ---
 

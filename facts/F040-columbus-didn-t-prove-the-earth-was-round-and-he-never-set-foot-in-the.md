@@ -6,6 +6,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 40
 tier: A
+theme: myths
+tags:
+- myths
 sources: Eratosthenes' measurement; Columbus's own writings; voyage logs and landfall
   scholarship.
 ---

@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 83
 tier: A
+theme: other
+tags:
+- other
 sources: US Army records; contemporaneous reporting; Operation Paul Bunyan.
 ---
 

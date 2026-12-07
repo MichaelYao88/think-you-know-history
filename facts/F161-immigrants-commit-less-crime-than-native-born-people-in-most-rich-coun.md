@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 161
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: Butcher and Piehl, 2007; Sampson, "Rethinking Crime and Immigration," 2008;
   Light and Miller, 2018; Cato Institute Texas analysis.
 ---

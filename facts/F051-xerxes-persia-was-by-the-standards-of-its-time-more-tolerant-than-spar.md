@@ -5,6 +5,9 @@ chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
 order: 51
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Cyrus Cylinder, British Museum; Herodotus, Histories.
 ---
 

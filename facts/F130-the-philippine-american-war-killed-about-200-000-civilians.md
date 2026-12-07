@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 130
 tier: A
+theme: war
+tags:
+- war
 sources: standard estimates; scholarship on the war.
 ---
 

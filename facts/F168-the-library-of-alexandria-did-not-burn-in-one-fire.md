@@ -5,6 +5,9 @@ chapter: Part One B — Stocking Extras
 book: extras
 order: 168
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: scholarship on the Mouseion and the Serapeum.
 ---
 

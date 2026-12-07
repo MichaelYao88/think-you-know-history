@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 13
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Bernal Díaz, The Conquest of New Spain; sixteenth-century accounts; standard
   demographic history.
 ---

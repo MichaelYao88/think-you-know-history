@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 110
 tier: A
+theme: other
+tags:
+- other
 sources: Payne, Stellar Atmospheres, 1925.
 ---
 

@@ -5,6 +5,10 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 136
 tier: A
+theme: war
+tags:
+- war
+- us-history
 sources: Grant, Personal Memoirs.
 ---
 

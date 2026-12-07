@@ -5,6 +5,9 @@ chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 60
 tier: A
+theme: other
+tags:
+- other
 sources: The Empire Strikes Back, 1980.
 ---
 

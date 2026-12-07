@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 101
 tier: A
+theme: other
+tags:
+- other
 sources: Bain patent, 1843.
 ---
 

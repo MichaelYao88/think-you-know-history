@@ -5,6 +5,9 @@ chapter: Part III — War and What It Leaves
 book: receipts
 order: 132
 tier: A
+theme: war
+tags:
+- war
 sources: US military records; Vietnam Red Cross.
 ---
 

@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 108
 tier: A
+theme: other
+tags:
+- other
 sources: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.
 ---
 

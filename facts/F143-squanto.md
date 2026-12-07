@@ -5,6 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 143
 tier: A
+theme: other
+tags:
+- other
 sources: early colonial records.
 ---
 

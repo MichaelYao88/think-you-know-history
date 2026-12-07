@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 156
 tier: A
+theme: myths
+tags:
+- myths
 sources: Key's text; 1931 congressional record.
 ---
 

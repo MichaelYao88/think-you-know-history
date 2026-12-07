@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 91
 tier: A
+theme: system
+tags:
+- system
 sources: social histories of music; Tin Pan Alley and sheet-music history; Steven
   Mithen, The Singing Neanderthals.
 ---

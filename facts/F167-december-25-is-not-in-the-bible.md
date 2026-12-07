@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 167
 tier: A
+theme: myths
+tags:
+- myths
 sources: early Christian calendars; liturgical history.
 ---
 

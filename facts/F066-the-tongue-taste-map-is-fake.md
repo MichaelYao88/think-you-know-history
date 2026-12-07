@@ -5,6 +5,10 @@ chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 66
 tier: A
+theme: myths
+tags:
+- myths
+- body
 sources: Hänig, 1901; Boring, Sensation and Perception in the History of Experimental
   Psychology, 1942; modern taste biology.
 ---

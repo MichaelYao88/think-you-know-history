@@ -5,6 +5,9 @@ chapter: Chapter 7 — She Did It First
 book: stocking
 order: 63
 tier: A
+theme: other
+tags:
+- other
 sources: Wu et al., Physical Review, 1957; Nobel Prize 1957.
 ---
 

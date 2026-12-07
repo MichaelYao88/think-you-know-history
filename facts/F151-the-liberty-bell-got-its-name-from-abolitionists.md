@@ -5,6 +5,9 @@ chapter: Part V — Numbers That Don't Add Up
 book: receipts
 order: 151
 tier: A
+theme: system
+tags:
+- system
 sources: Liberty Bell history; abolitionist publications.
 ---
 

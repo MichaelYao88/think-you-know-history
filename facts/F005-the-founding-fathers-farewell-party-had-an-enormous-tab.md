@@ -5,6 +5,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 5
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: City Tavern records, Philadelphia, 14 September 1787.
 ---
 

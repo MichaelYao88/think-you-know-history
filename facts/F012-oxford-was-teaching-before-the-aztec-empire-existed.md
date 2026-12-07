@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 12
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Oxford university records; standard Mesoamerican chronology.
 ---
 

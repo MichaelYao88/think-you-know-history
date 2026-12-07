@@ -5,6 +5,9 @@ chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
 order: 50
 tier: A
+theme: ancient
+tags:
+- ancient
 sources: Plutarch, Life of Lycurgus; Thucydides, Book 4; Spartan population estimates.
 ---
 

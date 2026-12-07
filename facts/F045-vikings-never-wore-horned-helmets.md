@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 45
 tier: A
+theme: myths
+tags:
+- myths
 sources: Gjermundbu helmet, Museum of Cultural History, Oslo; Wagner, Das Rheingold,
   1876.
 ---

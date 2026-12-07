@@ -5,6 +5,9 @@ chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 46
 tier: A
+theme: myths
+tags:
+- myths
 sources: NASA astronaut statements; Yang Liwei, 2003; orbital imagery.
 ---
 

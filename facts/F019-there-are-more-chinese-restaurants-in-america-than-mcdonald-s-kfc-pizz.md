@@ -6,6 +6,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 19
 tier: A
+theme: food
+tags:
+- food
 sources: Committee of 100/Economist Intelligence Unit, 2021; IBISWorld, 2026; Technomic,
   2026.
 ---

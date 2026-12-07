@@ -6,6 +6,9 @@ chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 2
 tier: A
+theme: money
+tags:
+- money
 sources: Berkshire Hathaway filings; Buffett net-worth trackers; Yahoo Finance, 2026.
 ---
 

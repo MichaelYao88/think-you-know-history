@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 80
 tier: A
+theme: other
+tags:
+- other
 sources: H2 Gambling Capital; national gambling statistics; Australian Gambling Research
   Centre.
 ---

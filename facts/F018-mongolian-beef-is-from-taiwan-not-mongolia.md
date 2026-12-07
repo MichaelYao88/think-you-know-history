@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 18
 tier: A
+theme: food
+tags:
+- food
 sources: Barry Popik; San Mateo Times, 1961; Los Angeles Times, 1964 and 1967; Chinese
   Food Atlas.
 ---

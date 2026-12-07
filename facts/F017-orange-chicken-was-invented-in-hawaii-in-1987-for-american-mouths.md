@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 17
 tier: A
+theme: food
+tags:
+- food
 sources: NPR, 2017; NBC News, 2022; Panda Restaurant Group.
 ---
 

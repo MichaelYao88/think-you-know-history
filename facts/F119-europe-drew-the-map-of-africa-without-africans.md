@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 119
 tier: A
+theme: empire
+tags:
+- empire
 sources: Berlin Conference protocols.
 ---
 

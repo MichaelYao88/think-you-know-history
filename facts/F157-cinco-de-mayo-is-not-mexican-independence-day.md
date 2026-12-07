@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 157
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: standard Mexican history.
 ---
 

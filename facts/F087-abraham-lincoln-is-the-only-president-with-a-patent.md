@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 87
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: US Patent 6,469, 22 May 1849; Smithsonian National Museum of American History.
 ---
 

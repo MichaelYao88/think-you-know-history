@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 85
 tier: A
+theme: system
+tags:
+- system
 sources: structural-color research; PLOS ONE, 2016 (obrina olivewing).
 ---
 

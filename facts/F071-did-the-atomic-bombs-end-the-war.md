@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 71
 tier: A
+theme: war
+tags:
+- war
 sources: Hasegawa, Racing the Enemy, 2005; Bernstein; Asada and Frank; Eisenhower,
   Mandate for Change.
 ---

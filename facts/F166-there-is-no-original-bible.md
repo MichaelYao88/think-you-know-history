@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 166
 tier: A
+theme: other
+tags:
+- other
 sources: Leningrad Codex; Dead Sea Scrolls; Sinaiticus and Vaticanus; textual criticism.
 ---
 

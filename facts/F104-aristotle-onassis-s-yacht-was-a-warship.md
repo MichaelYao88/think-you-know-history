@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 104
 tier: A
+theme: money
+tags:
+- money
 sources: Christina O history; naval records; Onassis biographies.
 ---
 

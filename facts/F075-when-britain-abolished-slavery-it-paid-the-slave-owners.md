@@ -5,6 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 75
 tier: A
+theme: empire
+tags:
+- empire
 sources: UK Treasury records; UCL Legacies of British Slave-ownership.
 ---
 

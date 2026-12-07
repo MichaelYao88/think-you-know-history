@@ -6,6 +6,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 97
 tier: A
+theme: system
+tags:
+- system
 sources: LAmag, 2018; Atlas Obscura; The New Yorker, 2022; CLUI.
 ---
 

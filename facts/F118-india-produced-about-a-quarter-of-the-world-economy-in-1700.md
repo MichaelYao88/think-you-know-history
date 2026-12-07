@@ -5,6 +5,9 @@ chapter: Part I — Empire and the Ledger
 book: receipts
 order: 118
 tier: A
+theme: empire
+tags:
+- empire
 sources: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India;
   standard histories of the East India Company.
 ---

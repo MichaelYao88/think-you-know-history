@@ -5,6 +5,9 @@ chapter: Filler, for When You Need It
 book: stocking
 order: 106
 tier: A
+theme: money
+tags:
+- money
 sources: Carnegie Corporation; biographies.
 ---
 

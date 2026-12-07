@@ -5,6 +5,9 @@ chapter: Part One B — Stocking Extras
 book: extras
 order: 170
 tier: A
+theme: other
+tags:
+- other
 sources: MythBusters, 2012; naval architecture analyses.
 ---
 

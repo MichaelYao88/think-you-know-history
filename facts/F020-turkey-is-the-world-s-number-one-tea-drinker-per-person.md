@@ -5,6 +5,9 @@ chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 20
 tier: A
+theme: food
+tags:
+- food
 sources: International Tea Committee; Turkish Ministry of Agriculture; BBC Türkçe;
   Anadolu Agency.
 ---

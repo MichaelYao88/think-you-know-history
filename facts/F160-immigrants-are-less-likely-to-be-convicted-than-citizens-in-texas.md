@@ -5,6 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 160
 tier: A
+theme: us-history
+tags:
+- us-history
 sources: Cato Institute analysis of Texas DPS data.
 ---
 

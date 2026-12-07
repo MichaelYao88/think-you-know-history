@@ -5,6 +5,10 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 24
 tier: A
+theme: food
+tags:
+- food
+- words
 sources: Oxford English Dictionary; Andrew F. Smith, Pure Ketchup.
 ---
 

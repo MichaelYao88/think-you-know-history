@@ -5,6 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 145
 tier: A
+theme: myths
+tags:
+- myths
 sources: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid
   Empire.
 ---

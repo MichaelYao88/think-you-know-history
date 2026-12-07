@@ -5,6 +5,10 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 152
 tier: A
+theme: food
+tags:
+- food
+- us-history
 sources: Italian regional cookery; immigration history.
 ---
 
