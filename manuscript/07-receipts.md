@@ -324,25 +324,45 @@ The most quoted verse is an edit.
 
 *Receipt: textual criticism; earliest Gospel manuscripts.*
 
+### Zoroastrianism gave the world the cosmic duel between good and evil
+
+Zoroastrianism is one of the oldest surviving religions built around a single good god and a single evil adversary. It was founded by Zarathustra (Zoroaster), whose dates are disputed — somewhere between 1500 and 600 BCE.
+
+The theology: Ahura Mazda, the wise lord, is the source of all good. Angra Mainyu (Ahriman), the destructive spirit, is his adversary. The world is a battlefield between truth (*asha*) and lie (*druj*). Humans have free will and must choose. At the end there is a final judgment, a resurrection of the dead, and the renovation of the world (*Frashokereti*).
+
+That package — cosmic dualism, free will, judgment, resurrection, heaven and hell, a savior — is strikingly close to the later Abrahamic religions. The question is how much came from Persia and how much developed independently.
+
+The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Great took Babylon in 539 BCE and let the Jews return to Jerusalem. For two centuries, Judaism lived inside a Persian world.
+
+*Receipt: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid Empire.*
+
 ### R32. Satan was a prosecutor
 
 In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
 
-He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. The dualistic devil — God's enemy, ruler of hell — develops later, partly under Persian influence during and after the exile.
+He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. He is not the devil yet: he has a job, and he works for God.
 
-The devil is a later character.
+The shift is visible in a small textual detail. In 2 Samuel 24:1, God incites David to take a census. In 1 Chronicles 21:1, written later, it is "Satan" who incites him. The adversary has become an independent agent.
 
-*Receipt: Job 1–2; Zechariah 3.*
+In the Second Temple period, the figure grows. 1 Enoch and Jubilees develop a demonology with named leaders. The Dead Sea Scrolls describe a world divided between the spirit of light and the spirit of darkness, led by Belial. By the New Testament, Satan is the tempter, the ruler of demons, and the enemy of God.
+
+That arc — prosecutor to prince of darkness — is the story of how the ultimate evil entered the Abrahamic imagination. Persian dualism is one of the forces behind it.
+
+*Receipt: Job 1–2; Zechariah 3; 1 Chronicles 21:1; 1 Enoch; Jubilees; Dead Sea Scrolls.*
 
 ### R33. Israel was not always monotheistic
 
 Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
 
-Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon. The exile sharpened the idea that Yahweh was the only god, not just the national one.
+Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon — "the divine council," "the sons of God," the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
+
+The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
+
+How much was borrowed is debated. Some scholars argue for direct Zoroastrian influence on resurrection, judgment, and the figure of Satan. Others say the ideas developed internally and the parallels are coincidental or later. The safe statement: Judaism adapted and transformed ideas from its imperial neighbours, as every religion does.
 
 The exile did not invent monotheism. It sharpened it.
 
-*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions.*
+*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.*
 
 ### R34. Hell developed later
 

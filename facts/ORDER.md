@@ -109,31 +109,32 @@
 107. F107 — Pocahontas was kidnapped, held for ransom, and never returned
 108. F108 — Squanto
 109. F109 — "Let he who is without sin" is a later addition
-110. F110 — Satan was a prosecutor
-111. F111 — Israel was not always monotheistic
-112. F112 — Hell developed later
-113. F113 — The US prison population
-114. F114 — A quarter of cowboys may have been Black
-115. F115 — The Liberty Bell got its name from abolitionists
-116. F116 — Italians use less garlic than you think
-117. F117 — Betsy Ross probably didn't make the first flag
-118. F118 — "In God We Trust" became the motto in 1956
-119. F119 — The Pledge of Allegiance was written in 1892
-120. F120 — The national anthem is set to a drinking song
-121. F121 — Cinco de Mayo is not Mexican Independence Day
-122. F122 — Texas and California were Mexico
-123. F123 — Canada tops cannabis; Australia tops cocaine
-124. F124 — Immigrants are less likely to be convicted than citizens — in Texas
-125. F125 — China's population is projected to roughly halve by 2100
-126. F126 — Revelation is apocalyptic literature about Rome
-127. F127 — The Trinity is not stated in the Bible
-128. F128 — The canon was contested
-129. F129 — There is no "original" Bible
-130. F130 — December 25 is not in the Bible
-131. F131 — The Library of Alexandria did not burn in one fire
-132. F132 — Romans had public toilets
-133. F133 — The Titanic door could have held both of them
-134. F134 — Pearl Harbor compressed and invented its timeline
-135. F135 — Ada Lovelace wrote the first published algorithm — with a caveat
-136. F136 — Did Asian American women vote for Trump more than Asian American men?
-137. F137 — Samar: the "sex for food" claim
+110. F110 — Zoroastrianism gave the world the cosmic duel between good and evil
+111. F111 — Satan was a prosecutor
+112. F112 — Israel was not always monotheistic
+113. F113 — Hell developed later
+114. F114 — The US prison population
+115. F115 — A quarter of cowboys may have been Black
+116. F116 — The Liberty Bell got its name from abolitionists
+117. F117 — Italians use less garlic than you think
+118. F118 — Betsy Ross probably didn't make the first flag
+119. F119 — "In God We Trust" became the motto in 1956
+120. F120 — The Pledge of Allegiance was written in 1892
+121. F121 — The national anthem is set to a drinking song
+122. F122 — Cinco de Mayo is not Mexican Independence Day
+123. F123 — Texas and California were Mexico
+124. F124 — Canada tops cannabis; Australia tops cocaine
+125. F125 — Immigrants are less likely to be convicted than citizens — in Texas
+126. F126 — China's population is projected to roughly halve by 2100
+127. F127 — Revelation is apocalyptic literature about Rome
+128. F128 — The Trinity is not stated in the Bible
+129. F129 — The canon was contested
+130. F130 — There is no "original" Bible
+131. F131 — December 25 is not in the Bible
+132. F132 — The Library of Alexandria did not burn in one fire
+133. F133 — Romans had public toilets
+134. F134 — The Titanic door could have held both of them
+135. F135 — Pearl Harbor compressed and invented its timeline
+136. F136 — Ada Lovelace wrote the first published algorithm — with a caveat
+137. F137 — Did Asian American women vote for Trump more than Asian American men?
+138. F138 — Samar: the "sex for food" claim
