@@ -13,4 +13,6 @@ For a rich country, unusually.
 
 The US child homicide rate is about 4 to 5 per 100,000 children aged 0–19 — several times Western Europe's, and well above Russia's or China's. But the hemisphere matters more: Latin America's adolescent homicide rate is about 22 per 100,000. America is an outlier among rich countries and unremarkable next to its neighbours.
 
+![Child homicide rate by region](../assets/charts/child-homicide.svg)
+
 And the average hides a gap. UNICEF notes that Black adolescent boys in the US are killed at nearly nineteen times the rate of white adolescent boys. If that rate were applied nationwide, the United States would be one of the ten most deadly countries in the world. Guns are the main difference between the US and its rich-country peers.

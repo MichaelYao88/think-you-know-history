@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Georgia, serif">
+  <rect width="720" height="440" fill="#fbf9f4"/>
+  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Child homicide rate by region</text>
+  <text x="24" y="54" font-size="13" fill="#666">Deaths per 100,000 adolescents aged 10–19, 2015</text>
+  <g font-size="12.5" fill="#222">
+    <text x="24" y="94">Western Europe</text>
+    <text x="24" y="132">Eastern Europe &amp; Central Asia</text>
+    <text x="24" y="170">East Asia &amp; Pacific</text>
+    <text x="24" y="208">South Asia</text>
+    <text x="24" y="246">Middle East &amp; North Africa</text>
+    <text x="24" y="284" font-weight="bold">North America</text>
+    <text x="24" y="322">Eastern &amp; Southern Africa</text>
+    <text x="24" y="360">West &amp; Central Africa</text>
+    <text x="24" y="398">Latin America &amp; Caribbean</text>
+  </g>
+  <g>
+    <rect x="230" y="80"  width="8"   height="20" fill="#9aa7b8"/>
+    <rect x="230" y="118" width="28"  height="20" fill="#9aa7b8"/>
+    <rect x="230" y="156" width="30"  height="20" fill="#9aa7b8"/>
+    <rect x="230" y="194" width="40"  height="20" fill="#9aa7b8"/>
+    <rect x="230" y="232" width="62"  height="20" fill="#9aa7b8"/>
+    <rect x="230" y="270" width="72"  height="20" fill="#c9353a"/>
+    <rect x="230" y="308" width="82"  height="20" fill="#9aa7b8"/>
+    <rect x="230" y="346" width="107" height="20" fill="#9aa7b8"/>
+    <rect x="230" y="384" width="440" height="20" fill="#9aa7b8"/>
+  </g>
+  <g font-size="11.5" fill="#333" font-variant-numeric="tabular-nums">
+    <text x="248" y="95">0.4</text>
+    <text x="268" y="133">1.4</text>
+    <text x="270" y="171">1.5</text>
+    <text x="280" y="209">2.0</text>
+    <text x="302" y="247">3.1</text>
+    <text x="312" y="285" font-weight="bold">3.6</text>
+    <text x="322" y="323">4.1</text>
+    <text x="347" y="361">5.4</text>
+    <text x="680" y="399">22.1</text>
+  </g>
+  <line x1="230" y1="72" x2="230" y2="410" stroke="#ccc" stroke-width="1"/>
+  <text x="24" y="432" font-size="10.5" fill="#777">Source: UNICEF, A Familiar Face (2017), based on WHO Global Health Estimates. North America is dominated by the United States.</text>
+</svg>
