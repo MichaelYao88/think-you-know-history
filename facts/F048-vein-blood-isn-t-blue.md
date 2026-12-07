@@ -10,4 +10,4 @@ sources: standard physiology.
 
 It is dark red. Veins look blue because of how light interacts with skin.
 
-The blue appearance comes from the way different wavelengths of light penetrate and scatter in tissue. The blood inside is never blue.
+The blue appearance comes from the way different wavelengths of light penetrate and scatter in tissue. Red light is absorbed; blue light scatters back. The blood inside is never blue.

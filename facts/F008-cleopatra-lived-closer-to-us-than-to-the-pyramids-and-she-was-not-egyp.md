@@ -15,4 +15,4 @@ Do the subtraction. About 2,530 years separate the pyramid from Cleopatra. About
 
 By the time Cleopatra was born, the Great Pyramid was already older than the Roman Republic would ever be. There were tourist guides at Giza in her lifetime. People climbed it. Someone had already carved graffiti inside it.
 
-She was Macedonian Greek, a Ptolemy, and the first of her line to learn Egyptian. The last pharaoh was a Greek.
+Alexandria, her capital, was one of the largest cities in the world — perhaps 300,000 people, a lighthouse, a library, and a harbour that connected the Mediterranean to the Nile. She spoke several languages. She was Macedonian Greek, a Ptolemy, and the first of her line to learn Egyptian. The last pharaoh was a Greek.

@@ -11,4 +11,4 @@ sources: Conan Doyle, the complete Sherlock Holmes canon; The Return of Sherlock
 
 Sherlock Holmes says "elementary" and he says "my dear Watson," but he never says them together in that order in Conan Doyle's canon.
 
-The exact phrase appears in the 1929 sound film *The Return of Sherlock Holmes*, and it was fixed in the public memory by the 1930s–40s radio and film versions. The screen wrote the line the books never did.
+The exact phrase appears in the 1929 sound film *The Return of Sherlock Holmes*, and it was fixed in the public memory by the 1930s–40s radio and film versions. Basil Rathbone and Nigel Bruce made it a staple. The screen wrote the line the books never did.

@@ -14,3 +14,5 @@ sources: Tony Mendez, The Master of Disguise; CIA declassified account; contempo
 Mendez was Mexican-American. Ben Affleck cast himself.
 
 Why hide his race? The film was built around a movie star, and the studio system defaults to white leads. The real Mendez was of Mexican descent, and the operation was a joint US-Canadian effort. The film also compresses the timeline and gives Canada more credit than it had.
+
+The hostages were released in January 1981, minutes after Ronald Reagan was inaugurated, under the Algiers Accords.

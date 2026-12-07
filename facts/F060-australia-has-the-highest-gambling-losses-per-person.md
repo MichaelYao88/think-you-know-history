@@ -10,4 +10,4 @@ sources: H2 Gambling Capital; national gambling statistics.
 
 By a wide margin. The measure is losses, not winnings, which is the only measure that matters.
 
-Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The result is that the house wins more per person there than anywhere else.
+Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The result is that the house wins more per person there than anywhere else. The pokies are the biggest source: they are in almost every pub and club.

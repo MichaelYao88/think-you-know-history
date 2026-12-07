@@ -10,4 +10,4 @@ sources: Hughes estate records; contemporaneous reporting.
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
-The estate took years to settle. The institute became one of the largest medical philanthropies in the world.
+Hughes was an aviator, filmmaker, and industrialist who became a recluse. The estate took years to settle. The institute became one of the largest medical philanthropies in the world.

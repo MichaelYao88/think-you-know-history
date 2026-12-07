@@ -9,3 +9,5 @@ sources: Einstein Papers Project; biographical scholarship.
 ---
 
 There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics.
+
+The letters show a shared intellectual life, not a ghostwritten physics.

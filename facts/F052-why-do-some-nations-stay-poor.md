@@ -12,6 +12,6 @@ The most influential recent answer is from Daron Acemoglu and James Robinson: in
 
 They explicitly reject the idea that it is luck or geography alone. That is their thesis, and it is a serious one. It explains a lot: why some former colonies diverged, why some resource-rich countries stagnate, why some poor countries grow fast when their rules change.
 
-The critique is where it gets interesting. If institutions explain prosperity, what happens when a stronger country overthrows another country's institutions? Iran in 1953. Guatemala in 1954. Chile in 1973. The critics — Ha-Joon Chang and the dependency school, among others — say the theory is too focused on internal rules and too quiet about external power.
+Their examples: South Korea vs. North Korea, West Germany vs. East Germany, the US-Mexico border. Same geography, same people, different institutions. The critics — Ha-Joon Chang and the dependency school, among others — say the theory is too focused on internal rules and too quiet about external power. Iran in 1953, Guatemala in 1954, Chile in 1973.
 
 Both things can be true. A country's institutions matter, and a foreign power can smash them.

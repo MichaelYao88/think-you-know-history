@@ -11,3 +11,5 @@ sources: history of mathematics; al-Khwarizmi.
 Arab and Persian scholars, including al-Khwarizmi, carried them to the West. The word "algorithm" comes from his name.
 
 The numerals — including the zero — were developed in India and spread through the Islamic world. Europe learned them from Arab scholars, and called them "Arabic" because that is where they came from, not where they were invented.
+
+The zero was the breakthrough: a placeholder that made positional notation work. Without it, arithmetic stays clumsy.

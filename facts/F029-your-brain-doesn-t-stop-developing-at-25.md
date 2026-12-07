@@ -10,4 +10,4 @@ sources: Somerville, Frontiers for Young Minds, 2016; developmental neuroscience
 
 The "25" figure comes from a misreading of studies on prefrontal cortex myelination. Those studies found that one process — the insulation of certain nerve fibres — continues into the mid-twenties. They did not find a switch that flips off.
 
-Brain development is gradual and lifelong. The brain changes with learning, with injury, with practice, with age. There is no switch that flips off at 25.
+What actually happens: the prefrontal cortex, which handles planning and impulse control, matures later than the rest of the brain. Myelination improves the speed and efficiency of connections. But the brain keeps changing with learning, injury, practice, and age. There is no switch that flips off at 25.

@@ -9,3 +9,5 @@ sources: Stevens, Carnegie Institution, 1905.
 ---
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
+
+She worked with mealworms, and her breeding experiments showed the pattern.

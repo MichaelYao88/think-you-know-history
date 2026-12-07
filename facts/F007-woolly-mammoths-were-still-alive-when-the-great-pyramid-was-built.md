@@ -12,4 +12,4 @@ A dwarf population of mammoths survived on Wrangel Island, off Siberia, until ab
 
 That means the pyramid is older than the last mammoths — by about five centuries. For the whole life of the Old Kingdom, there were still mammoths walking around on an Arctic island.
 
-They were not the giant mammoths of the Ice Age. They were dwarfs, isolated by rising seas, probably inbred, probably a few hundred animals at most. The last one died around the time the first cities of the Indus Valley were taking shape.
+They were not the giant mammoths of the Ice Age. They were dwarfs, isolated by rising seas, probably inbred, probably a few hundred animals at most. Wrangel was cut off from the mainland about 10,000 years ago; the mammoths shrank in isolation. The last ones died around the time the first cities of the Indus Valley were taking shape, probably after humans reached the island.

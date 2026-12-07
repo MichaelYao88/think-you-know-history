@@ -12,4 +12,6 @@ Mali in the fourteenth century sat across the trans-Saharan trade. The routes ra
 
 Mali taxed the caravans. Musa also owned gold directly, and he spent it on a scale that startled the Mediterranean world. On his hajj in 1324, he gave away so much gold in Cairo that the market reportedly collapsed for years.
 
+The caravan was enormous: thousands of people, camels, and supplies, moving across the desert in stages. The gold came from mines in the south; the salt came from the Sahara, where it was scarce and essential. Mali sat in the middle and took a cut of both.
+
 The fortune was not luck. It was geography plus control of a choke point.
