@@ -9,7 +9,9 @@ sources: social histories of music; Tin Pan Alley and sheet-music history; Steve
   Mithen, The Singing Neanderthals.
 ---
 
-Before the phonograph, if you wanted music, you made it. People sang at work, in church, at home, at school, and in the street. Work songs set the pace for hauling, harvesting, and rowing. Hymns were sung by congregations, not listened to. Parlour songs were sung around a piano. Lullabies were sung by parents, not played from a speaker.
+Before the phonograph, if you wanted music, you made it. People sang all the time. After dinner, families would get together and just sing — no recording, no audience, no stage.
+
+They sang at work, in church, at home, at school, and in the street. Work songs set the pace for hauling, harvesting, and rowing. Hymns were sung by congregations, not listened to. Parlour songs were sung around a piano. Lullabies were sung by parents, not played from a speaker.
 
 The piano was a household appliance. Sheet music was a mass market: Tin Pan Alley publishers churned out songs for people to play and sing themselves. A family evening might be a few people around an instrument, making harmony.
 
