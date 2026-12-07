@@ -10,6 +10,6 @@ sources: UNESCO; Guinness World Records.
 
 She founded al-Qarawiyyin in Fez in 859. UNESCO and Guinness recognise it as the oldest continuously operating university in the world.
 
-She used her inheritance to build a mosque and a school, and the school grew into a centre of learning. The institution is still there. The university predates Oxford by about two centuries.
+She was the daughter of a wealthy merchant, and she used her inheritance to build a mosque and a school. The school grew into a centre of learning, with teaching in theology, law, grammar, and astronomy.
 
-The original campus was a mosque with a library; the teaching grew around it. The library is still one of the oldest in the world.
+The original campus was a mosque with a library; the teaching grew around it. The library is still one of the oldest in the world. The university predates Oxford by about two centuries.

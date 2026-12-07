@@ -16,7 +16,9 @@ The 7,000 cars are a rounding error on the balance sheet.
 
 The sultanate was abolished in November 1922. The BBC was founded in October 1922.
 
-It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was born from the wreckage.
+At its height, the empire stretched from Budapest to Basra, ruled Jerusalem for four centuries, and was the great rival of Habsburg Europe. By 1922 it was a rump state. The last sultan, Mehmed VI, left Istanbul on a British warship.
+
+It had railways, telegraphs, a parliament, and a role in the First World War. It was on the losing side. The peace settlement dismantled it, and the Turkish republic was declared in 1923.
 
 The empire had been shrinking for a century as nationalism pulled its European provinces away. The First World War finished it.
 

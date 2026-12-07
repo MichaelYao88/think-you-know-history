@@ -88,11 +88,13 @@ Dyer was removed from command but not prosecuted. The Hunter Commission criticis
 
 It happened during the Second World War. Policy and war logistics were major factors.
 
-The Japanese had taken Burma, cutting off rice imports. The British colonial government prioritised military needs and the cities. Rice was diverted, hoarded, and priced out of reach. Cyclones and crop failures made it worse. People died in the streets of Calcutta and in the villages.
+The Japanese had taken Burma, cutting off rice imports. In 1942, the British colonial government launched a "denial policy" in Bengal — destroying boats and rice stocks to deny them to a possible Japanese invasion. That removed the transport and reserves that rural people depended on.
 
-Winston Churchill's government refused repeated requests for food relief. The famine was not a natural disaster. It was a distribution failure with a body count.
+Then the military took priority. Rice was diverted to the army and the cities. Hoarding and price rises put food out of reach. A cyclone and crop failures made it worse. People died in the streets of Calcutta and in the villages.
 
-*Receipt: Famine inquiry commission, 1945; modern scholarship.*
+Winston Churchill's government refused repeated requests for food relief. The Famine Inquiry Commission reported in 1945. The famine was not a natural disaster. It was a distribution failure with a body count.
+
+*Receipt: Famine Inquiry Commission, 1945; modern scholarship on the Bengal famine.*
 
 ## Part II — Coups and Client States
 
@@ -124,11 +126,13 @@ The company's history is the history of the coup in corporate form.
 
 The CIA overthrew elected president Jacobo Árbenz after his land reform took unused land from the United Fruit Company. The operation was code-named PBSuccess.
 
-Árbenz had legalised the Communist Party and redistributed uncultivated land, including United Fruit's holdings. The company lobbied Washington; the Eisenhower administration saw a Soviet foothold. The CIA trained and supplied a small exile force, ran propaganda, and bombed the capital. Árbenz resigned.
+Árbenz's Decree 900 in 1952 expropriated unused land and distributed it to peasants. United Fruit lost about 400,000 acres; the compensation was based on the company's own tax valuation, which it had undervalued. The company lobbied Washington. The Eisenhower administration saw a Soviet foothold.
+
+The CIA spent a few million dollars, trained a small exile force under Castillo Armas, ran a radio propaganda campaign, and bombed the capital. Árbenz resigned in June 1954. Castillo Armas took power, reversed the land reform, and the country slid into a civil war that killed about 200,000 people.
 
 The banana company was a foreign policy actor.
 
-*Receipt: CIA declassified history; PBSuccess files.*
+*Receipt: CIA declassified history; PBSuccess files; Nick Cullather, Secret History.
 
 ### R12. The coup led to a civil war that killed about 200,000
 
@@ -176,7 +180,7 @@ The phrase is the policy in plain language.
 
 Marcos, Mobutu, and Suharto are consistently at the top of Transparency International-style lists of leaders who stole the most. All three were US-backed.
 
-Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates of their stolen wealth vary wildly — tens of billions in some accounts. All three were Cold War allies.
+Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates vary wildly: Marcos is often put at $5–10 billion, Mobutu at around $5 billion, Suharto at $15–35 billion. All three were Cold War allies.
 
 The list is about theft. The pattern is about sponsorship.
 
@@ -228,7 +232,9 @@ Other armies had their own codes. The Chinese People's Liberation Army's "Three 
 
 J. Robert Lilly estimates about 3,500 cases of rape by US soldiers in France during the liberation. It is documented history, not a claim about national character.
 
-The rapes occurred during the advance after D-Day, often in rural areas. Many were committed by soldiers who were not caught; courts-martial were rare, and punishments were light. Lilly's estimate comes from military records and local archives.
+The rapes occurred during the advance after D-Day, often in rural Normandy villages. Many were committed by soldiers who were never caught; courts-martial were rare, and punishments were light. A few men were executed; most were not.
+
+Lilly's estimate comes from military records and local archives. The French cases are part of a wider pattern: where armies are stationed, sexual violence follows, and the record is usually kept by the occupying force.
 
 Liberation and occupation can be the same experience.
 
@@ -238,7 +244,9 @@ Liberation and occupation can be the same experience.
 
 He later wrote that Japan was already defeated and that using the bomb was unnecessary.
 
-Eisenhower was Supreme Allied Commander in Europe, not in the Pacific, but he was briefed on the bomb. In *Mandate for Change*, he recalled telling Stimson that Japan was already defeated and that dropping the bomb was unnecessary. His view was moral and military: the surrender was inevitable.
+Eisenhower was Supreme Allied Commander in Europe, not in the Pacific, but he was briefed on the bomb. In *Mandate for Change*, he recalled telling Secretary of War Henry Stimson that Japan was already defeated and that dropping the bomb was unnecessary.
+
+His view was moral and military: the surrender was inevitable, and the bomb was not needed to force it. Other commanders disagreed, and the debate is still live.
 
 The military consensus was not unanimous.
 
@@ -248,7 +256,9 @@ The military consensus was not unanimous.
 
 Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation."
 
-Grant served under Zachary Taylor and later wrote that the war was a land grab driven by slavery. The US annexed Texas, provoked a border clash, and took California and the Southwest. Grant's memoirs are one of the most quoted indictments of the war by a participant.
+Grant served under Zachary Taylor in the battles of Palo Alto and Resaca de la Palma, and later under Winfield Scott in the march to Mexico City. He saw the war from the inside. In his memoirs he wrote that the war was a land grab driven by slavery — the annexation of Texas, the border clash, the seizure of California and the Southwest.
+
+The US won every major battle and took half of Mexico. Grant's memoirs are one of the most quoted indictments of the war by a participant.
 
 The general who won it condemned it.
 
