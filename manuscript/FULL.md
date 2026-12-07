@@ -213,7 +213,7 @@ The fortune moved. The address did not. There is a whole philosophy in that, and
 
 In 1977, Susan Buffett moved from Omaha to San Francisco. She did not divorce him. She introduced him to Astrid Menks, a waitress at a French café, who became his companion.
 
-For decades, the three were a close, well-known trio. Susan and Astrid were friendly. Susan reportedly approved of the arrangement. When Susan died in 2004, Buffett married Astrid, in 2006, at a ceremony so small that some of his children reportedly learned about it afterward.
+For decades, the three were a close, well-known trio. Susan and Astrid were friendly. Susan reportedly approved of the arrangement. When Susan died in 2004, Buffett married Astrid in 2006, in a small private ceremony.
 
 Call it what you like. It lasted longer than most marriages, and it was conducted in the open, which is more than can be said for most arrangements among the very rich.
 
@@ -249,7 +249,7 @@ The pleasure boat was a warship. Most luxury is a conversion.
 
 ## 18. Howard Hughes left his fortune to a medical institute — and everyone sued
 
-Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a Mormon gas-station owner from Utah who produced a handwritten will.
+Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
 The estate took years to settle. The institute became one of the largest medical philanthropies in the world.
 
