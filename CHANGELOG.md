@@ -1416,3 +1416,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Lumumba, the Congo's elected prime minister, was killed in 1961 with Belgian complicity; Death toll of the 1965-66 Indonesian killings generally put at about 500,000, with some estimates up to a million (checked via HRW 2017 and historical sources); Marcos fled to Hawaii in 1986 after a popular uprising
 - **Facts removed:** Commentary on estimate variability in the receipt line
 - **Flag for author:** Lumumba's 1961 killing and Belgian complicity, and Marcos's 1986 flight to Hawaii, come from general knowledge and were not checked by search in this session; please confirm.; The wealth estimates for Marcos, Mobutu and Suharto were carried over from the draft and were not re-verified; Transparency International is cited for them in the receipt.; The Indonesian death toll range (about 500,000, possibly up to 1 million) is a historians' consensus range; the 100,000 low estimates are not mentioned.
+
+## 2026-12-08 — R20. Tiger Force and the Winter Soldier hearings (F133)
+
+*Tone: serious (Covers wartime rape, mass killing of civilians and atrocities; kept plainspoken with no humor.)*
+
+- Rewrote every paragraph in plain, straight prose and restructured openings and sentence order.
+- Named the unit (1st Battalion, 327th Infantry, 101st Airborne) and the seven-month span from May 1967.
+- Added the Winter Soldier date and place, the origin of the name, and the Army's 1971-1975 investigation outcome.
+- Removed the reversal phrasing and the evaluative aside about accountability; kept the existing quotes and the Italy and PLA claims.
+- **Facts added:** Tiger Force was a platoon of the 1st Battalion, 327th Infantry, 101st Airborne Division; seven months from May 1967.; Toledo Blade series (2003, Sallah, Weiss, Mahr) won the 2004 Pulitzer Prize for investigative reporting.; Winter Soldier Investigation held in Detroit, January 31 to February 2, 1971; more than 100 veterans testified.; Name borrowed from Thomas Paine's 1776 The American Crisis.; Army investigation 1971-1975 declined prosecution; Kerry testified to the Senate Foreign Relations Committee in April 1971.
+- **Facts removed:** Removed the reversal phrasing that the testimony was public but the accountability was not; replaced with the plain statement that no one was punished.; Dropped the 'Winter Soldier' sentence that only named the hearings without dates or place, replaced by the verified date and location.
+- **Flag for author:** The claim that six soldiers were allowed to resign comes from Nicholas Turse's 2004 summary of the Blade series; the author should check it against the Blade or Sallah and Weiss's book.; I did not verify the Italy/Indian Army accounts or the Asian Age 2019 receipt; they were kept as in the original.; I did not verify the PLA execution detail or the quoted Winter Soldier testimony; both were kept as in the original.; The Pulitzer-winning series was published in October 2003; the article's 2003 date is consistent with that.
