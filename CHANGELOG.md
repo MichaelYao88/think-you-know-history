@@ -574,3 +574,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Closed with a shorter point that filling-between-bread predates the earl, keeping the original conclusion
 - **Facts added:** Edward Gibbon's journal entry of 24 November 1762 is the earliest known use of 'sandwich' for food; Pierre-Jean Grosley's 1770 book (Londres) describes the 24-hour gaming-table story without naming the earl; James Cook named the Sandwich Islands (now Hawaii) after the earl in 1778
 - **Flag for author:** Sandwich family papers in the receipt line is from the original draft and was not checked by me; Grosley's book is generally cited as 1770 (Lausanne edition); the author's visit to London was in 1765. Confirm the edition date if it matters for the book
+
+## 2026-12-08 — Häagen-Dazs isn't European. (F199)
+
+*Tone: playful*
+
+- Reordered the opening around the Bronx origin and the 1950s price war, with a wry note on the Denmark marketing trick
+- Rewrote the naming and branding section as a punchier, conversational passage with a concrete image of the Bronx pint
+- Turned the Frusen Glädjé ending into a court-based story with the judge's own words, replacing the moral summary
+- **Facts added:** First shop opened November 15, 1976, at 120 Montague Street, Brooklyn Heights, and is still operating; Frusen Glädjé is Swedish for 'frozen joy'; the 1980 suit was denied and Judge Duffy noted Häagen-Dazs's own Scandinavian packaging left its 'hands similarly unclean'; Froneri (Nestlé and PAI Partners) licenses the brand in the US and Canada, while General Mills owns it
+- **Facts removed:** Removed the bare claim that General Mills owns the brand internationally, replacing it with the ownership and licensing split
+- **Flag for author:** The $70 million Pillsbury price is widely repeated (New York Almanack, People, Ara), but the 1983 New York Times report said the sum was undisclosed; author should confirm or soften; Mattus's Denmark tribute is his own stated reason, as reported by later sources; kept as 'Mattus said'; Some sources give Reuben's birth year as 1912 or 1913; the year was left out; The 1973 'snob appeal' remark and the Bronx phone-book detail were found but not added (secondhand, via New York Almanack citing Newsday); Receipt line now lists the court opinion, New York Almanack and NYT 1983; the original interview and records citations were kept but not independently verified
