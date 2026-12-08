@@ -839,3 +839,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Updated receipt line to cite the Oxford Classical Dictionary and Merriam-Webster
 - **Facts added:** Office seekers' togas were whitened, reportedly with chalk (Oxford Classical Dictionary, Etymonline, The Atlantic 1988); English adopted 'candidate' around 1600 (Merriam-Webster, Etymonline)
 - **Flag for author:** Chalk whitening is widely repeated but described as 'probably' by Etymonline; the exact bleaching method is not firmly documented, so it is hedged as 'reportedly'. Author may want to confirm or cut.; Oxford Classical Dictionary also notes the official name was petitor and rivals were competitores; not added to keep length down.
+
+## 2026-12-08 — The tongue taste map is fake (F066)
+
+*Tone: playful*
+
+- Rewrote the opening around a concrete image of the pink tongue diagram and the classroom poster, replacing the dry definition-first lead
+- Explained how Boring's normalization of Hänig's graphs made small differences look like zones, in plainer and more conversational prose
+- Replaced the vague modern-research paragraph with a specific 1974 test and a light closing joke, and removed the em-dashes
+- Kept the image line, code comment, heading and core argument unchanged
+- **Facts added:** Hänig's 1901 work was done in Wilhelm Wundt's lab; Boring divided each set of numbers by its maximum before plotting; Arie Haagen-Smit's 1952 Scientific American article helped spread the map (Caltech chemist); Virginia Collings (1974) found all tastes detectable across the tongue
+- **Facts removed:** Removed the vague claim that zones were 'exaggerated almost to the point of fiction' in favour of specific evidence
+- **Flag for author:** Verified via web sources (ORA/Oxford paper, OUP Sensation & Perception essay, Wikipedia, BrainFacts): the Wundt lab link and Haagen-Smit's 1952 Scientific American piece come from secondary sources; check against the primary references before publication; Hänig is described as a doctoral student in some sources and simply as a German scientist in others; the article says 'German doctoral student', confirm if you want it stated; Collings' test sets (sugar, salt, citric acid, two bitter compounds) are from secondary summaries; the 1974 date is from the Wikipedia and Spence sources and should be checked
