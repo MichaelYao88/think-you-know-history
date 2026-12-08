@@ -1127,3 +1127,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code comment, video line and verdict; expanded the receipt to name the sources used
 - **Facts added:** Fugate coined the index in August 2004 after Hurricane Charley, while heading Florida's Division of Emergency Management; Matt Dellinger's 2006 Oxford American piece used Waffle Houses to map Hurricane Katrina damage; Two Waffle Houses in Joplin, Missouri stayed open after the May 2011 tornado
 - **Flag for author:** Facts were checked against the Wikipedia article on the Waffle House Index (which cites the original sources); the web search tool was rate-limited, so the primary sources were not opened directly.; The 'Video: Sam O'Nella Academy, ~14M views' line was kept from the original; the view count and 'Verdict: true' were not verified and may be out of date.; Fugate's later FEMA leadership (2009 to 2017) is stated from general knowledge, not from the fetched page; the author may want to confirm the dates.
+
+## 2026-12-08 — There is an 18-mile wire around Manhattan for one Jewish reason. (F094)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence structure in a dry, conversational voice with a few wry asides
+- Replaced the unsourced cost and funding claim with the verified 1959 city lease and the 2025 sensor count
+- Made the 1905 eruv's Lower East Side-only scope explicit and named its river and elevated-track boundaries
+- Removed em dashes and cliche phrasing; kept title, code line, and core argument
+- **Facts added:** The 1905 eruv covered only the Lower East Side, bounded by rivers and the Third Avenue Elevated; In 1959 a group of rabbis signed a 50-year lease with New York City (renewed 2009, per NY Post); The 2025 sensor system uses 142 sensors (Aware Buildings / JTA)
+- **Facts removed:** Claim that the eruv costs about $200,000 a year, paid by local synagogues with no taxpayer money (could not verify)
+- **Flag for author:** Title says 18 miles, but Aware Buildings and IoT Insider describe the Manhattan eruv as about 25 miles. Title left unchanged as instructed; please check.; The $200,000 annual cost and the no-taxpayer-money claim were not verifiable and were removed. Add back only with a source.; NPR 2019 receipt entry was carried over from the original and was not checked by me.; The 1905 founder is spelled Yehoshua Seigel here; Mintz's dissertation uses Joshua Seigel. Check the author's preferred spelling.; The 'some rabbis considered a generous reading' remark about the elevated tracks is supported by Mintz's account of rabbinic opposition, but is a characterization; confirm it fits the author's framing.
