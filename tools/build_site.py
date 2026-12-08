@@ -111,6 +111,7 @@ BOOK_ORDER = [
     "F068",
     "F069",
     "F070",
+    "F202",
     "F177",
     "F039",
     "F178",
@@ -190,6 +191,7 @@ THEME_OVERRIDES = {
     "F193": "ancient",# wool dog
     "F194": "ancient",# farming wheat
     "F195": "ancient",# founder crops
+    "F202": "body",   # ABCC11 body odor and submarines
     "F197": "food",   # spaghetti by hand
     "F198": "words",  # four-tine fork
     "F199": "food",   # Haagen-Dazs marketing history
