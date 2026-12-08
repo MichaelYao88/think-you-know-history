@@ -1219,3 +1219,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Chisholm Trail, one of the best-known drive routes, ended in Abilene, Kansas; Reeves was hired as a deputy in 1875, among the first Black deputy marshals west of the Mississippi; Indian Territory became the state of Oklahoma in 1907
 - **Facts removed:** Removed the bare 'thousands' arrests claim and replaced it with the more specific 'more than 3,000' as a reported figure
 - **Flag for author:** Web search returned errors (rate limited), so facts were checked against Wikipedia and its cited sources, not independently. Please verify against Art T. Burton's biography or the Encyclopedia of Oklahoma History and Culture.; 'More than 3,000 arrests' comes from some accounts; the figure is commonly cited but not firmly documented. Author should confirm or soften to 'reportedly'.; The 'one in four' cowboy estimate was kept from the original; I could not verify its source in this session.; Lone Ranger link: the article says it is a popular claim, not documented. Wikipedia describes Reeves as one possible inspiration, which matches this wording.; The receipt line was missing a closing asterisk and now has one; I added the Encyclopedia of Oklahoma History and Culture as a source for the Reeves entry.
+
+## 2026-12-08 — S3. The Pledge of Allegiance is pretty recent (F154)
+
+*Tone: playful*
+
+- Reopened with the Bellamy résumé angle and cut the original's dashed aside
+- Rebuilt the middle paragraph around the 1892 flag-sales promotion, with a light joke about the 15-second design
+- Added the 1923 wording change and the Cold War motive for "under God"
+- Tightened the closing into a plain, non-moralizing paragraph and updated the receipt line
+- **Facts added:** Pledge first recited in schools on October 12, 1892; Bellamy designed the pledge to take about 15 seconds; 1923 National Flag Conference changed "my Flag" to "the Flag of the United States" (for foreign-born pupils); "Under God" added partly as a Cold War contrast with communist state atheism; Eisenhower signed on June 14, 1954
+- **Facts removed:** Original article's dash-set aside about the Youth's Companion
+- **Flag for author:** Authorship of the 1892 pledge is disputed: a 2022 account by Fred Shapiro and Barry Popik credits a 13-year-old Kansas schoolboy, Frank E. Bellamy, with a near-identical text. Article still names Francis Bellamy as author; author may want a caveat.; Receipt line cites Wikipedia as a source for the added facts; verify against primary sources (Congressional Record, Smithsonian) before publication.; Knights of Columbus role is stated as a campaign for the change, as in the original; the exact 1951-53 chronology was not added.

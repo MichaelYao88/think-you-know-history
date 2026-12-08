@@ -27,11 +27,13 @@ The phrase had appeared on coins since the Civil War — on the two-cent piece i
 ### S3. The Pledge of Allegiance is pretty recent
 <!-- code: F154 -->
 
-Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
+Francis Bellamy was a Baptist minister and a Christian socialist, which is not the résumé you'd expect from the author of a patriotic oath. The words "under God" did not join the pledge until 1954.
 
-Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Companion* — to sell flags to schools for the 400th anniversary of Columbus. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus (a Catholic fraternal-benefit society).
+Bellamy wrote the original in 1892 as a promotion for the *Youth's Companion*, a children's magazine that wanted to sell flags to schools for the 400th anniversary of Columbus. He designed it to take about 15 seconds, roughly the attention span of a kid in the back row, and it was first recited in schools on October 12, 1892. The original salute, a raised arm turned palm up, was dropped during the Second World War because it looked too much like a fascist salute. Even the wording wobbled. In 1923 "my Flag" became "the Flag of the United States," so that foreign-born pupils wouldn't mix up their loyalties.
 
-*Receipt: Bellamy's original text; 1954 congressional record.*
+"Under God" arrived during the Cold War, when Americans wanted to set themselves apart from the state atheism of communist countries. The Knights of Columbus pushed for the change, and President Eisenhower signed it into law on Flag Day, June 14, 1954.
+
+*Receipt: Bellamy's original text; 1954 congressional record; Wikipedia, "Pledge of Allegiance" (1892 first use, 15-second design, 1923 wording change, Cold War context).*
 
 ### S4. The US national anthem is set to a drinking song
 <!-- code: F155 -->
