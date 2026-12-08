@@ -689,3 +689,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Removed em dashes and shifted sentence lengths to read less templated
 - **Facts added:** The 25 figure traces to MRI studies led by Jay Giedd at the US National Institute of Mental Health, which followed participants only until about age 20; A 2025 lifespan brain-development study found its closest turning point to adulthood came around age 32, marking a shift in focus rather than a finish line
 - **Flag for author:** Journal for the 2025 lifespan study is inconsistent across sources (NPR says Nature; Daily UW says Nature Communications). Not named in the text; author should confirm and add a receipt if wanted.; The age-32 turning point comes from press coverage (NPR, Daily UW) rather than the paper itself; author should check against the original study.; The Time magazine detail about Giedd's 25 comment was left out as not fully verified.; Receipt line left unchanged; no new citation added for the 2025 study because its exact reference could not be confirmed.
+
+## 2026-12-08 — Vikings never wore horned helmets (F045)
+
+*Tone: playful*
+
+- Reopened with a concrete image of the horned Viking and the opera-house origin, instead of a flat definition
+- Rewrote the Gjermundbu paragraph around the grave goods and the owner's wealth, with a dry closing line about antlers
+- Replaced the 'did wear / did not wear' reversal with a plain account of the costume origin
+- Added the Viksø bronze helmets as the real ancestor of the horn idea, and updated the receipt
+- **Facts added:** Gjermundbu helmet made c. 950 to 975 CE (source gives this range; article previously said about 970); Gjermundbu grave contained chain mail, sword, spears and axes, indicating a high-status burial; Viksø horned bronze helmets found in a Danish peat bog in 1942, radiocarbon-dated to c. 900 BCE (Vandkilde et al., Praehistorische Zeitschrift, 2021); Doepler's helmets premiered at Bayreuth in 1876
+- **Facts removed:** Exact 'about 970 CE' date replaced by the documented 950 to 975 range; Original 'spectacle guard' wording replaced by 'guard for the eyes and nose' (same object, plainer description)
+- **Flag for author:** Viksø helmets date to c. 900 BCE, so 'roughly 1,700 years older than the first Vikings' is my arithmetic (Vikings from c. 793 CE); the author may prefer 'more than 1,500 years' as in Live Science's wording; Receipt now cites Vandkilde et al., Praehistorische Zeitschrift, 2021 for the Viksø dating; verified via Live Science and Snopes coverage, but the author should check the original paper citation; Gjermundbu grave goods list (chain mail, sword, spears, axes) comes from the museum summary; the original 'Museum of Cultural History, Oslo' receipt was kept as the author supplied it
