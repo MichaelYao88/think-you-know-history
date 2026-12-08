@@ -515,3 +515,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** 1888 Ottoman tea trial in Bursa with Japanese seedlings failed on local conditions; Coffee supply via Yemen was disrupted after the empire's collapse; First tea factory in Rize opened in 1947 (replaces 'state tea company in 1947')
 - **Facts removed:** 'State tea company' in 1947 (sources show a factory, not a company; the state enterprise came later, 1971/1973)
 - **Flag for author:** Bursa 1888 trial, Law 407 (1924) and 1947 Rize factory checked against tb.org.tr and Wikipedia; Wikipedia's Bursa failure cause is worded as 'land unsuitable', tb.org.tr as 'ecological conditions', so the cause is stated generally; Per-capita 3.16 kg, 96% daily drinkers, and 245 million cups/day were kept from the draft and not independently re-verified; author should check against the current ITC/source figures; Added 'Turkish Tea Board' and 'Wikipedia' to the receipt line; the Wikipedia article itself carries citation-needed tags on some claims, so the author may want a stronger source
+
+## 2026-12-08 — The Guillotine (F021)
+
+*Tone: serious (Article covers state executions and mass killing during the Reign of Terror; kept a plainspoken tone with no jokes.)*
+
+- Reopened with the pre-guillotine execution methods and Guillotin's 1789 proposal, and clarified that he did not build the machine
+- Added the first use (Pelletier, 25 April 1792) and Guillotin's natural death in 1814
+- Replaced the vague last-use line with the 10 September 1977 date and Djandoubi's case
+- Rewrote sentences for a plainer, less formulaic voice and removed the 'equal-opportunity death' framing
+- **Facts added:** Guillotin proposed the reform on 10 October 1789 in the National Assembly; the machine was designed by Antoine Louis and built by Tobias Schmidt; First execution by guillotine: Nicolas Jacques Pelletier, a highwayman, 25 April 1792, Paris; Last execution in France: Hamida Djandoubi, 10 September 1977, Marseille; abolition law dated October 1981
+- **Facts removed:** Removed the 'equal-opportunity death' phrase and the claim that the device was 'designed in 1792' (it was proposed in 1789 and first used in 1792)
+- **Flag for author:** Execution totals (about 17,000 guillotined; up to 40,000 total Terror deaths; more than 2,600 in Paris) were kept from the draft and not verified against a specific source; the 40,000 figure may include non-guillotine deaths, so the author should confirm the wording; The 63 percent public support figure for 1981 was kept from the draft and not verified; The 1939 last public execution date was kept from the draft and not verified in this check (commonly given as the Eugen Weidmann execution, June 1939); Vendors selling printed lists of the condemned was kept from the draft and not verified; Guillotin's death year (1814) and natural-causes detail were taken from general references and should be checked if the author wants a citation; Receipt line was extended with the UPI archive piece (9 July 1981), which was checked; the 1981 abolition law date (9 October 1981) was taken from the French legal sources found in search
