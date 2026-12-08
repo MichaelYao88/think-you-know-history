@@ -1058,3 +1058,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Added the claim that no other animal is known to produce cube droppings, stated as a hedged 'as far as anyone has found'
 - **Facts added:** Hedged statement that no other animal is known to make cube-shaped droppings (not in the original)
 - **Flag for author:** Web search was rate-limited (429) and only one page was checked, so I could not verify the 1 to 3 new facts the brief asks for; I added none beyond the hedged 'only animal' line. The author should add verified context (e.g. the Wikipedia-confirmed fact that wombat teeth grow continuously) if wanted.; The 'only animal known to do this' claim is widely repeated but was not verified against a primary source; the author should confirm or cut the hedged sentence.; The 2018 Soft Matter receipt (Yang et al.) was kept from the original but could not be re-verified because web search was rate-limited; the author should check authors and title.; The count of 'dozens' per night was kept as in the original; published figures for nightly counts vary and were not checked.
+
+## 2026-12-08 — Abraham Lincoln is the only president with a patent (F087)
+
+*Tone: playful*
+
+- Reopened with the 1849 grant date and a concrete image of the device in use, replacing the dry opening
+- Moved the origin story up front and gave it a specific scene (the milldam incident) instead of generic sandbar talk
+- Dropped the claim about the Great Lakes, which the source material does not support for this story
+- Added a wry closing line and reworded the Smithsonian section into plainer prose
+- **Facts added:** Patent granted 22 May 1849, after Lincoln's congressional term ended (he was out of Congress by then); 1831 Sangamon River flatboat snagged on a milldam; Lincoln drilled and replugged a hole to drain the boat and portaged it over the dam; Model built with Springfield mechanic Walter Davis; Smithsonian curator Paul Johnston judged the design impractical because it needed too much force
+- **Facts removed:** Claim that the flatboat trips included the Great Lakes; Claim that Lincoln was serving in Congress when the patent was issued
+- **Flag for author:** Original title given as 'A Device for Buoying Vessels Over Shoals'; the patent is titled 'Buoying Vessels Over Shoals' per Wikipedia and the Smithsonian. Please check the exact title against the patent document before publishing.; Congressional timing: Lincoln's term ended March 1849, and the application (filed 10 March 1849) and grant (22 May 1849) came after that. Check the original 'while serving in Congress' wording against your sources.; Milldam incident, Walter Davis, and Paul Johnston's assessment were checked only against Wikipedia, which cites Herndon, Emerson, and the Smithsonian. Web search was rate-limited and the Smithsonian and Lincoln sources were not opened directly. Verify before print.; The 1831 date and the 'hired hand' role follow Wikipedia's account of Offutt's flatboat voyage; the original article did not mention them.
