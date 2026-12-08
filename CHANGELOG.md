@@ -1081,3 +1081,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the title, code line, McNeill quote and overall four-part structure; receipt extended with the sources used for new facts
 - **Facts added:** Ethyl (leaded) gasoline first sold in Dayton, Ohio, on February 1, 1923; Midgley recovered from lead poisoning in Florida in 1923; October 1924 press demonstration in which Midgley washed his hands in tetraethyllead, amid worker deaths at a Standard Oil plant in New Jersey
 - **Flag for author:** Discovery year: the article says 1921 (kept from original). Some sources (e.g. AJPH 1985) say 1922; Kovarik and FRAME cite 9 December 1921 for the report to Kettering. Author should confirm.; Worker deaths: sources give five deaths at the Bayway, NJ plant in late 1924; the text says 'several' to stay conservative. Author may prefer 'five'.; Florida vs Miami: BBC says Florida, Kovarik says Miami; text says Florida only.; CFC date 1930 and the 1987 Montreal Protocol were already in the original; not independently re-verified beyond general knowledge.
+
+## 2026-12-08 — Black travelers needed a Green Book to survive Route 66 (F089)
+
+*Tone: serious (Subject is racial segregation (Jim Crow) and the physical danger faced by Black travelers; kept a plainspoken, respectful tone with no jokes.)*
+
+- Rewrote all sentences and reordered the opening to lead with Green's background and the book's scope
+- Replaced the stacked fragment-style lines with connected prose while keeping the same three-paragraph-plus-closer structure
+- Kept the core argument: the guide was a survival tool for Black travelers under Jim Crow
+- Kept the title, code line, and receipt line, adding sources for the new facts
+- **Facts added:** Green was a Harlem postal carrier (verified: NPS, FHWA, NYC schools); Green modeled the guide on a guidebook for Jewish travelers (verified: NPS, NYC schools); The first edition covered only New York City and the guide went national within a year (verified: NPS, Smithsonian, BlackPast); The Civil Rights Act of 1964 outlawed discrimination in public accommodations, after which the book was discontinued (verified: Library of Congress, NPS)
+- **Flag for author:** Sources disagree on the final edition year (1964, 1966, or 1967); the article keeps the original 1966 end date. Author should confirm.; The Route 66 link is from the original draft and was not verified by my searches; no Route 66-specific facts were added. Author should confirm whether the book's listings covered Route 66 specifically.; The Jewish Vacation Guide comparison is sourced to NPS and NYC schools; the exact title of the guide was not used in the text.
