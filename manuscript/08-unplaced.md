@@ -310,10 +310,12 @@ Forks had existed in Italy for centuries, but they were not universal, and the p
 ### S24. Why does the fork have four tines? Not three or five?
 <!-- code: F198 -->
 
-Most table forks have four tines. Two tines spear; three tines spear and scoop; five are clumsy. Four is the compromise that holds food and still fits in the mouth.
+Ask someone how many tines a table fork has and they will say four without looking. Two tines spear. Three spear and scoop. Five turns your dinner into something a gardener would reach for. Four is the compromise that holds a pea and still fits in your mouth.
 
-The pasta explanation is the fun one. Long noodles need to be twirled, and a four-tine fork gives you more surface to catch the strands without letting them slip off. As spaghetti became a mass food in the nineteenth century, the four-tine fork became the standard table fork.
+The popular explanation is pasta. Long noodles need twirling, and four tines give you more surface to wind them around without the strands sliding off. Spaghetti became a mass food in Naples in the nineteenth century, and the four-tined fork started to look like the only sensible tool for it. It is a tidy story, which is a good reason to check it.
 
-Italian manners carried the fork north. French and English diners met the fork in Italy, and the Italian pasta fork — four tines, curved for twirling — became the model. That is probably why the four-tine fork spread with Italian food: the people who used forks most were the people eating long noodles. The history is not a clean patent story — fork designs varied by fashion and food — but pasta is why the four-tine fork feels obvious.
+The forks came first, though. Thomas Coryate, an English traveler, watched Italians cut their meat with a little fork in 1608 and described it in his book *Crudities* (1611). His friends teased him with the nickname Furcifer, or Pitchfork. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s, although the pasta link is more legend than paperwork.
 
-*Receipt: histories of tableware; pasta and fork-design histories.*
+The shape took its time. Through the 1600s and 1700s, forks went from two tines to three and then to four, and the slight curve let them scoop soft food like peas. The four-tine fork was shaped by fashion and practicality long before anyone wound a noodle around it. Pasta explains why it feels so obvious at dinner today, even if pasta did not invent it.
+
+*Receipt: histories of tableware; pasta and fork-design histories; Coryate's* Crudities *(1611); Enciclopedia Treccani on Spadaccini.*

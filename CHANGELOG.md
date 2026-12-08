@@ -24,3 +24,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code comment, argument and three-paragraph structure
 - **Facts added:** Thomas Coryate published Coryats Crudities in 1611 describing Italian use of a small fork to hold meat while cutting, and his friends nicknamed him Furciferus (verified via search)
 - **Flag for author:** The Qijia bronze fork date range (2400-1900 BCE) was kept from the draft; search confirmed the Qijia culture's broad dates (c. 2300/2400 to 1600 BCE) but not the fork-specific dating. Please check.; The Byzantine and Venice (Doge Domenico Selvo) anecdote was not added; sources differ on its date and details.; The Charles I 1633 'It is decent to use a fork' quote was not added because the only source found was a secondary food-history site.; The heading is '### S21' (third level), not '## ' as the brief states; left unchanged per the instruction to keep it exactly as is.
+
+## 2026-12-08 — S24. Why does the fork have four tines? Not three or five? (F198)
+
+*Tone: playful*
+
+- Rewrote the opening and closing with a concrete, wry comparison of two, three and five tines (the five-tine fork as garden rake)
+- Reframed the pasta explanation as the popular story and flagged it as more legend than documented fact
+- Replaced the speculative line about who used forks most with the documented sequence of Coryate's 1608 observation and the tine progression
+- Cut the meta-style asides and restructured every paragraph around a different entry point
+- **Facts added:** Thomas Coryate saw Italians using a small fork at meals in 1608 and described it in Crudities (1611); friends nicknamed him Furcifer (Pitchfork); Four-tine design usually credited to Gennaro Spadaccini, chamberlain to Ferdinand IV of Naples, late 1700s; Forks went from two tines to three and then four over the 1600s and 1700s, with a curved profile for scooping soft food
+- **Facts removed:** Unsupported claim that the people who used forks most were the ones eating long noodles; Unqualified statement that the four-tine fork was the pasta fork's model and carried north by French and English diners
+- **Flag for author:** The Spadaccini credit comes from secondary sources (Treccani as cited by popular articles); the pasta link is a popular story, not a documented order. Author should confirm wording before publication; Ferdinand IV dates (reign 1759 to 1799) and the late-1700s attribution are from secondary sources; not independently checked against a primary source; Spaghetti as a mass food in nineteenth-century Naples is broadly supported by sources on Neapolitan pasta production, but the exact timeline is not verified; Receipt line: I did not verify the Treccani entry directly; it is cited via secondary sources only
