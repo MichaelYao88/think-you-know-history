@@ -1035,3 +1035,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Four Americans and four South Koreans were injured in the attack; The tree fell on August 21, three days after the attack, in about 40 minutes; B-52 and F-111 bombers flew overhead and the USS Midway was deployed nearby; North Korean troops set up machine gun positions and watched the felling in silence; Kim Il Sung's regret was passed on without accepting responsibility; The stump was deliberately left standing, about 20 feet high; US forces in Korea went to DEFCON 3 on August 19
 - **Facts removed:** Claim that North Korea said the tree was sacred (not confirmed by the sources checked)
 - **Flag for author:** Could not confirm the 'sacred tree' claim; removed. Author should check if they want it back with a source.; Accounts differ on troop numbers (roughly 140 to 200 on each side); left out.; Sources differ on whether the Midway went to the East Sea or West Sea; article says only 'nearby'.; Receipt line now lists ADST oral histories and the 2017 US Army memorial article, both found in search; author should confirm they are the desired citations.
+
+## 2026-12-08 — Blue is weirdly rare in nature (F085)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence structure, and replaced the em-dashes with commas and periods.
+- Added a plainer, more conversational voice with light wit (cheapskate nature, go signal insisting on 'ao').
+- Reworded the Odyssey claim: Homer's sea is 'wine-dark', but the 'no ordinary blue word' claim is hedged as scholarly observation.
+- Changed 'interferes' to 'bounce light around' for the structural-color mechanism, which is less technical and avoids overstating the physics.
+- **Facts added:** Japan's first electric traffic light was installed in Hibiya, Tokyo, in 1930 (Nippon.com).; The public kept calling the go signal ao; the term was written into Japanese law in 1947 (Nippon.com).
+- **Facts removed:** Dropped the flat claim that the Odyssey 'never uses an ordinary colour word for blue', which is contestable because kyanos appears in Homer.
+- **Flag for author:** The 2016 date and the PLOS ONE attribution for the obrina olivewing blue-pigment finding were not confirmed by my search (the search found the species and pterobilin pigment, but not the 2016 paper). Author should check the date and citation.; The claim that ancient Greek lacked a basic word for blue is a long-running scholarly debate, not settled fact; kept as 'scholars have long pointed out'.; Nippon.com says the original 1930 legislation designated the go colour as midori, but the public insisted on ao; I did not add that detail.
