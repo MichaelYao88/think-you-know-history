@@ -58,3 +58,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** 1004: Byzantine bride Maria Argyropoulina married into the Venetian doge's family and used golden forks at her wedding feast; Peter Damian later blamed her early death on it (Met Museum, The Conversation, History.com); By the 14th century forks were common in Italy, partly because they suited pasta (The Conversation, History.com citing Bee Wilson)
 - **Facts removed:** Removed the phrase 'The image is a late survival of an older habit, not evidence...' as a sentence of commentary; its substance is kept in plain prose
 - **Flag for author:** Sources differ on the wedding year: most give 1004, Italo-Americano says 1003. Used 1004.; Maria's death year and exact circumstances vary by source (plague in some accounts, divine punishment in Damian's sermon); the article does not give a death year.; Claim that the poor rarely used forks is from the original and was not verified; author should check.; Brogi photo date (c. 1890s) and public-domain credit were not verified by me; kept as in the original caption.; The article had no '*Receipt: ...*' line; the final italic line is the image caption, which was left as is.
+
+## 2026-12-08 — Australia has the highest gambling losses per person (F080)
+
+*Tone: playful*
+
+- Reopened with the per-adult loss figure and rebuilt the comparison sentence in a looser, storytelling voice
+- Rewrote the pokies paragraph around a concrete history and the punt/footy-tipping culture, with dry asides on the machines' design
+- Replaced the vague 'legalised state by state' line with the specific 1956 NSW decision and its consequences
+- Closed with a wry, measured line on reform efforts; removed hedging and filler phrasing
+- **Facts added:** NSW legalised poker machines in clubs in 1956, after the government chose between banning them and legalising them; About 800 poker machine licences had been issued to clubs by December 1956; Illegal poker machines had operated in NSW clubs since the early 1900s; By the late 1990s pokies were legal across Australia, with Western Australia keeping them mostly in casinos
+- **Facts removed:** Vague claim that pokies were legalised state by state from the 1950s onward (replaced by the specific NSW 1956 history)
+- **Flag for author:** The Hing (2006) paper dates illegal NSW club machines to the mid-1880s, while the AIC source says the 1900s; I used the looser 'early 1900s' wording. Author to check.; The Western Australia casino-only detail comes from a single Conversation (2026) article; the AIC source says the Northern Territory allows pokies only in casinos, which conflicts. Author to verify the state-by-state position.; The per-adult loss figures (A$1,635, A$1,284, A$1,180) and the claim that Australia is highest per person come from the original receipt sources and were not independently re-verified.; The 'footy tipping pool' and 'betting apps on every phone' colour details are general cultural observations, not sourced facts.
