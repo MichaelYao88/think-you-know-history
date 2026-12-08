@@ -1023,3 +1023,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Closed on the declassification and Japan's rising priority, ending on the contingency point without moralizing
 - **Facts added:** Plan completed in 1930 and revised through the mid-1930s (National Archives blog, Legion Magazine); Defence Scheme No. 1 was drawn up in 1921 by Lt. Col. James 'Buster' Sutherland Brown (National Archives blog, Legion Magazine); By the late 1930s Japan (War Plan Orange) had become the priority, per historian John Major (Legion Magazine)
 - **Flag for author:** Sources conflict on origin date: National Post says War Plan Red was first developed in 1925; National Archives and Legion say completed 1930. The text uses 1930. Author should confirm.; Left out for lack of full verification: McNaughton ordering Canadian Defence Scheme documents burned in 1933; three 1935 US airfields labelled civilian; the Halifax chemical-warfare directive. Only single sources reported these.
+
+## 2026-12-08 — In 1976 the US and North Korea almost went to war over a tree (F083)
+
+*Tone: playful*
+
+- Replaced the opening and reordered the narrative around the attack, the response and the tree's fall
+- Added wry asides about the tree and the lumberjack, with no jokes aimed at the victims
+- Removed the unverified 'sacred tree' claim and recast Pyongyang's position as a provocation charge
+- Restated the North Korean climbdown as plain history and tightened the closing paragraph
+- **Facts added:** Four Americans and four South Koreans were injured in the attack; The tree fell on August 21, three days after the attack, in about 40 minutes; B-52 and F-111 bombers flew overhead and the USS Midway was deployed nearby; North Korean troops set up machine gun positions and watched the felling in silence; Kim Il Sung's regret was passed on without accepting responsibility; The stump was deliberately left standing, about 20 feet high; US forces in Korea went to DEFCON 3 on August 19
+- **Facts removed:** Claim that North Korea said the tree was sacred (not confirmed by the sources checked)
+- **Flag for author:** Could not confirm the 'sacred tree' claim; removed. Author should check if they want it back with a source.; Accounts differ on troop numbers (roughly 140 to 200 on each side); left out.; Sources differ on whether the Midway went to the East Sea or West Sea; article says only 'nearby'.; Receipt line now lists ADST oral histories and the 2017 US Army memorial article, both found in search; author should confirm they are the desired citations.
