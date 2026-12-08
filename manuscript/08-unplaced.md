@@ -93,9 +93,9 @@ The surveys use different age ranges and years, so the ranking is indicative, no
 ### S8. Australia has the highest cocaine use in the world
 <!-- code: F159 -->
 
-In 2024, about 4.2% of people aged 15–64 in Australia used cocaine in the past year — the highest prevalence worldwide. Australia's own household survey put past-year use at 4.5% in 2022–23.
+Australians, by one widely cited measure, are the world's keenest cocaine users. In 2024, about 4.2% of people aged 15 to 64 had used the drug in the past year, the highest rate of any country in the global count. Australia's own household survey was a little higher still, at 4.5% for 2022–23.
 
-Cocaine use is concentrated in cities and among young adults. Wastewater testing shows high consumption, especially in Sydney and Melbourne.
+Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs in 2009, and the national monitoring program started in 2016. The samples show cocaine concentrated in the cities, with New South Wales, and Sydney in particular, consistently near the top. Darwin also ranked high in one later report. The people using it skew toward younger adults, which will surprise nobody who has ever been to a Sydney rooftop bar.
 
 | Country | Past-year cocaine use | Survey |
 |---|---:|---|
@@ -105,9 +105,9 @@ Cocaine use is concentrated in cities and among young adults. Wastewater testing
 | Colombia | 0.7% | 2013, 12–65 |
 | World | 0.47% | 2024, 15–64 |
 
-The surveys use different years and age ranges, so the ranking is indicative.
+The surveys were run in different years and cover different age groups, so treat the ranking as a rough guide rather than a photo finish.
 
-*Receipt: UNODC World Drug Report, 2026; Australian Institute of Health and Welfare, 2022–23.*
+*Receipt: UNODC World Drug Report, 2026; Australian Institute of Health and Welfare, 2022–23; Australian Criminal Intelligence Commission, National Wastewater Drug Monitoring Program reports.*
 
 ### S9. Immigrants commit far less crimes than citizens in Texas
 <!-- code: F160 -->

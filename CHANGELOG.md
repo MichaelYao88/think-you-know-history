@@ -70,3 +70,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** NSW legalised poker machines in clubs in 1956, after the government chose between banning them and legalising them; About 800 poker machine licences had been issued to clubs by December 1956; Illegal poker machines had operated in NSW clubs since the early 1900s; By the late 1990s pokies were legal across Australia, with Western Australia keeping them mostly in casinos
 - **Facts removed:** Vague claim that pokies were legalised state by state from the 1950s onward (replaced by the specific NSW 1956 history)
 - **Flag for author:** The Hing (2006) paper dates illegal NSW club machines to the mid-1880s, while the AIC source says the 1900s; I used the looser 'early 1900s' wording. Author to check.; The Western Australia casino-only detail comes from a single Conversation (2026) article; the AIC source says the Northern Territory allows pokies only in casinos, which conflicts. Author to verify the state-by-state position.; The per-adult loss figures (A$1,635, A$1,284, A$1,180) and the claim that Australia is highest per person come from the original receipt sources and were not independently re-verified.; The 'footy tipping pool' and 'betting apps on every phone' colour details are general cultural observations, not sourced facts.
+
+## 2026-12-08 — S8. Australia has the highest cocaine use in the world (F159)
+
+*Tone: playful*
+
+- Rewrote the opening and both body paragraphs with a dry, conversational voice and new sentence structure
+- Replaced the wastewater sentence with a more specific account of where and when testing began
+- Dropped the Melbourne claim and named Sydney and Darwin as the high-use cities
+- Turned the closing caveat about survey differences into a plain remark and added the wastewater program to the receipt
+- **Facts added:** Queensland researchers began wastewater drug testing in 2009; the national program started in 2016 (Australian Criminal Intelligence Commission / University of Queensland); Darwin ranked among the highest cocaine-consuming cities in a later ACIC wastewater report (SBS News, 2019)
+- **Facts removed:** Claim that cocaine wastewater levels were especially high in Melbourne, which the 2019 ACIC report did not support
+- **Flag for author:** Melbourne removed: the 2019 SBS/ACIC coverage reported Sydney and Darwin as highest and Melbourne as lower. Please check against the ACIC report if Melbourne was based on a different release.; Survey figures (4.2%, 4.5%, table values) were kept from the draft and not re-verified against UNODC or AIHW.; The claim that cocaine use skews toward young adults was kept from the draft and not independently verified.; The wastewater facts were checked against ACIC and university coverage, not the primary ACIC reports; the 2016 national start date and 2009 Queensland start are widely reported but worth a quick check.
