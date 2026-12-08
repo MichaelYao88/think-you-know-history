@@ -87,6 +87,7 @@ BOOK_ORDER = [
     "F023",
     "F024",
     "F025",
+    "F199",
     "F040",
     "F187",
     "F194",
@@ -194,6 +195,7 @@ THEME_OVERRIDES = {
     "F195": "ancient",# founder crops
     "F197": "food",   # spaghetti by hand
     "F198": "words",  # four-tine fork
+    "F199": "food",   # Haagen-Dazs marketing history
 }
 
 TAG_EXTRAS = {

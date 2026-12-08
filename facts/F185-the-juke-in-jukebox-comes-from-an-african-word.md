@@ -3,7 +3,7 @@ code: F185
 title: The Juke in Jukebox comes from an African word.
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 52
+order: 53
 tier: A
 theme: words
 tags:

@@ -3,7 +3,7 @@ code: F065
 title: The first author known by name was a woman
 chapter: Chapter 7 — She Did It First
 book: stocking
-order: 80
+order: 81
 tier: A
 theme: ancient
 tags:

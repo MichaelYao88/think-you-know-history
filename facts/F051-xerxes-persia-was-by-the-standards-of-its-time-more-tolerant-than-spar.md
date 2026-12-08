@@ -3,7 +3,7 @@ code: F051
 title: Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 65
+order: 66
 tier: A
 theme: ancient
 tags:

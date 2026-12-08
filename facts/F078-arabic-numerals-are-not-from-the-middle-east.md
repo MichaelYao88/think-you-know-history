@@ -3,7 +3,7 @@ code: F078
 title: Arabic numerals are not from the Middle East
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 93
+order: 94
 tier: A
 theme: system
 tags:

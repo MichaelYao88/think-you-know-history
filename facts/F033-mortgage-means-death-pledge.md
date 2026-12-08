@@ -3,7 +3,7 @@ code: F033
 title: Mortgage means "death pledge"
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 37
+order: 38
 tier: A
 theme: words
 tags:

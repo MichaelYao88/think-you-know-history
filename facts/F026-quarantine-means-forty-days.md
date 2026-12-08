@@ -3,7 +3,7 @@ code: F026
 title: Quarantine means forty days
 chapter: Filler
 book: stocking
-order: 30
+order: 31
 tier: A
 theme: filler
 tags:

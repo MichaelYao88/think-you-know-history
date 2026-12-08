@@ -3,7 +3,7 @@ code: F024
 title: Ketchup is a Chinese word
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 28
+order: 29
 tier: A
 theme: food
 tags:

@@ -3,7 +3,7 @@ code: F196
 title: Diseases from Columbus wiped out 96% of the population
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 54
+order: 55
 tier: A
 theme: myths
 tags:

@@ -3,7 +3,7 @@ code: F075
 title: When Britain abolished slavery, it paid the slave owners
 chapter: Filler
 book: stocking
-order: 90
+order: 91
 tier: A
 theme: filler
 tags:

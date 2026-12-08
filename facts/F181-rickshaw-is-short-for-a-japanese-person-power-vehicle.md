@@ -3,7 +3,7 @@ code: F181
 title: Rickshaw is short for a Japanese "person-power vehicle"
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 48
+order: 49
 tier: A
 theme: words
 tags:

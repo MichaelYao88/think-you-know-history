@@ -3,7 +3,7 @@ code: F184
 title: Yankee means "John Cheese"
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 51
+order: 52
 tier: A
 theme: words
 tags:

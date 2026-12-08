@@ -3,7 +3,7 @@ code: F039
 title: '"Literally" has been used figuratively for centuries'
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 43
+order: 44
 tier: A
 theme: words
 tags:

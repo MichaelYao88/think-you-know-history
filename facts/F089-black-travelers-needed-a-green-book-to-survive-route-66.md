@@ -3,7 +3,7 @@ code: F089
 title: Black travelers needed a Green Book to survive Route 66
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 104
+order: 105
 tier: A
 theme: us-history
 tags:

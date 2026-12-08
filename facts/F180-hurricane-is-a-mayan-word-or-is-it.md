@@ -3,7 +3,7 @@ code: F180
 title: Hurricane is a Mayan word — or is it?
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 47
+order: 48
 tier: A
 theme: words
 tags:

@@ -3,7 +3,7 @@ code: F072
 title: Why do some nations stay poor?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 87
+order: 88
 tier: A
 theme: empire
 tags:

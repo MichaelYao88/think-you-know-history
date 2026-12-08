@@ -3,7 +3,7 @@ code: F027
 title: Muscle means little mouse
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 31
+order: 32
 tier: A
 theme: words
 tags:

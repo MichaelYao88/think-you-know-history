@@ -50,147 +50,148 @@
 48. F023 — Is the Hamburger German or American?
 49. F024 — Ketchup is a Chinese word
 50. F025 — The sandwich is named after a gambler
-51. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
-52. F187 — Recorded history is tiny
-53. F194 — Farming wheat made life harder for the average person
-54. F195 — Eight crops built Western farming — and cannabis was domesticated earlier
-55. F193 — Indigenous Americans got wool from a dog, not a sheep
-56. F041 — You don't use only ten percent of your brain
-57. F042 — Einstein never failed math
-58. F043 — Your brain doesn't stop developing at 25
-59. F045 — Vikings never wore horned helmets
-60. F047 — Salem's witches were hanged, not burned
-61. F049 — Coca-Cola didn't invent the red-suited Santa
-62. F055 — The Inca built 25,000 miles of road without the wheel
-63. F056 — Argo
-64. F058 — Elementary
-65. F059 — Beam Me Up Scotty
-66. F061 — Machiavelli never wrote "the ends justify the means"
-67. F063 — A woman discovered the universe is left-handed
-68. F064 — The oldest university in the world isn't Oxford
-69. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
-70. F170 — The Romans used a sponge on a stick
-71. F035 — "Candidate" meant someone in a white toga
-72. F066 — The tongue taste map is fake
-73. F068 — Humans have more than five senses
-74. F069 — Older men in Hong Kong have more testosterone than older men in America
-75. F070 — Tarrare could not stop eating
-76. F177 — Buckaroo is from Spanish
-77. F039 — "Literally" has been used figuratively for centuries
-78. F178 — Hunky-dory comes from Japan
-79. F071 — Did the atomic bombs end the war?
-80. F072 — Why do some nations stay poor?
-81. F073 — Most Confederate monuments went up in the 1900s and 1920s
-82. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-83. F078 — Arabic numerals are not from the Middle East
-84. F079 — Chinese girls are now taller than American girls.
-85. F186 — China was poorer than most of Africa 50 years ago
-86. F081 — Is America dangerous for children?
-87. F082 — War Plan Red was the US plan to invade Canada
-88. F083 — In 1976 the US and North Korea almost went to war over a tree
-89. F085 — Blue is weirdly rare in nature
-90. F086 — Wombats produce cube-shaped droppings
-91. F087 — Abraham Lincoln is the only president with a patent
-92. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-93. F089 — Black travelers needed a Green Book to survive Route 66
-94. F090 — Is the US really the serial killer capital of the world?
-95. F091 — People used to sing all the time — then recordings and radio changed the habit
-96. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-97. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
-98. F095 — Why does the US drop millions of sterilized flies on Panama every week?
-99. F096 — A grandmother digging for copper cut off Armenia's internet
-100. F097 — There are fake buildings in LA hiding whaaat?
-101. F147 — The real story of Pocahontas
-102. F148 — Squanto
-103. F149 — The US prison population
-104. F150 — A quarter of cowboys may have been Black
-105. F154 — The Pledge of Allegiance is pretty recent
-106. F155 — The US national anthem is set to a drinking song
-107. F156 — Most Mexicans do not celebrate Cinco de Mayo
-108. F157 — Texas and California were Mexico
-109. F160 — Immigrants commit far less crimes than citizens in Texas
-110. F161 — Immigrants commit less crime than native-born people — in most rich countries
-111. F007 — American Airlines sold a lifetime unlimited first-class pass for $250,000
-112. F179 — Boondocks is a Filipino word
-113. F180 — Hurricane is a Mayan word — or is it?
-114. F092 — How many democracies has the US overthrown since WWII?
-115. F118 — India produced about a quarter of the world economy in 1700
-116. F122 — The Gas Company BP hides a crazy past
-117. F124 — Guatemala, 1954
-118. F126 — The US infected Guatemalans with syphilis
-119. F127 — Chile, 1973
-120. F129 — The top 3 leaders that stole the most money all have one thing in common
-121. F132 — Agent Orange
-122. F133 — Tiger Force and the Winter Soldier hearings
-123. F134 — US soldiers and French women, 1944–45
-124. F136 — Grant on the Mexican War
-125. F137 — Lincoln's "Spot Resolutions"
-126. F181 — Rickshaw is short for a Japanese "person-power vehicle"
-127. F182 — Juggernaut comes from a Hindu god
-128. F138 — Israel was not always monotheistic
-129. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
-130. F140 — Satan was a prosecutor
-131. F141 — Hell developed later
-132. F142 — "Let he who is without sin" is a later addition
-133. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
-134. F144 — Freud's seduction theory
-135. F146 — Where did White Jesus come from?
-136. F183 — Pundit comes from a Hindi word for a scholar
-137. F185 — The Juke in Jukebox comes from an African word.
-138. F167 — The Russians and Greeks celebrate different days for Christmas and Easter
-139. F168 — Betsy Ross probably didn't make the first flag
-140. F162 — China's population is projected to roughly halve by 2100
-141. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
-142. F026 — Quarantine means forty days
-143. F029 — Salary may come from salt
-144. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
-145. F032 — Porcupine means "spine pig"
-146. F036 — "Sinister" started as "left"
-147. F044 — Napoleon wasn't short
-148. F046 — The Great Wall isn't visible from space with the naked eye
-149. F048 — The iron maiden is a nineteenth-century fake
-150. F054 — Cahokia was as big as London — and then it was gone
-151. F057 — 21 whitewashed the blackjack team — and the real story is better
-152. F060 — Darth Vader never said "Luke, I am your father"
-153. F062 — Rosalind Franklin took the photograph that showed DNA's shape
-154. F067 — Vein blood isn't blue
-155. F074 — Tulsa, 1921
-156. F075 — When Britain abolished slavery, it paid the slave owners
-157. F077 — Africa is about fourteen times the size of Greenland
-158. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
-159. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC
-160. F100 — Nintendo was founded in 1889
-161. F101 — The fax machine was patented in 1843
-162. F102 — The first Super Bowl didn't sell out
-163. F103 — The Guinness brewery signed a 9,000-year lease
-164. F104 — Aristotle Onassis's yacht was a warship
-165. F105 — Howard Hughes left his fortune to a medical institute — and everyone sued
-166. F106 — Andrew Carnegie gave away about ninety percent of his fortune
-167. F107 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
-168. F108 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
-169. F109 — Jocelyn Bell Burnell discovered pulsars as a PhD student
-170. F110 — Cecilia Payne-Gaposchkin discovered what stars are made of
-171. F111 — Nettie Stevens identified the sex chromosomes
-172. F112 — The "Mileva Marić did Einstein's math" story isn't supported
-173. F113 — Hedy Lamarr co-invented frequency hopping
-174. F084 — Traffic jams can appear out of nowhere
-175. F145 — Aisha's age
-176. F151 — The Liberty Bell didn't get its name until 50 years later
-177. F114 — When Britain abolished slavery, it paid the slave owners
-178. F115 — Haiti was billed for its own freedom
-179. F116 — Leopold II ran the Congo as a private fief
-180. F117 — The 1958 Brussels World's Fair had a "human zoo"
-181. F119 — Europe drew the map of Africa without Africans
-182. F120 — Amritsar, 1919
-183. F121 — The Bengal famine killed about three million people
-184. F130 — The Philippine-American War killed about 200,000 civilians
-185. F131 — "Kill everyone over ten"
-186. F153 — "In God We Trust" is pretty recent
-187. F164 — The Trinity is not stated in the Bible
-188. F165 — The canon was contested
-189. F166 — There is no "original" Bible
-190. F171 — The Titanic door could have held both of them
-191. F172 — Pearl Harbor compressed and invented its timeline
-192. F173 — Ada Lovelace wrote the first published algorithm — with a caveat
-193. F174 — Did Asian American women vote for Trump more than Asian American men?
-194. F175 — Samar: the "sex for food" claim
+51. F199 — Häagen-Dazs isn't European.
+52. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
+53. F187 — Recorded history is tiny
+54. F194 — Farming wheat made life harder for the average person
+55. F195 — Eight crops built Western farming — and cannabis was domesticated earlier
+56. F193 — Indigenous Americans got wool from a dog, not a sheep
+57. F041 — You don't use only ten percent of your brain
+58. F042 — Einstein never failed math
+59. F043 — Your brain doesn't stop developing at 25
+60. F045 — Vikings never wore horned helmets
+61. F047 — Salem's witches were hanged, not burned
+62. F049 — Coca-Cola didn't invent the red-suited Santa
+63. F055 — The Inca built 25,000 miles of road without the wheel
+64. F056 — Argo
+65. F058 — Elementary
+66. F059 — Beam Me Up Scotty
+67. F061 — Machiavelli never wrote "the ends justify the means"
+68. F063 — A woman discovered the universe is left-handed
+69. F064 — The oldest university in the world isn't Oxford
+70. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
+71. F170 — The Romans used a sponge on a stick
+72. F035 — "Candidate" meant someone in a white toga
+73. F066 — The tongue taste map is fake
+74. F068 — Humans have more than five senses
+75. F069 — Older men in Hong Kong have more testosterone than older men in America
+76. F070 — Tarrare could not stop eating
+77. F177 — Buckaroo is from Spanish
+78. F039 — "Literally" has been used figuratively for centuries
+79. F178 — Hunky-dory comes from Japan
+80. F071 — Did the atomic bombs end the war?
+81. F072 — Why do some nations stay poor?
+82. F073 — Most Confederate monuments went up in the 1900s and 1920s
+83. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+84. F078 — Arabic numerals are not from the Middle East
+85. F079 — Chinese girls are now taller than American girls.
+86. F186 — China was poorer than most of Africa 50 years ago
+87. F081 — Is America dangerous for children?
+88. F082 — War Plan Red was the US plan to invade Canada
+89. F083 — In 1976 the US and North Korea almost went to war over a tree
+90. F085 — Blue is weirdly rare in nature
+91. F086 — Wombats produce cube-shaped droppings
+92. F087 — Abraham Lincoln is the only president with a patent
+93. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+94. F089 — Black travelers needed a Green Book to survive Route 66
+95. F090 — Is the US really the serial killer capital of the world?
+96. F091 — People used to sing all the time — then recordings and radio changed the habit
+97. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+98. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
+99. F095 — Why does the US drop millions of sterilized flies on Panama every week?
+100. F096 — A grandmother digging for copper cut off Armenia's internet
+101. F097 — There are fake buildings in LA hiding whaaat?
+102. F147 — The real story of Pocahontas
+103. F148 — Squanto
+104. F149 — The US prison population
+105. F150 — A quarter of cowboys may have been Black
+106. F154 — The Pledge of Allegiance is pretty recent
+107. F155 — The US national anthem is set to a drinking song
+108. F156 — Most Mexicans do not celebrate Cinco de Mayo
+109. F157 — Texas and California were Mexico
+110. F160 — Immigrants commit far less crimes than citizens in Texas
+111. F161 — Immigrants commit less crime than native-born people — in most rich countries
+112. F007 — American Airlines sold a lifetime unlimited first-class pass for $250,000
+113. F179 — Boondocks is a Filipino word
+114. F180 — Hurricane is a Mayan word — or is it?
+115. F092 — How many democracies has the US overthrown since WWII?
+116. F118 — India produced about a quarter of the world economy in 1700
+117. F122 — The Gas Company BP hides a crazy past
+118. F124 — Guatemala, 1954
+119. F126 — The US infected Guatemalans with syphilis
+120. F127 — Chile, 1973
+121. F129 — The top 3 leaders that stole the most money all have one thing in common
+122. F132 — Agent Orange
+123. F133 — Tiger Force and the Winter Soldier hearings
+124. F134 — US soldiers and French women, 1944–45
+125. F136 — Grant on the Mexican War
+126. F137 — Lincoln's "Spot Resolutions"
+127. F181 — Rickshaw is short for a Japanese "person-power vehicle"
+128. F182 — Juggernaut comes from a Hindu god
+129. F138 — Israel was not always monotheistic
+130. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
+131. F140 — Satan was a prosecutor
+132. F141 — Hell developed later
+133. F142 — "Let he who is without sin" is a later addition
+134. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
+135. F144 — Freud's seduction theory
+136. F146 — Where did White Jesus come from?
+137. F183 — Pundit comes from a Hindi word for a scholar
+138. F185 — The Juke in Jukebox comes from an African word.
+139. F167 — The Russians and Greeks celebrate different days for Christmas and Easter
+140. F168 — Betsy Ross probably didn't make the first flag
+141. F162 — China's population is projected to roughly halve by 2100
+142. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
+143. F026 — Quarantine means forty days
+144. F029 — Salary may come from salt
+145. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
+146. F032 — Porcupine means "spine pig"
+147. F036 — "Sinister" started as "left"
+148. F044 — Napoleon wasn't short
+149. F046 — The Great Wall isn't visible from space with the naked eye
+150. F048 — The iron maiden is a nineteenth-century fake
+151. F054 — Cahokia was as big as London — and then it was gone
+152. F057 — 21 whitewashed the blackjack team — and the real story is better
+153. F060 — Darth Vader never said "Luke, I am your father"
+154. F062 — Rosalind Franklin took the photograph that showed DNA's shape
+155. F067 — Vein blood isn't blue
+156. F074 — Tulsa, 1921
+157. F075 — When Britain abolished slavery, it paid the slave owners
+158. F077 — Africa is about fourteen times the size of Greenland
+159. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
+160. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC
+161. F100 — Nintendo was founded in 1889
+162. F101 — The fax machine was patented in 1843
+163. F102 — The first Super Bowl didn't sell out
+164. F103 — The Guinness brewery signed a 9,000-year lease
+165. F104 — Aristotle Onassis's yacht was a warship
+166. F105 — Howard Hughes left his fortune to a medical institute — and everyone sued
+167. F106 — Andrew Carnegie gave away about ninety percent of his fortune
+168. F107 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+169. F108 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
+170. F109 — Jocelyn Bell Burnell discovered pulsars as a PhD student
+171. F110 — Cecilia Payne-Gaposchkin discovered what stars are made of
+172. F111 — Nettie Stevens identified the sex chromosomes
+173. F112 — The "Mileva Marić did Einstein's math" story isn't supported
+174. F113 — Hedy Lamarr co-invented frequency hopping
+175. F084 — Traffic jams can appear out of nowhere
+176. F145 — Aisha's age
+177. F151 — The Liberty Bell didn't get its name until 50 years later
+178. F114 — When Britain abolished slavery, it paid the slave owners
+179. F115 — Haiti was billed for its own freedom
+180. F116 — Leopold II ran the Congo as a private fief
+181. F117 — The 1958 Brussels World's Fair had a "human zoo"
+182. F119 — Europe drew the map of Africa without Africans
+183. F120 — Amritsar, 1919
+184. F121 — The Bengal famine killed about three million people
+185. F130 — The Philippine-American War killed about 200,000 civilians
+186. F131 — "Kill everyone over ten"
+187. F153 — "In God We Trust" is pretty recent
+188. F164 — The Trinity is not stated in the Bible
+189. F165 — The canon was contested
+190. F166 — There is no "original" Bible
+191. F171 — The Titanic door could have held both of them
+192. F172 — Pearl Harbor compressed and invented its timeline
+193. F173 — Ada Lovelace wrote the first published algorithm — with a caveat
+194. F174 — Did Asian American women vote for Trump more than Asian American men?
+195. F175 — Samar: the "sex for food" claim
