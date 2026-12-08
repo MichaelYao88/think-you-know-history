@@ -162,6 +162,10 @@ BOOK_ORDER = [
     "F168",
 ]
 
+THEME_OVERRIDES = {
+    "F007": "money",  # AAirpass story is about money, not food/words
+}
+
 TAG_EXTRAS = {
     "F073": ["war"],  # Confederate monuments
     "F082": ["war"],  # War Plan Red
@@ -391,6 +395,10 @@ def main():
             if f["code"] in FILLER_CODES:
                 f["chapter"] = "Filler"
             f["themes"] = assign_themes(f)
+            if f["code"] in THEME_OVERRIDES:
+                slug = THEME_OVERRIDES[f["code"]]
+                t, d = THEME_BY_SLUG[slug]
+                f["themes"] = [(slug, t, d)]
             f["theme"] = f["themes"][0][0]
             f["tags"] = [t[0] for t in f["themes"]]
             for extra in TAG_EXTRAS.get(f["code"], []):

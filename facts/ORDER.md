@@ -3,7 +3,7 @@
 1. F080 — Australia has the highest gambling losses per person
 2. F159 — Australia has the highest cocaine use in the world
 3. F007 — American Airlines sold a lifetime unlimited first-class pass for $250,000
-4. F015 — Fortune cookies were invented by Japanese Americans, not Chinese Americans
+4. F015 — Fortune cookies aren't Chinese or even Chinese-American
 5. F152 — Italians use less garlic per person than Americans
 6. F038 — To boycott someone is to treat them like Captain Boycott
 7. F005 — The Founding Fathers' farewell party had an enormous tab
