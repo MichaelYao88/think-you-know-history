@@ -1,12 +1,13 @@
 ---
 code: F153
 title: '"In God We Trust" is pretty recent'
-chapter: Part Three — Spare Facts
+chapter: Filler
 book: spare
-order: 160
+order: 161
 tier: A
-theme: myths
+theme: filler
 tags:
+- filler
 - myths
 sources: US Treasury; congressional record, 1956.
 ---

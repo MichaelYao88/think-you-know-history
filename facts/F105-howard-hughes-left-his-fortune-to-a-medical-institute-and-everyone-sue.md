@@ -3,7 +3,7 @@ code: F105
 title: Howard Hughes left his fortune to a medical institute — and everyone sued
 chapter: Filler, for When You Need It
 book: stocking
-order: 114
+order: 115
 tier: A
 theme: filler
 tags:

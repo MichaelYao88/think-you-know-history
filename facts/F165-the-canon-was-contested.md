@@ -3,7 +3,7 @@ code: F165
 title: The canon was contested
 chapter: Filler
 book: spare
-order: 172
+order: 173
 tier: A
 theme: filler
 tags:

@@ -11,9 +11,9 @@ tags:
 sources: Baron Percy's case report; medical literature on polyphagia.
 ---
 
-Tarrare was a Frenchman born around 1772, near Lyon. He was a showman and a soldier, and he had an appetite that medical writers could not explain.
+Tarrare was born around 1772 near Lyon. He ran away as a teenager and joined a wandering band of entertainers, eating live animals and cork for crowds. He joined the French army in 1792, where his appetite became a spectacle. He was hospitalized in Paris under the surgeon Baron Percy, who studied him.
 
-He ate enormous quantities: a bull's liver, eels, snakes, a whole calf, garbage, live animals. He performed on the street for money. He was admitted to a hospital in Paris under the surgeon Baron Percy, who studied him. He was suspected, though never convicted, of eating a missing child.
+He ate enormous quantities: a bull's liver, eels, snakes, a whole calf, garbage, live animals. The army tried to use him as a courier: he swallowed a wooden box containing a message and crossed enemy lines, but he was caught, beaten, and barely escaped. In the hospital he was suspected, though never convicted, of eating a missing child, and he was driven out.
 
 He died in 1798, at about 26, of tuberculosis or a related illness.
 

@@ -1,12 +1,13 @@
 ---
 code: F164
 title: The Trinity is not stated in the Bible
-chapter: Part Three — Spare Facts
+chapter: Filler
 book: spare
-order: 171
+order: 172
 tier: A
-theme: belief
+theme: filler
 tags:
+- filler
 - belief
 sources: Nicene and Constantinopolitan creeds.
 ---

@@ -3,7 +3,7 @@ code: F158
 title: Canada has the highest cannabis use in the world
 chapter: Part Three — Spare Facts
 book: spare
-order: 165
+order: 166
 tier: A
 theme: myths
 tags:

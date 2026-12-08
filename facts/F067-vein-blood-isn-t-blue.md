@@ -1,12 +1,13 @@
 ---
 code: F067
 title: Vein blood isn't blue
-chapter: Chapter 8 — Your Body Is Lying to You
+chapter: Filler
 book: stocking
 order: 77
 tier: A
-theme: body
+theme: filler
 tags:
+- filler
 - body
 sources: standard physiology.
 ---

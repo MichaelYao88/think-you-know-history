@@ -1,12 +1,13 @@
 ---
 code: F151
 title: The Liberty Bell didn't get its name until 50 years later
-chapter: Part V — Numbers That Don't Add Up
+chapter: Filler
 book: receipts
-order: 149
+order: 150
 tier: A
-theme: system
+theme: filler
 tags:
+- filler
 - system
 sources: Liberty Bell history; abolitionist publications.
 ---
