@@ -1439,3 +1439,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code line, receipt line and the overall argument and structure unchanged.
 - **Facts removed:** Removed the meta sentence stating the account is documented history and not a claim about national character.
 - **Flag for author:** Web search was unavailable (HTTP 429 from the search provider), so no new facts were added and the existing figures (about 3,500 rapes per Lilly; 139 of 152 and 25 of 29 soldiers by race per Roberts) were not independently verified. Please check them against the cited books.; The receipt cites France 24/AFP (2019 and 2024) but the article text does not clearly show which claims those sources support; author should confirm.; Dates and names (10 August 1944, Montours, Aimee Dupre, Jeanne and Catherine Pengam, Brest) were kept as given and not verified.
+
+## 2026-12-08 — R22. The Occupation of Japan after WW2 (F200)
+
+*Tone: serious (Covers rape and sexual violence by occupation troops against Japanese women, so the tone is plainspoken with no humor.)*
+
+- Restructured the opening around the Home Ministry order and the RAA's founding, and corrected the closure date to March 1946.
+- Rewrote each section with new sentence structure and removed commentary on the estimates in favor of stating them as history.
+- Tightened the closing paragraph into a plain statement of what the record shows.
+- Added the RAA founding context and the first brothel's opening date, and added two sources to the receipt line.
+- **Facts added:** Home Ministry ordered police to prepare comfort facilities three days after the surrender (Aug 1945).; RAA formed in late August 1945 as a state-backed association.; First RAA brothel opened September 20, 1945.
+- **Facts removed:** Brothels closed in early 1946 (replaced with March 1946, when they were placed off limits).
+- **Flag for author:** Sources give 25 or 27 March 1946 for the off-limits order; the text says only March 1946. Author may wish to confirm the exact date.; The RAA founding date varies by source (Aug 23, 26 or 28); the text says late August 1945.; Figures on rapes, convictions and police reports (57, 23, 40 to 330 a day, 1,548 cases, 3,500) and the book titles/citations were kept as the author wrote them and were not independently verified beyond Walsh's book and Dower/Fujime attributions.
