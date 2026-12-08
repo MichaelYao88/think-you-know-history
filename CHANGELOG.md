@@ -1610,3 +1610,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** China's population peaked around 2021 at about 1.43 billion (UN WPP 2024); Japan's population peaked near 128 million in 2010 (UN WPP 2024); China's one-child policy ran from 1980 to 2015
 - **Facts removed:** Original China 2100 figure of about 770 million (not in WPP 2024 medium variant); Original Japan 2100 figure of about 74 million and 2024 figure of about 125 million (WPP 2024 gives about 77 million and about 124 million)
 - **Flag for author:** The original numbers did not match WPP 2024 medium variant; I replaced them with the UN figures. Please confirm you want the 2024 revision rather than an earlier one.; Africa's 2024 population of about 1.5 billion and 'roughly one in five' share were kept from the original; the 2100 figure (3.8 billion, over a third of humanity) was checked against UN data, but the 2024 figure was not separately verified.; The low-variant figure of about 406 million for China comes from UNdata (405.6 million).
+
+## 2026-12-08 — S12. The Book of Revelation wasn't a prediction about the future... until 1830 (F163)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence rhythms, and added dry asides (the fill-in-the-blank line about the beast, the 'John would not recognize it' ending).
+- Clarified the Revelation/Nero and Rome coding in plainer prose and kept the core argument: a first-century text whose future-timeline reading is a later invention.
+- Added concrete context on Ribera (Jesuit, about 500-page commentary) and Darby (born London 1800, former Church of Ireland curate, Dublin origins of the Brethren).
+- Kept the heading, code line, paragraph layout and the receipt line, extending the receipt with the two Wikipedia entries used.
+- **Facts added:** Ribera's commentary ran to roughly 500 pages (Wikipedia, Francisco Ribera de Villacastin).; Darby was born in Westminster, London, in 1800 and had been a Church of Ireland curate before leaving (Wikipedia, John Nelson Darby).; The Plymouth Brethren grew out of a Dublin group meeting to break bread together in 1827 and 1828 (Wikipedia, John Nelson Darby).
+- **Flag for author:** Web search was unavailable (HTTP 429). Facts were checked against Wikipedia pages only, so the author should confirm them against a scholarly source.; Darby's exact date of leaving the Church of Ireland is uncertain (around 1831 per Wikipedia), so the article avoids giving a date for it.; The 666 = Nero Caesar identification is the scholarly majority view but is not certain; the text says 'most scholars think'.; Ribera's 1585 start date is from the source; the publication date (around 1590) was not stated in the article and was not added.
