@@ -1207,3 +1207,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code line, figures and conclusion unchanged; added one source to the receipt line
 - **Facts added:** US imprisonment rate was 93 per 100,000 in 1972 (Sentencing Project, 2026); Close to 6 million people under correctional supervision in total, including probation and parole (Sentencing Project, 2026)
 - **Flag for author:** China figure (fewer prisoners despite four times the population) and the ~600 per 100,000 US rate are carried over from the draft; I could not re-verify them against the current World Prison Brief in this session; Lead-removal reference is kept as the draft's causal claim; it is widely discussed but contested in size, so the author may want to soften it; Web search was rate-limited; the two facts added were checked on the Sentencing Project page only
+
+## 2026-12-08 — R36. A quarter of cowboys may have been Black (F150)
+
+*Tone: serious (Centers on enslaved-born people and racial erasure; keeps a plain, respectful tone with no jokes.)*
+
+- Reordered the opening and moved Bass Reeves's career into a clearer chronological paragraph
+- Replaced the stock 'Lone Ranger' aside with a sourced description of the claim and its weak documentation
+- Added the Chisholm Trail and the 1875 hiring date to ground the story in specifics
+- Trimmed the closing into a short plain statement about estimates and erasure
+- **Facts added:** Chisholm Trail, one of the best-known drive routes, ended in Abilene, Kansas; Reeves was hired as a deputy in 1875, among the first Black deputy marshals west of the Mississippi; Indian Territory became the state of Oklahoma in 1907
+- **Facts removed:** Removed the bare 'thousands' arrests claim and replaced it with the more specific 'more than 3,000' as a reported figure
+- **Flag for author:** Web search returned errors (rate limited), so facts were checked against Wikipedia and its cited sources, not independently. Please verify against Art T. Burton's biography or the Encyclopedia of Oklahoma History and Culture.; 'More than 3,000 arrests' comes from some accounts; the figure is commonly cited but not firmly documented. Author should confirm or soften to 'reportedly'.; The 'one in four' cowboy estimate was kept from the original; I could not verify its source in this session.; Lone Ranger link: the article says it is a popular claim, not documented. Wikipedia describes Reeves as one possible inspiration, which matches this wording.; The receipt line was missing a closing asterisk and now has one; I added the Encyclopedia of Oklahoma History and Culture as a source for the Reeves entry.
