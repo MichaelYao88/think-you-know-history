@@ -771,3 +771,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Trimmed AI-style phrasing; no em dashes or meta commentary
 - **Facts added:** Roddenberry said the budget could not cover landing the ship, so the transporter was conceived to beam the crew down (The Making of Star Trek, 1968); The exact phrase 'Beam me up, Scotty' was in print by the mid-1970s (earliest found: Aeronautical Journal 1975, Houston Chronicle 1976); The transporter sparkle was a sprinkle of aluminum powder filmed against black and faded in and out
 - **Flag for author:** Aluminum powder detail comes from secondary sources (Wordorigins, Shapiro, WhatCulture) that differ slightly on the powder type (some say aluminum perchlorate); author should check before print; The 'page two' detail is from Roddenberry's quoted remark as reported in The Making of Star Trek; verified via secondary quotation only
+
+## 2026-12-08 — Machiavelli never wrote "the ends justify the means" (F061)
+
+*Tone: playful*
+
+- Reopened with a direct statement that the line is not in Machiavelli and framed it as shorthand for his actual argument
+- Added the book's circumstances (written in exile on his farm after arrest and torture, published posthumously in 1532)
+- Rewrote the quotations section as a more concrete, wry paragraph and added a short origin note on the slogan
+- Replaced the closing reversal with a plainer statement of Machiavelli's narrower point; receipt line extended with Britannica source
+- **Facts added:** Machiavelli was arrested and tortured in 1513 and then wrote The Prince at his farm outside Florence; The Prince was published posthumously in 1532, five years after his death in 1527; The English slogan was used mainly as a polemical charge against Jesuit moral theology in the 19th century
+- **Flag for author:** The exact origin of the English phrase 'the end justifies the means' is not pinned to one date or author; Pascal's Provincial Letters (1656-57) attacked Jesuit laxity but the phrase itself is not in them. The 19th-century attribution is what I could verify, so the author should confirm the wording of that sentence.; The imprisonment and torture in 1513 and the 1532 publication date are widely documented but were not re-verified in a source during this edit; the author may want to check them.
