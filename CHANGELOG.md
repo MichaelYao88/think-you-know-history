@@ -749,3 +749,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** John Chambers, the makeup artist who helped, had an honorary Oscar for his work on Planet of the Apes.; Argo won Best Picture at the 85th Academy Awards (2013).; The cover film was styled as a Star Wars-style space adventure.
 - **Facts removed:** Dropped the parenthetical description of the Algiers Accords as the 'Algeria-brokered 1981 deal'; Algeria's role is kept in the body text.
 - **Flag for author:** Not verified: that Tony Mendez was born in Nevada, that Mendez was Mexican-American, and that the film says the surname once and has the character claim New York. These were in the draft and are kept as-is; the author should check them.; Not verified: the claim that the film gives Canada 'more credit than the record supports' is kept from the draft and is an interpretive judgment; the author may want to soften or source it.; The receipt now also cites the CIA.gov feature and the Hollywood Reporter piece; the author should confirm these match the sources the book actually used.
+
+## 2026-12-08 — Elementary (F058)
+
+*Tone: playful*
+
+- Reopened with a punchier contrast between the frequent single words and the never-combined catchphrase
+- Replaced the flat claim that the 1929 film introduced the phrase with the Crooked Man line and an earlier Wodehouse use
+- Rewrote the Rathbone and Bruce passage with a deadpan closing line; dropped the radio mention
+- **Facts added:** The 'Crooked Man' (1893) exchange is the closest Doyle comes: 'Elementary,' said he; P. G. Wodehouse used the phrase in Psmith, Journalist, serialized 1909-1910, before the 1929 film; The Rathbone and Bruce films were Universal releases from 1939 to 1946
+- **Facts removed:** Removed the claim that the 1929 film was the first appearance of the exact phrase; Removed the 1930s-40s radio versions claim, which I did not verify
+- **Flag for author:** Radio versions of the Rathbone-Bruce series were not verified and were dropped; the author may restore them if confirmed; William Gillette's 1899 stage play is often credited with the line, but sources disagree on whether it appears in any published script, so it was left out; A 1922 Agatha Christie use was seen only in a secondary source and was left out; The 1929 film's closing dialogue is quoted from Quote Investigator and Snopes, which may differ slightly from the print script
