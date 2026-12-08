@@ -210,3 +210,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Columbus encountered the pineapple on Guadeloupe in November 1493; the Spanish called it piña for its pine-cone resemblance; The separate 'pinecone' word for the pine tree's fruit became standard in the 18th century, leaving 'pineapple' for the fruit; Brazilian Portuguese uses abacaxi; Spanish uses piña, which also means pine cone
 - **Facts removed:** The claim that English is the odd one out, since Spanish (piña) and Brazilian Portuguese (abacaxi) do not use a form of ananas
 - **Flag for author:** Original claim 'most other languages use ananas' was not accurate as stated; Spanish and Brazilian Portuguese differ. Author should confirm the revised framing.; The 18th-century date for 'pinecone' comes from Merriam-Webster's word history; the author may want to confirm before print.; 'Excellent fruit' gloss for Tupi nanas is from a 2021 Biodiversity Heritage Library article; other sources give 'fragrant' for related forms, so the gloss may vary by source.
+
+## 2026-12-08 — S19. If America's wealth were $10, the bottom 50% would own 2 cents (F189)
+
+*Tone: playful*
+
+- Opened with a concrete image of a $10 bill instead of a stat dump, with a light gumball aside
+- Reworded the cross-country comparison and removed the 'not the widest' reversal framing
+- Added a historical comparison and a plain definition of net wealth, with debts explained
+- Replaced the closing 'distinctive' sentence with a shorter, punchier contrast and removed em dashes
+- **Facts added:** US top 1% held about 43% of national wealth around 1910, dipped mid-20th century, and was almost back to that level about a century later (World Inequality Report 2022); Wealth is defined as net household wealth: financial and non-financial assets minus debts (World Inequality Report 2022)
+- **Facts removed:** Removed the 'not the widest at the top' phrasing as a standalone reversal; the Brazil comparison is kept with the same figures
+- **Flag for author:** The 1910 figure (43%) is a decennial average from the WIR 2022 Western Europe/US chart text; the author may prefer to cite it as 'about 1910s' rather than a single year; The original WID figures (34.9%, 0.2%, Brazil, UK, Germany, Japan, China) were not re-verified against the 2026 database release; kept as supplied; Receipt line was extended to cite the World Inequality Report 2022 for the added facts; author should confirm that citation is wanted

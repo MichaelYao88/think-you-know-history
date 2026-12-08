@@ -249,17 +249,19 @@ Parents also report more meaning and purpose, and more moments of intense joy, e
 ### S19. If America's wealth were $10, the bottom 50% would own 2 cents
 <!-- code: F189 -->
 
-The top 1% of American adults own about 34.9% of the country's wealth. The bottom 50% own about 0.2%.
+Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents, which is roughly enough for a gumball if the machine is feeling generous.
 
-Scale the country's wealth to $10. The top 1% hold about $3.49 of that $10. The bottom half hold about 2 cents.
+The gap is wide by rich-world standards, though not the widest. Brazil's top 1% own 39.5% of wealth, and its bottom 50% own 2.0%. The UK's top 1% hold 21.3% and its bottom half 4.6%. Germany comes in at 27.9% and 3.4%, Japan at 24.6% and 4.6%, and China at 30.4% and 6.3%.
 
-That is one of the widest gaps in the rich world, though not the widest at the top. Brazil's top 1% own 39.5% of wealth, and its bottom 50% own 2.0%. The UK's top 1% own 21.3% and its bottom 50% 4.6%; Germany 27.9% and 3.4%; Japan 24.6% and 4.6%; China 30.4% and 6.3%.
+The top-heavy part of the American picture is not new. Around 1910, the richest 1% of Americans already held about 43% of the country's wealth. The share fell through the middle of the 20th century and then climbed back, so by the 2010s the US was almost back to where it started.
 
-The American combination is distinctive: a high top share and a bottom half with almost nothing. Wealth is not just unequal; at the bottom it is close to absent.
+Here "wealth" means net household wealth: financial assets such as stocks and bonds, plus non-financial assets such as homes and land, minus debts. A mortgage or a pile of student loans counts against you, which is how a large group of households can end up with almost nothing, or less.
+
+What makes the American case distinctive is the pairing: a high top share alongside a bottom half that has almost nothing. In many countries the bottom is thin. In America it is close to missing.
 
 ![Top 1% and bottom 50% wealth shares](../assets/charts/wealth-top1-bottom50.svg)
 
-*Receipt: World Inequality Database, 2026 (US 2019; others 2024).*
+*Receipt: World Inequality Database, 2026 (US 2019; others 2024); World Inequality Report 2022 (1910 US comparison and net wealth definition).*
 
 ### S20. The richest American's wealth grew about five times faster than the median household's
 <!-- code: F190 -->
