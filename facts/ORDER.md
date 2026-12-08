@@ -2,136 +2,136 @@
 
 1. F080 — Australia has the highest gambling losses per person
 2. F159 — Australia has the highest cocaine use in the world
-3. F007 — American Airlines sold a lifetime unlimited first-class pass for $250,000
-4. F015 — Fortune cookies aren't Chinese or even Chinese-American
-5. F152 — Italians use less garlic per person than Americans
-6. F038 — To boycott someone is to treat them like Captain Boycott
-7. F005 — The Founding Fathers' farewell party had an enormous tab
-8. F037 — "Vaccine" comes from cows
-9. F065 — The first author known by name was a woman
-10. F177 — Buckaroo is from Spanish
-11. F184 — Yankee means "John Cheese"
-12. F176 — Warren Buffett was polyamorous
-13. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
-14. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
-15. F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States
-16. F004 — Mansa Musa's wealth came from gold, salt, and the trade routes between them
-17. F006 — George Washington ran one of America's biggest whiskey distilleries
-18. F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already ancient.
-19. F009 — The pyramids were built by paid workers, not slaves
-20. F010 — Woolly mammoths were still alive when the Great Pyramid was built
-21. F011 — Cleopatra lived closer to us than to the pyramids — and she was not Egyptian
-22. F012 — Oxford was teaching before the Aztec Empire existed
-23. F013 — Tenochtitlan was cleaner and better planned than most European cities
-24. F014 — Every man who has walked on the Moon did it between 1969 and 1972. We never went back.
-25. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
-26. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
-27. F052 — Gladiators rarely fought to the death
-28. F053 — Roman gladiators were mostly vegetarian
-29. F016 — Hawaiian Pizza is not from Hawaii
-30. F017 — Orange Chicken is Hawaiian
-31. F018 — Mongolian beef is not Mongolian
-32. F019 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined
-33. F020 — Who drinks the most tea? It's not India, China, or the UK.
-34. F021 — The guillotine was invented to be humane — and it was used for 17,000 executions in a single year
-35. F022 — Woodstock wasn't in Woodstock
-36. F023 — Is the Hamburger German or American?
-37. F024 — Ketchup is a Chinese word
-38. F025 — The sandwich is named after a gambler
-39. F027 — Muscle means little mouse
-40. F028 — Disaster means bad star
-41. F029 — Salary may come from salt
-42. F031 — "Concrete" meant "real" before it meant the building material
-43. F032 — Porcupine means "spine pig"
-44. F033 — Mortgage means "death pledge"
-45. F034 — "Pineapple" first meant "pine cone"
-46. F035 — "Candidate" meant someone in a white toga
-47. F039 — "Literally" has been used figuratively for centuries
-48. F178 — Hunky-dory comes from Japan
-49. F179 — Boondocks is a Filipino word
-50. F180 — Hurricane is a Mayan word — or is it?
-51. F181 — Rickshaw is short for a Japanese "person-power vehicle"
-52. F182 — Juggernaut comes from a Hindu god
-53. F183 — Pundit comes from a Hindi word for a scholar
-54. F185 — The Juke in Jukebox comes from an African word.
-55. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
-56. F041 — You don't use only ten percent of your brain
-57. F042 — Einstein never failed math
-58. F043 — Your brain doesn't stop developing at 25
-59. F045 — Vikings never wore horned helmets
-60. F046 — The Great Wall isn't visible from space with the naked eye
-61. F047 — Salem's witches were hanged, not burned
-62. F048 — The iron maiden is a nineteenth-century fake
-63. F049 — Coca-Cola didn't invent the red-suited Santa
-64. F055 — The Inca built 25,000 miles of road without the wheel
-65. F056 — Argo whitewashed its hero — and the real story is better
-66. F058 — Sherlock never said 'Elementary, my dear Watson'
-67. F059 — "Beam me up, Scotty" was never said
-68. F061 — Machiavelli never wrote "the ends justify the means"
-69. F063 — A woman discovered the universe is left-handed
-70. F064 — The oldest university in the world isn't Oxford
-71. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
-72. F170 — The Romans didn't have toilet paper -- they had a public sponge on a stick
-73. F066 — The tongue taste map is fake
-74. F067 — Vein blood isn't blue
-75. F068 — Humans have more than five senses
-76. F069 — Older men in Hong Kong have more testosterone than older men in America
-77. F070 — Tarrare could not stop eating
-78. F071 — Did the atomic bombs end the war?
-79. F072 — Why do some nations stay poor?
-80. F073 — Most Confederate monuments went up in the 1900s and 1920s
-81. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-82. F078 — Arabic numerals are not from the Middle East
-83. F079 — Chinese girls are now taller than American girls.
-84. F081 — Is America dangerous for children?
-85. F082 — War Plan Red was the US plan to invade Canada
-86. F083 — In 1976 the US and North Korea almost went to war over a tree
-87. F085 — Blue is weirdly rare in nature
-88. F086 — Wombats produce cube-shaped droppings
-89. F087 — Abraham Lincoln is the only president with a patent
-90. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-91. F089 — Black travelers needed a Green Book to survive Route 66
-92. F090 — Is the US really the serial killer capital of the world?
-93. F091 — People used to sing all the time — then recordings and radio changed the habit
-94. F092 — How many democracies has the US overthrown since WWII?
-95. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-96. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
-97. F095 — Why does the US drop millions of sterilized flies on Panama every week?
-98. F096 — A grandmother digging for copper cut off Armenia's internet
-99. F097 — There are fake buildings in LA hiding whaaat?
-100. F147 — Pocahontas was kidnapped, held for ransom, and never returned
-101. F148 — Squanto
-102. F149 — The US prison population
-103. F150 — A quarter of cowboys may have been Black
-104. F151 — The Liberty Bell didn't get its name until 50 years later
-105. F153 — "In God We Trust" is pretty recent
-106. F154 — The Pledge of Allegiance is pretty recent
-107. F155 — The US national anthem is set to a drinking song
-108. F156 — Most Mexicans do not celebrate Cinco de Mayo
-109. F157 — Texas and California were Mexico
-110. F160 — Immigrants commit far less crimes than citizens in Texas
-111. F161 — Immigrants commit less crime than native-born people — in most rich countries
-112. F118 — India produced about a quarter of the world economy in 1700
-113. F122 — The Gas Company BP hides a crazy past
-114. F124 — Guatemala, 1954
-115. F126 — The US infected Guatemalans with syphilis
-116. F127 — Chile, 1973
-117. F129 — The top 3 leaders that stole the most money all have one thing in common
-118. F132 — Agent Orange
-119. F133 — Tiger Force and the Winter Soldier hearings
-120. F134 — US soldiers and French women, 1944–45
-121. F135 — Eisenhower thought the bomb was unnecessary
-122. F136 — Grant on the Mexican War
-123. F137 — Lincoln's "Spot Resolutions"
-124. F138 — Israel was not always monotheistic
-125. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
-126. F140 — Satan was a prosecutor
-127. F141 — Hell developed later
-128. F142 — "Let he who is without sin" is a later addition
-129. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
-130. F144 — Freud's seduction theory
-131. F146 — Where did White Jesus come from?
-132. F158 — Canada has the highest cannabis use in the world
+3. F158 — Canada has the highest cannabis use in the world
+4. F007 — American Airlines sold a lifetime unlimited first-class pass for $250,000
+5. F015 — Fortune cookies aren't Chinese or even Chinese-American
+6. F152 — Italians use less garlic per person than Americans
+7. F038 — To boycott someone is to treat them like Captain Boycott
+8. F005 — The Founding Fathers' farewell party had an enormous tab
+9. F037 — "Vaccine" comes from cows
+10. F065 — The first author known by name was a woman
+11. F177 — Buckaroo is from Spanish
+12. F184 — Yankee means "John Cheese"
+13. F176 — Warren Buffett was polyamorous
+14. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
+15. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
+16. F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States
+17. F004 — Mansa Musa's wealth came from gold, salt, and the trade routes between them
+18. F006 — George Washington ran one of America's biggest whiskey distilleries
+19. F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already ancient.
+20. F009 — The pyramids were built by paid workers, not slaves
+21. F010 — Woolly mammoths were still alive when the Great Pyramid was built
+22. F011 — Cleopatra lived closer to us than to the pyramids — and she was not Egyptian
+23. F012 — Oxford was teaching before the Aztec Empire existed
+24. F013 — Tenochtitlan was cleaner and better planned than most European cities
+25. F014 — Every man who has walked on the Moon did it between 1969 and 1972. We never went back.
+26. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
+27. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
+28. F052 — Gladiators rarely fought to the death
+29. F053 — Roman gladiators were mostly vegetarian
+30. F016 — Hawaiian Pizza is not from Hawaii
+31. F017 — Orange Chicken is Hawaiian
+32. F018 — Mongolian beef is not Mongolian
+33. F019 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined
+34. F020 — Who drinks the most tea? It's not India, China, or the UK.
+35. F021 — The guillotine was invented to be humane — and it was used for 17,000 executions in a single year
+36. F022 — Woodstock wasn't in Woodstock
+37. F023 — Is the Hamburger German or American?
+38. F024 — Ketchup is a Chinese word
+39. F025 — The sandwich is named after a gambler
+40. F027 — Muscle means little mouse
+41. F028 — Disaster means bad star
+42. F029 — Salary may come from salt
+43. F031 — "Concrete" meant "real" before it meant the building material
+44. F032 — Porcupine means "spine pig"
+45. F033 — Mortgage means "death pledge"
+46. F034 — "Pineapple" first meant "pine cone"
+47. F035 — "Candidate" meant someone in a white toga
+48. F039 — "Literally" has been used figuratively for centuries
+49. F178 — Hunky-dory comes from Japan
+50. F179 — Boondocks is a Filipino word
+51. F180 — Hurricane is a Mayan word — or is it?
+52. F181 — Rickshaw is short for a Japanese "person-power vehicle"
+53. F182 — Juggernaut comes from a Hindu god
+54. F183 — Pundit comes from a Hindi word for a scholar
+55. F185 — The Juke in Jukebox comes from an African word.
+56. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
+57. F041 — You don't use only ten percent of your brain
+58. F042 — Einstein never failed math
+59. F043 — Your brain doesn't stop developing at 25
+60. F045 — Vikings never wore horned helmets
+61. F046 — The Great Wall isn't visible from space with the naked eye
+62. F047 — Salem's witches were hanged, not burned
+63. F048 — The iron maiden is a nineteenth-century fake
+64. F049 — Coca-Cola didn't invent the red-suited Santa
+65. F055 — The Inca built 25,000 miles of road without the wheel
+66. F056 — Argo whitewashed its hero — and the real story is better
+67. F058 — Sherlock never said 'Elementary, my dear Watson'
+68. F059 — "Beam me up, Scotty" was never said
+69. F061 — Machiavelli never wrote "the ends justify the means"
+70. F063 — A woman discovered the universe is left-handed
+71. F064 — The oldest university in the world isn't Oxford
+72. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
+73. F170 — The Romans didn't have toilet paper -- they had a public sponge on a stick
+74. F066 — The tongue taste map is fake
+75. F067 — Vein blood isn't blue
+76. F068 — Humans have more than five senses
+77. F069 — Older men in Hong Kong have more testosterone than older men in America
+78. F070 — Tarrare could not stop eating
+79. F071 — Did the atomic bombs end the war?
+80. F072 — Why do some nations stay poor?
+81. F073 — Most Confederate monuments went up in the 1900s and 1920s
+82. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+83. F078 — Arabic numerals are not from the Middle East
+84. F079 — Chinese girls are now taller than American girls.
+85. F081 — Is America dangerous for children?
+86. F082 — War Plan Red was the US plan to invade Canada
+87. F083 — In 1976 the US and North Korea almost went to war over a tree
+88. F085 — Blue is weirdly rare in nature
+89. F086 — Wombats produce cube-shaped droppings
+90. F087 — Abraham Lincoln is the only president with a patent
+91. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+92. F089 — Black travelers needed a Green Book to survive Route 66
+93. F090 — Is the US really the serial killer capital of the world?
+94. F091 — People used to sing all the time — then recordings and radio changed the habit
+95. F092 — How many democracies has the US overthrown since WWII?
+96. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+97. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
+98. F095 — Why does the US drop millions of sterilized flies on Panama every week?
+99. F096 — A grandmother digging for copper cut off Armenia's internet
+100. F097 — There are fake buildings in LA hiding whaaat?
+101. F147 — Pocahontas was kidnapped, held for ransom, and never returned
+102. F148 — Squanto
+103. F149 — The US prison population
+104. F150 — A quarter of cowboys may have been Black
+105. F151 — The Liberty Bell didn't get its name until 50 years later
+106. F153 — "In God We Trust" is pretty recent
+107. F154 — The Pledge of Allegiance is pretty recent
+108. F155 — The US national anthem is set to a drinking song
+109. F156 — Most Mexicans do not celebrate Cinco de Mayo
+110. F157 — Texas and California were Mexico
+111. F160 — Immigrants commit far less crimes than citizens in Texas
+112. F161 — Immigrants commit less crime than native-born people — in most rich countries
+113. F118 — India produced about a quarter of the world economy in 1700
+114. F122 — The Gas Company BP hides a crazy past
+115. F124 — Guatemala, 1954
+116. F126 — The US infected Guatemalans with syphilis
+117. F127 — Chile, 1973
+118. F129 — The top 3 leaders that stole the most money all have one thing in common
+119. F132 — Agent Orange
+120. F133 — Tiger Force and the Winter Soldier hearings
+121. F134 — US soldiers and French women, 1944–45
+122. F135 — Eisenhower thought the bomb was unnecessary
+123. F136 — Grant on the Mexican War
+124. F137 — Lincoln's "Spot Resolutions"
+125. F138 — Israel was not always monotheistic
+126. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
+127. F140 — Satan was a prosecutor
+128. F141 — Hell developed later
+129. F142 — "Let he who is without sin" is a later addition
+130. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
+131. F144 — Freud's seduction theory
+132. F146 — Where did White Jesus come from?
 133. F162 — China's population is projected to roughly halve by 2100
 134. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
 135. F164 — The Trinity is not stated in the Bible
