@@ -1575,3 +1575,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** English use dates to the 1600s; earliest dictionary citation is 1661 (Merriam-Webster); British colonial authorities trained Indian men called pundits to survey lands beyond the Indian frontier (Dictionary.com, Hobson-Jobson); Modern media sense dates to the late 1800s; a Yale secret society called The Pundits was founded in 1884 (Merriam-Webster, Dictionary.com)
 - **Facts removed:** Claim that English adopted the word in the 18th century, which the sources do not support
 - **Flag for author:** Sources differ on the first English date: Merriam-Webster and OED say 1661; Etymonline and Collins say 1665-75 or 1670s. The article says 'by the 1600s', which covers both.; The link between the Yale society and the modern sense is only speculated ('some credit'); the article keeps it hedged. The author may want to confirm or drop it.; The 'counting paces' detail for the surveyors was left out because it was not confirmed in the sources checked.
+
+## 2026-12-08 — The Juke in Jukebox comes from an African word. (F185)
+
+*Tone: playful*
+
+- Rewrote all three paragraphs with new openings and sentence rhythm, adding light wry asides about juke joints and nickel machines.
+- Recast the etymology as the scholarly consensus (Gullah, with Wolof and Bambara roots) instead of a flat assertion.
+- Replaced the unsourced claim that jukebox means literally the music boxes in juke joints with the verified 1939 Time usage.
+- Updated the receipt line to cite the 1889 Palais Royal sources and the 1939 Time usage.
+- **Facts added:** Louis Glass and William S. Arnold installed the first coin-operated phonograph at the Palais Royal Saloon, San Francisco, on November 23, 1889, for a nickel.; Machines offered one cylinder and four listening tubes.; The word jukebox appears in print around 1939 (Time magazine, quoting Glenn Miller).
+- **Facts removed:** Unsourced claim that jukebox literally means the music boxes inside juke joints.
+- **Flag for author:** Etymology is the leading view, not settled: some sources suggest juke comes from a Scots word or from 'juice' (juice box) rather than a West African root. The text says linguists 'generally' tie it to West African words; the author may want to confirm.; Spelling of the Bambara and Wolof forms varies across sources (dzugu/jugu, dzug/dzug). The text uses dzug and dzugu.; The 1939 Time date comes from the OED and World Wide Words; the exact issue was not checked against the magazine itself.; The Palais Royal name is spelled both Palais Royal and Palais Royale in different sources; the text uses Palais Royal, as Britannica does.; The original 'literally the music boxes' etymology was removed as unsupported; the author may want to restore a version with a caveat if desired.
