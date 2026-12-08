@@ -87,9 +87,9 @@ It comes from Old French *porc espin* and Italian *porcospino*, from Latin *porc
 ## Mortgage means "death pledge"
 <!-- code: F033 -->
 
-It comes from Old French *mort gaige*, "dead pledge," from Latin *mortuum vadium*. The pledge was "dead" because it ended — either when the debt was paid or when the property was forfeited. The word is a legal fossil.
+Your home loan is named after a corpse, more or less. The term comes from Latin *mortuum vadium*, "dead pledge," which became Old French *mort gage* and then English *mortgage*. Ranulf de Glanvill described the dead kind around 1189: the lender kept the land's income, and the debt never shrank. The pledge was dead because it ended, either when the debt was paid or when the property was forfeited. The word is a legal fossil, still paying its bills.
 
-*Receipt: Oxford English Dictionary.*
+*Receipt: Oxford English Dictionary; Ranulf de Glanvill, Tractatus de legibus et consuetudinibus regni Angliae (c. 1189).*
 
 ## "Pineapple" first meant "pine cone"
 <!-- code: F034 -->

@@ -269,3 +269,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Anderson, a Scottish farm manager and experienced distiller, proposed the distillery; he ran it with his son John.; Distillery was operating by spring 1798; 1799 output was about 10,942 gallons (rounded to nearly 11,000).; Will freed only the people Washington owned outright, with freedom coming after Martha Washington's death.
 - **Facts removed:** 'The distillery closed soon after' Washington's death; I could not verify this, so it was removed.
 - **Flag for author:** Author should confirm the distillery's post-1799 history; the original 'closed soon after' claim was not verified and was removed.; Enslaved workers are named in the sources (Hanson, Peter, Nat, Daniel, James, Timothy); the article gives only the count of six, which the author may wish to expand on.; Receipt line was extended to cite the Mount Vernon Digital Encyclopedia article, which I checked; the author should confirm it fits the book's sourcing style.
+
+## 2026-12-08 — Mortgage means "death pledge" (F033)
+
+*Tone: playful*
+
+- Opened with a joke about a home loan being named after a corpse, replacing the flat definitional opener
+- Restructured the etymology into a clearer chain: Latin mortuum vadium, then Old French mort gage, then English mortgage
+- Added the 12th-century legal context of the dead pledge and living pledge distinction
+- Kept the original explanation of why the pledge was dead and the legal fossil closing line, with a dry twist
+- **Facts added:** Ranulf de Glanvill (Tractatus, c. 1189) described the dead pledge as one where the creditor kept the land's income without the debt shrinking; Source for the Glanvill point added to the receipt line
+- **Flag for author:** The Glanvill date is given as around 1189, the usual date for his treatise (sources range roughly 1187 to 1189); author may want to confirm the exact dating style; The 'ended when paid or forfeited' explanation is the 17th-century Coke/Littleton view, not Glanvill's; kept as in the original without attribution, author may want to attribute it
