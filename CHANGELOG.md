@@ -222,3 +222,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** US top 1% held about 43% of national wealth around 1910, dipped mid-20th century, and was almost back to that level about a century later (World Inequality Report 2022); Wealth is defined as net household wealth: financial and non-financial assets minus debts (World Inequality Report 2022)
 - **Facts removed:** Removed the 'not the widest at the top' phrasing as a standalone reversal; the Brazil comparison is kept with the same figures
 - **Flag for author:** The 1910 figure (43%) is a decennial average from the WIR 2022 Western Europe/US chart text; the author may prefer to cite it as 'about 1910s' rather than a single year; The original WID figures (34.9%, 0.2%, Brazil, UK, Germany, Japan, China) were not re-verified against the 2026 database release; kept as supplied; Receipt line was extended to cite the World Inequality Report 2022 for the added facts; author should confirm that citation is wanted
+
+## 2026-12-08 — S20. The richest American's wealth grew about five times faster than the median household's (F190)
+
+*Tone: playful*
+
+- Reopened with the 1960 benchmark and a plainer statement of the 24x and 4x figures, with the ratio restated as a conclusion
+- Turned the chart-scale explanation into a concrete reason (a single axis flattens the median to zero) with a dry note on the gap
+- Rewrote the caveats paragraph as history: named the sources and when they began, instead of a list of hedges
+- Replaced the stiff estimate language with direct sentences and a deadpan close; no em-dashes
+- **Facts added:** Forbes first published its 400 richest Americans list in September 1982, so pre-1982 richest-person figures are reconstructed; The Federal Reserve's Survey of Consumer Finances was first run in 1983, with precursor surveys in 1962 and 1963
+- **Flag for author:** Arithmetic check: 24x wealth vs roughly 4x median gives about 6x (or about 6.7x using 3.6x), so 'five to six times faster' is at the low end; the author may want 'about six times'. Left unchanged.; The claim that J. Paul Getty was the richest American in 1960 is carried over from the draft and was not independently verified; confirm the benchmark.; The 1960 median (about $53,000) is a reconstruction from pre-1983 surveys; the author should confirm the basis and dollar year.; Receipt line now cites the 1962-63 precursor surveys; confirm the author wants them in the source line.
