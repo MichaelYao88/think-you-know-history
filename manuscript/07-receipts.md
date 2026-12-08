@@ -63,13 +63,13 @@ The coup began a much longer story. The banana company had been a foreign policy
 ### R13. The US infected Guatemalans with syphilis
 <!-- code: F126 -->
 
-From 1946 to 1948, US government researchers deliberately infected hundreds of Guatemalan prisoners, soldiers, and psychiatric patients with syphilis and gonorrhoea. The US formally apologised in 2010.
+From 1946 to 1948, US Public Health Service researchers deliberately infected hundreds of Guatemalan prisoners, soldiers and psychiatric patients with syphilis and gonorrhoea. The US government formally apologised in 2010.
 
-The experiments were run by the US Public Health Service, with the cooperation of the Guatemalan government. The subjects were not told what was being done. Some were treated; many were not. The records were hidden for decades.
+The subjects were never told what was being done to them. The work was led by Dr John C. Cutler and carried out with the cooperation of Guatemalan government agencies. Some subjects were treated; many were not. The records stayed hidden for decades.
 
-The apology came after a historian found the files. A presidential commission called the experiments "abhorrent."
+The studies came to light by accident. In 2010, historian Susan Reverby was going through the papers of Cutler, who had also worked on the Tuskegee syphilis study, looking for Tuskegee material, and found Guatemala files instead. The apology came on 1 October 2010, in a joint statement from the Secretaries of State and of Health and Human Services, who called the research "clearly unethical" and "abhorrent." A 2011 presidential commission counted 1,308 people deliberately exposed.
 
-*Receipt: Presidential Commission for the Study of Bioethical Issues, 2011.*
+*Receipt: Presidential Commission for the Study of Bioethical Issues, 2011; joint statement by the US Secretaries of State and Health and Human Services, 1 October 2010.*
 
 ### R13. Chile, 1973
 <!-- code: F127 -->
