@@ -654,3 +654,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Woolly dog wool was often blended with mountain goat wool.; The only known pelt of the breed belonged to a dog named Mutton, cared for by George Gibbs during the Northwest Boundary Survey; Mutton died in 1859 and the pelt is at the Smithsonian.; Colonial epidemics, forced removals and bans on traditional practices, not just trade blankets, are cited as the causes of the breed's loss (per Lin et al., Science, 2023).
 - **Facts removed:** 'A few pelts' replaced with 'one known pelt', per the 2023 Science paper.
 - **Flag for author:** Source paper says the last woolly dogs likely lived in the late 19th or early 20th century; I kept 'by the early twentieth century' from the original, but the author may want 'late nineteenth or early twentieth century'.; Original says the dogs were small and white; I kept this from the draft but did not verify the color or size in the sources I checked. Please confirm.; Caption (Paul Kane 1856 painting, public domain) left unchanged and not independently verified.
+
+## 2026-12-08 — You don't use only ten percent of your brain (F041)
+
+*Tone: playful*
+
+- Rewrote both paragraphs with a dry, conversational voice and a deadpan line about the spare 90 percent
+- Reframed the James quote as a remark about potential, not brain volume, and moved the origin story into a clearer sequence
+- Replaced the 2% and 20% sentence with a scan-based example and a short note on evolution's waste
+- Kept the heading, code line, structure, and receipt, extended the receipt with the new sources
+- **Facts added:** Lowell Thomas's 1936 preface to Dale Carnegie's book is the source that attached the 10 percent figure to James; James never gave a percentage; The Einstein Archives has been unable to locate the Einstein quote; A 2013 Michael J. Fox Foundation survey found about two-thirds of Americans believed the myth
+- **Facts removed:** None; the existing facts are retained, reworded
+- **Flag for author:** The 2013 survey figure is reported as 65 percent in some sources and as almost two-thirds in others; the wording 'about two-thirds' is used, please confirm if you want the exact figure; The James essay is dated 1907 in most sources but 1908 in some (BBC Future, Speechneurolab); kept 1907 as in the original
