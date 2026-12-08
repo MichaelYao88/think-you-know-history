@@ -1,7 +1,6 @@
 ---
 code: F021
-title: The guillotine was invented to be humane — and it was used for 17,000 executions
-  in a single year
+title: The Guillotine
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 22

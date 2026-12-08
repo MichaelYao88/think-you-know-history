@@ -38,7 +38,7 @@
 36. F018 — Mongolian beef is not Mongolian
 37. F019 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined
 38. F020 — Who drinks the most tea? It's not India, China, or the UK.
-39. F021 — The guillotine was invented to be humane — and it was used for 17,000 executions in a single year
+39. F021 — The Guillotine
 40. F022 — Woodstock wasn't in Woodstock
 41. F023 — Is the Hamburger German or American?
 42. F024 — Ketchup is a Chinese word
