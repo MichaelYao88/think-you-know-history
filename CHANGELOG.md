@@ -290,3 +290,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Added the Pantheon dome as a concrete example of Roman concrete and reworded the 1834 date as a print citation.
 - **Facts added:** Pantheon dome in Rome, rebuilt under Hadrian in the 120s AD, is the largest unreinforced concrete dome in the world.; The earliest OED citation for concrete as a building material is 1834, in the London Architectural Magazine, describing an artificial foundation.
 - **Flag for author:** Dating of the Pantheon rebuild (120s AD) and its status as the largest unreinforced concrete dome come from secondary web sources citing Masi et al. (2018); the author should confirm before publication.; Sources disagree on when the adjective 'concrete' entered English: Etymonline says late 14c., Grammarphobia says the 15th century. The original 'late 1300s' is kept; please check.; The 'abstract' late-1300s date and the 1520s/1650s noun dates were kept from the original and were not independently re-verified by me, except that Etymonline supports the 1520s and 1650s noun dates.; Added Lancaster (2006) to the receipt line; the citation was seen in search results but the author should confirm it is the intended source.
+
+## 2026-12-08 — Ancient Egypt had archaeologists. They were studying an Egypt that was already ancient. (F008)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings, sentence rhythms and a wry aside in most paragraphs (the gift shop line, the 'generous request' line)
+- Corrected the Step Pyramid's dynasty and age: Third Dynasty, about 1,400 years old by Khaemweset's time
+- Added the Justinian-era closure of pagan temples as the reason Philae's temple of Isis eventually went quiet
+- Restated the closing point about the last hieroglyph carver as a plain statement, and added the Philae closing context
+- **Facts added:** Justinian ordered pagan temples closed in the sixth century; the Philae temple of Isis was among the last to stay active until then; Step Pyramid of Djoser is Third Dynasty, roughly 1,400 years older than Khaemweset's work
+- **Facts removed:** 'Fourth Dynasty' label for the Step Pyramid (incorrect; Djoser's pyramid is Third Dynasty); 'about 1,300 years' age figure for the Step Pyramid (replaced with the roughly 1,400-year figure)
+- **Flag for author:** Step Pyramid dynasty and age were corrected from the draft; the author should confirm the new figures match the house style for dates; Justinian closure is given as 'sixth century' without a specific year; the Philae closure date is not pinned down here, so the author may want a precise date if desired; Khaemweset's 'around 1250 BCE' date is kept from the draft; sources give his lifetime as roughly 1281 to 1225 BCE, so the author should check the date framing; Receipt now cites the World History Encyclopedia Djoser entry, which was found in search; the author should confirm it is the intended source
