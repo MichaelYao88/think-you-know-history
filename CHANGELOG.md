@@ -302,3 +302,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Justinian ordered pagan temples closed in the sixth century; the Philae temple of Isis was among the last to stay active until then; Step Pyramid of Djoser is Third Dynasty, roughly 1,400 years older than Khaemweset's work
 - **Facts removed:** 'Fourth Dynasty' label for the Step Pyramid (incorrect; Djoser's pyramid is Third Dynasty); 'about 1,300 years' age figure for the Step Pyramid (replaced with the roughly 1,400-year figure)
 - **Flag for author:** Step Pyramid dynasty and age were corrected from the draft; the author should confirm the new figures match the house style for dates; Justinian closure is given as 'sixth century' without a specific year; the Philae closure date is not pinned down here, so the author may want a precise date if desired; Khaemweset's 'around 1250 BCE' date is kept from the draft; sources give his lifetime as roughly 1281 to 1225 BCE, so the author should check the date framing; Receipt now cites the World History Encyclopedia Djoser entry, which was found in search; the author should confirm it is the intended source
+
+## 2026-12-08 — Diseases from Columbus wiped out 96% of the population (F196)
+
+*Tone: serious (Mass death of Indigenous populations from epidemics in the colonial era; kept plainspoken with no humor.)*
+
+- Replaced the meta line about the 96% figure being the high end with a plain range (roughly 90 to 96 percent)
+- Rewrote openings and sentence structure; removed em dashes and the 'not in doubt' style hedging
+- Added the 1520 smallpox arrival in Mexico and the death of Cuitláhuac as a concrete example
+- Added the pre-1492 and c. 1650 population figures and noted warfare, enslavement and famine as contributing causes
+- **Facts added:** Smallpox arrived in Mexico in 1520 with Pánfilo de Narváez's expedition and spread through the Valley of Mexico that autumn; Cuitláhuac, Mexica ruler, died of smallpox in late 1520 after a very short reign; Hemispheric population roughly 50 to 60 million in 1492 and about 5 to 6 million by about 1650 (Denevan 1992; Koch et al. 2019)
+- **Facts removed:** Meta commentary that 96% is the high end and estimates vary; Unqualified claim that the first wave came with Columbus's men
+- **Flag for author:** Cuitláhuac's reign length is given as about 80 days in the Annals of Tenochtitlan but about four months in Britannica; the text says only 'within months' to avoid choosing.; The first disease outbreak on Hispaniola is dated 1497 in one source and to Columbus's 1493 voyage in Crosby's account; the original claim that the first wave came with Columbus's men was removed as unverified.; Some sources attribute the 1520 epidemic's origin to an enslaved African in the Narváez fleet; this is disputed and was left out.; The 96% figure is Dobyns's (1966) high estimate; Denevan's figure is about 90%. The 90 to 96 percent range is stated as the accepted range, author to confirm wording is acceptable.; Population figures differ by study (Denevan 53.9 to 54 million; Koch et al. 60.5 million); the rounded 50 to 60 million range is used.
