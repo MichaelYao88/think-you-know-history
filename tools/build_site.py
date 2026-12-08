@@ -38,8 +38,6 @@ FILLER_CODES = {
 # war chapter's keyword net.
 BOOK_ORDER = [
     "F188",
-    "F162",
-    "F163",
     "F191",
     "F198",
     "F192",
@@ -178,6 +176,8 @@ BOOK_ORDER = [
     "F185",
     "F167",
     "F168",
+    "F162",
+    "F163",
 ]
 
 THEME_OVERRIDES = {
