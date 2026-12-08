@@ -120,23 +120,17 @@ def ensure_fonts() -> str:
 def fact_html(code: str, fact: dict, number: int, total: int, new_page: bool = False) -> str:
     meta = fact["meta"]
     title = html.escape(str(meta.get("title", code)))
-    sources = html.escape(str(meta.get("sources", "")).strip())
     body_md = fact["body"]
     body_html = markdown.markdown(
         body_md, extensions=["extra", "tables", "sane_lists"]
     )
-    receipt = (
-        f'<div class="receipt"><strong>Receipts</strong> {sources}</div>'
-        if sources
-        else ""
-    )
+    display_code = code[1:] if code.startswith("F") else code
     cls = "fact new-page" if new_page else "fact"
     return f"""
 <section class="{cls}" id="{code}">
-  <div class="fact-number">{code}</div>
+  <div class="fact-number">{display_code}</div>
   <h1 class="fact-title">{title}</h1>
   <div class="fact-body">{body_html}</div>
-  {receipt}
 </section>
 """
 
@@ -153,8 +147,9 @@ def build_html(
     for i, code in enumerate(order, 1):
         fact = facts[code]
         title = html.escape(str(fact["meta"].get("title", code)))
+        display_code = code[1:] if code.startswith("F") else code
         toc.append(
-            f'<li><a href="#{code}"><span class="toc-code">{code}</span> {title}</a></li>'
+            f'<li><a href="#{code}"><span class="toc-code">{display_code}</span> {title}</a></li>'
         )
         sections.append(
             fact_html(code, fact, i, len(order), new_page=code in page_break_before)
@@ -556,8 +551,10 @@ def chrome_path() -> Path:
     raise SystemExit("Chrome or Edge was not found.")
 
 
-def main() -> None:
+def build_pdf(out_pdf: Path = OUT_PDF) -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_pdf = out_pdf.resolve()
+    out_pdf.parent.mkdir(parents=True, exist_ok=True)
     font_css = ensure_fonts()
     order = book_order()
     facts = read_facts()
@@ -594,7 +591,7 @@ def main() -> None:
             "--run-all-compositor-stages-before-draw",
             "--virtual-time-budget=20000",
             f"--user-data-dir={profile}",
-            f"--print-to-pdf={OUT_PDF}",
+            f"--print-to-pdf={out_pdf}",
             url,
         ]
         print("printing", url)
@@ -605,8 +602,13 @@ def main() -> None:
         shutil.rmtree(profile, ignore_errors=True)
         print_html.unlink(missing_ok=True)
 
-    print("wrote", OUT_PDF, OUT_PDF.stat().st_size, "bytes")
+    print("wrote", out_pdf, out_pdf.stat().st_size, "bytes")
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Build the final-book PDF.")
+    parser.add_argument("--out", type=Path, default=OUT_PDF, help="output PDF path")
+    args = parser.parse_args()
+    build_pdf(args.out)

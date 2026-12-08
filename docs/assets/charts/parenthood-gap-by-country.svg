@@ -1,91 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="760" viewBox="0 0 860 760" font-family="Georgia, serif">
-  <rect width="860" height="760" fill="#fbf9f4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="580" viewBox="0 0 860 580" font-family="Georgia, serif">
+  <rect width="860" height="580" fill="#fbf9f4"/>
   <text x="24" y="32" font-size="21" font-weight="bold" fill="#1a1a1a">The parenthood happiness gap, 22 countries</text>
   <text x="24" y="54" font-size="13" fill="#666">Parents vs. non-parents, adjusted happiness difference (percentage points, approx.)</text>
   <rect x="180" y="72" width="12" height="4" fill="#3d6b8e"/>
   <text x="198" y="77" font-size="11.5" fill="#444">Parents happier</text>
   <rect x="330" y="72" width="12" height="4" fill="#c9353a"/>
   <text x="348" y="77" font-size="11.5" fill="#444">Parents less happy</text>
-  <line x1="231.7" y1="94" x2="231.7" y2="650" stroke="#e3ddd0" stroke-width="1"/>
-  <line x1="335.0" y1="94" x2="335.0" y2="650" stroke="#e3ddd0" stroke-width="1"/>
-  <line x1="438.3" y1="94" x2="438.3" y2="650" stroke="#e3ddd0" stroke-width="1"/>
-  <line x1="541.7" y1="94" x2="541.7" y2="650" stroke="#b9b2a3" stroke-width="1.3"/>
-  <line x1="645.0" y1="94" x2="645.0" y2="650" stroke="#e3ddd0" stroke-width="1"/>
-  <line x1="748.3" y1="94" x2="748.3" y2="650" stroke="#e3ddd0" stroke-width="1"/>
-  <rect x="541.7" y="98.0" width="198.9" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="110.0" font-size="11" fill="#333" text-anchor="end">Portugal</text>
-  <text x="746.6" y="110.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+7.7</text>
-  <rect x="541.7" y="122.0" width="118.8" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="134.0" font-size="11" fill="#333" text-anchor="end">Hungary</text>
-  <text x="666.5" y="134.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+4.6</text>
-  <rect x="541.7" y="146.0" width="80.1" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="158.0" font-size="11" fill="#333" text-anchor="end">Spain</text>
-  <text x="627.8" y="158.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+3.1</text>
-  <rect x="541.7" y="170.0" width="51.7" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="182.0" font-size="11" fill="#333" text-anchor="end">Norway</text>
-  <text x="599.3" y="182.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+2.0</text>
-  <rect x="541.7" y="194.0" width="49.1" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="206.0" font-size="11" fill="#333" text-anchor="end">Sweden</text>
-  <text x="596.8" y="206.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.9</text>
-  <rect x="541.7" y="218.0" width="38.8" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="230.0" font-size="11" fill="#333" text-anchor="end">Finland</text>
-  <text x="586.4" y="230.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.5</text>
-  <rect x="541.7" y="242.0" width="28.4" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="254.0" font-size="11" fill="#333" text-anchor="end">France</text>
-  <text x="576.1" y="254.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.1</text>
-  <rect x="541.7" y="266.0" width="18.1" height="16.0" fill="#3d6b8e" opacity="0.9"/>
-  <text x="170" y="278.0" font-size="11" fill="#333" text-anchor="end">Russia</text>
-  <text x="565.8" y="278.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+0.7</text>
-  <rect x="539.1" y="290.0" width="2.6" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="302.0" font-size="11" fill="#333" text-anchor="end">Belgium</text>
-  <text x="533.1" y="302.0" font-size="10.5" fill="#c9353a" text-anchor="end">-0.1</text>
-  <rect x="526.2" y="314.0" width="15.5" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="326.0" font-size="11" fill="#333" text-anchor="end">Germany</text>
-  <text x="520.2" y="326.0" font-size="10.5" fill="#c9353a" text-anchor="end">-0.6</text>
-  <rect x="518.4" y="338.0" width="23.3" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="350.0" font-size="11" fill="#333" text-anchor="end">Czech Republic</text>
-  <text x="512.4" y="350.0" font-size="10.5" fill="#c9353a" text-anchor="end">-0.9</text>
-  <rect x="510.7" y="362.0" width="31.0" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="374.0" font-size="11" fill="#333" text-anchor="end">Israel</text>
-  <text x="504.7" y="374.0" font-size="10.5" fill="#c9353a" text-anchor="end">-1.2</text>
-  <rect x="484.8" y="386.0" width="56.8" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="398.0" font-size="11" fill="#333" text-anchor="end">Netherlands</text>
-  <text x="478.8" y="398.0" font-size="10.5" fill="#c9353a" text-anchor="end">-2.2</text>
-  <rect x="469.3" y="410.0" width="72.3" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="422.0" font-size="11" fill="#333" text-anchor="end">Denmark</text>
-  <text x="463.3" y="422.0" font-size="10.5" fill="#c9353a" text-anchor="end">-2.8</text>
-  <rect x="435.8" y="434.0" width="105.9" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="446.0" font-size="11" fill="#333" text-anchor="end">Australia</text>
-  <text x="429.8" y="446.0" font-size="10.5" fill="#c9353a" text-anchor="end">-4.1</text>
-  <rect x="412.5" y="458.0" width="129.2" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="470.0" font-size="11" fill="#333" text-anchor="end">Poland</text>
-  <text x="406.5" y="470.0" font-size="10.5" fill="#c9353a" text-anchor="end">-5.0</text>
-  <rect x="360.8" y="482.0" width="180.8" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="494.0" font-size="11" fill="#333" text-anchor="end">Switzerland</text>
-  <text x="354.8" y="494.0" font-size="10.5" fill="#c9353a" text-anchor="end">-7.0</text>
-  <rect x="329.8" y="506.0" width="211.8" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="518.0" font-size="11" fill="#333" text-anchor="end">New Zealand</text>
-  <text x="323.8" y="518.0" font-size="10.5" fill="#c9353a" text-anchor="end">-8.2</text>
-  <rect x="327.2" y="530.0" width="214.4" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="542.0" font-size="11" fill="#333" text-anchor="end">UK</text>
-  <text x="321.2" y="542.0" font-size="10.5" fill="#c9353a" text-anchor="end">-8.3</text>
-  <rect x="316.9" y="554.0" width="224.8" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="566.0" font-size="11" fill="#333" text-anchor="end">Greece</text>
-  <text x="310.9" y="566.0" font-size="10.5" fill="#c9353a" text-anchor="end">-8.7</text>
-  <rect x="283.3" y="578.0" width="258.3" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="590.0" font-size="11" fill="#333" text-anchor="end">Ireland</text>
-  <text x="277.3" y="590.0" font-size="10.5" fill="#c9353a" text-anchor="end">-10.0</text>
-  <rect x="213.6" y="602.0" width="328.1" height="16.0" fill="#c9353a" opacity="0.9"/>
-  <text x="170" y="614.0" font-size="11" fill="#c9353a" text-anchor="end" font-weight="bold">USA</text>
-  <text x="207.6" y="614.0" font-size="10.5" fill="#c9353a" text-anchor="end">-12.7</text>
-  <text x="231.7" y="670" font-size="10.5" fill="#666" text-anchor="middle">-12</text>
-  <text x="335.0" y="670" font-size="10.5" fill="#666" text-anchor="middle">-8</text>
-  <text x="438.3" y="670" font-size="10.5" fill="#666" text-anchor="middle">-4</text>
-  <text x="541.7" y="670" font-size="10.5" fill="#666" text-anchor="middle">0</text>
-  <text x="645.0" y="670" font-size="10.5" fill="#666" text-anchor="middle">+4</text>
-  <text x="748.3" y="670" font-size="10.5" fill="#666" text-anchor="middle">+8</text>
-  <text x="490" y="692" font-size="11" fill="#555" text-anchor="middle">Happiness gap (percentage points, approx.)</text>
-  <text x="24" y="720" font-size="10.5" fill="#777">Adjusted for sex, age, income, partnership, work, education and occupation. Positive = parents happier than non-parents.</text>
-  <text x="24" y="736" font-size="10.5" fill="#777">Source: Glass, Simon &amp; Andersson, American Journal of Sociology, 2016 (22 OECD countries). Coefficients ×100.</text>
-  <text x="24" y="752" font-size="10.5" fill="#777">The underlying happiness scale is logged; the bars are approximate percentage-point differences.</text>
+  <line x1="231.7" y1="94" x2="231.7" y2="480" stroke="#e3ddd0" stroke-width="1"/>
+  <line x1="335.0" y1="94" x2="335.0" y2="480" stroke="#e3ddd0" stroke-width="1"/>
+  <line x1="438.3" y1="94" x2="438.3" y2="480" stroke="#e3ddd0" stroke-width="1"/>
+  <line x1="541.7" y1="94" x2="541.7" y2="480" stroke="#b9b2a3" stroke-width="1.3"/>
+  <line x1="645.0" y1="94" x2="645.0" y2="480" stroke="#e3ddd0" stroke-width="1"/>
+  <line x1="748.3" y1="94" x2="748.3" y2="480" stroke="#e3ddd0" stroke-width="1"/>
+  <rect x="541.7" y="88.2" width="198.9" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="98.0" font-size="11" fill="#333" text-anchor="end">Portugal</text>
+  <text x="746.6" y="98.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+7.7</text>
+  <rect x="541.7" y="105.8" width="118.8" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="115.6" font-size="11" fill="#333" text-anchor="end">Hungary</text>
+  <text x="666.5" y="115.6" font-size="10.5" fill="#3d6b8e" text-anchor="start">+4.6</text>
+  <rect x="541.7" y="123.4" width="80.1" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="133.2" font-size="11" fill="#333" text-anchor="end">Spain</text>
+  <text x="627.8" y="133.2" font-size="10.5" fill="#3d6b8e" text-anchor="start">+3.1</text>
+  <rect x="541.7" y="141.1" width="51.7" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="150.8" font-size="11" fill="#333" text-anchor="end">Norway</text>
+  <text x="599.3" y="150.8" font-size="10.5" fill="#3d6b8e" text-anchor="start">+2.0</text>
+  <rect x="541.7" y="158.7" width="49.1" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="168.4" font-size="11" fill="#333" text-anchor="end">Sweden</text>
+  <text x="596.8" y="168.4" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.9</text>
+  <rect x="541.7" y="176.2" width="38.8" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="186.0" font-size="11" fill="#333" text-anchor="end">Finland</text>
+  <text x="586.4" y="186.0" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.5</text>
+  <rect x="541.7" y="193.9" width="28.4" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="203.6" font-size="11" fill="#333" text-anchor="end">France</text>
+  <text x="576.1" y="203.6" font-size="10.5" fill="#3d6b8e" text-anchor="start">+1.1</text>
+  <rect x="541.7" y="211.5" width="18.1" height="11.5" fill="#3d6b8e" opacity="0.9"/>
+  <text x="170" y="221.2" font-size="11" fill="#333" text-anchor="end">Russia</text>
+  <text x="565.8" y="221.2" font-size="10.5" fill="#3d6b8e" text-anchor="start">+0.7</text>
+  <rect x="539.1" y="229.1" width="2.6" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="238.8" font-size="11" fill="#333" text-anchor="end">Belgium</text>
+  <text x="533.1" y="238.8" font-size="10.5" fill="#c9353a" text-anchor="end">-0.1</text>
+  <rect x="526.2" y="246.7" width="15.5" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="256.4" font-size="11" fill="#333" text-anchor="end">Germany</text>
+  <text x="520.2" y="256.4" font-size="10.5" fill="#c9353a" text-anchor="end">-0.6</text>
+  <rect x="518.4" y="264.2" width="23.3" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="274.0" font-size="11" fill="#333" text-anchor="end">Czech Republic</text>
+  <text x="512.4" y="274.0" font-size="10.5" fill="#c9353a" text-anchor="end">-0.9</text>
+  <rect x="510.7" y="281.9" width="31.0" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="291.6" font-size="11" fill="#333" text-anchor="end">Israel</text>
+  <text x="504.7" y="291.6" font-size="10.5" fill="#c9353a" text-anchor="end">-1.2</text>
+  <rect x="484.8" y="299.5" width="56.8" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="309.2" font-size="11" fill="#333" text-anchor="end">Netherlands</text>
+  <text x="478.8" y="309.2" font-size="10.5" fill="#c9353a" text-anchor="end">-2.2</text>
+  <rect x="469.3" y="317.1" width="72.3" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="326.8" font-size="11" fill="#333" text-anchor="end">Denmark</text>
+  <text x="463.3" y="326.8" font-size="10.5" fill="#c9353a" text-anchor="end">-2.8</text>
+  <rect x="435.8" y="334.7" width="105.9" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="344.4" font-size="11" fill="#333" text-anchor="end">Australia</text>
+  <text x="429.8" y="344.4" font-size="10.5" fill="#c9353a" text-anchor="end">-4.1</text>
+  <rect x="412.5" y="352.2" width="129.2" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="362.0" font-size="11" fill="#333" text-anchor="end">Poland</text>
+  <text x="406.5" y="362.0" font-size="10.5" fill="#c9353a" text-anchor="end">-5.0</text>
+  <rect x="360.8" y="369.9" width="180.8" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="379.6" font-size="11" fill="#333" text-anchor="end">Switzerland</text>
+  <text x="354.8" y="379.6" font-size="10.5" fill="#c9353a" text-anchor="end">-7.0</text>
+  <rect x="329.8" y="387.5" width="211.8" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="397.2" font-size="11" fill="#333" text-anchor="end">New Zealand</text>
+  <text x="323.8" y="397.2" font-size="10.5" fill="#c9353a" text-anchor="end">-8.2</text>
+  <rect x="327.2" y="405.1" width="214.4" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="414.8" font-size="11" fill="#333" text-anchor="end">UK</text>
+  <text x="321.2" y="414.8" font-size="10.5" fill="#c9353a" text-anchor="end">-8.3</text>
+  <rect x="316.9" y="422.7" width="224.8" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="432.4" font-size="11" fill="#333" text-anchor="end">Greece</text>
+  <text x="310.9" y="432.4" font-size="10.5" fill="#c9353a" text-anchor="end">-8.7</text>
+  <rect x="283.3" y="440.2" width="258.3" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="450.0" font-size="11" fill="#333" text-anchor="end">Ireland</text>
+  <text x="277.3" y="450.0" font-size="10.5" fill="#c9353a" text-anchor="end">-10.0</text>
+  <rect x="213.6" y="457.9" width="328.1" height="11.5" fill="#c9353a" opacity="0.9"/>
+  <text x="170" y="467.6" font-size="11" fill="#c9353a" text-anchor="end" font-weight="bold">USA</text>
+  <text x="207.6" y="467.6" font-size="10.5" fill="#c9353a" text-anchor="end">-12.7</text>
+  <text x="231.7" y="500" font-size="10.5" fill="#666" text-anchor="middle">-12</text>
+  <text x="335.0" y="500" font-size="10.5" fill="#666" text-anchor="middle">-8</text>
+  <text x="438.3" y="500" font-size="10.5" fill="#666" text-anchor="middle">-4</text>
+  <text x="541.7" y="500" font-size="10.5" fill="#666" text-anchor="middle">0</text>
+  <text x="645.0" y="500" font-size="10.5" fill="#666" text-anchor="middle">+4</text>
+  <text x="748.3" y="500" font-size="10.5" fill="#666" text-anchor="middle">+8</text>
+  <text x="490" y="518" font-size="11" fill="#555" text-anchor="middle">Happiness gap (percentage points, approx.)</text>
+  <text x="24" y="540" font-size="10.5" fill="#777">Adjusted for sex, age, income, partnership, work, education and occupation. Positive = parents happier than non-parents.</text>
+  <text x="24" y="556" font-size="10.5" fill="#777">Source: Glass, Simon &amp; Andersson, American Journal of Sociology, 2016 (22 OECD countries). Coefficients ×100.</text>
+  <text x="24" y="572" font-size="10.5" fill="#777">The underlying happiness scale is logged; the bars are approximate percentage-point differences.</text>
 </svg>

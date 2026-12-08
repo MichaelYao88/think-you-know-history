@@ -36,12 +36,12 @@ data = [
     ("USA", -12.7),
 ]
 
-W, H = 860, 760
+W, H = 860, 580
 LEFT, RIGHT = 180, 800
 ZERO_MIN, ZERO_MAX = -14.0, 10.0
-ROW_TOP = 106
-ROW_H = 24.0
-BAR_H = 16.0
+ROW_TOP = 94
+ROW_H = 17.6
+BAR_H = 11.5
 
 zero_x = LEFT + (0 - ZERO_MIN) / (ZERO_MAX - ZERO_MIN) * (RIGHT - LEFT)
 
@@ -49,8 +49,8 @@ def xval(v):
     return LEFT + (v - ZERO_MIN) / (ZERO_MAX - ZERO_MIN) * (RIGHT - LEFT)
 
 svg = [
-    '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="760" viewBox="0 0 860 760" font-family="Georgia, serif">',
-    '  <rect width="860" height="760" fill="#fbf9f4"/>',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="580" viewBox="0 0 860 580" font-family="Georgia, serif">',
+    '  <rect width="860" height="580" fill="#fbf9f4"/>',
     '  <text x="24" y="32" font-size="21" font-weight="bold" fill="#1a1a1a">The parenthood happiness gap, 22 countries</text>',
     '  <text x="24" y="54" font-size="13" fill="#666">Parents vs. non-parents, adjusted happiness difference (percentage points, approx.)</text>',
     '  <rect x="180" y="72" width="12" height="4" fill="#3d6b8e"/>',
@@ -64,7 +64,7 @@ for tick in (-12, -8, -4, 0, 4, 8):
     x = xval(tick)
     color = "#b9b2a3" if tick == 0 else "#e3ddd0"
     width = "1.3" if tick == 0 else "1"
-    svg.append(f'  <line x1="{x:.1f}" y1="94" x2="{x:.1f}" y2="650" stroke="{color}" stroke-width="{width}"/>')
+    svg.append(f'  <line x1="{x:.1f}" y1="94" x2="{x:.1f}" y2="480" stroke="{color}" stroke-width="{width}"/>')
 
 # Bars and labels.
 for i, (country, value) in enumerate(data):
@@ -91,13 +91,13 @@ for i, (country, value) in enumerate(data):
 for tick in (-12, -8, -4, 0, 4, 8):
     x = xval(tick)
     label = "0" if tick == 0 else f"{tick:+d}"
-    svg.append(f'  <text x="{x:.1f}" y="670" font-size="10.5" fill="#666" text-anchor="middle">{label}</text>')
-svg.append('  <text x="490" y="692" font-size="11" fill="#555" text-anchor="middle">Happiness gap (percentage points, approx.)</text>')
+    svg.append(f'  <text x="{x:.1f}" y="500" font-size="10.5" fill="#666" text-anchor="middle">{label}</text>')
+svg.append('  <text x="490" y="518" font-size="11" fill="#555" text-anchor="middle">Happiness gap (percentage points, approx.)</text>')
 
 # Notes.
-svg.append('  <text x="24" y="720" font-size="10.5" fill="#777">Adjusted for sex, age, income, partnership, work, education and occupation. Positive = parents happier than non-parents.</text>')
-svg.append('  <text x="24" y="736" font-size="10.5" fill="#777">Source: Glass, Simon &amp; Andersson, American Journal of Sociology, 2016 (22 OECD countries). Coefficients ×100.</text>')
-svg.append('  <text x="24" y="752" font-size="10.5" fill="#777">The underlying happiness scale is logged; the bars are approximate percentage-point differences.</text>')
+svg.append('  <text x="24" y="540" font-size="10.5" fill="#777">Adjusted for sex, age, income, partnership, work, education and occupation. Positive = parents happier than non-parents.</text>')
+svg.append('  <text x="24" y="556" font-size="10.5" fill="#777">Source: Glass, Simon &amp; Andersson, American Journal of Sociology, 2016 (22 OECD countries). Coefficients ×100.</text>')
+svg.append('  <text x="24" y="572" font-size="10.5" fill="#777">The underlying happiness scale is logged; the bars are approximate percentage-point differences.</text>')
 svg.append('</svg>')
 
 OUT.write_text("\n".join(svg) + "\n", encoding="utf-8")
