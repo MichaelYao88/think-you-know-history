@@ -1279,3 +1279,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Spot Resolutions introduced December 22, 1847; Resolutions were a set of eight questions; Thornton Affair (April 1846) occurred in disputed land between the Nueces and Rio Grande; House never debated or adopted the resolutions; Lincoln was not renominated for a second term in 1848
 - **Facts removed:** Lincoln described as attacking the war 'as a young congressman' replaced with first-term congressman from Illinois, and the war's timing stated
 - **Flag for author:** Quotations from Grant's Personal Memoirs were carried over from the draft and not re-checked against the text; the author should confirm wording and page.; Verified via Wikipedia 'Spot Resolutions' only; the author may want to confirm against the Congressional Globe.; Tone decision: serious, because slavery is central to the argument. Change to playful only if the author disagrees.
+
+## 2026-12-08 — S9. Immigrants commit far less crimes than citizens in Texas (F160)
+
+*Tone: playful*
+
+- Reopened with a stronger hook: Texas as the only state tracking convictions by immigration status, and how the data was obtained
+- Reworded the arrest and privilege argument so it reads as a finding rather than a rebuttal, with a plain closing sentence on arrests
+- Replaced the 'advocacy-adjacent' aside with a plain description of Cato and a summary of the 2022 CIS dispute
+- Cut the meta caveat phrasing and folded caveats into plain prose; table kept unchanged
+- **Facts added:** Texas DPS data was obtained through a public records request (Cato 2021 brief); Cato is a libertarian think tank; CIS (tighter limits) disputed the analysis in 2022 by arguing the undocumented population was undercounted and some convictions were omitted; Several peer-reviewed studies report similar patterns nationally (cited in Cato's 2021 brief)
+- **Facts removed:** 'Advocacy-adjacent source' commentary, replaced with a factual description of Cato's position
+- **Flag for author:** Tone: playful was chosen, but the subject is contested immigration policy. The humor is dry and aimed at the statistics and the debate, not at immigrants. The author may prefer a plainer, serious tone.; Homicide rates (3.1, 2.2, 1.3 per 100,000) and arrest rates (2,895.7, 1,948.3, 1,433.6) were kept from the original and not verified against the Cato 2021 brief. Cato's 2021 brief states illegal immigrants were 27.7 percent less likely to be convicted of homicide; 2.2 vs 3.1 works out to about 29 percent, so please check rounding.; The 756.4 per 100,000 robustness figure was kept from the original and not verified; the brief excerpts I reviewed did not show it.; The 'Texas is the only state' claim is confirmed by the Cato 2021 brief, but it is Cato's characterization of Texas DPS record-keeping, so the author may want to confirm with DPS directly.; The Center for Immigration Studies 2022 report is cited in the receipt line; its title was confirmed in search results, but the author should check the exact wording.
