@@ -270,7 +270,7 @@ What makes the American case distinctive is the pairing: a high top share alongs
 
 Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at five or six times the pace of the typical family.
 
-The chart plots both in 2024 dollars on separate linear scales, billions for the richest person and thousands for the median. A single axis would squash the median line flat against zero, so the split is a necessity, not a design flourish. The real story is the gap. The richest person's wealth is now about 1,300 times the median household's, up from roughly 200 times in 1960.
+The chart plots both in 2024 dollars on separate linear scales, billions for the richest person and thousands for the median. A single axis would squash the median line flat against zero, so the split is a necessity, not a design flourish. The gap is the story. The richest person's wealth is now about 1,300 times the median household's, up from roughly 200 times in 1960.
 
 Treat all of this as estimates. The richest person changes from year to year, Forbes valuations swing with the stock market, and the median comes from the Federal Reserve's Survey of Consumer Finances, which is a sample survey and not a census. The early numbers are reconstructed: Forbes first published its 400 list in September 1982, and the Fed's survey began in 1983, with earlier precursor surveys from 1962 and 1963. The overall direction holds up anyway.
 
@@ -294,7 +294,7 @@ Chopsticks suited the way Chinese food was served. The kitchen cut everything in
 
 Forks made their way to Italy from Byzantium in the Middle Ages, and by the sixteenth century Italian gentlemen were using them at dinner. English visitors thought this was enormously funny. A fork was a continental affectation, and any sensible Englishman knew that the proper way to eat was with his hands.
 
-Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own dinner, or too eager to ape Italian manners. Nobody was really arguing about hygiene. The objection was about manliness, dressed up as etiquette.
+Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat, or too eager to ape Italian manners. Nobody was really arguing about hygiene. The objection was about manliness, dressed up as etiquette.
 
 In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. His friends were merciless. One of them, Lawrence Whitaker, started calling him "Furcifer," Latin for "fork-bearer," as a joke about nothing but the cutlery. Coryat wrote up the whole business in his 1611 travel book, *Crudities*. The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins. Forks were a punchline for a generation.
 
