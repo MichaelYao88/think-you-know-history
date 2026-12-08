@@ -3,7 +3,7 @@ code: F111
 title: Nettie Stevens identified the sex chromosomes
 chapter: Filler, for When You Need It
 book: stocking
-order: 111
+order: 120
 tier: A
 theme: filler
 tags:

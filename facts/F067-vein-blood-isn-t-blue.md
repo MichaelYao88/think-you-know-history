@@ -3,7 +3,7 @@ code: F067
 title: Vein blood isn't blue
 chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
-order: 68
+order: 77
 tier: A
 theme: body
 tags:

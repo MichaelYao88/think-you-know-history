@@ -3,7 +3,7 @@ code: F117
 title: The 1958 Brussels World's Fair had a "human zoo"
 chapter: Filler
 book: receipts
-order: 144
+order: 153
 tier: A
 theme: filler
 tags:

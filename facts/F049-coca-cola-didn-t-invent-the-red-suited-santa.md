@@ -3,7 +3,7 @@ code: F049
 title: Coca-Cola didn't invent the red-suited Santa
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 50
+order: 59
 tier: A
 theme: myths
 tags:

@@ -3,7 +3,7 @@ code: F160
 title: Immigrants commit far less crimes than citizens in Texas
 chapter: Part Three — Spare Facts
 book: spare
-order: 158
+order: 167
 tier: A
 theme: us-history
 tags:

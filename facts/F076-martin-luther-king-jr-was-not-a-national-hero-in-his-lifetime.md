@@ -3,7 +3,7 @@ code: F076
 title: Martin Luther King Jr. was not a national hero in his lifetime
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 77
+order: 86
 tier: A
 theme: us-history
 tags:

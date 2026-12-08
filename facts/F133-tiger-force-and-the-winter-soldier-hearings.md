@@ -3,7 +3,7 @@ code: F133
 title: Tiger Force and the Winter Soldier hearings
 chapter: Part III — War and What It Leaves
 book: receipts
-order: 122
+order: 131
 tier: A
 theme: war
 tags:

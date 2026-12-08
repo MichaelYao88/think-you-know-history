@@ -3,7 +3,7 @@ code: F062
 title: Rosalind Franklin took the photograph that showed DNA's shape
 chapter: Filler
 book: stocking
-order: 63
+order: 72
 tier: A
 theme: filler
 tags:

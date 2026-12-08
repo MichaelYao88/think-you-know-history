@@ -3,7 +3,7 @@ code: F129
 title: The top 3 leaders that stole the most money all have one thing in common
 chapter: Part II — Coups and Client States
 book: receipts
-order: 120
+order: 129
 tier: A
 theme: empire
 tags:

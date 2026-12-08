@@ -3,7 +3,7 @@ code: F058
 title: Sherlock never said 'Elementary, my dear Watson'
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
-order: 59
+order: 68
 tier: A
 theme: belief
 tags:

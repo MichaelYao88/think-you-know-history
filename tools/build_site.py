@@ -44,6 +44,9 @@ TAG_EXTRAS = {
     "F121": ["war"],  # Bengal famine / WWII
     "F174": ["filler"],  # disputed appendix
     "F175": ["filler"],  # disputed appendix
+    "F177": ["words"], "F178": ["words"], "F179": ["words"],
+    "F180": ["words"], "F181": ["words"], "F182": ["words"],
+    "F183": ["words"], "F184": ["words"], "F185": ["words"],
 }
 
 # slug, title, description, keywords

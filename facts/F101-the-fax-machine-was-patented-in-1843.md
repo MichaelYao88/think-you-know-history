@@ -3,7 +3,7 @@ code: F101
 title: The fax machine was patented in 1843
 chapter: Filler, for When You Need It
 book: stocking
-order: 101
+order: 110
 tier: A
 theme: filler
 tags:

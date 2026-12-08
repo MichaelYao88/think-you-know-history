@@ -3,7 +3,7 @@ code: F170
 title: The Romans didn't have toilet paper -- they had a public sponge on a stick
 chapter: Part One B — Stocking Extras
 book: extras
-order: 168
+order: 177
 tier: A
 theme: myths
 tags:

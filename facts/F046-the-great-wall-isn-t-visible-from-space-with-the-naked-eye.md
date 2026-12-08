@@ -3,7 +3,7 @@ code: F046
 title: The Great Wall isn't visible from space with the naked eye
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 47
+order: 56
 tier: A
 theme: myths
 tags:

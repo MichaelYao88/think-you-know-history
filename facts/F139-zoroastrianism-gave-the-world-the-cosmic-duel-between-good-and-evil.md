@@ -3,7 +3,7 @@ code: F139
 title: Zoroastrianism gave the world the cosmic duel between good and evil
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 128
+order: 137
 tier: A
 theme: belief
 tags:

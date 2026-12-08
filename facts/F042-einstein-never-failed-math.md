@@ -3,7 +3,7 @@ code: F042
 title: Einstein never failed math
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 43
+order: 52
 tier: A
 theme: myths
 tags:

@@ -3,7 +3,7 @@ code: F119
 title: Europe drew the map of Africa without Africans
 chapter: Filler
 book: receipts
-order: 145
+order: 154
 tier: A
 theme: filler
 tags:
