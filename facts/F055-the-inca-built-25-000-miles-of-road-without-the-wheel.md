@@ -3,7 +3,7 @@ code: F055
 title: The Inca built 25,000 miles of road without the wheel
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 70
+order: 71
 tier: A
 theme: ancient
 tags:

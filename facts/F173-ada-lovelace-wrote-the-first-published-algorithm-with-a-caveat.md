@@ -3,7 +3,7 @@ code: F173
 title: Ada Lovelace wrote the first published algorithm — with a caveat
 chapter: Filler
 book: extras
-order: 192
+order: 193
 tier: A
 theme: filler
 tags:

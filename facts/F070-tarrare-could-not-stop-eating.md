@@ -3,7 +3,7 @@ code: F070
 title: Tarrare could not stop eating
 chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
-order: 86
+order: 87
 tier: A
 theme: body
 tags:

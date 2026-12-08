@@ -3,7 +3,7 @@ code: F061
 title: Machiavelli never wrote "the ends justify the means"
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
-order: 77
+order: 78
 tier: A
 theme: words
 tags:

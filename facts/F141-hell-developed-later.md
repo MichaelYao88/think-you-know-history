@@ -3,7 +3,7 @@ code: F141
 title: Hell developed later
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 144
+order: 145
 tier: A
 theme: belief
 tags:

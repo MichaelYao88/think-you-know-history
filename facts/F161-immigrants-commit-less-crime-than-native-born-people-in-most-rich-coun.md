@@ -3,7 +3,7 @@ code: F161
 title: Immigrants commit less crime than native-born people — in most rich countries
 chapter: Part Three — Spare Facts
 book: spare
-order: 173
+order: 174
 tier: A
 theme: us-history
 tags:

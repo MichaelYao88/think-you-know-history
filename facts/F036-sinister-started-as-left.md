@@ -3,7 +3,7 @@ code: F036
 title: '"Sinister" started as "left"'
 chapter: Filler
 book: stocking
-order: 41
+order: 42
 tier: A
 theme: filler
 tags:

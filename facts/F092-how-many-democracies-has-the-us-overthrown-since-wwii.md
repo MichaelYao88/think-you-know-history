@@ -3,7 +3,7 @@ code: F092
 title: How many democracies has the US overthrown since WWII?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 108
+order: 109
 tier: A
 theme: empire
 tags:

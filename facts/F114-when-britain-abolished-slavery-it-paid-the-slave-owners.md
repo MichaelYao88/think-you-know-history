@@ -3,7 +3,7 @@ code: F114
 title: When Britain abolished slavery, it paid the slave owners
 chapter: Filler
 book: receipts
-order: 155
+order: 156
 tier: A
 theme: filler
 tags:

@@ -3,7 +3,7 @@ code: F021
 title: The Guillotine
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 25
+order: 26
 tier: A
 theme: ancient
 tags:

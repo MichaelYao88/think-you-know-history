@@ -3,7 +3,7 @@ code: F199
 title: Häagen-Dazs isn't European.
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 28
+order: 29
 tier: A
 theme: food
 tags:

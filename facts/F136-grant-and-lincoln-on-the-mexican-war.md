@@ -3,7 +3,7 @@ code: F136
 title: Grant and Lincoln on the Mexican War
 chapter: Part III — War and What It Leaves
 book: receipts
-order: 140
+order: 141
 tier: A
 theme: war
 tags:

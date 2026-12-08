@@ -3,7 +3,7 @@ code: F057
 title: 21 whitewashed the blackjack team — and the real story is better
 chapter: Filler
 book: stocking
-order: 73
+order: 74
 tier: A
 theme: filler
 tags:

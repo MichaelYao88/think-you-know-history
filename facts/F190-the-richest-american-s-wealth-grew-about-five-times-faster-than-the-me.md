@@ -4,7 +4,7 @@ title: The richest American's wealth grew about five times faster than the media
   household's
 chapter: Part Three — Spare Facts
 book: spare
-order: 183
+order: 184
 tier: A
 theme: money
 tags:

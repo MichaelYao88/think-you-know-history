@@ -3,7 +3,7 @@ code: F022
 title: Woodstock wasn't in Woodstock
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 26
+order: 27
 tier: A
 theme: ancient
 tags:

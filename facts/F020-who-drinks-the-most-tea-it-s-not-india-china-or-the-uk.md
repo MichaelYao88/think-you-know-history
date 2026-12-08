@@ -3,7 +3,7 @@ code: F020
 title: Who drinks the most tea? It's not India, China, or the UK.
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 24
+order: 25
 tier: A
 theme: ancient
 tags:

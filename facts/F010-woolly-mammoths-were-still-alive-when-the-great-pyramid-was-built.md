@@ -3,7 +3,7 @@ code: F010
 title: Woolly mammoths were still alive when the Great Pyramid was built
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 14
+order: 15
 tier: A
 theme: ancient
 tags:

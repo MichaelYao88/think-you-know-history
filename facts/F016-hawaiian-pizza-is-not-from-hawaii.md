@@ -3,7 +3,7 @@ code: F016
 title: Hawaiian Pizza is not from Hawaii
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 20
+order: 21
 tier: A
 theme: food
 tags:

@@ -3,7 +3,7 @@ code: F096
 title: A grandmother digging for copper cut off Armenia's internet
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 112
+order: 113
 tier: A
 theme: system
 tags:
