@@ -125,7 +125,7 @@ Near Brest, nine-year-old Jeanne Pengam saw a GI shoot her father dead when he t
 
 Mary Louise Roberts's *What Soldiers Do* shows how American propaganda helped create the atmosphere. *Life* magazine described France as "a tremendous brothel inhabited by 40 million hedonists." *Stars and Stripes* printed suggestive French phrases. Army guidebooks sold the war as a sexual adventure. The message was that French women were available; the reality included thousands of rapes.
 
-The rapes occurred during the advance after D-Day, often in rural Normandy villages. Many were committed by soldiers who were never caught; courts-martial were rare, and punishments were light. A few men were executed; most were not. The army's courts were segregated in effect: 139 of the 152 soldiers tried for rape in France were Black, and 25 of the 29 executed were Black. White soldiers in mobile units were often gone before they could be identified.
+The rapes occurred during the advance after D-Day, often in rural Normandy villages. Many were committed by soldiers who were never caught, and punishments were inconsistent. A few men were executed; most were not. The army's courts were segregated in effect: 139 of the 152 soldiers tried for rape in France were Black, and 25 of the 29 executed were Black. White soldiers in mobile units were often gone before they could be identified.
 
 Lilly's estimate comes from military records and local archives. The French cases are part of a wider pattern: where armies are stationed, sexual violence follows, and the record is usually kept by the occupying force.
 
