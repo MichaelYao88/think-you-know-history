@@ -1047,3 +1047,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Japan's first electric traffic light was installed in Hibiya, Tokyo, in 1930 (Nippon.com).; The public kept calling the go signal ao; the term was written into Japanese law in 1947 (Nippon.com).
 - **Facts removed:** Dropped the flat claim that the Odyssey 'never uses an ordinary colour word for blue', which is contestable because kyanos appears in Homer.
 - **Flag for author:** The 2016 date and the PLOS ONE attribution for the obrina olivewing blue-pigment finding were not confirmed by my search (the search found the species and pterobilin pigment, but not the 2016 paper). Author should check the date and citation.; The claim that ancient Greek lacked a basic word for blue is a long-running scholarly debate, not settled fact; kept as 'scholars have long pointed out'.; Nippon.com says the original 1930 legislation designated the go colour as midori, but the public insisted on ao; I did not add that detail.
+
+## 2026-12-08 — Wombats produce cube-shaped droppings (F086)
+
+*Tone: playful*
+
+- Reopened with a dice comparison and a concrete count of droppings per night instead of a flat description
+- Reworked the explanation of how the cubes form, with a wry 'come out already square' punchline
+- Rewrote the territory-marking paragraph around the rolling-off-the-log image and removed the 'practical solution' framing
+- Added the claim that no other animal is known to produce cube droppings, stated as a hedged 'as far as anyone has found'
+- **Facts added:** Hedged statement that no other animal is known to make cube-shaped droppings (not in the original)
+- **Flag for author:** Web search was rate-limited (429) and only one page was checked, so I could not verify the 1 to 3 new facts the brief asks for; I added none beyond the hedged 'only animal' line. The author should add verified context (e.g. the Wikipedia-confirmed fact that wombat teeth grow continuously) if wanted.; The 'only animal known to do this' claim is widely repeated but was not verified against a primary source; the author should confirm or cut the hedged sentence.; The 2018 Soft Matter receipt (Yang et al.) was kept from the original but could not be re-verified because web search was rate-limited; the author should check authors and title.; The count of 'dozens' per night was kept as in the original; published figures for nightly counts vary and were not checked.
