@@ -3,7 +3,7 @@ code: F143
 title: The toilet-seat myth covered for incest
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 143
+order: 135
 tier: A
 theme: myths
 tags:

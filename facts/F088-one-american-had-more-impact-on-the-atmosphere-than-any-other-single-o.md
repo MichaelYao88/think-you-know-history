@@ -1,9 +1,10 @@
 ---
 code: F088
-title: One American invented two things that damaged the planet
+title: One American had "more impact on the atmosphere than any other single organism
+  in Earth history" — with two inventions
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 88
+order: 87
 tier: A
 theme: system
 tags:

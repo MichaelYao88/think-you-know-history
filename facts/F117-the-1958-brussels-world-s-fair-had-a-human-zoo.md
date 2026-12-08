@@ -3,7 +3,7 @@ code: F117
 title: The 1958 Brussels World's Fair had a "human zoo"
 chapter: Part I — Empire and the Ledger
 book: receipts
-order: 117
+order: 118
 tier: A
 theme: empire
 tags:

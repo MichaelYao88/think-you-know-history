@@ -3,7 +3,7 @@ code: F116
 title: Leopold II ran the Congo as a private fief
 chapter: Part I — Empire and the Ledger
 book: receipts
-order: 116
+order: 117
 tier: A
 theme: empire
 tags:

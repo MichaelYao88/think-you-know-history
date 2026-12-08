@@ -1,12 +1,13 @@
 ---
 code: F119
 title: Europe drew the map of Africa without Africans
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 119
+order: 144
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: Berlin Conference protocols.
 ---

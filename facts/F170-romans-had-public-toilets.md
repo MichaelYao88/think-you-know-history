@@ -3,7 +3,7 @@ code: F170
 title: Romans had public toilets
 chapter: Part One B — Stocking Extras
 book: extras
-order: 170
+order: 167
 tier: A
 theme: myths
 tags:

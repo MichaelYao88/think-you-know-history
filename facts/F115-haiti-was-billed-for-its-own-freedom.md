@@ -3,7 +3,7 @@ code: F115
 title: Haiti was billed for its own freedom
 chapter: Part I — Empire and the Ledger
 book: receipts
-order: 115
+order: 116
 tier: A
 theme: empire
 tags:

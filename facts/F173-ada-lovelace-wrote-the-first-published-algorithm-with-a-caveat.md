@@ -3,7 +3,7 @@ code: F173
 title: Ada Lovelace wrote the first published algorithm — with a caveat
 chapter: Part One B — Stocking Extras
 book: extras
-order: 173
+order: 170
 tier: A
 theme: myths
 tags:

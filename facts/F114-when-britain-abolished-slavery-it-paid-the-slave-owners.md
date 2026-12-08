@@ -3,7 +3,7 @@ code: F114
 title: When Britain abolished slavery, it paid the slave owners
 chapter: Part I — Empire and the Ledger
 book: receipts
-order: 114
+order: 115
 tier: A
 theme: empire
 tags:

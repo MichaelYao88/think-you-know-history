@@ -3,7 +3,7 @@ code: F169
 title: The Library of Alexandria did not burn in one fire
 chapter: Part One B — Stocking Extras
 book: extras
-order: 169
+order: 166
 tier: A
 theme: ancient
 tags:

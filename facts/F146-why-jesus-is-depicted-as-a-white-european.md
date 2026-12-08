@@ -3,7 +3,7 @@ code: F146
 title: Why Jesus is depicted as a white European
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 146
+order: 138
 tier: A
 theme: belief
 tags:

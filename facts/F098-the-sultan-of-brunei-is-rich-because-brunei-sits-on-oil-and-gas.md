@@ -3,10 +3,11 @@ code: F098
 title: The Sultan of Brunei is rich because Brunei sits on oil and gas
 chapter: Filler, for When You Need It
 book: stocking
-order: 98
+order: 97
 tier: A
-theme: money
+theme: filler
 tags:
+- filler
 - money
 sources: Brunei government and Brunei Shell Petroleum disclosures; press reporting
   on the sultan's fleet.

@@ -1,12 +1,13 @@
 ---
 code: F130
 title: The Philippine-American War killed about 200,000 civilians
-chapter: Part III — War and What It Leaves
+chapter: Filler
 book: receipts
-order: 130
+order: 147
 tier: A
-theme: war
+theme: filler
 tags:
+- filler
 - war
 sources: standard estimates; scholarship on the war.
 ---

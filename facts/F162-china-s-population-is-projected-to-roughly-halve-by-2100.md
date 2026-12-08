@@ -3,7 +3,7 @@ code: F162
 title: China's population is projected to roughly halve by 2100
 chapter: Part Three — Spare Facts
 book: spare
-order: 162
+order: 159
 tier: A
 theme: myths
 tags:

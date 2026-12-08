@@ -3,11 +3,12 @@ code: F092
 title: How many democracies has the US overthrown since WWII?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 92
+order: 91
 tier: A
 theme: empire
 tags:
 - empire
+- ancient
 - us-history
 sources: William Blum, Killing Hope; Stephen Kinzer, Overthrow; Lindsey O'Rourke,
   Covert Regime Change; The Conversation, 2021.
@@ -25,8 +26,21 @@ The clearest cases of elected governments removed with US support:
 - Brazil, 1964 — Goulart.
 - Chile, 1973 — Allende.
 - Haiti, 2004 — Aristide.
-- Honduras, 2009 — Zelaya (contested).
-- Bolivia, 2019 — Morales (contested).
+
+The contested cases:
+
+| Country, year | Elected leader | What happened | Why it is debated |
+|---|---|---|---|
+| Honduras, 2009 | Manuel Zelaya | Military coup; the US condemned it but did not call it a coup and kept aid flowing | Zelaya was accused of trying to extend his term; Washington's role was ambiguous. |
+| Bolivia, 2019 | Evo Morales | Military pressure forced him to resign after a disputed election; the US backed the interim government | The OAS fraud claim is contested; it was not a classic US-run coup. |
+| Venezuela, 2002 | Hugo Chávez | Brief coup; the US knew of it and tacitly backed it | The coup collapsed in two days; direct US involvement is disputed. |
+| Ukraine, 2014 | Viktor Yanukovych | Maidan protests; parliament removed him; the US backed the protesters | It was a popular uprising, not a US coup; Yanukovych fled. |
+| Egypt, 2013 | Mohamed Morsi | Military coup; the US did not call it a coup | US law required aid cuts if it used the word "coup." |
+| Dominican Republic, 1965 | Juan Bosch | US invaded to stop Bosch's return | Bosch had been elected in 1962 but overthrown in 1963; the intervention was framed as protecting lives. |
+| Argentina, 1976 | Isabel Perón | Military coup; the US backed the junta | Perón's government was in crisis; the coup had domestic support. |
+| Turkey, 1980 | Süleyman Demirel | Military coup; the US backed the junta | Turkey was a NATO ally; the coup was framed as restoring order. |
+
+The debate is usually about three things: whether the target was a democracy, whether the US ran the operation or merely backed it, and whether the result was a coup or a popular uprising.
 
 Not all were democracies in the full sense, and some were coups the US supported rather than ran. The definitions matter: "democracy" is a spectrum, and "overthrow" can mean a CIA coup, a military invasion, or backing a local general.
 

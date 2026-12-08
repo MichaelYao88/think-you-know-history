@@ -90,6 +90,9 @@ THEMES = [
       "dangerous for children", "immigrants", "texas", "green book",
       "founding fathers", "washington ran", "lincoln is the only",
       "cinco de mayo"]),
+    ("filler", "Filler",
+     "Facts moved to the back.",
+     []),
 ]
 
 THEME_BY_SLUG = {t[0]: (t[1], t[2]) for t in THEMES}
@@ -139,7 +142,15 @@ def parse_file(path, book):
     if cur: out.append(cur)
     facts = []
     for item in out:
-        body = "\n".join(item["lines"]).strip()
+        code = ""
+        body_lines = []
+        for line in item["lines"]:
+            cm = re.match(r"<!--\s*code:\s*(F\d+)\s*-->", line.strip())
+            if cm:
+                code = cm.group(1)
+                continue
+            body_lines.append(line)
+        body = "\n".join(body_lines).strip()
         body = body.strip("-").strip()
         receipt = ""
         rm = re.search(r"\*Receipt:(.*?)\*", body, re.S)
@@ -148,6 +159,7 @@ def parse_file(path, book):
             body = (body[:rm.start()] + body[rm.end():]).strip()
         body = re.sub(r"\n{3,}", "\n\n", body).strip()
         facts.append({
+            "code": code,
             "title": re.sub(r"^\s*[RSXD]\d+\.\s*", "", item["title"]).strip(),
             "chapter": item["chapter"],
             "book": book,
@@ -172,6 +184,8 @@ def assign_themes(f):
                 break
     if not matches:
         matches = [("other", "Other", "Uncategorised.")]
+    if "filler" in f["chapter"].lower() and not any(m[0] == "filler" for m in matches):
+        matches.insert(0, ("filler", "Filler", "Facts moved to the back."))
     return matches
 
 RELATED_PAIRS = [
@@ -205,13 +219,22 @@ def main():
     FACTS.mkdir(parents=True)
     all_facts = []
     n = 0
+    used_codes = set()
+    next_code = 176
     for fname, book in SOURCES:
         p = MS / fname
         if not p.exists():
             print("missing", p); continue
         for f in parse_file(p, book):
             n += 1
-            f["code"] = f"F{n:03d}"
+            code = f.get("code") or ""
+            if not code or code in used_codes:
+                while f"F{next_code:03d}" in used_codes:
+                    next_code += 1
+                code = f"F{next_code:03d}"
+                next_code += 1
+            used_codes.add(code)
+            f["code"] = code
             f["order"] = n
             f["slug"] = f"{f['code']}-{slugify(f['title'])}"
             f["tier"] = "A"

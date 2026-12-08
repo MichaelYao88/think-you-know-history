@@ -4,7 +4,7 @@ title: Los Angeles hides oil wells inside fake buildings, including one disguise
   as a synagogue
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 97
+order: 96
 tier: A
 theme: system
 tags:

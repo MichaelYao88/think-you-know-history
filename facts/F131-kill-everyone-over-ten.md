@@ -1,12 +1,13 @@
 ---
 code: F131
 title: '"Kill everyone over ten"'
-chapter: Part III — War and What It Leaves
+chapter: Filler
 book: receipts
-order: 131
+order: 148
 tier: A
-theme: war
+theme: filler
 tags:
+- filler
 - war
 sources: court-martial record, 1902.
 ---

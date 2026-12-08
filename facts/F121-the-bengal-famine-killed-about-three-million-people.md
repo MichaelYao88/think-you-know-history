@@ -1,12 +1,13 @@
 ---
 code: F121
 title: The Bengal famine killed about three million people
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 121
+order: 146
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 - words
 sources: Famine Inquiry Commission, 1945; modern scholarship on the Bengal famine.

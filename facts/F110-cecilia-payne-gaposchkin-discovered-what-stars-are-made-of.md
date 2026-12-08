@@ -3,10 +3,11 @@ code: F110
 title: Cecilia Payne-Gaposchkin discovered what stars are made of
 chapter: Filler, for When You Need It
 book: stocking
-order: 110
+order: 109
 tier: A
-theme: system
+theme: filler
 tags:
+- filler
 - system
 sources: Payne, Stellar Atmospheres, 1925.
 ---

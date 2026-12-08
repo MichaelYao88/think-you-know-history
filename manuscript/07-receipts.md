@@ -4,51 +4,8 @@
 
 ## Part I — Empire and the Ledger
 
-### R1. When Britain abolished slavery, it paid the slave owners
-
-The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
-
-The money was not paid in cash from the treasury. The government borrowed it, largely from the Rothschild family, and issued bonds. The compensation records are still searchable: the UCL Legacies of British Slave-ownership database lists the owners, the estates, and the amounts. Some of the families are still prominent.
-
-The Act also imposed a period of "apprenticeship" on the freed people — a transition that looked a lot like forced labour. From 1834 to 1838, most of the formerly enslaved in the Caribbean worked unpaid for their former owners, up to 45 hours a week. It was abolished early, in 1838, after protests.
-
-When full freedom came, many stayed on the plantations as wage labourers because there was no land to buy. Others pooled their savings and bought land together, founding "free villages." In some colonies, planters replaced them with indentured labourers from India and China. The compensation shaped what freedom looked like for the people who received none of it.
-
-The debt was refinanced and not fully settled until 2015. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this.
-
-*Receipt: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.*
-
-### R2. Haiti was billed for its own freedom
-
-In 1825, France demanded 150 million francs from Haiti for diplomatic recognition — later reduced to 90 million. Haiti borrowed to pay it and spent generations servicing the debt, finishing only in the 1950s.
-
-The demand came with a French fleet off the coast. Haiti had won independence in 1804 after a slave revolt, and France wanted compensation for the plantation owners who had lost their property. The young republic had no choice but to borrow from French banks at ruinous rates.
-
-The payments starved the state. Roads, schools, and courts went unfunded for a century. The 2010 earthquake hit a country that had already been drained for 150 years.
-
-*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
-
-### R3. Leopold II ran the Congo as a private fief
-
-The Congo Free State was, for a time, the personal property of the Belgian king. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary widely.
-
-Leopold got the territory at the Berlin Conference of 1884–85 by promising to suppress the slave trade and open the region to free trade. Instead, his agents set rubber quotas. Villages that missed them were burned; people who resisted were killed or had their hands cut off. The severed hands were sometimes used as proof that bullets had been spent.
-
-The Congo Reform Association and writers like Mark Twain and Arthur Conan Doyle publicised the evidence. Belgium annexed the territory in 1908, but the extraction continued.
-
-*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
-
-### R4. The 1958 Brussels World's Fair had a "human zoo"
-
-The fair included a Congolese village exhibit, with Congolese people on display. It was not a medieval curiosity. It happened after the Holocaust, in a European capital, at a world's fair.
-
-The exhibit was presented as an educational display of "authentic" Congolese life. Visitors threw coins. The Congolese participants were housed in a compound and told to perform. Belgium was still ruling the Congo, and the fair was a showcase for the empire.
-
-It was not unique: similar displays had been part of European expositions since the nineteenth century. What made 1958 notable was the timing — the year before the Congo's independence movement forced the issue.
-
-*Receipt: contemporary press; Belgian colonial archive.*
-
 ### R5. India produced about a quarter of the world economy in 1700
+<!-- code: F118 -->
 
 By Angus Maddison's estimates, India accounted for roughly 23% of world output in 1700 and about 4% by 1950, after two centuries of British rule.
 
@@ -66,87 +23,91 @@ The Maddison estimates are contested. The direction is not.
 
 *Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company.*
 
-### R6. Europe drew the map of Africa without Africans
 
-The Berlin Conference of 1884–85 carved up the continent among European powers. No African delegates were present.
+### R1. When Britain abolished slavery, it paid the slave owners
+<!-- code: F114 -->
 
-The conference was called by Bismarck to manage rival claims and avoid a European war over Africa. The delegates drew spheres of influence and agreed on rules for annexation. They did not draw precise borders — those came later, on the ground, often with a ruler.
+The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
 
-The borders cut through kingdoms, trade routes, and ethnic groups. They survive today because the Organisation of African Unity chose in 1964 to keep them rather than reopen the disputes.
+The money was not paid in cash from the treasury. The government borrowed it, largely from the Rothschild family, and issued bonds. The compensation records are still searchable: the UCL Legacies of British Slave-ownership database lists the owners, the estates, and the amounts. Some of the families are still prominent.
 
-*Receipt: Berlin Conference protocols.*
+The Act also imposed a period of "apprenticeship" on the freed people — a transition that looked a lot like forced labour. From 1834 to 1838, most of the formerly enslaved in the Caribbean worked unpaid for their former owners, up to 45 hours a week. It was abolished early, in 1838, after protests.
 
-### R7. Amritsar, 1919
+When full freedom came, many stayed on the plantations as wage labourers because there was no land to buy. Others pooled their savings and bought land together, founding "free villages." In some colonies, planters replaced them with indentured labourers from India and China. The compensation shaped what freedom looked like for the people who received none of it.
 
-British troops fired on an unarmed crowd. About 379 died officially; other estimates are higher.
+The debt was refinanced and not fully settled until 2015. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this.
 
-The crowd had gathered in the Jallianwala Bagh, a walled enclosure, to protest the Rowlatt Act, which allowed detention without trial. General Reginald Dyer ordered his men to fire without warning. They fired for about ten minutes, until the ammunition ran low. The wounded were left where they fell, and a curfew kept help out.
+*Receipt: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.*
 
-Dyer was removed from command but not prosecuted. The Hunter Commission criticised him; the House of Lords voted to support him. The massacre turned many moderate Indian nationalists into supporters of independence.
+### R2. Haiti was billed for its own freedom
+<!-- code: F115 -->
 
-*Receipt: Hunter Commission report, 1920.*
+In 1825, France demanded 150 million francs from Haiti for diplomatic recognition — later reduced to 90 million. Haiti borrowed to pay it and spent generations servicing the debt, finishing only in the 1950s.
 
-### R8. The Bengal famine killed about three million people
+The demand came with a French fleet off the coast. Haiti had won independence in 1804 after a slave revolt, and France wanted compensation for the plantation owners who had lost their property. The young republic had no choice but to borrow from French banks at ruinous rates.
 
-It happened during the Second World War. Policy and war logistics were major factors.
+The payments starved the state. Roads, schools, and courts went unfunded for a century. The 2010 earthquake hit a country that had already been drained for 150 years.
 
-The Japanese had taken Burma, cutting off rice imports. In 1942, the British colonial government launched a "denial policy" in Bengal — destroying boats and rice stocks to deny them to a possible Japanese invasion. That removed the transport and reserves that rural people depended on.
+*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
 
-Then the military took priority. Rice was diverted to the army and the cities. Hoarding and price rises put food out of reach. A cyclone and crop failures made it worse. People died in the streets of Calcutta and in the villages.
+### R3. Leopold II ran the Congo as a private fief
+<!-- code: F116 -->
 
-Winston Churchill's government refused repeated requests for food relief. The Famine Inquiry Commission reported in 1945. The famine was not a natural disaster. It was a distribution failure with a body count.
+The Congo Free State was, for a time, the personal property of the Belgian king. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary widely.
 
-*Receipt: Famine Inquiry Commission, 1945; modern scholarship on the Bengal famine.*
+Leopold got the territory at the Berlin Conference of 1884–85 by promising to suppress the slave trade and open the region to free trade. Instead, his agents set rubber quotas. Villages that missed them were burned; people who resisted were killed or had their hands cut off. The severed hands were sometimes used as proof that bullets had been spent.
+
+The Congo Reform Association and writers like Mark Twain and Arthur Conan Doyle publicised the evidence. Belgium annexed the territory in 1908, but the extraction continued.
+
+*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
+
+### R4. The 1958 Brussels World's Fair had a "human zoo"
+<!-- code: F117 -->
+
+The fair included a Congolese village exhibit, with Congolese people on display. It was not a medieval curiosity. It happened after the Holocaust, in a European capital, at a world's fair.
+
+The exhibit was presented as an educational display of "authentic" Congolese life. Visitors threw coins. The Congolese participants were housed in a compound and told to perform. Belgium was still ruling the Congo, and the fair was a showcase for the empire.
+
+It was not unique: similar displays had been part of European expositions since the nineteenth century. What made 1958 notable was the timing — the year before the Congo's independence movement forced the issue.
+
+*Receipt: contemporary press; Belgian colonial archive.*
 
 ## Part II — Coups and Client States
 
-### R9. Iran, 1953
+### R9. The Gas Company BP hides a crazy past
+<!-- code: F122 -->
 
-The CIA and British intelligence organised a coup against Prime Minister Mohammad Mossadegh after he nationalised the oil industry. The CIA publicly acknowledged its role in documents released in 2013.
+The CIA and British intelligence organised a coup against Prime Minister Mohammad Mossadegh after he nationalised the oil industry. The company he nationalised became BP.
 
 Mossadegh had nationalised the Anglo-Iranian Oil Company in 1951. Britain imposed an embargo and pressured other countries to follow. The economy collapsed. The CIA and MI6 funded protests, bribed officials, and helped install General Fazlollah Zahedi.
 
 The operation was planned in 1952–53. Kermit Roosevelt, the CIA officer on the ground, ran a campaign of bribes, newspaper plants, and street demonstrations. The Shah, who had fled to Rome, returned. Mossadegh was arrested and tried.
 
-The coup restored the Shah's autocratic rule for 26 years. It became a founding grievance of the 1979 revolution, and the CIA's own history calls it a blow to Iran's democratic experiment.
+The company began as the Anglo-Persian Oil Company in 1909, after William Knox D'Arcy won a concession from the Persian shah in 1901. The British government bought a controlling stake in 1914, partly to secure oil for the Royal Navy. It became Anglo-Iranian in 1935. After Mossadegh nationalised it and the 1953 coup reversed that, it was reorganised in 1954 as a consortium — British Petroleum held 40%, other majors split the rest, and Iran got a share of the revenue. The name "British Petroleum" dates from that settlement.
 
-*Receipt: CIA documents released 2013; Malcolm Byrne, ed., The CIA in Iran.
+The coup restored the Shah's autocratic rule for 26 years. It became a founding grievance of the 1979 revolution. The company's history is the coup in corporate form.
 
-### R10. The oil company became BP
-
-The Anglo-Iranian Oil Company that Mossadegh nationalised later changed its name. You know it as BP.
-
-It began as the Anglo-Persian Oil Company in 1909, after William Knox D'Arcy won a concession from the Persian shah in 1901. The British government bought a controlling stake in 1914, partly to secure oil for the Royal Navy.
-
-It became Anglo-Iranian in 1935. After Mossadegh nationalised it in 1951 and the 1953 coup reversed that, the company was reorganised in 1954 as a consortium — British Petroleum held 40%, other majors split the rest, and Iran got a share of the revenue. The name "British Petroleum" dates from that settlement.
-
-The company's history is the history of the coup in corporate form.
-
-*Receipt: BP corporate history; D'Arcy concession, 1901; 1954 consortium agreement.
+*Receipt: CIA documents released 2013; Malcolm Byrne, ed., The CIA in Iran; BP corporate history; D'Arcy concession, 1901; 1954 consortium agreement.*
 
 ### R11. Guatemala, 1954
+<!-- code: F124 -->
 
 The CIA overthrew elected president Jacobo Árbenz after his land reform took unused land from the United Fruit Company. The operation was code-named PBSuccess.
 
 Árbenz's Decree 900 in 1952 expropriated unused land and distributed it to peasants. United Fruit lost about 400,000 acres; the compensation was based on the company's own tax valuation, which it had undervalued. The company lobbied Washington. The Eisenhower administration saw a Soviet foothold.
 
+United Fruit was not a small player. By 1950 its annual profits were about $65 million — roughly twice the revenue of the Guatemalan government — and it was the largest landowner in the country. Its record included the 1928 Banana Massacre in Colombia, where the army killed hundreds of striking workers after the company called in the state.
+
 The CIA spent a few million dollars, trained a small exile force under Castillo Armas, ran a radio propaganda campaign, and bombed the capital. Árbenz resigned in June 1954. Castillo Armas took power, reversed the land reform, and the country slid into a civil war that killed about 200,000 people.
 
-The banana company was a foreign policy actor.
+The war pitted the military and paramilitary groups against leftist guerrillas and, often, Mayan villages. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. A UN truth commission found that the state committed acts of genocide against the Maya. In 1999, President Bill Clinton said US support for the Guatemalan military had been "wrong."
 
-*Receipt: CIA declassified history; PBSuccess files; Nick Cullather, Secret History.
+The coup was the first chapter, not the last. The banana company was a foreign policy actor.
 
-### R12. The coup led to a civil war that killed about 200,000
-
-Guatemala's civil war lasted decades. In 1999, President Bill Clinton said US support for the Guatemalan military had been "wrong."
-
-The war pitted the military and paramilitary groups against leftist guerrillas and, often, Mayan villages. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. A UN truth commission found that the state committed acts of genocide against the Maya.
-
-The coup was the first chapter, not the last.
-
-*Receipt: UN truth commission, 1999; Clinton remarks.*
+*Receipt: CIA declassified history; PBSuccess files; Nick Cullather, Secret History; UN truth commission, 1999; United Fruit annual reports.*
 
 ### R13. The US infected Guatemalans with syphilis
+<!-- code: F126 -->
 
 From 1946 to 1948, US government researchers deliberately infected hundreds of Guatemalan prisoners, soldiers, and psychiatric patients with syphilis and gonorrhoea. The US formally apologised in 2010.
 
@@ -156,63 +117,36 @@ The apology came after a historian found the files. A presidential commission ca
 
 *Receipt: Presidential Commission for the Study of Bioethical Issues, 2011.*
 
-### R14. Chile, 1973
+### R13. Chile, 1973
+<!-- code: F127 -->
 
 The military overthrew Salvador Allende on 11 September 1973 — "the other 9/11" to some Latin Americans. Under Pinochet, commissions documented more than 3,000 killed or disappeared and tens of thousands tortured.
 
-Allende was a democratically elected socialist. The Nixon administration opposed him, funded opposition groups, and encouraged the military. The coup installed General Augusto Pinochet, who ruled until 1990. The stadium in Santiago became a detention and torture centre.
+Allende was a democratically elected socialist. The Nixon administration opposed him. According to CIA Director Richard Helms's handwritten notes, Nixon ordered the CIA to "make the economy scream" after Allende won the 1970 election. The CIA funded opposition parties, propaganda, and strikes; the goal was to make Chile ungovernable. The coup installed General Augusto Pinochet, who ruled until 1990.
+
+The stadium in Santiago became a detention and torture centre. Víctor Jara, a folk singer and theatre director, was arrested the day after the coup and held in Estadio Chile. Soldiers beat him for days, smashed his hands with a rifle butt, and shot him 44 times. He was 40. His case was still being prosecuted half a century later.
 
 The date is a coincidence. The memory is not.
 
-*Receipt: Rettig and Valech reports.*
+*Receipt: Rettig and Valech reports; Helms notes, declassified; US Senate Church Committee report; Chilean court records on Víctor Jara.*
 
-### R15. Nixon: "make the economy scream"
+### R15. The top 3 leaders that stole the most money all have one thing in common
+<!-- code: F129 -->
 
-According to CIA Director Richard Helms's handwritten notes, Nixon ordered the CIA to squeeze Chile's economy after Allende won the 1970 election.
+Marcos, Mobutu, and Suharto are consistently at the top of lists of leaders who stole the most. All three were US-backed.
 
-The meeting was on 15 September 1970, in the Oval Office. Helms's notes record Nixon's instructions: "Make the economy scream." The CIA was told to fund opposition parties, propaganda, and strikes. The goal was to make Chile ungovernable before Allende took office.
+Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates vary wildly: Marcos is often put at $5–10 billion, Mobutu at around $5 billion, Suharto at $15–35 billion.
 
-The CIA had already tried to prevent Allende's inauguration — Track I and Track II, including contacts with Chilean military officers. The economic pressure continued after 1970. Inflation, strikes, and shortages destabilised the country. The military coup came on 11 September 1973.
+The common thread is Washington. Mobutu came to power in a 1965 coup with CIA backing, after the US had helped remove Patrice Lumumba. Suharto took power in 1965–66 in an anti-communist purge that the US backed; the US Embassy supplied lists of Communist Party members to the Indonesian military. Marcos was elected in 1965, declared martial law in 1972, and kept US support until 1986.
 
-The phrase is the policy in plain language.
+In each case, Cold War loyalty mattered more than democracy. The theft was tolerated because the regime was on the right side of the Cold War.
 
-*Receipt: Helms notes, declassified; US Senate Church Committee report.
-
-### R16. The corruption list and its sponsors
-
-Marcos, Mobutu, and Suharto are consistently at the top of Transparency International-style lists of leaders who stole the most. All three were US-backed.
-
-Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates vary wildly: Marcos is often put at $5–10 billion, Mobutu at around $5 billion, Suharto at $15–35 billion. All three were Cold War allies.
-
-The list is about theft. The pattern is about sponsorship.
-
-*Receipt: Transparency International; estimates vary widely.*
+*Receipt: Transparency International; declassified US Embassy cables on Indonesia, 2017; US congressional records on the Philippines; estimates vary widely.*
 
 ## Part III — War and What It Leaves
 
-### R17. The Philippine-American War killed about 200,000 civilians
-
-The war ran from 1899 to 1902. Most of the dead were civilians, killed by famine and disease. Some estimates run much higher.
-
-The US annexed the Philippines after the Spanish-American War, paying Spain $20 million in the Treaty of Paris (1898). Emilio Aguinaldo's forces had already declared independence and fought the Spanish; they turned on the Americans in 1899. The war became a guerrilla conflict, and the US response included village burnings, reconcentration camps, and torture.
-
-The war was declared over in 1902, but resistance continued for years.
-
-The war is missing from most US textbooks.
-
-*Receipt: standard estimates; scholarship on the war.*
-
-### R18. "Kill everyone over ten"
-
-General Jacob Smith ordered his troops on Samar to kill everyone over the age of ten. He was court-martialled and forced to retire, but never imprisoned.
-
-The order came after the Balangiga massacre of 1901, in which Filipino fighters killed dozens of US soldiers. Smith told his men that Samar was to be turned into a "howling wilderness." His subordinates carried out killings and burnings. The court-martial found him guilty and recommended dismissal; the army forced him to retire.
-
-The order was punished with a pension.
-
-*Receipt: court-martial record, 1902.*
-
 ### R19. Agent Orange
+<!-- code: F132 -->
 
 The US military sprayed an estimated 19 million gallons of herbicides over South Vietnam to destroy crops and jungle cover. Vietnam's Red Cross estimates that up to a million people have disabilities or health problems linked to it.
 
@@ -223,20 +157,28 @@ The Red Cross estimate is a range, not a body count. The science on dioxin and d
 *Receipt: US military records; Vietnam Red Cross.*
 
 ### R20. Tiger Force and the Winter Soldier hearings
+<!-- code: F133 -->
 
 Tiger Force was a US Army unit in Vietnam implicated in atrocities. The Winter Soldier hearings in 1971 brought testimony from veterans.
 
 The unit operated in the Song Ve valley in 1967. Its men killed civilians, cut ears and scalps from bodies, and burned villages. The Army investigated, but the case was closed without charges. The story resurfaced in a 2003 Toledo Blade investigation.
 
-The Winter Soldier hearings were organised by Vietnam Veterans Against the War. Veterans testified about atrocities they had committed or witnessed, including the rape and killing of Vietnamese women and children. John Kerry testified before the Senate. The testimony was public; the accountability was not. Mainstream coverage was limited, and the hearings did not become a national scandal in the way My Lai did.
+The Winter Soldier hearings were organised by Vietnam Veterans Against the War. Veterans testified about atrocities they had committed or witnessed, including the rape and killing of Vietnamese women and children. One veteran described a patrol entering a village: the villagers tried to hide the young girls, the soldiers found one in a basement bomb shelter, took her out, and raped her in front of her family and the village. "She was taken out, raped by six or seven people in front of her family, in front of us and the villagers," he testified. "This wasn't just one incident; this was just the first one I can remember. I know of 10 or 15 such incidents at least."
+
+The Army's own Tiger Force files include an incident in which a young mother was drugged, raped, and then executed. John Kerry testified before the Senate. The testimony was public; the accountability was not. Mainstream coverage was limited, and the hearings did not become a national scandal in the way My Lai did.
 
 Other armies had their own codes. The Chinese People's Liberation Army's "Three Main Rules of Discipline and Eight Points of Attention" included "Do not take liberties with women," and violators could be punished severely, including execution. In Italy, Indian Army veterans and local memory describe Indian soldiers protecting women from other Allied troops — an anecdotal record, not a systematic study, but one that recurs in Italian accounts.
 
 *Receipt: Army investigation; Winter Soldier testimony; Toledo Blade, 2003; PLA discipline regulations; Asian Age, 2019.*
 
 ### R21. US soldiers and French women, 1944–45
+<!-- code: F134 -->
 
 J. Robert Lilly estimates about 3,500 cases of rape by US soldiers in France during the liberation. It is documented history, not a claim about national character.
+
+A local saying in Normandy put it bluntly: "When the Germans came, we told the men to hide. But when the Americans came, we had to hide the women."
+
+Mary Louise Roberts's *What Soldiers Do* shows how American propaganda helped create the atmosphere. *Life* magazine described France as "a tremendous brothel inhabited by 40 million hedonists." *Stars and Stripes* printed suggestive French phrases. Army guidebooks sold the war as a sexual adventure. The message was that French women were available; the reality included thousands of rapes.
 
 The rapes occurred during the advance after D-Day, often in rural Normandy villages. Many were committed by soldiers who were never caught; courts-martial were rare, and punishments were light. A few men were executed; most were not.
 
@@ -244,9 +186,10 @@ Lilly's estimate comes from military records and local archives. The French case
 
 Liberation and occupation can be the same experience.
 
-*Receipt: Lilly, Taken by Force, 2007.*
+*Receipt: J. Robert Lilly, Taken by Force, 2007; Mary Louise Roberts, What Soldiers Do, 2013; France 24, 2019.*
 
 ### R22. Eisenhower thought the bomb was unnecessary
+<!-- code: F135 -->
 
 He later wrote that Japan was already defeated and that using the bomb was unnecessary.
 
@@ -259,6 +202,7 @@ The military consensus was not unanimous.
 *Receipt: Eisenhower, Mandate for Change.*
 
 ### R23. Grant on the Mexican War
+<!-- code: F136 -->
 
 Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation."
 
@@ -271,6 +215,7 @@ The general who won it condemned it.
 *Receipt: Grant, Personal Memoirs.*
 
 ### R24. Lincoln's "Spot Resolutions"
+<!-- code: F137 -->
 
 In 1847, a young congressman named Abraham Lincoln challenged President Polk to name the exact "spot" where American blood had been shed on American soil. The nickname was "Spotty Lincoln."
 
@@ -283,6 +228,7 @@ The question was about geography. The answer was about slavery.
 ## Part IV — The Machinery of Denial
 
 ### R33. Israel was not always monotheistic
+<!-- code: F138 -->
 
 Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
 
@@ -297,6 +243,7 @@ The exile did not invent monotheism. It sharpened it.
 *Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.*
 
 ### Zoroastrianism gave the world the cosmic duel between good and evil
+<!-- code: F139 -->
 
 Zoroastrianism is one of the oldest surviving religions built around a single good god and a single evil adversary. It was founded by Zarathustra (Zoroaster), whose dates are disputed — somewhere between 1500 and 600 BCE.
 
@@ -309,6 +256,7 @@ The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Gre
 *Receipt: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid Empire.*
 
 ### R32. Satan was a prosecutor
+<!-- code: F140 -->
 
 In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
 
@@ -323,6 +271,7 @@ That arc — prosecutor to prince of darkness — is the story of how the ultima
 *Receipt: Job 1–2; Zechariah 3; 1 Chronicles 21:1; 1 Enoch; Jubilees; Dead Sea Scrolls.*
 
 ### R34. Hell developed later
+<!-- code: F141 -->
 
 The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
 
@@ -335,6 +284,7 @@ Say "developed," not "invented."
 *Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
 
 ### R31. "Let he who is without sin" is a later addition
+<!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
 
@@ -347,6 +297,7 @@ The most quoted verse is an edit.
 *Receipt: textual criticism; earliest Gospel manuscripts; Augustine, Contra Pelagium.
 
 ### R25. The toilet-seat myth covered for incest
+<!-- code: F143 -->
 
 In the 1890s, doctors confronted an epidemic of gonorrhoea in young girls. The alternative to "toilet seats did it" was admitting that white, middle-class fathers were infecting their daughters. So they built the fomite myth — toilet seats, sponges, linens — and kept it as the primary explanation from the 1890s until about 1944.
 
@@ -357,6 +308,7 @@ The explanation held until antibiotics made the question less urgent. It is a ca
 *Receipt: Sacco, Unspeakable, Johns Hopkins, 2009.*
 
 ### R26. Freud's seduction theory
+<!-- code: F144 -->
 
 Freud's early theory held that his patients had been sexually abused. He abandoned it in 1897. Whether social pressure caused the abandonment is contested; the "elites threatened him" story is unproven.
 
@@ -367,6 +319,7 @@ The real story is a debate, not a conspiracy.
 *Receipt: Masson, The Assault on Truth; critics of Masson.*
 
 ### R27. Aisha's age
+<!-- code: F145 -->
 
 The traditional hadith says Aisha was six at marriage and nine at consummation. A leading DPhil (Joshua Little, Oxford) argues that all versions trace to an eighth-century Iraqi transmitter and may be fabricated. Other scholars, including Jonathan Brown, defend the reports.
 
@@ -375,6 +328,7 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 *Receipt: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.*
 
 ### R28. Why Jesus is depicted as a white European
+<!-- code: F146 -->
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
 
@@ -387,6 +341,7 @@ The image is a European self-portrait.
 *Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940.
 
 ### R29. Pocahontas was kidnapped, held for ransom, and never returned
+<!-- code: F147 -->
 
 Her real name was Matoaka; "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief the English called Powhatan.
 
@@ -407,6 +362,7 @@ That gap is the point. The written record was kept by the captors. It records th
 *Receipt: Ralph Hamor, A True Discourse (1615); Samuel Purchas; Encyclopedia Virginia; Custalow and Daniel, The True Story of Pocahontas (2007); Mattaponi oral history.*
 
 ### R30. Squanto
+<!-- code: F148 -->
 
 Tisquantum was kidnapped, taken to England, later captured and sold in Spain, escaped, and made his way back. He translated for the Pilgrims.
 
@@ -419,6 +375,7 @@ The helpful native was a survivor of the slave trade.
 ## Part V — Numbers That Don't Add Up
 
 ### R35. The US prison population
+<!-- code: F149 -->
 
 The United States has about 5% of the world's people and about 20% of its prisoners. China has fewer prisoners despite four times the population.
 
@@ -431,6 +388,7 @@ The US prison population rose while crime fell — but the fall is better explai
 *Receipt: World Prison Brief; Bureau of Justice Statistics; National Research Council, The Growth of Incarceration in the United States, 2014.*
 
 ### R36. A quarter of cowboys may have been Black
+<!-- code: F150 -->
 
 Historians estimate as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood mostly left them out. Bass Reeves, born enslaved, became a deputy US marshal and reportedly arrested thousands.
 
@@ -443,6 +401,7 @@ The estimate is a range. The erasure is not.
 *Receipt: Texas cattle-drive scholarship; Bass Reeves records; National Cowboy Museum.
 
 ### R37. The Liberty Bell didn't get its name until 50 years later
+<!-- code: F151 -->
 
 It was not called the Liberty Bell in 1776. The name was adopted in the 1830s — about 50 years later — by abolitionists, who made it a symbol of the fight against slavery.
 
@@ -451,3 +410,64 @@ The bell had been rung for the Declaration of Independence, according to legend.
 The name is a political act.
 
 *Receipt: Liberty Bell history; abolitionist publications.*
+
+## Filler
+
+### R6. Europe drew the map of Africa without Africans
+<!-- code: F119 -->
+
+The Berlin Conference of 1884–85 carved up the continent among European powers. No African delegates were present.
+
+The conference was called by Bismarck to manage rival claims and avoid a European war over Africa. The delegates drew spheres of influence and agreed on rules for annexation. They did not draw precise borders — those came later, on the ground, often with a ruler.
+
+The borders cut through kingdoms, trade routes, and ethnic groups. They survive today because the Organisation of African Unity chose in 1964 to keep them rather than reopen the disputes.
+
+*Receipt: Berlin Conference protocols.*
+
+### R7. Amritsar, 1919
+<!-- code: F120 -->
+
+British troops fired on an unarmed crowd. About 379 died officially; other estimates are higher.
+
+The crowd had gathered in the Jallianwala Bagh, a walled enclosure, to protest the Rowlatt Act, which allowed detention without trial. General Reginald Dyer ordered his men to fire without warning. They fired for about ten minutes, until the ammunition ran low. The wounded were left where they fell, and a curfew kept help out.
+
+Dyer was removed from command but not prosecuted. The Hunter Commission criticised him; the House of Lords voted to support him. The massacre turned many moderate Indian nationalists into supporters of independence.
+
+*Receipt: Hunter Commission report, 1920.*
+
+### R8. The Bengal famine killed about three million people
+<!-- code: F121 -->
+
+It happened during the Second World War. Policy and war logistics were major factors.
+
+The Japanese had taken Burma, cutting off rice imports. In 1942, the British colonial government launched a "denial policy" in Bengal — destroying boats and rice stocks to deny them to a possible Japanese invasion. That removed the transport and reserves that rural people depended on.
+
+Then the military took priority. Rice was diverted to the army and the cities. Hoarding and price rises put food out of reach. A cyclone and crop failures made it worse. People died in the streets of Calcutta and in the villages.
+
+Winston Churchill's government refused repeated requests for food relief. The Famine Inquiry Commission reported in 1945. The famine was not a natural disaster. It was a distribution failure with a body count.
+
+*Receipt: Famine Inquiry Commission, 1945; modern scholarship on the Bengal famine.*
+
+### R17. The Philippine-American War killed about 200,000 civilians
+<!-- code: F130 -->
+
+The war ran from 1899 to 1902. Most of the dead were civilians, killed by famine and disease. Some estimates run much higher.
+
+The US annexed the Philippines after the Spanish-American War, paying Spain $20 million in the Treaty of Paris (1898). Emilio Aguinaldo's forces had already declared independence and fought the Spanish; they turned on the Americans in 1899. The war became a guerrilla conflict, and the US response included village burnings, reconcentration camps, and torture.
+
+The war was declared over in 1902, but resistance continued for years.
+
+The war is missing from most US textbooks.
+
+*Receipt: standard estimates; scholarship on the war.*
+
+### R18. "Kill everyone over ten"
+<!-- code: F131 -->
+
+General Jacob Smith ordered his troops on Samar to kill everyone over the age of ten. He was court-martialled and forced to retire, but never imprisoned.
+
+The order came after the Balangiga massacre of 1901, in which Filipino fighters killed dozens of US soldiers. Smith told his men that Samar was to be turned into a "howling wilderness." His subordinates carried out killings and burnings. The court-martial found him guilty and recommended dismissal; the army forced him to retire.
+
+The order was punished with a pension.
+
+*Receipt: court-martial record, 1902.*

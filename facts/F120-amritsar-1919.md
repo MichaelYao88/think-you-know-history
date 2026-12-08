@@ -1,12 +1,13 @@
 ---
 code: F120
 title: Amritsar, 1919
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 120
+order: 145
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: Hunter Commission report, 1920.
 ---

@@ -3,6 +3,7 @@
 *Facts that work but did not earn a place in the main run.*
 
 ## The Sultan of Brunei is rich because Brunei sits on oil and gas
+<!-- code: F098 -->
 
 Brunei is a small country on the South China Sea with large oil and gas reserves. The Seria oilfield was discovered in 1929, and the sultanate became a petro-state.
 
@@ -15,6 +16,7 @@ The 7,000 cars are a rounding error on the balance sheet.
 *Receipt: Brunei government and Brunei Shell Petroleum disclosures; press reporting on the sultan's fleet.*
 
 ## The Ottoman Empire lasted until 1922 — the same year as the BBC
+<!-- code: F099 -->
 
 The sultanate was abolished in November 1922. The BBC was founded in October 1922.
 
@@ -27,6 +29,7 @@ The empire had been shrinking for a century as nationalism pulled its European p
 *Receipt: abolition of the sultanate, 1 November 1922; BBC founded 18 October 1922.*
 
 ## Nintendo was founded in 1889
+<!-- code: F100 -->
 
 It made playing cards in Kyoto. It did not make a video game until the 1970s.
 
@@ -35,6 +38,7 @@ The company is older than the zipper, older than the radio, older than the Sovie
 *Receipt: Nintendo company history.*
 
 ## The fax machine was patented in 1843
+<!-- code: F101 -->
 
 Alexander Bain patented a facsimile device before the American Civil War.
 
@@ -43,6 +47,7 @@ The idea — scan an image, send it down a wire, print it at the other end — w
 *Receipt: Bain patent, 1843.*
 
 ## The first Super Bowl didn't sell out
+<!-- code: F102 -->
 
 Super Bowl I, January 1967, is the only one that didn't. The most expensive tickets were twelve dollars.
 
@@ -53,6 +58,7 @@ The two leagues merged in 1970, and the championship became the Super Bowl. The 
 *Receipt: NFL records, Super Bowl I.*
 
 ## The Guinness brewery signed a 9,000-year lease
+<!-- code: F103 -->
 
 Arthur Guinness took the lease on the St. James's Gate brewery in Dublin in 1759. The term was 9,000 years. The rent was £45 a year.
 
@@ -63,6 +69,7 @@ The lease is still, technically, running. Guinness became one of the largest dri
 *Receipt: Guinness archive; the original lease.*
 
 ## Aristotle Onassis's yacht was a warship
+<!-- code: F104 -->
 
 The *Christina O* began life as a Canadian frigate, HMCS *Stormont*, during the Second World War. Onassis bought it, converted it, and turned it into the most famous private yacht in the world.
 
@@ -73,6 +80,7 @@ The pleasure boat was a warship. Most luxury is a conversion.
 *Receipt: Christina O history; naval records; Onassis biographies.*
 
 ## Howard Hughes left his fortune to a medical institute — and everyone sued
+<!-- code: F105 -->
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
@@ -83,6 +91,7 @@ The institute became one of the largest medical philanthropies in the world. The
 *Receipt: Hughes estate records; contemporaneous reporting; biographies.*
 
 ## Andrew Carnegie gave away about ninety percent of his fortune
+<!-- code: F106 -->
 
 He spent his later years building libraries, universities, and a foundation that still exists. He wrote an essay called "The Gospel of Wealth" arguing that the rich have a duty to distribute their money in their lifetime, and then he tried to practise it.
 
@@ -95,6 +104,7 @@ The library is the monument. The steel is the footnote.
 *Receipt: Carnegie Corporation; biographies.*
 
 ## John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+<!-- code: F107 -->
 
 Estimates vary, because measuring historical wealth is guesswork dressed as arithmetic. But the range is roughly there.
 
@@ -105,6 +115,7 @@ If a single person today held 1.5% of American GDP, it would be an almost incomp
 *Receipt: historical wealth estimates; US GDP series; Standard Oil records.*
 
 ## Lise Meitner worked out nuclear fission — and didn't get the Nobel
+<!-- code: F108 -->
 
 She and Otto Frisch explained the physics. Otto Hahn, her long-time collaborator, received the 1944 Nobel Prize alone. Meitner, who was Jewish, had fled Germany.
 
@@ -115,6 +126,7 @@ In 1938, Hahn wrote to her about a strange result: bombarding uranium produced b
 *Receipt: Meitner and Frisch, Nature, 1939; Nobel Prize 1944.*
 
 ## Jocelyn Bell Burnell discovered pulsars as a PhD student
+<!-- code: F109 -->
 
 Her supervisor, Antony Hewish, and Martin Ryle received the 1974 Nobel Prize. Bell Burnell was not included.
 
@@ -125,6 +137,7 @@ Hewish and Ryle shared the Nobel. In 2018, Bell Burnell received the Breakthroug
 *Receipt: Bell Burnell, Nature, 1968; Nobel Prize 1974.*
 
 ## Cecilia Payne-Gaposchkin discovered what stars are made of
+<!-- code: F110 -->
 
 In her 1925 thesis, she concluded that stars are mostly hydrogen. Her supervisor, Henry Norris Russell, dismissed the conclusion. A few years later, he published the same conclusion.
 
@@ -135,6 +148,7 @@ She spent her career at Harvard, eventually becoming a professor and then depart
 *Receipt: Payne, Stellar Atmospheres, 1925.*
 
 ## Nettie Stevens identified the sex chromosomes
+<!-- code: F111 -->
 
 In 1905, she showed that the X and Y chromosomes determine sex. E. B. Wilson is often credited alongside her.
 
@@ -145,6 +159,7 @@ Wilson reached similar conclusions around the same time. History has been kinder
 *Receipt: Stevens, Carnegie Institution, 1905.*
 
 ## The "Mileva Marić did Einstein's math" story isn't supported
+<!-- code: F112 -->
 
 There was collaboration, and there are letters. But the popular claim that she did the mathematics behind relativity is not supported by historians of physics.
 
@@ -155,6 +170,7 @@ The claim that she co-wrote the 1905 papers is a modern invention, not a documen
 *Receipt: Einstein Papers Project; biographical scholarship.*
 
 ## Hedy Lamarr co-invented frequency hopping
+<!-- code: F113 -->
 
 The film star and George Antheil patented a frequency-hopping system in 1942. The patent was classified.
 
@@ -163,3 +179,14 @@ Lamarr was born in Vienna in 1914 and became a Hollywood actress. During the Sec
 The idea later mattered for secure communications, and Lamarr was inducted into the National Inventors Hall of Fame in 2014.
 
 *Receipt: US Patent 2,292,387.*
+
+## Traffic jams can appear out of nowhere
+<!-- code: F084 -->
+
+A phantom traffic jam has no crash, no bottleneck, no roadwork. It forms from a small disturbance — a driver taps the brake, someone changes lanes — and it travels backward through the line of cars.
+
+The physics is a shockwave. A car brakes, the car behind brakes a moment later and a little harder, and the wave moves back up the road at 10–15 mph. Drivers at the front never see the cause. The jam is a wave, not a place.
+
+Why does it happen? Human reaction time and tailgating. If everyone kept a steady distance and accelerated smoothly, the wave would die out. Adaptive cruise control and variable speed limits can damp it.
+
+*Receipt: traffic-flow research; Boris Kerner's three-phase traffic theory.*

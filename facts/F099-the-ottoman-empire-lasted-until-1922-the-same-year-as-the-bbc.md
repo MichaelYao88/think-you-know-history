@@ -3,10 +3,11 @@ code: F099
 title: The Ottoman Empire lasted until 1922 — the same year as the BBC
 chapter: Filler, for When You Need It
 book: stocking
-order: 99
+order: 98
 tier: A
-theme: system
+theme: filler
 tags:
+- filler
 - system
 sources: abolition of the sultanate, 1 November 1922; BBC founded 18 October 1922.
 ---

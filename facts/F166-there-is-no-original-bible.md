@@ -3,7 +3,7 @@ code: F166
 title: There is no "original" Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 166
+order: 163
 tier: A
 theme: myths
 tags:

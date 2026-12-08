@@ -1,10 +1,9 @@
 ---
 code: F095
-title: The US drops millions of sterilized flies on Panama every week to keep a flesh-eating
-  pest out
+title: The US drops millions of sterilized flies on Panama every week
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 95
+order: 94
 tier: A
 theme: system
 tags:
