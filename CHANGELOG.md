@@ -608,3 +608,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Oldest known Homo sapiens fossils from Jebel Irhoud, Morocco, dated to about 315,000 years ago (Richter et al. 2017, Nature); Earliest Mesopotamian tablets from Uruk were mainly administrative accounts of barley and beer (Met Museum; CDLI)
 - **Facts removed:** Removed the vague 'recent estimates push it closer to 300,000' line, replaced by the specific Jebel Irhoud date
 - **Flag for author:** Jebel Irhoud is widely cited as the oldest Homo sapiens material, but its species assignment is debated among paleoanthropologists; the author may want to hedge further if preferred; The 315,000 date carries a plus or minus 34,000 year range; the article gives only the central figure; Original text said writing appeared around 3200 BCE; sources put the earliest tablets around 3300 BCE, so the article now gives the 3300 to 3200 BCE range. Author should confirm the preferred dating
+
+## 2026-12-08 — Farming wheat made life harder for the average person (F194)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence rhythms, replacing the flat expository voice with a dry, storytelling tone
+- Added concrete images (rats in the granary, the tax collector who ignores the weather, the famine souvenir) in place of generic phrasing
+- Tightened the closing paragraph into a short, wry note instead of a summary
+- Kept the title, code line, five-paragraph structure, and original core argument
+- **Facts added:** Mark Cohen and George Armelagos's 1984 review (Paleopathology at the Origins of Agriculture) found health declining in 19 of 21 societies that adopted farming (confirmed via Mummert et al. 2011 abstract); Mummert et al. 2011 is the stature review cited in the receipt (confirmed via DOI and PubMed); Diamond's essay was published in Discover in May 1987 (confirmed via Discover and reprint citations)
+- **Flag for author:** The Dickson Mounds figures (fourfold rise in iron-deficiency anemia, around AD 1150) were not added because they come from Diamond's essay summarising Armelagos's work; add them only if the author wants that level of detail; The article's original receipt line did not name the 1984 review or the 1987 Discover publication; the receipt was expanded to include them, so the author should confirm the citation format
