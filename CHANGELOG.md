@@ -782,3 +782,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Replaced the closing reversal with a plainer statement of Machiavelli's narrower point; receipt line extended with Britannica source
 - **Facts added:** Machiavelli was arrested and tortured in 1513 and then wrote The Prince at his farm outside Florence; The Prince was published posthumously in 1532, five years after his death in 1527; The English slogan was used mainly as a polemical charge against Jesuit moral theology in the 19th century
 - **Flag for author:** The exact origin of the English phrase 'the end justifies the means' is not pinned to one date or author; Pascal's Provincial Letters (1656-57) attacked Jesuit laxity but the phrase itself is not in them. The 19th-century attribution is what I could verify, so the author should confirm the wording of that sentence.; The imprisonment and torture in 1513 and the 1532 publication date are widely documented but were not re-verified in a source during this edit; the author may want to check them.
+
+## 2026-12-08 — A woman discovered the universe is left-handed (F063)
+
+*Tone: playful*
+
+- Reopened with a concrete framing of the parity question instead of a flat statement of it
+- Replaced the dry description of the cobalt-60 setup with a plainer, more storytelling sequence
+- Added deadpan wit on Wu's missed Nobel and the delayed Wolf Prize, with no jokes at anyone's expense
+- Cut the em dashes and rewrote sentences so the explanation of 'left-handed' reads as a conversation
+- **Facts added:** Experiment was carried out at the National Bureau of Standards in Washington (NIST sources); Cobalt-60 cooled to about 0.003 K above absolute zero (NIST sources); Wu received the first Wolf Prize in Physics in 1978, twenty-one years after the Nobel went to Lee and Yang (Wolf Foundation / NIST sources)
+- **Flag for author:** The body's line 'the universe, at the level of the weak force, has a handedness' simplifies parity violation in beta decay; kept as the core argument, but the author may want to check the framing against the title's 'the universe is left-handed'; Original text said the lab was 'near absolute zero' without a figure; the 0.003 K figure comes from the NIST history page and should be checked against the author's preferred source
