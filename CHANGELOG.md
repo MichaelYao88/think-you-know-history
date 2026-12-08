@@ -737,3 +737,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Estimated network length range of about 23,000 to 40,000 km, depending on how branches are counted; Qhapaq Ñan is a Quechua name meaning 'royal road' (also translated 'great road'); UNESCO listed the Qhapaq Ñan Andean Road System as a World Heritage site in 2014; The western coastal route roughly follows the modern Pan-American Highway in places
 - **Facts removed:** Claim that the Spanish called the road Qhapaq Ñan (the name is Quechua)
 - **Flag for author:** The 'wheeled toys' claim is widely repeated but I did not verify the specific Andean find; author should confirm or cite; The 150 miles a day chasqui figure is a commonly cited estimate; not independently verified; The claim that Inca moves were faster than most European roads is a comparison I could not verify and was softened to 'most roads'; author should confirm or drop; The 1532 Spanish arrival date and the fifteenth-century timing are standard but were not separately checked against a primary source
+
+## 2026-12-08 — Argo (F056)
+
+*Tone: playful*
+
+- Rewrote the opening and the middle paragraphs with a wry storyteller voice and concrete details (the fake sci-fi movie nobody would make).
+- Replaced the question-led paragraph on casting with plain prose and removed stock phrasing.
+- Recast the Algiers Accords sentence as chronology: signed the day before, hostages freed minutes after Reagan's swearing-in.
+- Extended the receipt with the two web sources used for the added facts.
+- **Facts added:** John Chambers, the makeup artist who helped, had an honorary Oscar for his work on Planet of the Apes.; Argo won Best Picture at the 85th Academy Awards (2013).; The cover film was styled as a Star Wars-style space adventure.
+- **Facts removed:** Dropped the parenthetical description of the Algiers Accords as the 'Algeria-brokered 1981 deal'; Algeria's role is kept in the body text.
+- **Flag for author:** Not verified: that Tony Mendez was born in Nevada, that Mendez was Mexican-American, and that the film says the surname once and has the character claim New York. These were in the draft and are kept as-is; the author should check them.; Not verified: the claim that the film gives Canada 'more credit than the record supports' is kept from the draft and is an interpretive judgment; the author may want to soften or source it.; The receipt now also cites the CIA.gov feature and the Hollywood Reporter piece; the author should confirm these match the sources the book actually used.
