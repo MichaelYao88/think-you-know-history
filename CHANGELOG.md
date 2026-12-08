@@ -479,3 +479,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** The chain's first store opened in 1983 in the Glendale Galleria, Glendale, California, four years before the Hawaii invention; Chenpi niurou (Chinese tangerine-peel beef) is the dish the tangerine idea draws on; Panda Express has said it sells roughly 90 to 110 million pounds of orange chicken a year (figures from different years)
 - **Facts removed:** Panda Express's "about $7 billion a year in US sales" figure, which I could not verify
 - **Flag for author:** The dried-chiles removal and the claim that American palates wanted sweet over heat are from the original draft; I could not verify them against sources, so the author should check.; The Hunan origin of the tangerine chicken is described by sources as the supposed origin (food writer Haiming Liu questions it); the author may want a hedge.; Sales figure: the company's own figures vary (90 million lbs in a 2019 profile, 110 million lbs in a 2023 Oregon State piece); the range is given, but check current figures.; The 1987 Hawaii invention and Kao's French training and Taiwan birth are confirmed by NBC, NPR and Panda's own FAQ.
+
+## 2026-12-08 — Mongolian beef is not Mongolian (F018)
+
+*Tone: playful*
+
+- Reopened the piece with a wry line on the dish having no Mongolian link, and restructured the origin story around Wu Zhaonan's choice of name
+- Turned the format description into a buffet-in-reverse image and tightened the recipe history into one sentence
+- Replaced the generic Mongolian food line with the khorkhog example and a deadpan closing sentence
+- Removed the em dashes and the stock sentence structure while keeping all dates and sources
+- **Facts added:** Taiwan was under martial law until 1987; Wu Zhaonan later became a celebrated comedian and was named a national treasure by the Taiwanese government; Khorkhog is Mongolia's festive dish: lamb or mutton cooked in a sealed pot with red-hot stones
+- **Facts removed:** None
+- **Flag for author:** Wu Zhaonan's national treasure status and the 1987 end of martial law were checked against Wikipedia and general sources; the author may want to confirm the wording before print; Sources disagree on the exact Taipei location and on the early price (NT$3 vs US$1); the rewrite avoids both details; Wu Zhaonan's fleeing date is given in some sources as 1949 and in others as after the 1949 Communist takeover; the rewrite stays vague on this
