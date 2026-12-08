@@ -886,3 +886,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** The military hospital was at Soultz-sous-Forêts in Alsace, where Percy was surgeon-in-chief; The meal prepared for 15 labourers, which Tarrare ate in full; The golden fork he claimed to have swallowed; no fork was found at autopsy; The courier 'vital intelligence' was a note asking a colonel to confirm an earlier message had arrived
 - **Facts removed:** The claim that he was hospitalised in Paris under Percy; Graphic specifics (eating the live cat, drinking from bloodletting patients, the morgue), to keep the original level of detail
 - **Flag for author:** Sources differ on the hospital location: Wikipedia and a Bath Spa research note put it at Soultz; the original text said Paris. Please confirm.; The original line 'a whole calf' was not verified and was dropped from the rewrite; confirm if you want it back.; The courier retrieval interval is given as a day or two (demonstration) and about 30 hours (captured mission) in sources; I kept vaguer wording.; The death location (Versailles, 1798) and autopsy detail are sourced to Wikipedia and a Ripley's page, not checked against primary sources.; The receipt line's 'Baron Percy's case report' and 'medical literature on polyphagia' are kept from the original and not re-checked.
+
+## 2026-12-08 — Buckaroo is from Spanish (F177)
+
+*Tone: playful*
+
+- Rewrote the single paragraph with a new opening about the ranch hands and a deadpan line about English speakers mangling words
+- Added the 1827 Texas letter spelling and the folk-etymology point about the buck spelling
+- Replaced the closing line with a playful punchline and kept the receipt line, adding the sources used
+- **Facts added:** Earliest documented use is an 1827 letter from Texas spelling the word bakhara (Green's Dictionary of Slang, citing W. B. Dewees); The buck spelling is folk etymology, a link to the male deer (Merriam-Webster, as summarized in secondary sources)
+- **Facts removed:** Dash-separated definition of buckaroo as a cowboy (folded into the prose)
+- **Flag for author:** Merriam-Webster folk-etymology claim was checked only through a secondary summary, not the M-W entry itself; author should confirm before publishing; The OED dates the Dewees letter 1852 (the year it was printed) rather than 1827; the article uses 1827, the date of writing per Green's and other sources. Author may want to confirm which date to use
