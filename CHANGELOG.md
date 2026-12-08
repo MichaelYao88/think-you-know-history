@@ -491,3 +491,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Taiwan was under martial law until 1987; Wu Zhaonan later became a celebrated comedian and was named a national treasure by the Taiwanese government; Khorkhog is Mongolia's festive dish: lamb or mutton cooked in a sealed pot with red-hot stones
 - **Facts removed:** None
 - **Flag for author:** Wu Zhaonan's national treasure status and the 1987 end of martial law were checked against Wikipedia and general sources; the author may want to confirm the wording before print; Sources disagree on the exact Taipei location and on the early price (NT$3 vs US$1); the rewrite avoids both details; Wu Zhaonan's fleeing date is given in some sources as 1949 and in others as after the 1949 Communist takeover; the rewrite stays vague on this
+
+## 2026-12-08 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined (F019)
+
+*Tone: playful*
+
+- Rewrote all paragraphs with new openings and sentence rhythm; removed the 'not a rival, but' and 'not a brand, they are a diaspora' reversals
+- Added a deadpan aside on the wok and a lighter closing argument about independent kitchens versus one brand
+- Attributed the 45,000 figure to the Chinese American Restaurant Association, which is where sources trace it
+- Added a short origin history (1849 Gold Rush restaurant, 1882 exclusion, 1972 Nixon visit) and kept the core comparison
+- **Facts added:** Canton Restaurant opened in San Francisco in 1849 during the Gold Rush, seating about 300; The Chinese Exclusion Act of 1882 barred most Chinese laborers, and restaurant ownership became one route for merchants; Nixon's 1972 visit to Beijing boosted American demand for Chinese food
+- **Facts removed:** Removed the 'not a rival' and 'not a brand' framing; no factual claims removed
+- **Flag for author:** The 45,000 figure is attributed to the Chinese American Restaurant Association in sources, but the receipt cites Committee of 100/EIU 2021; author should check which source supports the number; The $28.7 billion (IBISWorld) and $55 billion McDonald's US sales figures were not verified by me; please check against the cited sources; The 1972 Nixon demand claim comes from one food-history article (Time, 2016, sponsored content); the causal link is widely repeated but not heavily documented; The 'about half' ratio is arithmetic from the two unverified figures above
