@@ -1531,3 +1531,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Papyrus 66 and Papyrus 75 date to around 200 CE; Codex Bezae (c. 400 CE, Greek-Latin) is the first Greek manuscript containing the passage; Jerome's Latin Vulgate includes the passage
 - **Facts removed:** Augustine 'complained that it was being added by scribes' (he claimed the opposite: removal); Receipt citation 'Contra Pelagium' (not the source for Augustine's remark)
 - **Flag for author:** Augustine's remark is in De adulterinis coniugiis (Book 2); section numbers vary between sources (2.6.17, 2.7.6), so no section number is given. Author should confirm the exact citation.; Dates for Codex Bezae (c. 400 vs 400s to 500s) vary by source; the article uses 'around 400'.; Some fringe sites claim Codex Sinaiticus is a forgery; not supported by mainstream scholarship and not mentioned in the text.
+
+## 2026-12-08 — You probably can't get STDs from a toilet seat. Why did we believe this? (F143)
+
+*Tone: serious (Concerns child sexual abuse (incest) and the medical cover-up of it, so the tone is plain and respectful with no jokes.)*
+
+- Rewrote every paragraph with new sentence structure and openings, removing cliches and the 'quiet part' and 'case study' framing
+- Replaced the 'it is a case study' moral ending with a plain closing statement
+- Stated the 1890s to 1944 timeline and the Sacco argument as history, not commentary
+- Removed rhetorical flourishes and em-dashes, keeping the Popenoe letter and its quotes as originally given
+- **Flag for author:** Web search and fetch were unavailable (HTTP 429 rate limit), so no new facts were added and nothing was verified online.; Unverified from the original: the exact 1931 Popenoe letter wording ('all this talk about innocent infection', 'largely a bugaboo'), the claim that the reply defended the myth, and the 1944 end date. Please check against Sacco's book or archival sources.; Sacco's claims about the myth's class and race targeting are kept as stated by the author and should be checked against the book's page references.
