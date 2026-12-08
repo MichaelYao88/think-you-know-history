@@ -22,6 +22,10 @@ SOURCES = [
     ("09-extras-quarantine.md", "extras"),
 ]
 
+# Move these facts to the back of their book for reading order, without
+# changing their F-codes (which would break URLs and the interface).
+MOVE_TO_BACK = {"F077"}
+
 # slug, title, description, keywords
 THEMES = [
     ("body", "The Body",
@@ -223,8 +227,17 @@ def main():
             }
             text = "---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n\n" + f["body"] + "\n"
             (FACTS / f"{f['slug']}.md").write_text(text, encoding="utf-8")
+
+    if MOVE_TO_BACK:
+        moved = [f for f in all_facts if f["code"] in MOVE_TO_BACK]
+        rest = [f for f in all_facts if f["code"] not in MOVE_TO_BACK]
+        if moved:
+            last = max((i for i, f in enumerate(rest) if f["book"] == "stocking"),
+                       default=len(rest) - 1)
+            all_facts = rest[:last + 1] + moved + rest[last + 1:]
+
     (FACTS / "ORDER.md").write_text(
-        "# Suggested order\n\n" + "\n".join(f"{f['order']}. {f['code']} — {f['title']}" for f in all_facts) + "\n",
+        "# Suggested order\n\n" + "\n".join(f"{i}. {f['code']} — {f['title']}" for i, f in enumerate(all_facts, 1)) + "\n",
         encoding="utf-8")
     print("facts:", len(all_facts))
 

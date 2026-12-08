@@ -76,43 +76,43 @@
 74. F074 — Tulsa, 1921
 75. F075 — When Britain abolished slavery, it paid the slave owners
 76. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-77. F077 — Africa is about fourteen times the size of Greenland
-78. F078 — The numerals we call "Arabic" came from India
-79. F079 — Chinese nineteen-year-olds caught up to American height
-80. F080 — Australia has the highest gambling losses per person
-81. F081 — Is America dangerous for children?
-82. F082 — War Plan Red was the US plan to invade Canada
-83. F083 — In 1976 the US and North Korea almost went to war over a tree
-84. F084 — Traffic jams can appear out of nowhere
-85. F085 — Blue is weirdly rare in nature
-86. F086 — Wombats produce cube-shaped droppings
-87. F087 — Abraham Lincoln is the only president with a patent
-88. F088 — One American invented two things that damaged the planet
-89. F089 — Black travelers needed a Green Book to survive Route 66
-90. F090 — Is the US really the serial killer capital of the world?
-91. F091 — People used to sing all the time — then recordings and radio changed the habit
-92. F092 — How many democracies has the US overthrown since WWII?
-93. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-94. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
-95. F095 — The US drops millions of sterilized flies on Panama every week to keep a flesh-eating pest out
-96. F096 — A grandmother digging for copper cut off Armenia's internet
-97. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
-98. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
-99. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC
-100. F100 — Nintendo was founded in 1889
-101. F101 — The fax machine was patented in 1843
-102. F102 — The first Super Bowl didn't sell out
-103. F103 — The Guinness brewery signed a 9,000-year lease
-104. F104 — Aristotle Onassis's yacht was a warship
-105. F105 — Howard Hughes left his fortune to a medical institute — and everyone sued
-106. F106 — Andrew Carnegie gave away about ninety percent of his fortune
-107. F107 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
-108. F108 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
-109. F109 — Jocelyn Bell Burnell discovered pulsars as a PhD student
-110. F110 — Cecilia Payne-Gaposchkin discovered what stars are made of
-111. F111 — Nettie Stevens identified the sex chromosomes
-112. F112 — The "Mileva Marić did Einstein's math" story isn't supported
-113. F113 — Hedy Lamarr co-invented frequency hopping
+77. F078 — The numerals we call "Arabic" came from India
+78. F079 — Chinese nineteen-year-olds caught up to American height
+79. F080 — Australia has the highest gambling losses per person
+80. F081 — Is America dangerous for children?
+81. F082 — War Plan Red was the US plan to invade Canada
+82. F083 — In 1976 the US and North Korea almost went to war over a tree
+83. F084 — Traffic jams can appear out of nowhere
+84. F085 — Blue is weirdly rare in nature
+85. F086 — Wombats produce cube-shaped droppings
+86. F087 — Abraham Lincoln is the only president with a patent
+87. F088 — One American invented two things that damaged the planet
+88. F089 — Black travelers needed a Green Book to survive Route 66
+89. F090 — Is the US really the serial killer capital of the world?
+90. F091 — People used to sing all the time — then recordings and radio changed the habit
+91. F092 — How many democracies has the US overthrown since WWII?
+92. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+93. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
+94. F095 — The US drops millions of sterilized flies on Panama every week to keep a flesh-eating pest out
+95. F096 — A grandmother digging for copper cut off Armenia's internet
+96. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
+97. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
+98. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC
+99. F100 — Nintendo was founded in 1889
+100. F101 — The fax machine was patented in 1843
+101. F102 — The first Super Bowl didn't sell out
+102. F103 — The Guinness brewery signed a 9,000-year lease
+103. F104 — Aristotle Onassis's yacht was a warship
+104. F105 — Howard Hughes left his fortune to a medical institute — and everyone sued
+105. F106 — Andrew Carnegie gave away about ninety percent of his fortune
+106. F107 — John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
+107. F108 — Lise Meitner worked out nuclear fission — and didn't get the Nobel
+108. F109 — Jocelyn Bell Burnell discovered pulsars as a PhD student
+109. F110 — Cecilia Payne-Gaposchkin discovered what stars are made of
+110. F111 — Nettie Stevens identified the sex chromosomes
+111. F112 — The "Mileva Marić did Einstein's math" story isn't supported
+112. F113 — Hedy Lamarr co-invented frequency hopping
+113. F077 — Africa is about fourteen times the size of Greenland
 114. F114 — When Britain abolished slavery, it paid the slave owners
 115. F115 — Haiti was billed for its own freedom
 116. F116 — Leopold II ran the Congo as a private fief

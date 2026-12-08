@@ -13,4 +13,6 @@ sources: NCD-RisC, Lancet, 2020.
 
 In 2019, the average 19-year-old Chinese woman was slightly taller than the average American 19-year-old woman — about 163.5 cm versus 163.3 cm. Chinese men were within about a centimetre of American men.
 
-The change happened in one generation. In 1985, Chinese 19-year-old men were about 167.6 cm; by 2019 they were 175.7 cm. That is the largest gain in the world. It is a nutrition story, not a racial one: more protein, less stunting, better childhood health.
+The change happened in one generation. In 1985, Chinese 19-year-old men averaged 167.6 cm against 175.7 cm for American men — about 8 cm shorter. Chinese women averaged about 157.4 cm against 163.0 cm for American women — about 6 cm shorter.
+
+By 2019, Chinese men had reached 175.7 cm, roughly where American men had been a generation earlier, and Chinese women were slightly taller than American women. American men, meanwhile, had grown only about a centimetre, to 176.9 cm. China's gain was the largest in the world. It is a nutrition story, not a racial one: more protein, less stunting, better childhood health.

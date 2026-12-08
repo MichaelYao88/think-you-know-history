@@ -1,40 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Georgia, serif">
-  <rect width="720" height="440" fill="#fbf9f4"/>
-  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Child homicide rate by region</text>
-  <text x="24" y="54" font-size="13" fill="#666">Deaths per 100,000 adolescents aged 10–19, 2015</text>
-  <g font-size="12.5" fill="#222">
-    <text x="24" y="94">Western Europe</text>
-    <text x="24" y="132">Eastern Europe &amp; Central Asia</text>
-    <text x="24" y="170">East Asia &amp; Pacific</text>
-    <text x="24" y="208">South Asia</text>
-    <text x="24" y="246">Middle East &amp; North Africa</text>
-    <text x="24" y="284" font-weight="bold">North America</text>
-    <text x="24" y="322">Eastern &amp; Southern Africa</text>
-    <text x="24" y="360">West &amp; Central Africa</text>
-    <text x="24" y="398">Latin America &amp; Caribbean</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="670" viewBox="0 0 780 670" font-family="Georgia, serif">
+  <rect width="780" height="670" fill="#fbf9f4"/>
+  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Child homicide rate by country</text>
+  <text x="24" y="54" font-size="13" fill="#666">Deaths per 100,000 children aged 0–19, 2015</text>
+
+  <g font-size="13.5" fill="#222">
+    <text x="24" y="100">El Salvador</text>
+    <text x="24" y="130">Venezuela</text>
+    <text x="24" y="160">Brazil</text>
+    <text x="24" y="190">Nigeria *</text>
+    <text x="24" y="220">Colombia</text>
+    <text x="24" y="250">Guatemala</text>
+    <text x="24" y="280">Mexico</text>
+    <text x="24" y="310">South Africa</text>
+    <text x="24" y="340" font-weight="bold">United States</text>
+    <text x="24" y="370">India *</text>
+    <text x="24" y="400">China *</text>
+    <text x="24" y="430">Russia</text>
+    <text x="24" y="460">Canada</text>
+    <text x="24" y="490">Germany</text>
+    <text x="24" y="520">France</text>
+    <text x="24" y="550">Japan</text>
+    <text x="24" y="580">United Kingdom</text>
+    <text x="24" y="610">Italy</text>
   </g>
+
   <g>
-    <rect x="230" y="80"  width="8"   height="20" fill="#9aa7b8"/>
-    <rect x="230" y="118" width="28"  height="20" fill="#9aa7b8"/>
-    <rect x="230" y="156" width="30"  height="20" fill="#9aa7b8"/>
-    <rect x="230" y="194" width="40"  height="20" fill="#9aa7b8"/>
-    <rect x="230" y="232" width="62"  height="20" fill="#9aa7b8"/>
-    <rect x="230" y="270" width="72"  height="20" fill="#c9353a"/>
-    <rect x="230" y="308" width="82"  height="20" fill="#9aa7b8"/>
-    <rect x="230" y="346" width="107" height="20" fill="#9aa7b8"/>
-    <rect x="230" y="384" width="440" height="20" fill="#9aa7b8"/>
+    <rect x="250" y="86"  width="460" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="116" width="209" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="146" width="204" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="176" width="170" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="206" width="136" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="236" width="113" height="18" fill="#9aa7b8"/>
+    <rect x="250" y="266" width="51"  height="18" fill="#9aa7b8"/>
+    <rect x="250" y="296" width="45"  height="18" fill="#9aa7b8"/>
+    <rect x="250" y="326" width="36"  height="18" fill="#c9353a"/>
+    <rect x="250" y="356" width="24"  height="18" fill="#9aa7b8"/>
+    <rect x="250" y="386" width="12"  height="18" fill="#9aa7b8"/>
+    <rect x="250" y="416" width="10"  height="18" fill="#9aa7b8"/>
+    <rect x="250" y="446" width="7"   height="18" fill="#9aa7b8"/>
+    <rect x="250" y="476" width="6"   height="18" fill="#9aa7b8"/>
+    <rect x="250" y="506" width="4"   height="18" fill="#9aa7b8"/>
+    <rect x="250" y="536" width="3"   height="18" fill="#9aa7b8"/>
+    <rect x="250" y="566" width="2"   height="18" fill="#9aa7b8"/>
+    <rect x="250" y="596" width="2"   height="18" fill="#9aa7b8"/>
   </g>
+
   <g font-size="11.5" fill="#333" font-variant-numeric="tabular-nums">
-    <text x="248" y="95">0.4</text>
-    <text x="268" y="133">1.4</text>
-    <text x="270" y="171">1.5</text>
-    <text x="280" y="209">2.0</text>
-    <text x="302" y="247">3.1</text>
-    <text x="312" y="285" font-weight="bold">3.6</text>
-    <text x="322" y="323">4.1</text>
-    <text x="347" y="361">5.4</text>
-    <text x="680" y="399">22.1</text>
+    <text x="718" y="100">37.9</text>
+    <text x="467" y="130">17.2</text>
+    <text x="462" y="160">16.8</text>
+    <text x="428" y="190">14.0</text>
+    <text x="394" y="220">11.2</text>
+    <text x="371" y="250">9.3</text>
+    <text x="309" y="280">4.2</text>
+    <text x="303" y="310">3.7</text>
+    <text x="294" y="340" font-weight="bold">3.0</text>
+    <text x="282" y="370">2.0</text>
+    <text x="270" y="400">1.0</text>
+    <text x="268" y="430">0.86</text>
+    <text x="265" y="460">0.55</text>
+    <text x="264" y="490">0.48</text>
+    <text x="262" y="520">0.29</text>
+    <text x="261" y="550">0.21</text>
+    <text x="260" y="580">0.14</text>
+    <text x="260" y="610">0.13</text>
   </g>
-  <line x1="230" y1="72" x2="230" y2="410" stroke="#ccc" stroke-width="1"/>
-  <text x="24" y="432" font-size="10.5" fill="#777">Source: UNICEF, A Familiar Face (2017), based on WHO Global Health Estimates. North America is dominated by the United States.</text>
+
+  <line x1="250" y1="78" x2="250" y2="620" stroke="#ccc" stroke-width="1"/>
+  <text x="24" y="642" font-size="10.5" fill="#777">Source: WHO Mortality Database via Our World in Data, 2015. *UNICEF estimate.</text>
+  <text x="24" y="658" font-size="10.5" fill="#777">The US rate is 3.0 in the WHO series; UNICEF's estimate is 4.</text>
 </svg>
