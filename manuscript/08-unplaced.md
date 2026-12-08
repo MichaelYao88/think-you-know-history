@@ -232,3 +232,12 @@ Canby told the story to the Historical Society of Pennsylvania. It was repeated 
 The 1777 Flag Resolution did not specify the arrangement of the stars, which is why there are so many versions.
 
 *Receipt: Canby's 1870 account; flag scholarship.*
+
+### S18. Having kids makes you less happy... in some ways
+<!-- code: F188 -->
+
+Studies that follow the same people over time keep finding a small happiness dip after a first child. In many rich countries, parents report lower life satisfaction than non-parents, especially in the first years. The size depends on policy: where parental leave, childcare, and family support are generous, the gap shrinks or disappears.
+
+The costs are concrete: sleep, money, housework, and lost free time. The benefits are less about moment-to-moment mood and more about meaning. Parents report more purpose and more moments of joy, even when their average happiness is lower. The costs and benefits simply sit in different columns.
+
+*Receipt: Glass, Simon, and Andersson, 2016; Baumeister et al., 2013; OECD family database.*

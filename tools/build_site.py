@@ -37,6 +37,7 @@ FILLER_CODES = {
 # Extra theme tags for facts that are clearly war-related but fall outside the
 # war chapter's keyword net.
 BOOK_ORDER = [
+    "F188",
     "F162",
     "F163",
     "F080",
@@ -171,6 +172,7 @@ BOOK_ORDER = [
 
 THEME_OVERRIDES = {
     "F007": "money",  # AAirpass story is about money, not food/words
+    "F188": "body",   # happiness/parenthood
 }
 
 TAG_EXTRAS = {
