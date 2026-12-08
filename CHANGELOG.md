@@ -163,3 +163,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Dropped the abstract 'not settled fact' framing in favor of a concrete explanation of why the cheese story spread
 - **Facts added:** First appearance in print in 1683, used by Dutch settlers in New York against English colonists in Connecticut; James Wolfe's 1758 letter ('two companies of Yankees') as an early insulting use during the French and Indian War; American colonists adopted the term after the fighting at Lexington and Concord in 1775
 - **Flag for author:** Sources for the 1683 date and the Connecticut target are the OED and Online Etymology Dictionary, which describe it as possibly the earliest attestation; author should confirm the exact wording against the OED entry; The Yankee Doodle 1755 surgeon origin story was NOT added because sources found say there is no evidence for it; The claim that Jan Kees was a Flemish nickname for the Dutch was omitted as too uncertain to add
+
+## 2026-12-08 — Warren Buffett was polyamorous (F176)
+
+*Tone: playful*
+
+- Reopened with the Susan Thompson wedding and the Susan-to-Astrid introduction as a narrative, instead of a plain timeline
+- Added a wry aside on the 15-minute wedding and a deadpan line on the frugal billionaire's household arrangement
+- Replaced the abstract 'open marriage in practice' framing with concrete detail on the Christmas cards and Susan's role
+- Cut the 'public image' sentence into a vivid, less abstract closing paragraph
+- **Facts added:** Buffett and Susan had three children: Susie, Howard and Peter; Susan moved to San Francisco in 1977 to pursue a singing career; Buffett and Astrid married in a 15-minute civil ceremony at Susie's Omaha home on his 76th birthday (August 30, 2006)
+- **Facts removed:** Replaced 'Susan' with 'Susie' in the Christmas card signature (the family name used in the reported card)
+- **Flag for author:** Christmas card signature: the original said 'Susan'; NYT and Guardian reporting cites 'Warren, Susie and Astrid'. Verify which spelling the author wants.; Wedding date: TODAY gives August 20; Firstpost, Tempo and Observer give August 30 (Buffett's birthday). I used August 30.; Astrid's move-in date varies by source (around 1978 vs. within a year of meeting). Not stated in the text.; Susan's stroke death in 2004 is widely reported but the original's 'died' was kept; cause added as 'stroke' per TODAY and Firstpost.; Not added (unverified or single-source): the 26-weekend visits during Susan's 2003 oral cancer, Astrid's birthplace and family history.
