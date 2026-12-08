@@ -21,4 +21,4 @@ Washington's answer was Operation Paul Bunyan, named for the giant lumberjack of
 
 North Korea backed down. Within hours it passed along a message of regret from Kim Il Sung, though it stopped short of accepting responsibility. For Pyongyang, that was an unusually conciliatory gesture. The stump was left standing, about 20 feet high, on purpose.
 
-US forces in Korea went to DEFCON 3 the next morning. It was one of the closest moments to renewed war on the peninsula since the 1953 armistice. Nobody went to war over the tree, which is just as well. For a haircut, it had attracted a lot of firepower.
+US forces in Korea raised their alert level to DEFCON 3 the next morning. It was one of the closest moments to renewed war on the peninsula since the 1953 armistice. Nobody went to war over the tree, which is just as well. For a haircut, it had attracted a lot of firepower.

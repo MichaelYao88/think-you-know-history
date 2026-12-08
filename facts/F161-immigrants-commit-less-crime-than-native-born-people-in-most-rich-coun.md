@@ -14,7 +14,7 @@ sources: Butcher and Piehl, 2007; Sampson, "Rethinking Crime and Immigration," 2
 
 Here is a pattern that keeps turning up. In the US, the UK, Canada and Australia, immigrants are convicted and locked up at lower rates than people born in the country. It is a stubborn result, and an awkward one for anyone who prefers the story of the dangerous newcomer.
 
-Take the United States. Immigrants have been incarcerated at well below the native-born rate for decades. In a 2007 study, Butcher and Piehl found that immigrants were less likely to end up institutionalised than comparable native-born Americans. Robert Sampson reached a similar conclusion: more immigration tends to go with less crime, not more.
+Take the United States. Immigrants have been incarcerated at well below the native-born rate for decades. In a 2007 study, Butcher and Piehl compared immigrants with similar native-born Americans. The immigrants were less likely to be institutionalised, a category that includes imprisonment. Robert Sampson reached a similar conclusion: more immigration tends to go with less crime, not more.
 
 Why would that be? Several mechanisms seem to be at work, and they overlap:
 

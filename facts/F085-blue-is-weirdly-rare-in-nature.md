@@ -12,7 +12,7 @@ sources: structural-color research; PLOS ONE, 2016 (obrina olivewing); Nippon.co
   "'Blue' for Go? Exploring Japanese Colors" (2017).
 ---
 
-Go looking for blue in the wild and you will come up short. Most of the blue you see in nature is not paint. The blue morpho butterfly, the blue jay and your own blue eyes all get their color from microscopic structures that bounce light around until only the blue bits are left, with no blue chemical anywhere in sight.
+Go looking for blue in the wild and you will come up short. Most of the blue you see in nature is not paint. The blue morpho butterfly, the blue jay and your own blue eyes all get their color from microscopic structures. These structures bounce light around until only the blue bits are left. There is no blue chemical anywhere in sight.
 
 Why bother with structure? Blue light is high-energy and short-wavelength, and a pigment that soaks up red and yellow while throwing back blue is awkward for chemistry to build. Structure is the cheaper trick. Stack a few thin layers or carve some ridges, and the unwanted wavelengths cancel out, leaving blue behind.
 

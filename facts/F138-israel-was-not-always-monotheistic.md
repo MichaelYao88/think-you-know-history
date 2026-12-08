@@ -17,7 +17,7 @@ The archaeological record backs up the messier picture. In 1975 and 1976, Ze'ev 
 
 That is why the early Torah can treat other gods as real presences, while books written in the Second Temple period, centuries later, mostly treat them as idols or as nothing at all. That temple was the Jerusalem sanctuary rebuilt after the Babylonian exile, finished around 516 BCE and destroyed by the Romans in 70 CE. The Judaism that grew up around it was far stricter about one god.
 
-The Babylonian exile (586 to 539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, Jews met a vast imperial religion and a dualistic cosmology, a worldview split between good and evil powers. When Cyrus, the Persian king who took Babylon in 539 BCE, let them go home and rebuild the Temple, they came back with a sharper monotheism, plus a fuller cast of angels and demons.
+The Babylonian exile (586 to 539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, Jews met a vast imperial religion and a dualistic cosmology, a worldview split between good and evil powers. Cyrus, the Persian king who took Babylon in 539 BCE, let them go home and rebuild the Temple. They returned with a sharper monotheism, plus a fuller cast of angels and demons.
 
 Historians still argue about how much was borrowed. Some see direct Zoroastrian influence behind ideas of resurrection, judgment, and the figure of Satan. Others think those ideas grew from within Judaism, and that the parallels are coincidental or later. The defensible position is plainer: Judaism absorbed and reshaped ideas from its imperial neighbours, as every religion does.
 

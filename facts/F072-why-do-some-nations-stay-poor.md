@@ -12,7 +12,7 @@ sources: Acemoglu and Robinson, Why Nations Fail, 2012; Chang, Kicking Away the 
   2002; critiques by Chang and others.
 ---
 
-Daron Acemoglu and James Robinson have a tidy answer, and they wrote a whole book to explain it: institutions. Countries with inclusive ones, meaning property rights you can count on, a rule of law, and politics that voters can actually change, tend to get rich. Countries with extractive ones, where a small elite runs things for its own benefit, tend to stay poor.
+Daron Acemoglu and James Robinson have a tidy answer, and they wrote a whole book to explain it: institutions. Countries with inclusive institutions tend to get rich. By inclusive, they mean property rights you can count on, a rule of law, and politics that voters can actually change. Countries with extractive institutions, where a small elite runs things for its own benefit, tend to stay poor.
 
 They are not saying luck and geography are irrelevant. They are saying those factors can't carry the whole load. Their favorite evidence is a town cut in two by a fence. Nogales, Arizona, and Nogales, Sonora, share a desert, a climate and plenty of family trees, yet the American side is far richer. The rules on each side of that fence account for the difference, and economists have been happily treating it as a natural experiment ever since.
 

@@ -15,9 +15,9 @@ sources: Canadian Encyclopedia; BBC, 2017; Satellite Restaurant history; CBC Rad
 
 In 1962, Sam Panopoulos, a Greek-born restaurateur in Chatham, Ontario, put pineapple on a pizza and started an argument that has never quite ended.
 
-He and his brothers ran the Satellite Restaurant, a diner that served burgers, all-day breakfast, and Americanized Chinese food. Those sweet-and-sour dishes gave him the idea. Panopoulos had come to Canada from Greece in 1954, aged 20, and he approached the kitchen like a lab. He opened a can of pineapple, added ham, and tried it.
+He and his brothers ran the Satellite Restaurant, a diner that served burgers, all-day breakfast, and Americanized Chinese food. Those sweet-and-sour dishes gave him the idea. Panopoulos had come to Canada from Greece in 1954, aged 20. He approached the kitchen like a lab. He opened a can of pineapple, added ham, and tried it.
 
-The name owed little to the islands themselves. It came from the can, which was labelled "Hawaiian." Hawaii had only become a state in 1959, and the tiki craze was at its height, so the word suited the mood. Germany has a rival claim: Toast Hawaii, an open sandwich of ham, pineapple, and cheese, was popular there in the 1950s.
+The name owed little to the islands themselves. It came from the can, which was labelled "Hawaiian." Hawaii had only become a state in 1959, and the tiki craze was at its height. The word suited the mood. Germany has a rival claim: Toast Hawaii, an open sandwich of ham, pineapple, and cheese, was popular there in the 1950s.
 
 Customers were sure he had lost his mind. A couple of months later, they were going crazy for it, so it went on the menu. Panopoulos never patented the pizza. He later said he wished he had, though mostly he was just glad people liked it.
 

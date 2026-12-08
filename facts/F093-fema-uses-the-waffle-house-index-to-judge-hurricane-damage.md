@@ -15,7 +15,7 @@ sources: FEMA; Waffle House; Wikipedia, "Waffle House Index" (citing Dellinger, 
 
 Want to know how bad a storm hit a town? Check the nearest Waffle House. Open with a full menu means the area is in decent shape (green). Open with a limited menu means it took a beating but is still functioning (yellow). Closed means the damage is severe (red).
 
-Craig Fugate came up with the idea in August 2004, after Hurricane Charley hit Florida. He was running the state's emergency management division then, and he later became the head of FEMA. The chain runs around the clock, every day of the year, and it has a reputation for staying open through storms and reopening quickly afterward, which makes it a handy yardstick. Waffle House is ubiquitous in the South, so there is usually one nearby to check.
+Craig Fugate came up with the idea in August 2004, after Hurricane Charley hit Florida. He was running the state's emergency management division then, and he later became the head of FEMA. The chain runs around the clock, every day of the year. It also has a reputation for staying open through storms and reopening quickly afterward. That makes it a handy yardstick. Waffle House is ubiquitous in the South, so there is usually one nearby to check.
 
 The trick was not entirely new. After Hurricane Katrina in 2005, journalist Matt Dellinger wrote in The Oxford American in 2006 that he had "found a way to map the destruction": look for Waffle Houses. When the Joplin tornado tore through Missouri in 2011, the city's two Waffle Houses stayed open, and Fugate cited them as a sign of how the town was holding up.
 

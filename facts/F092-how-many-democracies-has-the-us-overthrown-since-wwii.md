@@ -16,7 +16,7 @@ sources: William Blum, Killing Hope; Stephen Kinzer, Overthrow; Lindsey O'Rourke
   Guatemala.
 ---
 
-The answer depends on two definitions: what counts as a democracy and what counts as an overthrow. Stretch either one and the number grows. Under any reasonable reading, though, the list is long.
+The answer depends on how you define two things: democracy and overthrow. Stretch either definition and the number grows. Under any reasonable reading, though, the list is long.
 
 William Blum's "master list" of US-backed overthrows and attempts since 1945 runs past 50 entries. Stephen Kinzer's *Overthrow* covers 14 major cases. Lindsey O'Rourke's *Covert Regime Change* counts 64 covert operations and 6 overt ones, and a 2021 review cited those same figures.
 
@@ -41,7 +41,7 @@ The contested cases:
 | Dominican Republic, 1965 | Juan Bosch | US troops invaded to stop Bosch's return | Bosch had been elected in 1962 and overthrown in 1963. The intervention was framed as protecting lives. |
 | Argentina, 1976 | Isabel Perón | Military coup; the US backed the junta | Perón's government was in deep crisis, and the coup had domestic support. |
 | Turkey, 1980 | Süleyman Demirel | Military coup; the US backed the junta | Turkey was a NATO ally, and the generals framed the coup as restoring order. |
-| Indonesia, 1965–67 | Sukarno | An anti-communist purge; Suharto took power with US support | Sukarno's "guided democracy" was not a full democracy. The killings that followed claimed roughly 500,000 lives by the usual scholarly estimate (others range from about 200,000 to over a million). Declassified files show US officials knew about the killings, and US officials supplied lists of suspected communists to the army. |
+| Indonesia, 1965–67 | Sukarno | An anti-communist purge; Suharto took power with US support | Sukarno's "guided democracy" was not a full democracy. The killings that followed claimed roughly 500,000 lives by the usual scholarly estimate (others range from about 200,000 to over a million). Declassified files show that US officials knew about the killings and supplied lists of suspected communists to the army. |
 | Philippines, 1986 | Ferdinand Marcos | Marcos declared martial law in 1972; the US backed him until it withdrew support during People Power in 1986 | Marcos was elected before he became a dictator. The US helped remove him rather than install him. |
 
 Other cases often cited:

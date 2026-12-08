@@ -12,7 +12,7 @@ sources: Mexican abolition decree, 1829; Law of April 6, 1830 on US immigration;
   Revolution scholarship; Treaty of Guadalupe Hidalgo, 1848.
 ---
 
-Mexico abolished slavery in 1829, which was not the news American settlers in Texas had come for. Mexico had spent the 1820s trying to fill its northern frontier, and it offered land on generous terms through empresario grants: cheap acreage, tax breaks, and the promise of a farm of your own. Stephen F. Austin led the first big group of colonists in 1821.
+Mexico abolished slavery in 1829, which was not the news American settlers in Texas had come for. Mexico had spent the 1820s trying to fill its northern frontier. It offered land on generous terms through empresario grants, which went to agents who recruited settlers. The attractions were cheap acreage, tax breaks, and the promise of a farm of your own. Stephen F. Austin led the first big group of colonists in 1821.
 
 Most of those settlers came from the US South, and many brought enslaved people with them, in defiance of Mexican law. Mexico banned further American immigration in 1830, and the settlers mostly carried on regardless. By the mid-1830s Anglo-American settlers far outnumbered the Mexican-born population in Texas. Arguments over slavery, immigration, tariffs, and whether Mexico should be run from the capital or by the states eventually boiled over into the Texas Revolution.
 

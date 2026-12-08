@@ -14,7 +14,7 @@ sources: Baron Percy's case report; medical literature on polyphagia; Wikipedia,
 
 Tarrare was born near Lyon around 1772, and nobody recorded the exact date. As a teenager his appetite was more than his parents could handle, so he left home and joined a travelling act, swallowing corks, stones and live animals for crowds. He joined the French army in 1792, where his hunger turned into a public spectacle. Army rations could not fill him, so he scavenged garbage from gutters. At the military hospital in Soultz-sous-Forêts, Alsace, Baron Percy studied him closely.
 
-Percy's team once set out a meal meant for 15 labourers. Tarrare ate it all, two meat pies, grease, salt and four gallons of milk, then fell asleep with his belly swollen like a balloon.
+Percy's team once set out a meal meant for 15 labourers. Tarrare ate it all: two meat pies, grease, salt and four gallons of milk. Then he fell asleep with his belly swollen like a balloon.
 
 The army then had a bright idea. A message went into a sealed wooden box, the box went into Tarrare, and the documents came out intact a day or two later. His first mission was a disaster. He was captured by the Prussians, whipped and nearly hanged. The "vital intelligence" turned out to be a memo asking a colonel whether the previous memo had arrived.
 

@@ -13,7 +13,7 @@ sources: Bernal Díaz, The Conquest of New Spain; sixteenth-century accounts; st
   News, 2021 report on the siege of Tenochtitlan.
 ---
 
-When Spanish forces reached Tenochtitlan in 1519, they found a city of perhaps 200,000 people on an island in Lake Texcoco, linked to the mainland by causeways. Its amenities included aqueducts carrying fresh water, canals for transport, street sweepers, a system for collecting waste, botanical gardens, and a zoo.
+When Spanish forces reached Tenochtitlan in 1519, they found a city of perhaps 200,000 people on an island in Lake Texcoco. Causeways linked it to the mainland. Its amenities included aqueducts carrying fresh water, canals for transport, street sweepers, a system for collecting waste, botanical gardens, and a zoo.
 
 By the standards of the day, the city was bigger than anything in Spain. Seville, the largest Spanish city of the period, held perhaps 70,000 to 100,000 people. The Spanish were not describing a village. They were describing a capital larger than their own.
 

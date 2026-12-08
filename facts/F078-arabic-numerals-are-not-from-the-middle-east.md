@@ -13,7 +13,7 @@ sources: history of mathematics; al-Khwarizmi; Brahmagupta, Brahmasphutasiddhant
   (628); Fibonacci, Liber Abaci (1202).
 ---
 
-Blame Europe for the name, not the mathematicians. The numerals came from India, travelled west through the Islamic world, and arrived in Europe with a label that stuck to the wrong place. Al-Khwarizmi, a Persian scholar working in Baghdad around 825, wrote a treatise on Indian reckoning. His name, Latinised as "Algoritmi," gave us the word "algorithm."
+Blame Europe for the name, not the mathematicians. The numerals came from India and travelled west through the Islamic world. When they arrived in Europe, they picked up a label that stuck to the wrong place. Al-Khwarizmi, a Persian scholar working in Baghdad around 825, wrote a treatise on Indian reckoning. His name, Latinised as "Algoritmi," gave us the word "algorithm."
 
 Europe picked up the system from Arab scholars, so it called the numerals "Arabic," a bit like naming a sandwich after the person who handed it to you.
 

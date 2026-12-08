@@ -24,7 +24,7 @@ The modern body came from Thomas Nast, the political cartoonist at *Harper's Wee
 
 By the 1880s, the red suit was already standard. An 1885 Ivory Soap advertisement shows a red-suited Santa. The color was not a Coke invention. It was already in the culture.
 
-What Coca-Cola did was make one version famous. In 1931 the company hired Haddon Sundblom, an illustrator at the D'Arcy agency, to paint a "wholesome and realistic" Santa for its Christmas ads. Sundblom drew on Moore's poem and his own Scandinavian background. His Santa was plump, cheerful and rosy-cheeked, dressed in red and white, colors that already belonged to Santa and happened to match the brand.
+What Coca-Cola did was make one version famous. In 1931 the company hired Haddon Sundblom, an illustrator at the D'Arcy agency, to paint a "wholesome and realistic" Santa for its Christmas ads. Sundblom drew on Moore's poem and his own Scandinavian background. His Santa was plump, cheerful and rosy-cheeked. The red-and-white suit already belonged to Santa; it just happened to match the brand.
 
 Sundblom's Santa appeared in *The Saturday Evening Post*, *Ladies' Home Journal*, *National Geographic* and *The New Yorker* from 1931 to 1964. The ads were everywhere, so the picture stuck. Coca-Cola standardized the modern Santa. It did not invent him.
 

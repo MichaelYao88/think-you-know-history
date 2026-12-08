@@ -7,7 +7,7 @@
 
 Nobody struck one dramatic match and watched the Library of Alexandria go up. Its decline ran for roughly five centuries, from the 140s BCE to 391 CE, and it looked more like a slow leak than a blaze: shrinking budgets, neglect, a vanished royal sponsor, and a few rough episodes of violence along the way.
 
-The library was part of the Mouseion, a research institute attached to the royal court, where scholars were housed and fed at the crown's expense. They collected scrolls and produced serious work in astronomy, geography, and mathematics. As the Ptolemies lost their grip, the Mouseion lost its footing too. The damage came in bursts: in 48 BCE, during Caesar's fighting in Alexandria against the forces of Ptolemy XIII, a fire reportedly spread from the docks, where a store of books was kept (Seneca puts the loss at 40,000 scrolls, a figure historians treat cautiously); again during Aurelian's campaign in the 270s CE; and in later conflicts.
+The library was part of the Mouseion, a research institute attached to the royal court, where scholars were housed and fed at the crown's expense. They collected scrolls and produced serious work in astronomy, geography, and mathematics. As the Ptolemies lost their grip, the Mouseion lost its footing too. The damage came in bursts. In 48 BCE, during Caesar's fighting in Alexandria against the forces of Ptolemy XIII, a fire reportedly spread from the docks, where a store of books was kept. Seneca puts the loss at 40,000 scrolls, a figure historians treat cautiously. There was further damage during Aurelian's campaign in the 270s CE and in later conflicts.
 
 The budget cuts were real. The Mouseion ran on royal money, and as the dynasty weakened, the stipends that paid scholars and bought scrolls dwindled. In 145 BCE, Ptolemy VIII purged Alexandria's intellectual class, and many scholars left for good. Under Roman rule the institution became a public one with less patronage. Acquisitions slowed, and the collection was no longer kept up at the same scale. The rot set in before anyone reached for a torch, so the decline was administrative first and physical second.
 
@@ -17,9 +17,9 @@ The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE, bu
 ### The Romans used a sponge on a stick
 <!-- code: F170 -->
 
-Picture a bathroom with no doors, a row of seats that sit shoulder to shoulder, and a single sponge on a stick passed along for the next person. That was the Roman public toilet, and the Romans didn't seem to mind. Their sewers, on the other hand, were serious engineering.
+Picture a bathroom with no doors, a row of shoulder-to-shoulder seats, and a single sponge on a stick passed along for the next person. That was the Roman public toilet, and the Romans didn't seem to mind. Their sewers, on the other hand, were serious engineering.
 
-The seats were stone benches with holes cut into them, and a water channel ran along the floor below. Once you were finished, you dunked the sponge in the channel, which was the whole cleaning routine. The Romans called the tool a *tersorium*, roughly "a wiping thing," and it was probably shared by everyone who came through the door.
+The seats were stone benches with holes cut into them. A water channel ran along the floor below, and once you were finished, you dunked the sponge in it. That was the whole cleaning routine. The Romans called the tool a *tersorium*, roughly "a wiping thing," and it was probably shared by everyone who came through the door.
 
 The great drain of the city was the Cloaca Maxima, traditionally dated to the sixth century BCE under Rome's Etruscan kings. It was built mainly to drain the marshy Forum, not to tidy up the city, and whatever it carried ended up in the Tiber. A stretch of it still carries water today.
 

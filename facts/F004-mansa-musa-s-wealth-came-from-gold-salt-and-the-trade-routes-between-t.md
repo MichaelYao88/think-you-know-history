@@ -13,11 +13,11 @@ sources: al-Umari (via Levtzion and Hopkins, Corpus of Early Arabic Sources for 
   African History, 1981); Ibn Battuta; Ibn al-Dawadari; standard accounts of the hajj.
 ---
 
-Mali in the fourteenth century was the middleman of the trans-Saharan trade, and it had the best seat in the house. Caravans started at the goldfields of Bambuk and Bure, south of the Sahara, headed north through Timbuktu and Gao, collected salt at the mines of Taghaza, and kept going until they reached the Mediterranean ports.
+Mali in the fourteenth century was the middleman of the trans-Saharan trade, and it had the best seat in the house. Caravans started at the goldfields of Bambuk and Bure, south of the Sahara. From there, they headed north through Timbuktu and Gao, collected salt at the mines of Taghaza, and kept going until they reached the Mediterranean ports.
 
-Mali charged the caravans a toll. Mansa Musa, its king, also owned gold outright, and he spent it with a flair that unsettled the Mediterranean world. On his hajj (the pilgrimage to Mecca) in 1324, he handed out so much gold in Cairo that its price there sagged for about a dozen years. Modern historians tend to trim the "economic collapse" story down to size. The value of gold fell from 25 to under 22 dirhams per mithqal, a drop of roughly an eighth, and some historians argue that was within the normal swings of Mamluk Egypt. Still, Cairo talked about the visit for years afterward.
+Mali charged the caravans a toll. Mansa Musa, its king, also owned gold outright, and he spent it with a flair that unsettled the Mediterranean world. On his hajj (the pilgrimage to Mecca) in 1324, he handed out so much gold in Cairo that its price there sagged for about a dozen years. Modern historians tend to trim the "economic collapse" story down to size. The value of gold fell from 25 to under 22 dirhams per mithqal (a unit of weight), a drop of roughly an eighth. Some historians argue that was within the normal range of price swings in Mamluk Egypt. Still, Cairo talked about the visit for years afterward.
 
-Musa's generosity had a sting in the tail. He ran short of cash on the road, borrowed from Cairo merchants at steep interest, and according to contemporary accounts several of those lenders never got all their gold back.
+Musa's generosity had a sting in the tail. He ran short of cash on the road and borrowed from Cairo merchants at steep interest. According to contemporary accounts, several of those lenders never got all their gold back.
 
 The caravan was a moving city: thousands of people, camels, and supplies, crawling across the desert in stages. Gold came out of the southern mines. Salt came from the Sahara, where it was scarce and essential, the stuff that kept people and livestock alive in the heat. Mali sat in the middle and collected a cut of both.
 

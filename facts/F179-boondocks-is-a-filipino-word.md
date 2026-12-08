@@ -12,4 +12,4 @@ sources: Oxford English Dictionary; Merriam-Webster; Tagalog bundok; Philippine-
   War.
 ---
 
-*Boondocks* is a Tagalog word that hitched a ride home from a war. It comes from *bundok*, "mountain." American soldiers fighting in the Philippines (the war ran from 1899 to 1902, much of it in the countryside) used it for remote, wild terrain, then carried it back to the States, where it still means the sticks. The first U.S. dictionary listing dates to about 1909. Empire leaves odd souvenirs, and this one is a hillside.
+*Boondocks* is a Tagalog word that hitched a ride home from a war. It comes from *bundok*, "mountain." American soldiers fighting in the Philippines used it for remote, wild terrain. The war ran from 1899 to 1902, much of it in the countryside. The soldiers carried the word back to the States, where it still means the sticks. The first U.S. dictionary listing dates to about 1909. Empire leaves odd souvenirs, and this one is a hillside.

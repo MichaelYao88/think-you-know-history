@@ -13,7 +13,7 @@ sources: Conan Doyle, the complete Sherlock Holmes canon; The Return of Sherlock
   "Elementary, My Dear Watson" (2016).
 ---
 
-Holmes says "elementary" all the time and calls Watson "my dear Watson" nearly as often, but Conan Doyle never puts the two together. The full catchphrase, pipe and smirk included, is not in the books.
+Holmes says "elementary" all the time and calls Watson "my dear Watson" nearly as often. But Conan Doyle never puts the two together. The full catchphrase, pipe and smirk included, is not in the books.
 
 The nearest he gets is "The Adventure of the Crooked Man" (1893). Watson gushes "Excellent!" and Holmes, who has been chuckling to himself, replies simply, "Elementary," said he.
 

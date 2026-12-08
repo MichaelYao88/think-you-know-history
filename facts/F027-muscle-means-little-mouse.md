@@ -16,4 +16,4 @@ Flex your biceps and you're technically flexing a rodent. Latin *musculus* means
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-The metaphor stuck, so every trip to the gym is a rodent-lifting session.
+The metaphor stuck. So every trip to the gym is a rodent-lifting session.

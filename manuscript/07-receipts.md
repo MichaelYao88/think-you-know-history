@@ -13,7 +13,7 @@ In 1700 India was the world's largest textile producer. Its cotton cloth, includ
 
 The East India Company received its royal charter from Elizabeth I on 31 December 1600, largely to get its hands on Indian cloth. For roughly a century and a half, European buyers paid for those goods mostly in silver.
 
-The balance then tipped the other way. After the Battle of Plassey on 23 June 1757, where Robert Clive's Company troops defeated the forces of the Bengal nawab, the Company effectively ran Bengal. It collected the revenue, monopolised trade and spent Indian tax money on Indian goods. Meanwhile, Britain's factories were turning out machine-made cloth. Britain protected its own market by taxing Indian cloth while British cloth came in with far less resistance. Indian weavers were undersold and lost their livelihoods, and India went from being a manufacturer to a supplier of raw cotton and a buyer of British goods.
+The balance then tipped the other way. After the Battle of Plassey on 23 June 1757, where Robert Clive's Company troops defeated the forces of the Bengal nawab, the Company effectively ran Bengal. It collected the revenue, monopolised trade and spent Indian tax money on Indian goods. Meanwhile, Britain's factories were turning out machine-made cloth. Britain protected its own market by taxing Indian cloth, while British cloth entered India with far fewer barriers. Indian weavers were undersold and lost their livelihoods. India went from being a manufacturer to a supplier of raw cotton and a buyer of British goods.
 
 The drain was financial as well as industrial. Dadabhai Naoroji argued that Britain took a large share of India's income through "home charges," pensions and profits. Famine followed. The Bengal famine of 1770 is thought to have killed perhaps ten million people. Major famines struck again in 1876–78, 1896–97 and 1943. Estimates for the 1943 Bengal famine run from about 1.5 million deaths to around 3 million, depending on the method used. Railways and irrigation were built, but mainly to serve extraction and administration, not balanced development.
 
@@ -31,7 +31,7 @@ Maddison's figures are debated in their details, but historians broadly agree on
 
 In 1953 the CIA and British intelligence toppled the Iranian prime minister, Mohammad Mossadegh, after he took the country's oil industry back into public hands. The company he nationalised is the one you know today as BP, which is not the kind of thing you want to think about while standing at a pump.
 
-Mossadegh nationalised the Anglo-Iranian Oil Company in 1951. Britain answered with an embargo and leaned on its friends to join in, and Iran lost a major source of state revenue almost overnight. The CIA and MI6 then paid protesters, bribed officials and helped put General Fazlollah Zahedi in charge.
+Mossadegh nationalised the Anglo-Iranian Oil Company in 1951. Britain answered with an embargo and pressed its allies to join in. Iran lost a major source of state revenue almost overnight. The CIA and MI6 then paid protesters, bribed officials and helped put General Fazlollah Zahedi in charge.
 
 The plot, which the CIA called Operation Ajax, came together over 1952 and 1953. Kermit Roosevelt, the CIA officer on the ground, ran a campaign of bribes, planted newspaper stories and paid for street demonstrations. The Shah, who had fled to Rome, came back. Mossadegh was arrested and tried, and in December 1953 he was sentenced to three years' solitary confinement, well short of the death sentence the prosecutors had asked for. He spent the rest of his life under house arrest and died in 1967.
 
@@ -52,7 +52,7 @@ In 1954 the CIA helped overthrow Jacobo Árbenz, Guatemala's elected president, 
 
 United Fruit was no small player. By 1950 its annual profits reached about $65 million, roughly twice the revenue of the Guatemalan government, and it was the country's largest landowner. Its record also included the 1928 Banana Massacre in Colombia, when the army fired on striking banana workers after the company asked the government to step in. Estimates of the dead vary widely.
 
-The CIA's initial budget was about $2.7 million, with later estimates of the total between $5 and $7 million. It trained a small exile force under Carlos Castillo Armas, ran a radio campaign called "The Voice of Liberation," and bombed Guatemala City. Árbenz resigned in late June 1954. Castillo Armas reversed the land reform and returned the seized land to United Fruit and the big landowners. Six years later, in 1960, the country slid into a civil war that lasted until 1996 and killed or disappeared an estimated 40,000 to 200,000 people.
+The CIA's initial budget was about $2.7 million, with later estimates of the total between $5 and $7 million. It trained a small exile force under Carlos Castillo Armas, ran a radio campaign called "The Voice of Liberation," and bombed Guatemala City. Árbenz resigned in late June 1954. Castillo Armas reversed the land reform and returned the seized land to United Fruit and the big landowners. Six years later, in 1960, the country slid into a civil war. It lasted until 1996, and an estimated 40,000 to 200,000 people were killed or forcibly disappeared.
 
 The war pitted the army and its paramilitary allies against leftist guerrillas and, too often, against Maya villages that had no part in the fighting. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. The UN-backed truth commission later found that state forces were responsible for the great majority of abuses and that the state had committed acts of genocide against the Maya. In 1999, during a visit to Guatemala, President Bill Clinton said US support for the Guatemalan military had been "wrong."
 
@@ -67,18 +67,18 @@ From 1946 to 1948, US Public Health Service researchers deliberately infected hu
 
 The subjects were never told what was being done to them. The work was led by Dr John C. Cutler and carried out with the cooperation of Guatemalan government agencies. Some subjects were treated; many were not. The records stayed hidden for decades.
 
-The studies came to light by accident. In 2010, historian Susan Reverby was going through the papers of Cutler, who had also worked on the Tuskegee syphilis study, looking for Tuskegee material, and found Guatemala files instead. The apology came on 1 October 2010, in a joint statement from the Secretaries of State and of Health and Human Services, who called the research "clearly unethical" and "abhorrent." A 2011 presidential commission counted 1,308 people deliberately exposed.
+The studies came to light by accident. In 2010, historian Susan Reverby was searching Cutler's papers for material on the Tuskegee syphilis study, on which he had also worked. Instead, she found files on Guatemala. The apology came on 1 October 2010, in a joint statement from the Secretaries of State and of Health and Human Services, who called the research "clearly unethical" and "abhorrent." A 2011 presidential commission counted 1,308 people deliberately exposed.
 
 *Receipt: Presidential Commission for the Study of Bioethical Issues, 2011; joint statement by the US Secretaries of State and Health and Human Services, 1 October 2010.*
 
 ### R13. Chile, 1973
 <!-- code: F127 -->
 
-On 11 September 1973, Chile's armed forces overthrew President Salvador Allende. Some Latin Americans call it "the other 9/11." The regime that followed killed or made disappeared more than 3,000 people, according to the commissions that later documented its crimes, and tens of thousands were tortured.
+On 11 September 1973, Chile's armed forces overthrew President Salvador Allende. Some Latin Americans call it "the other 9/11." The regime that followed killed or forcibly disappeared more than 3,000 people, according to the commissions that later documented its crimes. Tens of thousands were tortured.
 
 Allende was a democratically elected socialist who had won a plurality in the September 1970 election, and the Nixon administration opposed him from the start. Handwritten notes by CIA Director Richard Helms record a meeting with Nixon on 15 September 1970, where the president told the agency to "make the economy scream." The notes were declassified in 1975 during a Senate investigation. The CIA went on to fund opposition parties, newspapers and strikes, with the aim of making the country ungovernable. The coup put General Augusto Pinochet in charge, and he ruled until 1990.
 
-Estadio Chile, a sports stadium in Santiago, became a detention and torture centre after the coup. Víctor Jara, a folk singer and theatre director who taught at the state technical university, was arrested there on 12 September, the day after the takeover. Soldiers beat him for days during interrogations, and a survivor later testified that they went after his hands. The autopsy recorded at least 44 gunshot wounds. He was 40. The stadium now bears his name, and the case was still working through the courts half a century later: a 2018 ruling convicted retired officers, and a suspect who had lived in the United States was deported there in 2023.
+Estadio Chile, a sports stadium in Santiago, became a detention and torture centre after the coup. Víctor Jara, a folk singer and theatre director who taught at the state technical university, was arrested there on 12 September, the day after the takeover. Soldiers beat him for days during interrogations, and a survivor later testified that they went after his hands. The autopsy recorded at least 44 gunshot wounds. He was 40. The stadium now bears his name, and the case was still working through the courts half a century later: a 2018 ruling convicted retired officers, and in 2023 a suspect who had lived in the United States was deported to Chile.
 
 The matching date is an accident of the calendar. The memories it stirs in Chile are not.
 
@@ -91,9 +91,9 @@ Marcos, Mobutu and Suharto regularly top the lists of leaders who stole the most
 
 Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire and Suharto of Indonesia each ran a system built on patronage and plunder. Estimates of what they took vary widely. Marcos is often put at $5 to 10 billion, Mobutu at about $5 billion, and Suharto at $15 to 35 billion.
 
-Washington is the thread that connects them. Mobutu took power in a 1965 coup with CIA backing, after the US had helped remove Patrice Lumumba, the Congo's elected prime minister, who was killed in 1961 with Belgian complicity. Suharto took power in 1965 and 1966 through an anti-communist purge the US backed. The US Embassy supplied the Indonesian military with lists of Communist Party members. Historians generally put the number killed in those months at about 500,000, and some estimates run as high as a million. Marcos won election in 1965, declared martial law in 1972 and kept US support until 1986, when he fled to Hawaii after a popular uprising.
+Washington is the thread that connects them. Mobutu took power in a 1965 coup with CIA backing, after the US had helped remove Patrice Lumumba, the Congo's elected prime minister, who was killed in 1961 with Belgian complicity. Suharto took power in 1965 and 1966 through an anti-communist purge backed by the US. The US Embassy supplied the Indonesian military with lists of Communist Party members. Historians generally put the number killed in those months at about 500,000, and some estimates run as high as a million. Marcos won election in 1965, declared martial law in 1972 and kept US support until 1986, when he fled to Hawaii after a popular uprising.
 
-In each case, Cold War loyalty mattered more than democracy. The theft was tolerated because the regime was on the right side of the Cold War.
+In each case, Cold War loyalty mattered more than democracy. Washington tolerated the theft because each regime was on the right side of that conflict.
 
 *Receipt: Transparency International; declassified US Embassy cables on Indonesia, 2017; Human Rights Watch, 2017; US congressional records on the Philippines.*
 
@@ -106,9 +106,9 @@ Tiger Force was a US Army unit in Vietnam whose members committed atrocities aga
 
 Tiger Force was an elite platoon of the 1st Battalion, 327th Infantry, part of the 101st Airborne Division. For seven months beginning in May 1967, its men operated in the Song Ve valley, killing unarmed civilians, taking ears and scalps as trophies, and burning villages. The Army investigated from 1971 to 1975 and documented the crimes, but it decided that prosecution would achieve "nothing beneficial." Not one soldier was court-martialed, and six were allowed to resign from the service. The story stayed largely unknown until a 2003 Toledo Blade investigation by Michael Sallah, Mitch Weiss and John Mahr. The paper's series won the 2004 Pulitzer Prize for investigative reporting.
 
-The Winter Soldier Investigation ran in Detroit from January 31 to February 2, 1971, and was organised by Vietnam Veterans Against the War. Over three days, more than a hundred veterans testified about atrocities they had committed or seen. Many spoke on panels arranged by unit, so that their accounts could be compared. The name borrowed a line from Thomas Paine's 1776 *The American Crisis*, which described summer soldiers and sunshine patriots. One veteran recalled a patrol entering a village. The villagers tried to hide the young girls, but the soldiers found one in a basement bomb shelter, took her out, and raped her in front of her family and the village. "She was taken out, raped by six or seven people in front of her family, in front of us and the villagers," he testified. "This wasn't just one incident; this was just the first one I can remember. I know of 10 or 15 such incidents at least."
+The Winter Soldier Investigation ran in Detroit from January 31 to February 2, 1971, and was organised by Vietnam Veterans Against the War (VVAW). Over three days, more than a hundred veterans testified about atrocities they had committed or seen. Many spoke on panels arranged by unit, so that their accounts could be compared. The name borrowed a line from Thomas Paine's 1776 *The American Crisis*, which described summer soldiers and sunshine patriots. One veteran recalled a patrol entering a village. The villagers tried to hide the young girls, but the soldiers found one in a basement bomb shelter, took her out, and raped her in front of her family and the village. "She was taken out, raped by six or seven people in front of her family, in front of us and the villagers," he testified. "This wasn't just one incident; this was just the first one I can remember. I know of 10 or 15 such incidents at least."
 
-The Army's own Tiger Force files also describe a young mother who was drugged, raped, and then executed. John Kerry, a former Navy officer and VVAW member, testified about the hearings before the Senate Foreign Relations Committee in April 1971. The testimony was public, but no one was punished for it. Coverage in the mainstream press was limited. The hearings never produced the national scandal that My Lai had, even though My Lai had come to light only months earlier and was still before the courts.
+The Army's own Tiger Force files also describe a young mother who was drugged, raped, and then executed. John Kerry, a former Navy officer and VVAW member, testified about the hearings before the Senate Foreign Relations Committee in April 1971. The testimony was public, but no one was punished for the crimes it described. Coverage in the mainstream press was limited. The hearings never produced the national scandal that My Lai had, even though My Lai had come to light only months earlier and was still before the courts.
 
 Other armies had codes of their own. The Chinese People's Liberation Army's "Three Main Rules of Discipline and Eight Points of Attention" included "Do not take liberties with women," and violators could be punished severely, including with execution. In Italy, local memory and some accounts from Indian Army veterans describe Indian soldiers protecting women from other Allied troops. This is anecdote rather than a systematic study, but the story recurs in Italian accounts.
 
@@ -127,7 +127,7 @@ Near Brest, nine-year-old Jeanne Pengam watched a GI shoot her father dead when 
 
 Mary Louise Roberts's *What Soldiers Do* shows how American propaganda helped set the stage. *Life* magazine described France as "a tremendous brothel inhabited by 40 million hedonists." *Stars and Stripes* printed suggestive French phrases, and Army guidebooks presented the war as a sexual adventure. The message was that French women were available. The reality was thousands of rapes.
 
-The rapes took place during the advance after D-Day, often in rural Normandy villages. Many perpetrators were never caught, and punishments were inconsistent. A few men were executed; most were not. Military justice was also applied unevenly by race: 139 of the 152 soldiers tried for rape in France were Black, and 25 of the 29 executed were Black. White soldiers in mobile units were often gone before they could be identified.
+The rapes took place during the advance after D-Day, often in rural Normandy villages. Many perpetrators were never caught, and punishments were inconsistent. A few men were executed; most were not. Military justice was also applied unevenly by race. Of the 152 soldiers tried for rape in France, 139 were Black. Of the 29 executed, 25 were Black. White soldiers in mobile units were often gone before they could be identified.
 
 Lilly's estimate draws on military records and local archives. The French cases fit a wider pattern: wherever armies are stationed, sexual violence tends to follow, and the written record is usually kept by the occupying force.
 
@@ -138,7 +138,7 @@ For the women of these villages, liberation and occupation could be the same exp
 ### R22. The Occupation of Japan after WW2
 <!-- code: F200 -->
 
-Japan was under Allied occupation from 1945 to 1952. Three days after the surrender, the Home Ministry ordered police to prepare "comfort facilities" for the incoming troops. In late August 1945, a state-backed body called the Recreation and Amusement Association (RAA) was formed to run them. It staffed brothels with women recruited for the purpose, on the stated theory that they would shield ordinary women from the occupiers. The first RAA brothel opened on September 20, 1945. In March 1946 the occupation command put the brothels off limits to Allied personnel, and they soon shut. Rapes continued.
+Japan was under Allied occupation from 1945 to 1952. Three days after the surrender, the Home Ministry ordered police to prepare "comfort facilities" for the incoming troops. In late August 1945, a state-backed body called the Recreation and Amusement Association (RAA) was formed to run them. It recruited women to staff the brothels. The stated aim was to shield ordinary women from the occupiers. The first RAA brothel opened on September 20, 1945. In March 1946 the occupation command put the brothels off limits to Allied personnel, and they soon shut. Rapes continued.
 
 The best records come from the British Commonwealth Occupation Force, which included Australian, British, Indian and New Zealand troops. Its officer in charge of official reports logged 57 rape convictions between May 1946 and December 1947, and 23 more from January 1948 to September 1951. No figures survive for the first three months of the occupation. The Australian historian Robin Gerster argues that even these numbers understate the crime. Japanese police often did not forward reports, penalties were light, and Australian courts sometimes overturned convictions. A Japanese sex worker in Kure recalled Australian soldiers dragging young women into jeeps and driving them up into the hills. A policeman asked her and other women to work as a "firebreak" so that other women would not be raped.
 
@@ -157,7 +157,7 @@ Ulysses S. Grant fought in the Mexican-American War and never forgot it. He late
 
 Grant served under Zachary Taylor at Palo Alto and Resaca de la Palma, then under Winfield Scott on the long march to Mexico City. He was "bitterly opposed" to the annexation of Texas. He called the war "one of conquest, in the interest of an institution," meaning slavery. In his memoirs he went further: "the Southern rebellion was largely the outgrowth of the Mexican war." To Grant, the war was a rehearsal for the Civil War and a land grab for territory slaveholders wanted to open up.
 
-Lincoln's objection was narrower and harder to wave away. On December 22, 1847, he introduced the "Spot Resolutions," a set of eight questions demanding that President James K. Polk name the exact spot where American blood had been shed on American soil. Polk had told Congress in 1846 that Mexico had done exactly that. The clash that Polk pointed to, the Thornton Affair of April 1846, took place in disputed country between the Nueces and the Rio Grande, and the two sides disagreed about whose land it was. Lincoln wanted the president to show his work. The House never debated the resolutions or adopted them. Democrats called them unpatriotic, opponents started calling him "Spotty Lincoln," and he was not renominated for a second term in 1848.
+Lincoln's objection was narrower and harder to wave away. On December 22, 1847, he introduced the "Spot Resolutions," a set of eight questions demanding that President James K. Polk name the exact spot where American blood had been shed on American soil. Polk had told Congress in 1846 that Mexico had done exactly that. The clash Polk pointed to was the Thornton Affair of April 1846. It took place in disputed country between the Nueces and the Rio Grande. The two sides disagreed about whose land it was. Lincoln wanted the president to show his work. The House never debated the resolutions or adopted them. Democrats called the resolutions unpatriotic, and opponents started calling him "Spotty Lincoln." He was not renominated for a second term in 1848.
 
 The question was about geography. The real argument was about slavery.
 
@@ -174,7 +174,7 @@ The archaeological record backs up the messier picture. In 1975 and 1976, Ze'ev 
 
 That is why the early Torah can treat other gods as real presences, while books written in the Second Temple period, centuries later, mostly treat them as idols or as nothing at all. That temple was the Jerusalem sanctuary rebuilt after the Babylonian exile, finished around 516 BCE and destroyed by the Romans in 70 CE. The Judaism that grew up around it was far stricter about one god.
 
-The Babylonian exile (586 to 539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, Jews met a vast imperial religion and a dualistic cosmology, a worldview split between good and evil powers. When Cyrus, the Persian king who took Babylon in 539 BCE, let them go home and rebuild the Temple, they came back with a sharper monotheism, plus a fuller cast of angels and demons.
+The Babylonian exile (586 to 539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, Jews met a vast imperial religion and a dualistic cosmology, a worldview split between good and evil powers. Cyrus, the Persian king who took Babylon in 539 BCE, let them go home and rebuild the Temple. They returned with a sharper monotheism, plus a fuller cast of angels and demons.
 
 Historians still argue about how much was borrowed. Some see direct Zoroastrian influence behind ideas of resurrection, judgment, and the figure of Satan. Others think those ideas grew from within Judaism, and that the parallels are coincidental or later. The defensible position is plainer: Judaism absorbed and reshaped ideas from its imperial neighbours, as every religion does.
 
@@ -187,9 +187,9 @@ The exile did not invent monotheism. It put an edge on it.
 
 Zoroastrianism is one of the oldest religions still around that pits one good god against one evil rival. Its founder, Zarathustra (the Greeks called him Zoroaster), is hard to pin down. Estimates of when he lived run from about 1500 to 600 BCE, and most scholars today lean toward something near 1000 BCE. He left no birth certificate, so take your pick.
 
-Here is the basic setup. Ahura Mazda, the Wise Lord, is the source of everything good. Angra Mainyu (Ahriman), the Destructive Spirit, is his opponent and general troublemaker. The world is a battlefield between *asha* (truth, order) and *druj* (lie, deceit), and humans get free will, which mostly means they are stuck picking a side. At the end of time comes a final judgment, the dead rise, and the world gets renovated (*Frashokereti*), a home-improvement project with cosmic stakes.
+Here is the basic setup. Ahura Mazda, the Wise Lord, is the source of everything good. Angra Mainyu (Ahriman), the Destructive Spirit, is his opponent and general troublemaker. The world is a battlefield between *asha* (truth, order) and *druj* (lie, deceit). Humans get free will, which mostly means they are stuck picking a side. At the end of time comes a final judgment, the dead rise, and the world gets renovated (*Frashokereti*), a home-improvement project with cosmic stakes.
 
-Heaven and hell, judgment, resurrection, a savior, and a universe split between good and evil: that bundle looks awfully familiar to anyone raised on Sunday school. Whether Persia supplied those ideas to Judaism, Christianity and Islam, or whether they grew up on their own, is still argued over. Nietzsche borrowed the name for *Thus Spoke Zarathustra* (1885), though he used it to mock the whole good-versus-evil business.
+Heaven and hell, judgment, resurrection, a savior, and a universe split between good and evil: that bundle looks awfully familiar to anyone raised on Sunday school. Whether Persia supplied those ideas to Judaism, Christianity and Islam, or whether those religions developed them independently, is still debated. Nietzsche borrowed the name for *Thus Spoke Zarathustra* (1885), though he used it to mock the whole good-versus-evil business.
 
 Persia was no small player. The Achaemenid Empire ruled the Near East from the sixth century BCE, the largest state the region had yet seen. Cyrus the Great took Babylon in 539 BCE and let the Jews go home to Jerusalem, a gesture that earned him a glowing review in the Hebrew Bible. For roughly two centuries, Judaism developed inside a Persian-run world.
 
@@ -204,7 +204,7 @@ He first turns up in Job as one of the "sons of God" who report to Yahweh. Yahwe
 
 You can see him changing in one small detail. In 2 Samuel 24:1, God himself incites David to take a census. In 1 Chronicles 21:1, written later, the same nudge is credited to "Satan." Somewhere between those two books, the prosecutor quietly went freelance.
 
-The figure grows considerably in the Second Temple period. 1 Enoch and Jubilees build out a full demonology with named leaders. The Dead Sea Scrolls picture a world split between the spirit of light and the spirit of darkness, with Belial as a chief of the dark spirits. By the New Testament, Satan is the tempter, the ruler of the demons, and God's chief enemy. Meanwhile, Greek-speaking Jews translating the Hebrew Bible (the Septuagint) rendered *ha-satan* as *diabolos*, "slanderer," and that Greek word is where the English "devil" comes from.
+The figure grows considerably in the Second Temple period. 1 Enoch and Jubilees build out a full demonology with named leaders. The Dead Sea Scrolls picture a world split between the spirit of light and the spirit of darkness, with Belial as a chief of the dark spirits. By the New Testament, Satan is the tempter, the ruler of the demons, and God's chief enemy. Meanwhile, Greek-speaking Jews produced a translation of the Hebrew Bible known as the Septuagint. They rendered *ha-satan* as *diabolos*, "slanderer." That Greek word is where the English "devil" comes from.
 
 That arc, from prosecutor to prince of darkness, is how the ultimate evil found its way into the Abrahamic imagination. Scholars often point to Zoroastrian dualism as one possible influence on the change.
 
@@ -213,9 +213,9 @@ That arc, from prosecutor to prince of darkness, is how the ultimate evil found 
 ### R34. Hell developed later
 <!-- code: F141 -->
 
-Hell as most people picture it, with pitchforks, lakes of fire and a devil in charge of the paperwork, is a late arrival. The Hebrew Bible doesn't have it. Its afterlife is Sheol, a dim, dusty underworld where everyone ends up, saints and scoundrels alike, and nobody seems to be having a good time.
+Hell as most people picture it, with pitchforks, lakes of fire and a devil in charge of the paperwork, is a late arrival. The Hebrew Bible doesn't have it. Its afterlife is Sheol, a dim, dusty underworld where everyone ends up, saints and scoundrels alike. Nobody seems to be having a good time.
 
-Punishment for the wicked shows up later, in texts such as 1 Enoch, Daniel and 2 Maccabees, and it grows further in the New Testament. The name that eventually stuck, Gehenna, comes from the Valley of Hinnom just outside Jerusalem, a place with a dreadful reputation already in older scripture (2 Kings 23:10 links it to child sacrifice). Writers borrowed its name for the fiery destination, and the rest followed.
+Punishment for the wicked shows up later, in texts such as 1 Enoch, Daniel and 2 Maccabees. It grows further in the New Testament. The name that eventually stuck, Gehenna, comes from the Valley of Hinnom just outside Jerusalem, a place with a dreadful reputation already in older scripture (2 Kings 23:10 links it to child sacrifice). Writers borrowed its name for the fiery destination, and the rest followed.
 
 The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, by Persian dualism. Dante's *Inferno*, written around 1308 to 1320, with its nine circles and sinners sorted by sin, came much later and did a great deal to lock in the picture most of us still carry around.
 
@@ -228,7 +228,7 @@ So "developed" is the right word. Hell was assembled over several centuries, not
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.
 
-Few stories in the Gospels are more beloved than the woman caught in adultery, which is exactly why its absence from the oldest copies causes such a stir. Papyrus 66 and Papyrus 75, both from around 200 CE, leave it out. So do Codex Sinaiticus and Codex Vaticanus, two fourth-century manuscripts. Those four are among the oldest surviving New Testament texts. When the story does turn up in later copies, scribes often marked it with asterisks or obeli, the old scholarly symbols meaning "this may not belong here."
+Few Gospel stories are more beloved than the account of the woman caught in adultery. That is exactly why its absence from the oldest copies causes such a stir. Papyrus 66 and Papyrus 75, both from around 200 CE, leave it out. So do Codex Sinaiticus and Codex Vaticanus, two fourth-century manuscripts. Those four are among the oldest surviving New Testament texts. When the story does turn up in later copies, scribes often marked it with asterisks or obeli, the old scholarly symbols meaning "this may not belong here."
 
 Augustine, writing around 400, noticed the gap and offered an explanation that tells you more about his era than about John. In his view, "men of little faith" had deleted the passage, worried that wives would read the story as a hall pass. So Augustine was not complaining about scribes adding the story. He was complaining about scribes removing it.
 
@@ -241,9 +241,9 @@ The line people quote most, "let him who is without sin cast the first stone," i
 ### You probably can't get STDs from a toilet seat. Why did we believe this?
 <!-- code: F143 -->
 
-In the 1890s, doctors faced an epidemic of gonorrhoea in young girls. The obvious explanation, that fathers and other men in the household were infecting their daughters, was one the profession did not want to state. So it settled on a different story. The infection came from toilet seats, sponges and bed linens. This "fomite" myth remained the main explanation from the 1890s until about 1944.
+In the 1890s, doctors faced an epidemic of gonorrhoea in young girls. The obvious explanation, that fathers and other men in the household were infecting their daughters, was one the profession did not want to state. So it settled on a different story. The infection came from toilet seats, sponges and bed linens. This "fomite" myth, the idea that contaminated objects transmitted the infection, remained the main explanation from the 1890s until about 1944.
 
-Lynn Sacco's *Unspeakable* (2009) traces how the medical literature handled the problem. Once bacteriology made gonorrhoea possible to diagnose in a lab, doctors could see the infection in girls and in their fathers. They still did not conclude incest. They blamed objects and "unhygienic" mothers instead. The myth was mostly applied to white middle-class families, while poor, immigrant and Black families were more often accused directly.
+Lynn Sacco's *Unspeakable* (2009) traces how the medical literature handled the problem. Once bacteriology made it possible to diagnose gonorrhoea in a lab, doctors could see the infection in girls and in their fathers. They still did not attribute the infections to incest. They blamed objects and "unhygienic" mothers instead. The myth was mostly applied to white middle-class families, while poor, immigrant and Black families were more often accused directly.
 
 A 1931 letter shows the logic most clearly. Paul Popenoe, a social hygienist who styled himself "Dr.", wrote to the American Social Hygiene Association asking whether "all this talk about innocent infection" was "largely a bugaboo." In other words, he was asking why the profession kept promoting a theory it had reason to doubt. The reply defended the myth. It protected the image of the white middle-class father, and that was the purpose.
 
@@ -253,7 +253,7 @@ The myth held until antibiotics made the question less pressing. It shows how a 
 ### R26. Freud's seduction theory
 <!-- code: F144 -->
 
-In the 1890s Freud proposed his first major account of where neurosis comes from. Adult symptoms, he argued, could be traced to sexual abuse in childhood, usually at the hands of a father or another older relative. The idea grew out of case histories of women diagnosed with hysteria, who described sexual experiences from their early years. On April 21, 1896, he presented his findings in a lecture, "The Aetiology of Hysteria," to the Society for Psychiatry and Neurology in Vienna. The room was unimpressed. Freud later wrote that Krafft-Ebing, who chaired the session, had called the talk "a scientific fairy tale," and the official minutes recorded the title and nothing else.
+In the 1890s Freud proposed his first major account of where neurosis comes from. Adult symptoms, he argued, could be traced to sexual abuse in childhood, usually at the hands of a father or another older relative. The idea grew out of case histories of women diagnosed with hysteria, who described sexual experiences from their early years. On April 21, 1896, he presented his findings to the Society for Psychiatry and Neurology in Vienna. The lecture was called "The Aetiology of Hysteria," and the room was unimpressed. Freud later wrote that Krafft-Ebing, who chaired the session, had called the talk "a scientific fairy tale," and the official minutes recorded the title and nothing else.
 
 Within a year he had dropped the theory. In a letter of September 21, 1897, to his friend and confidant Wilhelm Fliess, he confessed that he no longer believed his patients' accounts. In its place came the Oedipus complex and the idea of infantile fantasy: a scene that looked like a remembered seduction might be an imagined one. That shift is one of the most consequential in the history of psychology.
 
@@ -273,13 +273,13 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 ### Where did White Jesus come from?
 <!-- code: F146 -->
 
-The historical Jesus was a Middle Eastern Jew, which is not the man on the Sunday school poster. The blond, blue-eyed Jesus is a product of medieval and Byzantine Europe, and mostly of later European painters who wanted him to look like the neighbours.
+The historical Jesus was a Middle Eastern Jew. He was not the man on the Sunday school poster. The blond, blue-eyed Jesus is a product of medieval and Byzantine Europe, and mostly of later European painters who wanted him to look like the neighbours.
 
 Early Christian art shows a dark-haired, bearded man in the style of a Mediterranean fellow with a decent haircut. For centuries the stern, bearded *Christ Pantocrator* ("Ruler of All") was the template. Then came the Renaissance, when European painters did what painters do and used the people in front of them as models. Pale skin, light hair and Northern European features followed.
 
 The beard is older than the whiteness, and it has better credentials than most people guess. Early Christians pictured Jesus bearded to signal adulthood, wisdom and, quietly, his Jewishness. The clean-shaven Good Shepherd was the youthful option. The beard won out in Byzantine art and survived the Renaissance. The skin colour changed with the painters, not the theology.
 
-The image really hardened in the nineteenth and twentieth centuries. Warner Sallman, a Chicago commercial illustrator, painted his *Head of Christ* in 1940, and it was reproduced so often that it became the default American Jesus. Missionaries carried European prints and statues to Africa, Asia and the Americas, and in many mission churches the white Jesus came along as standard equipment. Local artists kept trying to fix this: Ethiopian icons, Japanese images and Latin American mestizo Christs all looked like their own neighbourhoods. The European face, though, travelled with empire and then with American mass culture, and it proved remarkably hard to shake off.
+The image really hardened in the nineteenth and twentieth centuries. Warner Sallman, a Chicago commercial illustrator, painted his *Head of Christ* in 1940, and it was reproduced so often that it became the default American Jesus. Missionaries carried European prints and statues to Africa, Asia and the Americas, and in many mission churches the white Jesus came along as standard equipment. Local artists kept offering alternatives: Ethiopian icons, Japanese images and Latin American mestizo Christs reflected their own communities. The European face, though, travelled with empire and then with American mass culture, and it proved remarkably hard to shake off.
 
 So the most familiar face in Christianity is less a portrait of Jesus than a European self-portrait that went global.
 
@@ -287,9 +287,9 @@ So the most familiar face in Christianity is less a portrait of Jesus than a Eur
 ### R29. The real story of Pocahontas
 <!-- code: F147 -->
 
-The real story begins with her name. Matoaka was her birth name, and "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief whom the English called Powhatan. She was probably born around 1596.
+The real story of Pocahontas begins with her name. Matoaka was her birth name, and "Pocahontas" was a childhood nickname. Her father was Wahunsenaca, the paramount chief whom the English called Powhatan. She was probably born around 1596.
 
-The English told a story in which she saved John Smith from execution and later fell in love with John Rolfe. The rescue does not appear in Smith's own 1608 account of the colony. It surfaces only in his 1624 *Generall Historie*, years after the events, and historians doubt it. The romance with Rolfe was a later invention. What the records actually document is a kidnapping.
+The English told a story in which she saved John Smith from execution. In that story, she later fell in love with John Rolfe. The rescue does not appear in Smith's own 1608 account of the colony. It surfaces only in his 1624 *Generall Historie*, years after the events, and historians doubt it. The romance with Rolfe was a later invention. What the records actually document is a kidnapping.
 
 The Powhatan had helped the colony survive, trading corn in its early years. By 1613 relations had broken down into the First Anglo-Powhatan War. That April, Captain Samuel Argall learned that Matoaka was visiting the Patawomeck town of Passapatanzy, on the Potomac. He pressured the local chief, Iopassus (Japazaws), to help him seize her. Iopassus's wife lured her onto Argall's ship, and Argall then refused to let her leave. The English paid Iopassus with a copper kettle. According to Mattaponi oral history, Argall's men also killed her husband, Kocoum, before the ship sailed.
 
@@ -308,9 +308,9 @@ The silence in the written record is significant. The captors wrote it. It docum
 ### R30. Squanto
 <!-- code: F148 -->
 
-In 1614 an English sea captain, Thomas Hunt, lured about 20 Patuxet men aboard his ship with promises of trade. Tisquantum, later known to the Pilgrims as Squanto, was one of them. Hunt sold them as slaves in Málaga, Spain.
+In 1614 an English sea captain named Thomas Hunt lured about 20 Patuxet men aboard his ship with promises of trade. One of them was Tisquantum, later known to the Pilgrims as Squanto. Hunt sold the men as slaves in Málaga, Spain.
 
-Local friars reportedly ransomed some of the captives. Tisquantum learned English, made his way to England, and eventually got back across the Atlantic. When he returned in 1619, his village was empty. Disease, likely carried by earlier European visitors, had killed nearly everyone, and he was the last of the Patuxet.
+Local friars reportedly ransomed some of the captives. Tisquantum learned English, made his way to England, and eventually got back across the Atlantic. When he returned in 1619, his village was empty. Disease, likely carried by earlier European visitors, had killed nearly everyone. He was the last of the Patuxet.
 
 He went to live with the Pokanoket. When the Mayflower colonists arrived in 1620, his English made him indispensable. In 1621 he interpreted the first meetings between the Pilgrims and the Pokanoket leader Massasoit, which led to a peace treaty. He spent about 20 months with the colony, showing settlers how to plant corn with fish as fertilizer.
 
@@ -325,22 +325,22 @@ He died in 1622 of a fever caught while guiding a trading voyage. Governor Willi
 
 Americans make up roughly 5 percent of the world's population and about 20 percent of its prisoners. China has four times as many people and locks up fewer.
 
-The US incarceration rate hovers around 600 per 100,000 residents, which puts it at or near the top of the global table. It was a different country in 1972, when the imprisonment rate was 93 per 100,000. The boom that followed came from the war on drugs, mandatory minimums (fixed sentences set by statute that judges cannot go below) and longer sentences across the board. Today nearly 2 million people sit in prisons and jails, and close to 6 million more are under some form of correctional supervision, probation and parole included.
+The US incarceration rate hovers around 600 per 100,000 residents, which puts it at or near the top of the global table. It was a different country in 1972, when the imprisonment rate was 93 per 100,000. The boom that followed came from the war on drugs, mandatory minimums (fixed sentences set by statute that judges cannot go below) and longer sentences across the board. Today nearly 2 million people sit in prisons and jails. Close to 6 million more are under some form of correctional supervision, including probation and parole.
 
 Criminologists keep finding that longer sentences do little to lower crime. What deters people is the likelihood of getting caught, which matters far more than how harsh the punishment is. The National Research Council's 2014 review reached much the same verdict: the prison buildup had a modest effect on crime, and the extra years bought little for the money.
 
-Here is the awkward part for the tough-on-crime camp. Prison counts climbed while crime fell, but the fall is better explained by better policing, shifting demographics, the removal of lead from gasoline and paint, and a strong economy. Read the rate, not the headcount. The headcount grows whenever the country does.
+Here is the awkward part for the tough-on-crime camp. Prison counts climbed while crime fell. That drop is better explained by better policing, shifting demographics, the removal of lead from gasoline and paint, and a strong economy. Read the rate, not the headcount. The headcount grows whenever the country does.
 
 *Receipt: World Prison Brief; Bureau of Justice Statistics; National Research Council, The Growth of Incarceration in the United States, 2014; The Sentencing Project, Mass Incarceration Trends (2026).*
 
 ### R36. A quarter of cowboys may have been Black
 <!-- code: F150 -->
 
-Historians estimate that as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood, which turned the cowboy into a national myth, mostly left them out. Bass Reeves, born enslaved, went on to become a deputy US marshal, and he is credited with more than 3,000 arrests.
+Historians estimate that as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood, which turned the cowboy into a national myth, mostly left them out. Bass Reeves was born enslaved and went on to become a deputy US marshal. He is credited with more than 3,000 arrests.
 
 The drives moved cattle from Texas north to Kansas and beyond, mostly between the 1860s and the 1880s. One of the best-known routes, the Chisholm Trail, ended in Abilene, Kansas. Black cowboys signed on as trail hands, cooks and wranglers (the men who looked after the spare horses), and a few rose to trail boss. The pay was poor, the hours were brutal, and the work could kill you.
 
-Reeves was born enslaved in Arkansas and escaped to Indian Territory, the federal land that became the state of Oklahoma in 1907. In 1875 he was hired as a deputy under the federal court at Fort Smith, which made him one of the first Black deputy marshals west of the Mississippi. He served for decades and was known for his disguises and his stubbornness. A popular story says he inspired the Lone Ranger. A historian who wrote his biography drew the comparison, but the direct link is not documented.
+Reeves was born enslaved in Arkansas and escaped to Indian Territory, the federal land that became the state of Oklahoma in 1907. In 1875 he was hired as a deputy under the federal court at Fort Smith. That made him one of the first Black deputy marshals west of the Mississippi. He served for decades and was known for his disguises and his stubbornness. A popular story says he inspired the Lone Ranger. A historian who wrote his biography drew the comparison, but the direct link is not documented.
 
 The counts vary from historian to historian, but the erasure is not in doubt.
 

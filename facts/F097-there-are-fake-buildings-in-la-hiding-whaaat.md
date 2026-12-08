@@ -12,7 +12,7 @@ sources: LAmag, 2018; Atlas Obscura; The New Yorker, 2022; CLUI; Wikipedia, "Bev
   Hills Oil Field".
 ---
 
-Los Angeles has been sitting on oil since the 1890s, and a good deal of it is still being pumped. Thousands of wells still run inside city limits. A surprising number have been dressed up as something else, so the neighbours never have to look at a pumpjack over their breakfast.
+Los Angeles has been sitting on oil since the 1890s, and a good deal of it is still being pumped. Thousands of wells still run inside city limits. A surprising number of those wells have been dressed up as something else. That way, the neighbours never have to look at a pumpjack over their breakfast.
 
 Take the Cardiff Tower at 9101 West Pico Boulevard, the most famous of the bunch. Occidental Petroleum put it up in 1966, styled to look like a synagogue, in a neighbourhood with a large Jewish community. Inside, a derrick on tracks rolls back and forth to reach more than 40 wells. The building was rebuilt in 2001 and is now owned by Pacific Coast Energy. From the sidewalk, the petroleum business looks a lot like good landscaping.
 

@@ -12,7 +12,7 @@ sources: Barry Popik; San Mateo Times, 1961; Los Angeles Times, 1964 and 1967; C
   Food Atlas; Wikipedia (Wu Zhaonan).
 ---
 
-Mongolian beef was born in Taiwan in the 1950s, in the "Mongolian barbecue" restaurants that sprang up there after the Chinese Civil War. No Mongol had any hand in it, which makes the name a fine piece of marketing for a dish nobody on the steppe has ever ordered.
+Mongolian beef was born in Taiwan in the 1950s, in the "Mongolian barbecue" restaurants that sprang up there after the Chinese Civil War. No Mongol had any hand in it. The name is a fine piece of marketing for a dish nobody on the steppe has ever ordered.
 
 The name belongs to Wu Zhaonan, a Beijing-born crosstalk comedian who settled in Taiwan and opened a street stall in Taipei in 1951. He wanted to call his cooking "Beijing barbecue," which is what you'd expect from a man honoring his hometown. Taiwan was under martial law until 1987, though, and a Beijing name could draw the wrong kind of attention. So he picked "Mongolian" instead, a word that sounded exotic and far away from the politics. Wu later became a celebrated comedian, and the Taiwanese government eventually named him a national treasure.
 

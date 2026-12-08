@@ -13,9 +13,9 @@ sources: Ralph Hamor, A True Discourse (1615); Samuel Purchas; Encyclopedia Virg
   Daniel, The True Story of Pocahontas (2007); Mattaponi oral history.
 ---
 
-The real story begins with her name. Matoaka was her birth name, and "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief whom the English called Powhatan. She was probably born around 1596.
+The real story of Pocahontas begins with her name. Matoaka was her birth name, and "Pocahontas" was a childhood nickname. Her father was Wahunsenaca, the paramount chief whom the English called Powhatan. She was probably born around 1596.
 
-The English told a story in which she saved John Smith from execution and later fell in love with John Rolfe. The rescue does not appear in Smith's own 1608 account of the colony. It surfaces only in his 1624 *Generall Historie*, years after the events, and historians doubt it. The romance with Rolfe was a later invention. What the records actually document is a kidnapping.
+The English told a story in which she saved John Smith from execution. In that story, she later fell in love with John Rolfe. The rescue does not appear in Smith's own 1608 account of the colony. It surfaces only in his 1624 *Generall Historie*, years after the events, and historians doubt it. The romance with Rolfe was a later invention. What the records actually document is a kidnapping.
 
 The Powhatan had helped the colony survive, trading corn in its early years. By 1613 relations had broken down into the First Anglo-Powhatan War. That April, Captain Samuel Argall learned that Matoaka was visiting the Patawomeck town of Passapatanzy, on the Potomac. He pressured the local chief, Iopassus (Japazaws), to help him seize her. Iopassus's wife lured her onto Argall's ship, and Argall then refused to let her leave. The English paid Iopassus with a copper kettle. According to Mattaponi oral history, Argall's men also killed her husband, Kocoum, before the ship sailed.
 

@@ -15,7 +15,7 @@ sources: CIA documents released 2013; Malcolm Byrne, ed., The CIA in Iran; BP co
 
 In 1953 the CIA and British intelligence toppled the Iranian prime minister, Mohammad Mossadegh, after he took the country's oil industry back into public hands. The company he nationalised is the one you know today as BP, which is not the kind of thing you want to think about while standing at a pump.
 
-Mossadegh nationalised the Anglo-Iranian Oil Company in 1951. Britain answered with an embargo and leaned on its friends to join in, and Iran lost a major source of state revenue almost overnight. The CIA and MI6 then paid protesters, bribed officials and helped put General Fazlollah Zahedi in charge.
+Mossadegh nationalised the Anglo-Iranian Oil Company in 1951. Britain answered with an embargo and pressed its allies to join in. Iran lost a major source of state revenue almost overnight. The CIA and MI6 then paid protesters, bribed officials and helped put General Fazlollah Zahedi in charge.
 
 The plot, which the CIA called Operation Ajax, came together over 1952 and 1953. Kermit Roosevelt, the CIA officer on the ground, ran a campaign of bribes, planted newspaper stories and paid for street demonstrations. The Shah, who had fled to Rome, came back. Mossadegh was arrested and tried, and in December 1953 he was sentenced to three years' solitary confinement, well short of the death sentence the prosecutors had asked for. He spent the rest of his life under house arrest and died in 1967.
 

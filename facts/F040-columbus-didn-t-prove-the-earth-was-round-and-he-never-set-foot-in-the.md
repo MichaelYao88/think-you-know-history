@@ -20,6 +20,6 @@ Columbus was not arguing about shape. He was arguing about size. The Portuguese 
 
 His arithmetic was the real problem. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and shrank the planet to roughly three-quarters of its actual size. By his reckoning, Japan was only about 2,400 nautical miles west of the Canary Islands. The real distance is closer to four times that. Had the Americas not been in the way, his crew would likely have run out of food somewhere in the Atlantic, and the voyage would be remembered as a bad estimate.
 
-The idea that Columbus proved the world was round is largely a myth, and a fairly young one. Washington Irving invented much of it in his 1828 biography of the explorer, including a dramatic showdown with churchmen who supposedly mocked him for claiming the Earth was a sphere. No such confrontation is on record. Irving's book sold well, and the story stuck.
+The idea that Columbus proved the world was round is largely a myth, and a fairly young one. Washington Irving invented much of it in his 1828 biography of the explorer. He included a dramatic showdown with churchmen who supposedly mocked Columbus for claiming the Earth was a sphere. No such confrontation is on record. Irving's book sold well, and the story stuck.
 
 Columbus never set foot in what is now the continental United States. His ships reached the Bahamas, Cuba, Hispaniola and the coasts of Central and South America. He died in 1506, still convinced he had found a route to Asia.

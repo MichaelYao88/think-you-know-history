@@ -16,7 +16,7 @@ sources: WHO Mortality Database via Our World in Data, 2026 (latest available ye
 
 Among rich countries, yes, and by a wide margin.
 
-In the latest WHO data, the US child homicide rate is about 4.8 per 100,000 children under 20. The rate in France, Germany and the UK runs roughly 0.2 to 0.5, so America's figure is about ten to twenty-five times higher, and it is about ten times Russia's. Look at the Americas instead and the picture changes. Brazil's rate is about 9. In 2015, UNICEF put El Salvador at 27 and Venezuela at 20 per 100,000 children. Next to its neighbours, the United States looks almost ordinary.
+In the latest WHO data, the US child homicide rate is about 4.8 per 100,000 children under 20. The rate in France, Germany and the UK runs roughly 0.2 to 0.5, so America's figure is about ten to twenty-five times higher. It is about ten times Russia's, too. Look at the Americas instead and the picture changes. Brazil's rate is about 9. In 2015, UNICEF put El Salvador at 27 and Venezuela at 20 per 100,000 children. Next to its neighbours, the United States looks almost ordinary.
 
 ![Child homicide rate by country](../assets/charts/child-homicide.svg)
 

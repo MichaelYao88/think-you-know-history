@@ -16,6 +16,6 @@ Ask someone how many tines a table fork has and they will say four without looki
 
 The popular explanation is pasta. Long noodles need twirling, and four tines give you more surface to wind them around without the strands sliding off. Spaghetti became a mass food in Naples in the nineteenth century, and the four-tined fork started to look like the only sensible tool for it. It is a tidy story, which is a good reason to check it.
 
-The forks came first, though. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s, although the pasta link is more legend than paperwork.
+But four-tined forks came first. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s, although the pasta link is more legend than paperwork.
 
 The shape took its time. Through the 1600s and 1700s, forks went from two tines to three and then to four, and the slight curve let them scoop soft food like peas. The four-tine fork was shaped by fashion and practicality long before anyone wound a noodle around it. Pasta explains why it feels so obvious at dinner today, even if pasta did not invent it.
