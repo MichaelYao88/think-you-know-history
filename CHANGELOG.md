@@ -1563,3 +1563,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the same five-paragraph layout, heading, code line, and receipt structure
 - **Facts added:** Warner Sallman was a Chicago commercial illustrator when he painted Head of Christ (1940)
 - **Flag for author:** Web search was rate-limited (429) during the session; the Sallman illustrator fact was checked against the Wikipedia article on Warner Sallman only.; Good Shepherd (beardless youthful Jesus) and Pantocrator-as-template claims are unchanged from the original and were not re-verified this session.; Sales figure for Head of Christ (Wikipedia cites over 500 million copies; Newsweek 2007 called it likely the most reproduced religious artwork) was not added because it is a sales claim, not an audited count. The original hundreds-of-millions wording was kept, as it is consistent with that figure.; Possible WWII distribution of Head of Christ to US servicemen is widely repeated but was not verified, so it was left out.
+
+## 2026-12-08 — Pundit comes from a Hindi word for a scholar (F183)
+
+*Tone: playful*
+
+- Reopened with the Hindi-to-Sanskrit chain and a plainer definition of a pundit as the go-to scholar
+- Corrected the English adoption date: the original said the 18th century, sources give the 1600s
+- Replaced the abstract 'expert' sentence with the late-1800s shift to media commentator and a wry contrast with the old scholars
+- Cut the closing explanation to a short punchline and tightened the receipt line to match the sources used
+- **Facts added:** English use dates to the 1600s; earliest dictionary citation is 1661 (Merriam-Webster); British colonial authorities trained Indian men called pundits to survey lands beyond the Indian frontier (Dictionary.com, Hobson-Jobson); Modern media sense dates to the late 1800s; a Yale secret society called The Pundits was founded in 1884 (Merriam-Webster, Dictionary.com)
+- **Facts removed:** Claim that English adopted the word in the 18th century, which the sources do not support
+- **Flag for author:** Sources differ on the first English date: Merriam-Webster and OED say 1661; Etymonline and Collins say 1665-75 or 1670s. The article says 'by the 1600s', which covers both.; The link between the Yale society and the modern sense is only speculated ('some credit'); the article keeps it hedged. The author may want to confirm or drop it.; The 'counting paces' detail for the surveyors was left out because it was not confirmed in the sources checked.

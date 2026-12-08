@@ -210,9 +210,11 @@ The story that devotees threw themselves under the wheels is largely a British e
 ## Pundit comes from a Hindi word for a scholar
 <!-- code: F183 -->
 
-*Pundit* comes from Hindi *paṇḍit*, from Sanskrit *paṇḍita*, "learned man" or "teacher." In India it meant a scholar, especially in law, religion, and Sanskrit. English adopted it in the eighteenth century for an expert, and later for a media commentator.
+*Pundit* comes from Hindi *paṇḍit*, from Sanskrit *paṇḍita*, "learned man" or "teacher." In India a pundit was the person you consulted on law, religion or Sanskrit. English had the word by the 1600s, and the British later borrowed it for local men they trained to survey lands beyond their Indian frontier.
 
-*Receipt: Oxford English Dictionary; Hindi paṇḍit.*
+By the late 1800s it had drifted to mean a commentator on the news, which is a long way from a man who knew his Sanskrit. Some credit the modern sense to a Yale secret society called The Pundits, founded in 1884. The old pundits spent decades in study before anyone let them hold an opinion. Today you need a camera and a firm view.
+
+*Receipt: Oxford English Dictionary; Merriam-Webster; Dictionary.com.*
 
 ## Yankee means "John Cheese"
 <!-- code: F184 -->
