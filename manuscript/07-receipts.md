@@ -282,15 +282,17 @@ The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is med
 
 Early Christian art showed Jesus with dark hair and a beard, in the style of a Mediterranean man. The Byzantine *Christ Pantocrator* ("Ruler of All," the stern bearded icon type) became the template. In the Renaissance, European artists used local models: pale skin, light hair, Northern European features.
 
-The image hardened in the nineteenth and twentieth centuries. Warner Sallman's *Head of Christ* (1940) was printed in hundreds of millions of copies and became the default American Jesus. Missionaries carried European images around the world.
+The beard is older than the whiteness. A bearded Jesus appears in early Christian art as a sign of adulthood, wisdom, and Jewish identity; the clean-shaven Good Shepherd was the youthful alternative. The beard became standard in the Byzantine *Christ Pantocrator* and survived the Renaissance. The skin colour changed with the artists, not the theology.
 
-The image is a European self-portrait.
+The image hardened in the nineteenth and twentieth centuries. Warner Sallman's *Head of Christ* (1940) was printed in hundreds of millions of copies and became the default American Jesus. Missionaries carried European prints and statues to Africa, Asia, and the Americas, and the white Jesus became the default in many mission churches. Local Christian art often made Jesus look local — Ethiopian icons, Japanese images, Latin American mestizo Christs — but the European image travelled with empire and then with American mass culture.
+
+The image is a European self-portrait that went global.
 
 *Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940.*
-### R29. Pocahontas was kidnapped, held for ransom, and never returned
+### R29. The real story of Pocahontas
 <!-- code: F147 -->
 
-Her real name was Matoaka; "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief the English called Powhatan.
+The real story of Pocahontas begins with her name: Matoaka. "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief the English called Powhatan.
 
 The English told a story in which she saved John Smith from execution and then fell in love with John Rolfe. The rescue story first appeared in Smith's account years later, and historians doubt it. The love story is a later invention. What the records show is a kidnapping.
 

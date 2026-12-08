@@ -1,6 +1,6 @@
 ---
 code: F147
-title: Pocahontas was kidnapped, held for ransom, and never returned
+title: The real story of Pocahontas
 chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 150
@@ -12,7 +12,7 @@ sources: Ralph Hamor, A True Discourse (1615); Samuel Purchas; Encyclopedia Virg
   Custalow and Daniel, The True Story of Pocahontas (2007); Mattaponi oral history.
 ---
 
-Her real name was Matoaka; "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief the English called Powhatan.
+The real story of Pocahontas begins with her name: Matoaka. "Pocahontas" was a childhood nickname. She was the daughter of Wahunsenaca, the paramount chief the English called Powhatan.
 
 The English told a story in which she saved John Smith from execution and then fell in love with John Rolfe. The rescue story first appeared in Smith's account years later, and historians doubt it. The love story is a later invention. What the records show is a kidnapping.
 

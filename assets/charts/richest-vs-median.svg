@@ -1,36 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Georgia, serif">
   <rect width="760" height="430" fill="#fbf9f4"/>
-  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">The richest American vs the median household</text>
-  <text x="24" y="54" font-size="13" fill="#666">Wealth, indexed to 1990 = 100</text>
-  <line x1="90" y1="340.0" x2="700" y2="340.0" stroke="#e3ddd0"/>
-  <text x="80" y="344.0" font-size="11" fill="#777" text-anchor="end">0</text>
-  <line x1="90" y1="275.0" x2="700" y2="275.0" stroke="#e3ddd0"/>
-  <text x="80" y="279.0" font-size="11" fill="#777" text-anchor="end">500</text>
-  <line x1="90" y1="210.0" x2="700" y2="210.0" stroke="#e3ddd0"/>
-  <text x="80" y="214.0" font-size="11" fill="#777" text-anchor="end">1000</text>
-  <line x1="90" y1="145.0" x2="700" y2="145.0" stroke="#e3ddd0"/>
-  <text x="80" y="149.0" font-size="11" fill="#777" text-anchor="end">1500</text>
-  <line x1="90" y1="80.0" x2="700" y2="80.0" stroke="#e3ddd0"/>
-  <text x="80" y="84.0" font-size="11" fill="#777" text-anchor="end">2000</text>
-  <text x="100" y="370" font-size="12" fill="#444" text-anchor="middle">1990</text>
-  <text x="250" y="370" font-size="12" fill="#444" text-anchor="middle">2000</text>
-  <text x="400" y="370" font-size="12" fill="#444" text-anchor="middle">2010</text>
-  <text x="550" y="370" font-size="12" fill="#444" text-anchor="middle">2020</text>
-  <text x="700" y="370" font-size="12" fill="#444" text-anchor="middle">2024</text>
-  <polyline points="100,327.0 250,274.5 400,283.8 550,153.8 700,86.2" fill="none" stroke="#c9353a" stroke-width="3"/>
-  <polyline points="100,327.0 250,324.8 400,318.6 550,306.3 700,286.7" fill="none" stroke="#3d6b8e" stroke-width="3"/>
-  <circle cx="100" cy="327.0" r="4" fill="#c9353a"/>
-  <circle cx="250" cy="274.5" r="4" fill="#c9353a"/>
-  <circle cx="400" cy="283.8" r="4" fill="#c9353a"/>
-  <circle cx="550" cy="153.8" r="4" fill="#c9353a"/>
-  <circle cx="700" cy="86.2" r="4" fill="#c9353a"/>
-  <circle cx="100" cy="327.0" r="4" fill="#3d6b8e"/>
-  <circle cx="250" cy="324.8" r="4" fill="#3d6b8e"/>
-  <circle cx="400" cy="318.6" r="4" fill="#3d6b8e"/>
-  <circle cx="550" cy="306.3" r="4" fill="#3d6b8e"/>
-  <circle cx="700" cy="286.7" r="4" fill="#3d6b8e"/>
-  <text x="690" y="76.2" font-size="12" fill="#c9353a" text-anchor="end" font-weight="bold">Richest 1,952</text>
-  <text x="690" y="276.7" font-size="12" fill="#3d6b8e" text-anchor="end" font-weight="bold">Median 410</text>
-  <text x="24" y="404" font-size="10.5" fill="#777">Source: Forbes; Federal Reserve Survey of Consumer Finances.</text>
-  <text x="24" y="420" font-size="10.5" fill="#777">Richest: $12.5B to $244B. Median household: $47k to $193k.</text>
+  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">The richest American vs the median household, 1960-2024</text>
+  <text x="24" y="54" font-size="13" fill="#666">Wealth in 2024 dollars, log scale</text>
+  <line x1="80" y1="340.0" x2="720" y2="340.0" stroke="#e3ddd0"/>
+  <text x="70" y="344.0" font-size="10.5" fill="#777" text-anchor="end">10k</text>
+  <line x1="80" y1="307.5" x2="720" y2="307.5" stroke="#e3ddd0"/>
+  <text x="70" y="311.5" font-size="10.5" fill="#777" text-anchor="end">100k</text>
+  <line x1="80" y1="275.0" x2="720" y2="275.0" stroke="#e3ddd0"/>
+  <text x="70" y="279.0" font-size="10.5" fill="#777" text-anchor="end">1M</text>
+  <line x1="80" y1="242.5" x2="720" y2="242.5" stroke="#e3ddd0"/>
+  <text x="70" y="246.5" font-size="10.5" fill="#777" text-anchor="end">10M</text>
+  <line x1="80" y1="210.0" x2="720" y2="210.0" stroke="#e3ddd0"/>
+  <text x="70" y="214.0" font-size="10.5" fill="#777" text-anchor="end">100M</text>
+  <line x1="80" y1="177.5" x2="720" y2="177.5" stroke="#e3ddd0"/>
+  <text x="70" y="181.5" font-size="10.5" fill="#777" text-anchor="end">1B</text>
+  <line x1="80" y1="145.0" x2="720" y2="145.0" stroke="#e3ddd0"/>
+  <text x="70" y="149.0" font-size="10.5" fill="#777" text-anchor="end">10B</text>
+  <line x1="80" y1="112.5" x2="720" y2="112.5" stroke="#e3ddd0"/>
+  <text x="70" y="116.5" font-size="10.5" fill="#777" text-anchor="end">100B</text>
+  <line x1="80" y1="80.0" x2="720" y2="80.0" stroke="#e3ddd0"/>
+  <text x="70" y="84.0" font-size="10.5" fill="#777" text-anchor="end">1T</text>
+  <text x="90" y="370" font-size="11" fill="#444" text-anchor="middle">1960</text>
+  <text x="190" y="370" font-size="11" fill="#444" text-anchor="middle">1980</text>
+  <text x="290" y="370" font-size="11" fill="#444" text-anchor="middle">1990</text>
+  <text x="390" y="370" font-size="11" fill="#444" text-anchor="middle">2000</text>
+  <text x="490" y="370" font-size="11" fill="#444" text-anchor="middle">2010</text>
+  <text x="590" y="370" font-size="11" fill="#444" text-anchor="middle">2020</text>
+  <text x="690" y="370" font-size="11" fill="#444" text-anchor="middle">2024</text>
+  <polyline points="90,144.2 190,149.2 290,129.5 390,110.8 490,116.0 590,101.5 690,99.9" fill="none" stroke="#c9353a" stroke-width="3"/>
+  <polyline points="90,316.5 190,308.6 290,305.8 390,307.6 490,306.0 590,302.0 690,298.2" fill="none" stroke="#3d6b8e" stroke-width="3"/>
+  <circle cx="90" cy="144.2" r="4" fill="#c9353a"/>
+  <circle cx="190" cy="149.2" r="4" fill="#c9353a"/>
+  <circle cx="290" cy="129.5" r="4" fill="#c9353a"/>
+  <circle cx="390" cy="110.8" r="4" fill="#c9353a"/>
+  <circle cx="490" cy="116.0" r="4" fill="#c9353a"/>
+  <circle cx="590" cy="101.5" r="4" fill="#c9353a"/>
+  <circle cx="690" cy="99.9" r="4" fill="#c9353a"/>
+  <circle cx="90" cy="316.5" r="4" fill="#3d6b8e"/>
+  <circle cx="190" cy="308.6" r="4" fill="#3d6b8e"/>
+  <circle cx="290" cy="305.8" r="4" fill="#3d6b8e"/>
+  <circle cx="390" cy="307.6" r="4" fill="#3d6b8e"/>
+  <circle cx="490" cy="306.0" r="4" fill="#3d6b8e"/>
+  <circle cx="590" cy="302.0" r="4" fill="#3d6b8e"/>
+  <circle cx="690" cy="298.2" r="4" fill="#3d6b8e"/>
+  <text x="680" y="89.9" font-size="11.5" fill="#c9353a" text-anchor="end" font-weight="bold">Richest $244B</text>
+  <text x="680" y="288.2" font-size="11.5" fill="#3d6b8e" text-anchor="end" font-weight="bold">Median $193k</text>
+  <text x="24" y="404" font-size="10.5" fill="#777">Source: Forbes; Federal Reserve Survey of Consumer Finances; CPI inflation adjustment.</text>
+  <text x="24" y="420" font-size="10.5" fill="#777">Historical values are estimates; the direction is robust.</text>
 </svg>
