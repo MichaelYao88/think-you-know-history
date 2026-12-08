@@ -342,6 +342,14 @@ tbody tr:last-child td{border-bottom:none}
 td:not(:first-child),th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
 """
 
+# Old slugs for facts that were merged into another page. These keep the
+# old URLs working instead of returning a 404.
+REDIRECTS = {
+    "F123-the-oil-company-became-bp": "F122-the-gas-company-bp-hides-a-crazy-past",
+    "F125-the-coup-led-to-a-civil-war-that-killed-about-200-000": "F124-guatemala-1954",
+    "F128-nixon-make-the-economy-scream": "F127-chile-1973",
+}
+
 NAV_SCRIPT = """
 <script>
 document.addEventListener('keydown', function (e) {
@@ -400,6 +408,17 @@ def build_site(all_facts, collections, tempo):
         nav += '<p class="hint"><kbd>←</kbd> <kbd>→</kbd> to page</p>'
         body += nav
         (DOCS / "facts" / f"{f['slug']}.html").write_text(page(f'{f["code"]} · {f["title"]}', body, root="..", desc=f["title"]), encoding="utf-8")
+
+    for old, new in REDIRECTS.items():
+        target = f"{new}.html"
+        redirect = (
+            '<!doctype html><html><head><meta charset="utf-8">'
+            f'<meta http-equiv="refresh" content="0; url={target}">'
+            '<title>Moved</title></head><body>'
+            f'<p>This fact moved to <a href="{target}">{new}</a>.</p>'
+            '</body></html>'
+        )
+        (DOCS / "facts" / f"{old}.html").write_text(redirect, encoding="utf-8")
 
     for c in collections:
         items = "".join(f'<li><span class="c">{x["code"]}</span><a href="../facts/{x["slug"]}.html">{html.escape(x["title"])}</a></li>' for x in c["facts"])
