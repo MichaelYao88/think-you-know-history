@@ -15,6 +15,6 @@ Studies that follow the same people over time keep finding a small happiness dip
 
 Two measures tell different stories. Life satisfaction — the story people tell about their life as a whole — dips modestly and usually recovers within a few years. Moment-to-moment happiness — how a person feels on an ordinary Tuesday — drops harder in the first years, when sleep is broken, time is not your own, and the house is louder. It levels out as children grow and the routine settles.
 
-Parents also report more meaning and purpose, and more moments of intense joy, even when their average mood is lower. The chart is illustrative: the shape comes from longitudinal studies, not a single happiness score. The costs and benefits simply sit in different columns.
+Parents also report more meaning and purpose, and more moments of intense joy, even when their average mood is lower. The chart compares parents with childless adults on three measures: life satisfaction, moment-to-moment happiness, and meaning. The bars are illustrative; the direction comes from longitudinal studies, and the size of the gap depends on policy and the child's age.
 
-![Happiness over a lifetime and after children](../assets/charts/parenthood-happiness.svg)
+![Parents vs childless adults on happiness and meaning](../assets/charts/parenthood-happiness.svg)
