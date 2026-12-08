@@ -1392,3 +1392,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Historian Susan Reverby found the files in 2010 while searching John C. Cutler's papers for Tuskegee material.; The 1 October 2010 apology was a joint statement by the Secretaries of State and of Health and Human Services.; The 2011 commission counted 1,308 people deliberately exposed; Cutler is named as the lead researcher.
 - **Facts removed:** Attribution of 'abhorrent' to the presidential commission.
 - **Flag for author:** The original attributed 'abhorrent' to the presidential commission. Sources found show 'clearly unethical' and 'abhorrent research practices' in the 2010 Clinton/Sebelius joint statement; I could not confirm the commission used that word, so I attributed it to the statement. Author should check.; The commission report title 'Ethically Impossible' was confirmed but not used in the text to keep it short.; Figures of about 1,300 exposed and 5,000+ tested are consistent across sources; the article uses the commission's exact 1,308 figure.
+
+## 2026-12-08 — R13. Chile, 1973 (F127)
+
+*Tone: serious (Covers a coup, state torture, killings and disappearances; kept a plain, respectful tone with no jokes.)*
+
+- Rewrote every paragraph with new sentence structure and openings
+- Clarified the Helms notes: the 15 September 1970 meeting and their 1975 declassification
+- Added the stadium renaming and later court developments in the Jara case
+- Replaced the closing line with a plainer one, without moralizing
+- **Facts added:** Allende won a plurality in the September 1970 election (CIA and National Security Archive documents); Helms notes were declassified in 1975 (National Security Archive); The CIA funded opposition parties, newspapers and strikes (Britannica); Estadio Chile is now named Estadio Víctor Jara; Jara's case: a 2018 court ruling convicted retired officers; a suspect was deported from the US in 2023 (Chilean press)
+- **Facts removed:** Removed the claim that the autopsy-based '44 times' was a flat exact count; now 'at least 44'
+- **Flag for author:** Sources disagree on the day Jara was killed (15 or 16 September 1973); the article avoids giving a day; The rifle-butt detail is only partly confirmed (a rifle-butt blow on arrival); the article now says he was beaten and his hands were targeted, per survivor testimony. Please check the original wording; The 2018 ruling and 2023 deportation come from Spanish-language press; the author should confirm the details; The 'more than 3,000 killed or disappeared' and 'tens of thousands tortured' figures are the commission counts as commonly cited; retained from the original

@@ -74,13 +74,13 @@ The studies came to light by accident. In 2010, historian Susan Reverby was goin
 ### R13. Chile, 1973
 <!-- code: F127 -->
 
-The military overthrew Salvador Allende on 11 September 1973 — "the other 9/11" to some Latin Americans. Under Pinochet, commissions documented more than 3,000 killed or disappeared and tens of thousands tortured.
+On 11 September 1973, Chile's armed forces overthrew President Salvador Allende. Some Latin Americans call it "the other 9/11." The regime that followed killed or made disappeared more than 3,000 people, according to the commissions that later documented its crimes, and tens of thousands were tortured.
 
-Allende was a democratically elected socialist. The Nixon administration opposed him. According to CIA Director Richard Helms's handwritten notes, Nixon ordered the CIA to "make the economy scream" after Allende won the 1970 election. The CIA funded opposition parties, propaganda, and strikes; the goal was to make Chile ungovernable. The coup installed General Augusto Pinochet, who ruled until 1990.
+Allende was a democratically elected socialist who had won a plurality in the September 1970 election, and the Nixon administration opposed him from the start. Handwritten notes by CIA Director Richard Helms record a meeting with Nixon on 15 September 1970, where the president told the agency to "make the economy scream." The notes were declassified in 1975 during a Senate investigation. The CIA went on to fund opposition parties, newspapers and strikes, with the aim of making the country ungovernable. The coup put General Augusto Pinochet in charge, and he ruled until 1990.
 
-The stadium in Santiago became a detention and torture centre. Víctor Jara, a folk singer and theatre director, was arrested the day after the coup and held in Estadio Chile. Soldiers beat him for days, smashed his hands with a rifle butt, and shot him 44 times. He was 40. His case was still being prosecuted half a century later.
+Estadio Chile, a sports stadium in Santiago, became a detention and torture centre after the coup. Víctor Jara, a folk singer and theatre director who taught at the state technical university, was arrested there on 12 September, the day after the takeover. Soldiers beat him for days during interrogations, and a survivor later testified that they went after his hands. The autopsy recorded at least 44 gunshot wounds. He was 40. The stadium now bears his name, and the case was still working through the courts half a century later: a 2018 ruling convicted retired officers, and a suspect who had lived in the United States was deported there in 2023.
 
-The date is a coincidence, but the memory is not.
+The matching date is an accident of the calendar. The memories it stirs in Chile are not.
 
 *Receipt: Rettig and Valech reports; Helms notes, declassified; US Senate Church Committee report; Chilean court records on Víctor Jara.*
 
