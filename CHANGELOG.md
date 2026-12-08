@@ -596,3 +596,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code line, paragraph layout and receipt line; updated the receipt to cite the Irving and historiography sources checked
 - **Facts added:** Eratosthenes measured the circumference by comparing noon shadows in two Egyptian cities (Syene and Alexandria); Portuguese experts rejected Columbus's plan around 1484 on distance grounds, not because they doubted a round Earth; Columbus estimated Japan at about 2,400 nautical miles west of the Canaries; the real distance is roughly four times that; The flat-earth-proof story originates with Washington Irving's 1828 biography, which invented a confrontation with churchmen; Columbus died in 1506 still believing he had reached Asia
 - **Flag for author:** Counterfactual that the crew would likely have run out of food without the Americas is an inference from the commonly cited account, not a documented event; the author may wish to soften or cite it; Eratosthenes' accuracy is reported variously (within about 1 percent to roughly 15 percent) depending on the stadion length assumed; I wrote 'remarkably close' without a percentage; The 1484 date for the Portuguese rejection varies by source (1483 to 1485); 'around 1484' is used
+
+## 2026-12-08 — Recorded history is tiny (F187)
+
+*Tone: playful*
+
+- Replaced the opening with the Jebel Irhoud fossil date and a punchier framing of the 2 percent figure
+- Rewrote the middle paragraph around the image of prehistory as a case with evidence but no testimony
+- Recast the early-writing point as Uruk bookkeeping (barley and beer rations) with a deadpan receipt-book punchline
+- Rewrote the Receipt line to name the sources checked
+- **Facts added:** Oldest known Homo sapiens fossils from Jebel Irhoud, Morocco, dated to about 315,000 years ago (Richter et al. 2017, Nature); Earliest Mesopotamian tablets from Uruk were mainly administrative accounts of barley and beer (Met Museum; CDLI)
+- **Facts removed:** Removed the vague 'recent estimates push it closer to 300,000' line, replaced by the specific Jebel Irhoud date
+- **Flag for author:** Jebel Irhoud is widely cited as the oldest Homo sapiens material, but its species assignment is debated among paleoanthropologists; the author may want to hedge further if preferred; The 315,000 date carries a plus or minus 34,000 year range; the article gives only the central figure; Original text said writing appeared around 3200 BCE; sources put the earliest tablets around 3300 BCE, so the article now gives the 3300 to 3200 BCE range. Author should confirm the preferred dating
