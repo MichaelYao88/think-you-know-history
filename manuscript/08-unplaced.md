@@ -73,22 +73,39 @@ Later migration added to those communities, but the oldest Mexican-American fami
 ### S7. Canada has the highest cannabis use in the world
 <!-- code: F158 -->
 
-In 2024, 32.4% of Canadians aged 15–64 reported using cannabis in the past year, according to the UNODC. The United States was second at 26.4%. The global average was about 4.8%.
+In 2024, 32.4% of Canadians aged 15+ reported using cannabis in the past year, according to the UNODC. The United States was second at 26.4%; Jamaica was third at 19.2%. The global average was about 4.8%.
 
 Canada legalised cannabis in 2018, which made self-reporting more reliable and use more visible. The rate has roughly tripled since the early 2010s.
 
-![Cannabis and cocaine use by country](../assets/charts/drug-use.svg)
+| Country | Past-year cannabis use | Survey |
+|---|---:|---|
+| Canada | 32.4% | 2023, 15+ |
+| United States | 26.4% | 2023, 15–64 |
+| Jamaica | 19.2% | 2023, 15–64 |
+| Netherlands | 8.9% | 2024, 15–64 |
+| Mexico | 2.1% | 2016, 12–65 |
+| World | 4.8% | 2024, 15–64 |
+
+The surveys use different age ranges and years, so the ranking is indicative, not exact.
 
 *Receipt: UNODC World Drug Report, 2026; Statistics Canada.*
 
 ### S8. Australia has the highest cocaine use in the world
 <!-- code: F159 -->
 
-In 2024, about 4.2% of people aged 15–64 in Australia and New Zealand used cocaine — the highest prevalence worldwide. Australia's own household survey put past-year use at 4.5% in 2022–23.
+In 2024, about 4.2% of people aged 15–64 in Australia used cocaine in the past year — the highest prevalence worldwide. Australia's own household survey put past-year use at 4.5% in 2022–23.
 
 Cocaine use is concentrated in cities and among young adults. Wastewater testing shows high consumption, especially in Sydney and Melbourne.
 
-![Cannabis and cocaine use by country](../assets/charts/drug-use.svg)
+| Country | Past-year cocaine use | Survey |
+|---|---:|---|
+| Australia | 4.2% | 2024, 15–64 |
+| United States | 2.7% | 2017, 15–64 |
+| Mexico | 0.8% | 2016, 12–65 |
+| Colombia | 0.7% | 2013, 12–65 |
+| World | 0.47% | 2024, 15–64 |
+
+The surveys use different years and age ranges, so the ranking is indicative.
 
 *Receipt: UNODC World Drug Report, 2026; Australian Institute of Health and Welfare, 2022–23.*
 
@@ -146,7 +163,7 @@ The cause is a fertility rate well below replacement, a legacy of the one-child 
 
 Most of the New Testament expects the end soon, but Revelation is not a coded timetable for our own headlines. It is a first-century text aimed at Rome.
 
-John wrote it near the end of the first century, probably from Patmos, to communities under pressure from the empire. Apocalyptic literature was a genre: visions, beasts, and numbers standing in for political powers. "Babylon" meant Rome; the seven hills are Rome's; 666 is probably Nero. The point was to tell persecuted Christians that the empire which seemed eternal would fall.
+John wrote it near the end of the first century, probably from Patmos, to communities under pressure from the empire. Apocalyptic literature was a genre: visions, beasts, and numbers standing in for political powers. "Babylon" meant Rome; the seven hills are Rome's; 666 is probably Nero. The point was to tell persecuted Christians that the empire which seemed eternal would fall. John was not writing a timetable for the twenty-first century; he was chronicling what was already happening to the churches of his time, in the symbolic language of apocalyptic storytelling.
 
 For most of Christian history, readers applied it to their own world — usually to the papacy. The Reformers were sure the beast was Rome's church. That reading made Revelation a weapon in the Reformation.
 
@@ -191,17 +208,16 @@ For the New Testament, the great early manuscripts are Sinaiticus and Vaticanus,
 
 *Receipt: Leningrad Codex; Dead Sea Scrolls; Sinaiticus and Vaticanus; textual criticism.*
 
-### S16. December 25 is not in the Bible
+### The Russians and Greeks celebrate different days for Christmas and Easter
 <!-- code: F167 -->
 
 The date of Jesus's birth is not given. December 25 was settled centuries later, for reasons that are still argued about.
 
 One theory ties it to Sol Invictus, the Roman sun god, whose feast was on December 25. Another ties it to Saturnalia, the December festival. A third argues it was calculated from the date of the Annunciation — nine months after March 25. The earliest record of December 25 as Christmas is from the fourth century.
 
-The Orthodox churches that use the Julian calendar still celebrate on January 7.
+The Orthodox churches that use the Julian calendar still celebrate Christmas on January 7. The same calendar split applies to Easter: the Orthodox calculate it using the Julian calendar and the older paschal rules, so it usually falls on a different Sunday from the Western Easter.
 
 *Receipt: early Christian calendars; liturgical history.*
-
 ### S17. Betsy Ross probably didn't make the first flag
 <!-- code: F168 -->
 

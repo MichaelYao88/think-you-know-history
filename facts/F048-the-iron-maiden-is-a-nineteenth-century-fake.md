@@ -3,7 +3,7 @@ code: F048
 title: The iron maiden is a nineteenth-century fake
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 48
+order: 49
 tier: A
 theme: myths
 tags:

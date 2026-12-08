@@ -3,7 +3,7 @@ code: F029
 title: Salary may come from salt
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 29
+order: 30
 tier: A
 theme: words
 tags:

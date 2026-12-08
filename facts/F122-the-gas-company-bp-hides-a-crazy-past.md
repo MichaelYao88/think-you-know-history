@@ -3,7 +3,7 @@ code: F122
 title: The Gas Company BP hides a crazy past
 chapter: Part II — Coups and Client States
 book: receipts
-order: 115
+order: 116
 tier: A
 theme: empire
 tags:

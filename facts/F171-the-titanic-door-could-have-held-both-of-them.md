@@ -1,12 +1,13 @@
 ---
 code: F171
 title: The Titanic door could have held both of them
-chapter: Part One B — Stocking Extras
+chapter: Filler
 book: extras
-order: 168
+order: 169
 tier: A
-theme: media
+theme: filler
 tags:
+- filler
 - media
 sources: MythBusters, 2012; naval architecture analyses.
 ---

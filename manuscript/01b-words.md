@@ -1,6 +1,6 @@
 # Chapter 1b — Words Are Weird
 
-## Ketchup started as a fish sauce
+## Ketchup is a Chinese word
 <!-- code: F024 -->
 
 The word comes from Hokkien Chinese *kê-tsiap*, a fermented fish sauce, carried through Malay *kicap* into English. The first English ketchups were not tomato at all — they were mushroom, walnut, or anchovy sauces.
@@ -8,7 +8,6 @@ The word comes from Hokkien Chinese *kê-tsiap*, a fermented fish sauce, carried
 Tomato ketchup came later, in the nineteenth century, when American cooks sweetened it and bottled it. Heinz put it in a glass bottle in 1876. The tomato version won because it was cheap, shelf-stable, and sweet enough to sell to children.
 
 *Receipt: Oxford English Dictionary; Andrew F. Smith, Pure Ketchup.*
-
 ## The sandwich is named after a gambler
 <!-- code: F025 -->
 

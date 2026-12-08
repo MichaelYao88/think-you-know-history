@@ -1,9 +1,9 @@
 ---
 code: F169
-title: The Library of Alexandria did not burn in one fire
+title: The Library of Alexandria was destroyed by budget cuts, not a fire
 chapter: Part One B — Stocking Extras
 book: extras
-order: 166
+order: 167
 tier: A
 theme: ancient
 tags:

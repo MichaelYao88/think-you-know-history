@@ -1,9 +1,9 @@
 ---
 code: F170
-title: Romans had public toilets
+title: The Romans didn't have toilet paper -- they had a public sponge on a stick
 chapter: Part One B — Stocking Extras
 book: extras
-order: 167
+order: 168
 tier: A
 theme: myths
 tags:

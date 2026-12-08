@@ -3,7 +3,7 @@ code: F052
 title: Gladiators rarely fought to the death
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 52
+order: 53
 tier: A
 theme: media
 tags:

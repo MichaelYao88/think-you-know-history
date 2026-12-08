@@ -26,6 +26,26 @@ SOURCES = [
 # changing their F-codes (which would break URLs and the interface).
 MOVE_TO_BACK = {"F077"}
 
+# Facts reclassified as filler: tagged "filler" and moved to the end of their book.
+FILLER_CODES = {
+    "F026", "F030", "F054", "F057", "F060", "F062",
+    "F084", "F114", "F115", "F116", "F117",
+    "F119", "F120", "F121", "F130", "F131",
+    "F145", "F165", "F166", "F171", "F172",
+}
+
+# Extra theme tags for facts that are clearly war-related but fall outside the
+# war chapter's keyword net.
+TAG_EXTRAS = {
+    "F073": ["war"],  # Confederate monuments
+    "F082": ["war"],  # War Plan Red
+    "F083": ["war"],  # North Korea tree incident
+    "F113": ["war"],  # Hedy Lamarr / WWII
+    "F121": ["war"],  # Bengal famine / WWII
+    "F174": ["filler"],  # disputed appendix
+    "F175": ["filler"],  # disputed appendix
+}
+
 # slug, title, description, keywords
 THEMES = [
     ("body", "The Body",
@@ -239,9 +259,14 @@ def main():
             f["slug"] = f"{f['code']}-{slugify(f['title'])}"
             f["tier"] = "A"
             f["words"] = len(re.findall(r"[A-Za-z0-9'’-]+", f["body"]))
+            if f["code"] in FILLER_CODES:
+                f["chapter"] = "Filler"
             f["themes"] = assign_themes(f)
             f["theme"] = f["themes"][0][0]
             f["tags"] = [t[0] for t in f["themes"]]
+            for extra in TAG_EXTRAS.get(f["code"], []):
+                if extra not in f["tags"]:
+                    f["tags"].append(extra)
             all_facts.append(f)
             fm = {
                 "code": f["code"], "title": f["title"], "chapter": f["chapter"],
@@ -251,13 +276,16 @@ def main():
             text = "---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n\n" + f["body"] + "\n"
             (FACTS / f"{f['slug']}.md").write_text(text, encoding="utf-8")
 
-    if MOVE_TO_BACK:
-        moved = [f for f in all_facts if f["code"] in MOVE_TO_BACK]
-        rest = [f for f in all_facts if f["code"] not in MOVE_TO_BACK]
-        if moved:
-            last = max((i for i, f in enumerate(rest) if f["book"] == "stocking"),
-                       default=len(rest) - 1)
-            all_facts = rest[:last + 1] + moved + rest[last + 1:]
+    # Reading order: keep the normal run, then the back-of-book material.
+    ordered = []
+    for book in ["stocking", "receipts", "spare", "extras"]:
+        group = [f for f in all_facts if f["book"] == book]
+        def is_back(f):
+            return f["code"] in FILLER_CODES or f["code"] in MOVE_TO_BACK or "filler" in f["tags"]
+        normal = [f for f in group if not is_back(f)]
+        back = [f for f in group if is_back(f)]
+        ordered.extend(normal + back)
+    all_facts = ordered
 
     (FACTS / "ORDER.md").write_text(
         "# Suggested order\n\n" + "\n".join(f"{i}. {f['code']} — {f['title']}" for i, f in enumerate(all_facts, 1)) + "\n",

@@ -3,7 +3,7 @@ code: F036
 title: '"Sinister" started as "left"'
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 36
+order: 37
 tier: A
 theme: words
 tags:

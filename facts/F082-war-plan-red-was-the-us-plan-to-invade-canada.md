@@ -3,11 +3,12 @@ code: F082
 title: War Plan Red was the US plan to invade Canada
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 82
+order: 83
 tier: A
 theme: system
 tags:
 - system
+- war
 sources: US War Department, War Plan Red, declassified 1974; Canadian Defence Scheme
   No. 1.
 ---

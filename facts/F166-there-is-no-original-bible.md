@@ -1,13 +1,14 @@
 ---
 code: F166
 title: There is no "original" Bible
-chapter: Part Three — Spare Facts
+chapter: Filler
 book: spare
-order: 163
+order: 164
 tier: A
-theme: myths
+theme: filler
 tags:
-- myths
+- filler
+- system
 sources: Leningrad Codex; Dead Sea Scrolls; Sinaiticus and Vaticanus; textual criticism.
 ---
 

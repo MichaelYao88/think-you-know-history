@@ -3,7 +3,7 @@ code: F053
 title: Roman gladiators were mostly vegetarian
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 53
+order: 54
 tier: A
 theme: media
 tags:

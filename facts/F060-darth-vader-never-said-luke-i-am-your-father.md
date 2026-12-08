@@ -1,12 +1,13 @@
 ---
 code: F060
 title: Darth Vader never said "Luke, I am your father"
-chapter: Chapter 6 — That Quote Is Fake
+chapter: Filler
 book: stocking
-order: 60
+order: 61
 tier: A
-theme: media
+theme: filler
 tags:
+- filler
 - media
 sources: The Empire Strikes Back, 1980.
 ---

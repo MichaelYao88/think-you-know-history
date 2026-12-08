@@ -4,7 +4,7 @@ title: The guillotine was invented to be humane — and it was used for 17,000 e
   in a single year
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 21
+order: 22
 tier: A
 theme: ancient
 tags:

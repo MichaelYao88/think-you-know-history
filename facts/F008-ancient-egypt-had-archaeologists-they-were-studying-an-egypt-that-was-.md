@@ -4,7 +4,7 @@ title: Ancient Egypt had archaeologists. They were studying an Egypt that was al
   ancient.
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 8
+order: 9
 tier: A
 theme: ancient
 tags:

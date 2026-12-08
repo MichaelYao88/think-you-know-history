@@ -4,7 +4,7 @@ title: There are more Chinese restaurants in America than McDonald's, KFC, Pizza
   Taco Bell, and Wendy's combined
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 19
+order: 20
 tier: A
 theme: food
 tags:

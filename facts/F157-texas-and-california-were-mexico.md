@@ -3,7 +3,7 @@ code: F157
 title: Texas and California were Mexico
 chapter: Part Three — Spare Facts
 book: spare
-order: 154
+order: 155
 tier: A
 theme: us-history
 tags:

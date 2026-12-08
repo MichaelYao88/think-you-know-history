@@ -3,7 +3,7 @@ code: F015
 title: Fortune cookies were invented by Japanese Americans, not Chinese Americans
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 15
+order: 16
 tier: A
 theme: food
 tags:

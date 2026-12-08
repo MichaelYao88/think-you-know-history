@@ -3,7 +3,7 @@ code: F035
 title: '"Candidate" meant someone in a white toga'
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 35
+order: 36
 tier: A
 theme: words
 tags:

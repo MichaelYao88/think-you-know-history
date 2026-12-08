@@ -1,12 +1,13 @@
 ---
 code: F026
 title: Quarantine means forty days
-chapter: Chapter 1b — Words Are Weird
+chapter: Filler
 book: stocking
-order: 26
+order: 27
 tier: A
-theme: words
+theme: filler
 tags:
+- filler
 - words
 sources: Oxford English Dictionary; Venetian health records.
 ---

@@ -3,7 +3,7 @@ code: F004
 title: Mansa Musa's wealth came from gold, salt, and the trade routes between them
 chapter: Chapter 1 — Rich People Are Weird
 book: stocking
-order: 4
+order: 5
 tier: A
 theme: money
 tags:

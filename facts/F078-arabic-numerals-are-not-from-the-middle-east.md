@@ -1,9 +1,9 @@
 ---
 code: F078
-title: The numerals we call "Arabic" came from India
+title: Arabic numerals are not from the Middle East
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 78
+order: 79
 tier: A
 theme: system
 tags:

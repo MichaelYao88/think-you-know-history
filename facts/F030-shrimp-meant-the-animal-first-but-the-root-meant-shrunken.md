@@ -1,12 +1,13 @@
 ---
 code: F030
 title: '"Shrimp" meant the animal first — but the root meant "shrunken"'
-chapter: Chapter 1b — Words Are Weird
+chapter: Filler
 book: stocking
-order: 30
+order: 31
 tier: A
-theme: words
+theme: filler
 tags:
+- filler
 - words
 sources: Oxford English Dictionary; Chaucer, The Canterbury Tales; Etymonline.
 ---

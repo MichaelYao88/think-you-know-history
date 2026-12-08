@@ -1,12 +1,13 @@
 ---
 code: F057
 title: 21 whitewashed the blackjack team — and the real story is better
-chapter: Chapter 5 — The Movies Lied
+chapter: Filler
 book: stocking
-order: 57
+order: 58
 tier: A
-theme: media
+theme: filler
 tags:
+- filler
 - media
 sources: Ben Mezrich, Bringing Down the House; Jeff Ma interviews; press coverage,
   2008.

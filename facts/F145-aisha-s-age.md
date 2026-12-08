@@ -1,12 +1,13 @@
 ---
 code: F145
 title: Aisha's age
-chapter: Part IV — The Machinery of Denial
+chapter: Filler
 book: receipts
-order: 133
+order: 134
 tier: A
-theme: belief
+theme: filler
 tags:
+- filler
 - belief
 - ancient
 sources: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.

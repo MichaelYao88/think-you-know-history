@@ -3,7 +3,7 @@ code: F153
 title: '"In God We Trust" is pretty recent'
 chapter: Part Three — Spare Facts
 book: spare
-order: 150
+order: 151
 tier: A
 theme: myths
 tags:

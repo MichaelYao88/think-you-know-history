@@ -3,7 +3,7 @@ code: F017
 title: Orange chicken was invented in Hawaii in 1987, for American mouths
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 17
+order: 18
 tier: A
 theme: food
 tags:

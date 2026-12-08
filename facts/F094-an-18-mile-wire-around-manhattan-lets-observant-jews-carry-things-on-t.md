@@ -3,7 +3,7 @@ code: F094
 title: An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 93
+order: 94
 tier: A
 theme: system
 tags:

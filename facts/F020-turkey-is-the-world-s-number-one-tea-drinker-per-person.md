@@ -3,7 +3,7 @@ code: F020
 title: Turkey is the world's number-one tea drinker per person
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 20
+order: 21
 tier: A
 theme: food
 tags:

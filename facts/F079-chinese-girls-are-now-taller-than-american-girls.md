@@ -1,9 +1,9 @@
 ---
 code: F079
-title: Chinese nineteen-year-olds caught up to American height
+title: Chinese girls are now taller than American girls.
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 79
+order: 80
 tier: A
 theme: system
 tags:

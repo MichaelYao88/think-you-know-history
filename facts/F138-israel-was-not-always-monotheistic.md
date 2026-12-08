@@ -3,7 +3,7 @@ code: F138
 title: Israel was not always monotheistic
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 126
+order: 127
 tier: A
 theme: belief
 tags:

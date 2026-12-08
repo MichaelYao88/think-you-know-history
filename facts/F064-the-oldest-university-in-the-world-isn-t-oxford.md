@@ -1,9 +1,9 @@
 ---
 code: F064
-title: Fatima al-Fihri founded the oldest continuously operating university
+title: The oldest university in the world isn't Oxford
 chapter: Chapter 7 — She Did It First
 book: stocking
-order: 64
+order: 65
 tier: A
 theme: ancient
 tags:

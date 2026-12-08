@@ -1,9 +1,9 @@
 ---
 code: F016
-title: Hawaiian pizza was invented in Canada — and named after the pineapple can
+title: Hawaiian Pizza is not from Hawaii
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 16
+order: 17
 tier: A
 theme: food
 tags:

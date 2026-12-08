@@ -1,14 +1,14 @@
 ---
 code: F146
-title: Why Jesus is depicted as a white European
+title: Where did White Jesus come from?
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 134
+order: 135
 tier: A
 theme: belief
 tags:
 - belief
-sources: ''
+sources: art history; early Christian iconography; Sallman, Head of Christ, 1940.
 ---
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
@@ -18,5 +18,3 @@ Early Christian art showed Jesus with dark hair and a beard, in the style of a M
 The image hardened in the nineteenth and twentieth centuries. Warner Sallman's *Head of Christ* (1940) was printed in hundreds of millions of copies and became the default American Jesus. Missionaries carried European images around the world.
 
 The image is a European self-portrait.
-
-*Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940.

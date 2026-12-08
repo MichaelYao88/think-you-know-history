@@ -3,11 +3,12 @@ code: F174
 title: Did Asian American women vote for Trump more than Asian American men?
 chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
-order: 171
+order: 172
 tier: A
 theme: myths
 tags:
 - myths
+- filler
 sources: NBC exit poll 2024; Catalist, What Happened 2024; AAPI post-election survey,
   2025.
 ---

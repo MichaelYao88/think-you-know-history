@@ -3,7 +3,7 @@ code: F135
 title: Eisenhower thought the bomb was unnecessary
 chapter: Part III — War and What It Leaves
 book: receipts
-order: 123
+order: 124
 tier: A
 theme: war
 tags:

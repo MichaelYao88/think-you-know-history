@@ -158,7 +158,13 @@ The military consensus was not unanimous.
 
 Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation."
 
-Grant served under Zachary Taylor in the battles of Palo Alto and Resaca de la Palma, and later under Winfield Scott in the march to Mexico City. He saw the war from the inside. In his memoirs he wrote that the war was a land grab driven by slavery — the annexation of Texas, the border clash, the seizure of California and the Southwest.
+Grant served under Zachary Taylor in the battles of Palo Alto and Resaca de la Palma, and later under Winfield Scott in the march to Mexico City. He saw the war from the inside, and his memoirs are specific about what turned him against it.
+
+He wrote that he was "bitterly opposed" to the annexation of Texas and that he regarded the war as "one of the most unjust ever waged by a stronger against a weaker nation." He called it "a war of conquest, in the interest of an institution" — slavery — and later wrote that "the Southern rebellion was largely the outgrowth of the Mexican war." He saw the war as a training ground for the Civil War and a land grab designed to extend slave territory.
+
+Grant's indictment was not abstract. He had fought in the battles, marched through Mexican towns, and seen the war up close. His conclusion was that the United States had provoked a weak neighbour and taken its land to expand slavery.
+
+The general who won it condemned it.
 
 The US won every major battle and took half of Mexico. Grant's memoirs are one of the most quoted indictments of the war by a participant.
 
@@ -248,25 +254,26 @@ The most quoted verse is an edit.
 
 *Receipt: textual criticism; earliest Gospel manuscripts; Augustine, Contra Pelagium.
 
-### R25. The toilet-seat myth covered for incest
+### You probably can't get STDs from a toilet seat. Why did we believe this?
 <!-- code: F143 -->
 
 In the 1890s, doctors confronted an epidemic of gonorrhoea in young girls. The alternative to "toilet seats did it" was admitting that white, middle-class fathers were infecting their daughters. So they built the fomite myth — toilet seats, sponges, linens — and kept it as the primary explanation from the 1890s until about 1944.
 
 Lynn Sacco's *Unspeakable* (2009) traces the medical literature. Once bacteriology made gonorrhoea diagnosable, doctors could see the infection in girls and in their fathers. Rather than conclude incest, they blamed contaminated objects and "unhygienic" mothers. The myth was applied to white middle-class families; poor, immigrant, and Black families were more often accused directly.
 
+The quiet part was said out loud in a 1931 letter. Paul Popenoe, a social hygienist, wrote to the American Social Hygiene Association asking whether "all this talk about innocent infection" was "largely a bugaboo" — in effect, why keep pretending a theory we know is not true? The reply defended the myth. It protected the image of the white middle-class father, and that was the point.
+
 The explanation held until antibiotics made the question less urgent. It is a case study in how a profession can protect itself by protecting the powerful.
 
 *Receipt: Sacco, Unspeakable, Johns Hopkins, 2009.*
-
 ### R26. Freud's seduction theory
 <!-- code: F144 -->
 
-Freud's early theory held that his patients had been sexually abused. He abandoned it in 1897. Whether social pressure caused the abandonment is contested; the "elites threatened him" story is unproven.
+The seduction theory was Freud's first big claim about the origins of neurosis: that his patients' adult symptoms traced back to childhood sexual abuse, usually by a father or an older relative. He built it in the 1890s from case histories of women who came to him with hysteria and described sexual experiences in childhood. In 1896 he presented "The Aetiology of Hysteria" to the Vienna medical society; the reception was cold.
 
-Freud presented the seduction theory in 1896. Within a year he had dropped it, writing to a friend that he no longer believed his patients' accounts. Jeffrey Masson argued in *The Assault on Truth* (1984) that Freud caved to professional pressure. Critics say Freud had genuine scientific doubts and that Masson overstated the case.
+Within a year he had abandoned it. In a letter to Wilhelm Fliess in 1897 he wrote that he no longer believed his patients' accounts. He replaced the seduction theory with the Oedipus complex and the idea of infantile fantasy: the seduction was, in his new view, often a fantasy rather than an event. That shift is one of the most consequential in the history of psychology.
 
-The real story is a debate, not a conspiracy.
+Jeffrey Masson's *The Assault on Truth* (1984) argued that Freud caved to professional pressure and abandoned real evidence of abuse. Masson had been the projects director of the Freud Archives; he was dismissed after presenting his thesis. Critics say Freud had genuine scientific doubts and that Masson overstated the case. The debate is still live: how much of the abandonment was theory, and how much was the desire not to offend the profession.
 
 *Receipt: Masson, The Assault on Truth; critics of Masson.*
 
@@ -279,7 +286,7 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 
 *Receipt: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.*
 
-### R28. Why Jesus is depicted as a white European
+### Where did White Jesus come from?
 <!-- code: F146 -->
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
@@ -290,8 +297,7 @@ The image hardened in the nineteenth and twentieth centuries. Warner Sallman's *
 
 The image is a European self-portrait.
 
-*Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940.
-
+*Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940.*
 ### R29. Pocahontas was kidnapped, held for ransom, and never returned
 <!-- code: F147 -->
 

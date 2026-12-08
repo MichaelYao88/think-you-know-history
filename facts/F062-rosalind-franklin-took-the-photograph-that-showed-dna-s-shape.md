@@ -1,13 +1,14 @@
 ---
 code: F062
 title: Rosalind Franklin took the photograph that showed DNA's shape
-chapter: Chapter 7 — She Did It First
+chapter: Filler
 book: stocking
-order: 62
+order: 63
 tier: A
-theme: myths
+theme: filler
 tags:
-- myths
+- filler
+- system
 sources: Franklin, Nature, 1953; Watson, The Double Helix; Maddox, Rosalind Franklin.
 ---
 

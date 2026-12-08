@@ -3,7 +3,7 @@ code: F041
 title: You don't use only ten percent of your brain
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 41
+order: 42
 tier: A
 theme: myths
 tags:

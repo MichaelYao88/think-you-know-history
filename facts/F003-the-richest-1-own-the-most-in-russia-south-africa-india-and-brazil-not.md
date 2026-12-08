@@ -4,7 +4,7 @@ title: The richest 1% own the most in Russia, South Africa, India, and Brazil â€
   the United States
 chapter: Chapter 1 â€” Rich People Are Weird
 book: stocking
-order: 3
+order: 4
 tier: A
 theme: money
 tags:

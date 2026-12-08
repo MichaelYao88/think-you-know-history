@@ -3,7 +3,7 @@ code: F007
 title: American Airlines sold a lifetime unlimited first-class pass for $250,000
 chapter: Chapter 1 — Rich People Are Weird
 book: stocking
-order: 7
+order: 8
 tier: A
 theme: money
 tags:

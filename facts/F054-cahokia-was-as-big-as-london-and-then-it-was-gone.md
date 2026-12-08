@@ -1,12 +1,13 @@
 ---
 code: F054
 title: Cahokia was as big as London — and then it was gone
-chapter: Chapter 4 — The Ancients Were Stranger
+chapter: Filler
 book: stocking
-order: 54
+order: 55
 tier: A
-theme: ancient
+theme: filler
 tags:
+- filler
 - ancient
 sources: Cahokia Mounds State Historic Site; UNESCO; Timothy Pauketat, Cahokia.
 ---

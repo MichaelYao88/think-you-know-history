@@ -3,7 +3,7 @@ code: F023
 title: The hamburger is German in name and patty, American in sandwich
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 23
+order: 24
 tier: A
 theme: food
 tags:

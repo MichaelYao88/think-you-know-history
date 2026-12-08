@@ -3,7 +3,7 @@ code: F093
 title: FEMA uses the Waffle House Index to judge hurricane damage
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 92
+order: 93
 tier: A
 theme: words
 tags:

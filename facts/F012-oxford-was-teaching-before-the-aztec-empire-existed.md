@@ -3,7 +3,7 @@ code: F012
 title: Oxford was teaching before the Aztec Empire existed
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 12
+order: 13
 tier: A
 theme: ancient
 tags:

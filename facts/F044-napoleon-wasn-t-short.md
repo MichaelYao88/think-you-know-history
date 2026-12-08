@@ -3,7 +3,7 @@ code: F044
 title: Napoleon wasn't short
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 44
+order: 45
 tier: A
 theme: myths
 tags:

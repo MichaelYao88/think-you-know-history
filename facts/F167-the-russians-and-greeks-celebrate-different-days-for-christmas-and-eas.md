@@ -1,9 +1,9 @@
 ---
 code: F167
-title: December 25 is not in the Bible
+title: The Russians and Greeks celebrate different days for Christmas and Easter
 chapter: Part Three — Spare Facts
 book: spare
-order: 164
+order: 165
 tier: A
 theme: belief
 tags:
@@ -15,4 +15,4 @@ The date of Jesus's birth is not given. December 25 was settled centuries later,
 
 One theory ties it to Sol Invictus, the Roman sun god, whose feast was on December 25. Another ties it to Saturnalia, the December festival. A third argues it was calculated from the date of the Annunciation — nine months after March 25. The earliest record of December 25 as Christmas is from the fourth century.
 
-The Orthodox churches that use the Julian calendar still celebrate on January 7.
+The Orthodox churches that use the Julian calendar still celebrate Christmas on January 7. The same calendar split applies to Easter: the Orthodox calculate it using the Julian calendar and the older paschal rules, so it usually falls on a different Sunday from the Western Easter.

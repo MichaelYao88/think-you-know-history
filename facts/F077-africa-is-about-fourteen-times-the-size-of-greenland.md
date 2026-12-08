@@ -3,7 +3,7 @@ code: F077
 title: Africa is about fourteen times the size of Greenland
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 77
+order: 78
 tier: A
 theme: system
 tags:

@@ -1,12 +1,13 @@
 ---
 code: F172
 title: Pearl Harbor compressed and invented its timeline
-chapter: Part One B — Stocking Extras
+chapter: Filler
 book: extras
-order: 169
+order: 170
 tier: A
-theme: media
+theme: filler
 tags:
+- filler
 - media
 sources: Pearl Harbor histories; film production notes.
 ---

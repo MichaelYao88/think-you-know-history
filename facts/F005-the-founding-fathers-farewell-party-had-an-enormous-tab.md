@@ -3,7 +3,7 @@ code: F005
 title: The Founding Fathers' farewell party had an enormous tab
 chapter: Chapter 1 — Rich People Are Weird
 book: stocking
-order: 5
+order: 6
 tier: A
 theme: us-history
 tags:

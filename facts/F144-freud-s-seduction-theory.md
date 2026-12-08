@@ -3,7 +3,7 @@ code: F144
 title: Freud's seduction theory
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 132
+order: 133
 tier: A
 theme: belief
 tags:
@@ -11,8 +11,8 @@ tags:
 sources: Masson, The Assault on Truth; critics of Masson.
 ---
 
-Freud's early theory held that his patients had been sexually abused. He abandoned it in 1897. Whether social pressure caused the abandonment is contested; the "elites threatened him" story is unproven.
+The seduction theory was Freud's first big claim about the origins of neurosis: that his patients' adult symptoms traced back to childhood sexual abuse, usually by a father or an older relative. He built it in the 1890s from case histories of women who came to him with hysteria and described sexual experiences in childhood. In 1896 he presented "The Aetiology of Hysteria" to the Vienna medical society; the reception was cold.
 
-Freud presented the seduction theory in 1896. Within a year he had dropped it, writing to a friend that he no longer believed his patients' accounts. Jeffrey Masson argued in *The Assault on Truth* (1984) that Freud caved to professional pressure. Critics say Freud had genuine scientific doubts and that Masson overstated the case.
+Within a year he had abandoned it. In a letter to Wilhelm Fliess in 1897 he wrote that he no longer believed his patients' accounts. He replaced the seduction theory with the Oedipus complex and the idea of infantile fantasy: the seduction was, in his new view, often a fantasy rather than an event. That shift is one of the most consequential in the history of psychology.
 
-The real story is a debate, not a conspiracy.
+Jeffrey Masson's *The Assault on Truth* (1984) argued that Freud caved to professional pressure and abandoned real evidence of abuse. Masson had been the projects director of the Freud Archives; he was dismissed after presenting his thesis. Critics say Freud had genuine scientific doubts and that Masson overstated the case. The debate is still live: how much of the abandonment was theory, and how much was the desire not to offend the profession.

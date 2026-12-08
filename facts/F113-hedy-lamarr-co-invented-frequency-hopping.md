@@ -3,12 +3,13 @@ code: F113
 title: Hedy Lamarr co-invented frequency hopping
 chapter: Filler, for When You Need It
 book: stocking
-order: 112
+order: 113
 tier: A
 theme: filler
 tags:
 - filler
 - media
+- war
 sources: US Patent 2,292,387.
 ---
 

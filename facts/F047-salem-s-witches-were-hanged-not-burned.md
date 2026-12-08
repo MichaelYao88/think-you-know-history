@@ -3,7 +3,7 @@ code: F047
 title: Salem's witches were hanged, not burned
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 47
+order: 48
 tier: A
 theme: myths
 tags:

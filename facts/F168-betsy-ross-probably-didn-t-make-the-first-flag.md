@@ -3,7 +3,7 @@ code: F168
 title: Betsy Ross probably didn't make the first flag
 chapter: Part Three — Spare Facts
 book: spare
-order: 165
+order: 166
 tier: A
 theme: myths
 tags:

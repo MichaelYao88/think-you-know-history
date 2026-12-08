@@ -1,12 +1,13 @@
 ---
 code: F165
 title: The canon was contested
-chapter: Part Three — Spare Facts
+chapter: Filler
 book: spare
-order: 162
+order: 163
 tier: A
-theme: belief
+theme: filler
 tags:
+- filler
 - belief
 sources: canon history; Athanasius's 367 letter; councils of Hippo and Carthage.
 ---

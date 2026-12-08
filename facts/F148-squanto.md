@@ -3,7 +3,7 @@ code: F148
 title: Squanto
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 136
+order: 137
 tier: A
 theme: myths
 tags:

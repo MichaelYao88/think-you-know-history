@@ -2,7 +2,7 @@
 
 *Cut from the outline for weak payoff, kept in the master so you can decide.*
 
-### X1. The Library of Alexandria did not burn in one fire
+### The Library of Alexandria was destroyed by budget cuts, not a fire
 <!-- code: F169 -->
 
 There was no single catastrophic fire. Its decline was gradual: budget cuts, neglect, the loss of royal patronage, and repeated damage over centuries.
@@ -12,8 +12,7 @@ The library was part of the Mouseion, a research institution attached to the roy
 The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE. By then the institution had been shrinking for centuries. The dramatic story of one fire is a later simplification.
 
 *Receipt: scholarship on the Mouseion and the Serapeum; Plutarch, Caesar; Ammianus Marcellinus.*
-
-### X2. Romans had public toilets
+### The Romans didn't have toilet paper -- they had a public sponge on a stick
 <!-- code: F170 -->
 
 Public latrines, shared sponges on sticks, and sewer systems. The Cloaca Maxima still drains part of Rome.
@@ -23,7 +22,6 @@ The latrines were social: stone benches with holes, no partitions, and running w
 Public latrines were often attached to baths. They were places to meet, gossip, and do business. The Romans had a word for the sponge stick, but not much shame about the setting.
 
 *Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.*
-
 ### X3. The Titanic door could have held both of them
 <!-- code: F171 -->
 

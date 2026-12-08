@@ -3,7 +3,7 @@ code: F154
 title: The Pledge of Allegiance is pretty recent
 chapter: Part Three — Spare Facts
 book: spare
-order: 151
+order: 152
 tier: A
 theme: myths
 tags:

@@ -1,9 +1,9 @@
 ---
 code: F058
-title: '"Elementary, my dear Watson" comes from the screen, not the books'
+title: Sherlock never said 'Elementary, my dear Watson'
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
-order: 58
+order: 59
 tier: A
 theme: belief
 tags:

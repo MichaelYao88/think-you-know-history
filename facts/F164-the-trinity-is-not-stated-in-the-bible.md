@@ -3,7 +3,7 @@ code: F164
 title: The Trinity is not stated in the Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 161
+order: 162
 tier: A
 theme: belief
 tags:

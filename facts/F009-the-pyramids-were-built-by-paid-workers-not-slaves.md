@@ -3,7 +3,7 @@ code: F009
 title: The pyramids were built by paid workers, not slaves
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 9
+order: 10
 tier: A
 theme: ancient
 tags:

@@ -1,9 +1,9 @@
 ---
 code: F024
-title: Ketchup started as a fish sauce
+title: Ketchup is a Chinese word
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 24
+order: 25
 tier: A
 theme: food
 tags:
