@@ -350,3 +350,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Great Pyramid was the tallest human-made structure for roughly 3,800 years (verified); Cleopatra born around 69 BCE (verified; sources give 70/69); Augustus ended the Roman Republic and became emperor in 27 BCE; Cleopatra died three years earlier (widely documented; not separately searched)
 - **Facts removed:** Vague claim that the Great Pyramid was 'older than the Roman Republic would ever be' (replaced with dated comparison)
 - **Flag for author:** Alexandria population: Diodorus's figure of about 300,000 free inhabitants is the usual citation, but modern estimates vary widely (roughly 300,000 up to several hundred thousand or more); author may want to check the wording; 'Tourist guides at Giza in her lifetime' and the pre-Cleopatra graffiti inside the pyramid came from the original draft and were not independently verified; softened to 'sightseers were wandering around Giza' and kept the graffiti line as written; 'The last pharaoh was a Greek' follows the usual convention that Cleopatra VII was the last ruler of Egypt's Ptolemaic line; Ptolemy XV Caesarion was nominally co-ruler and is sometimes cited instead; Cleopatra's 'first of her line to learn Egyptian' rests on Plutarch (Life of Antony 27); this is the standard source but it is a single ancient claim
+
+## 2026-12-08 — Oxford was teaching before the Aztec Empire existed (F012)
+
+*Tone: playful*
+
+- Rewrote the opening and restructured the paragraphs around a comparison with a wry tone, replacing the flat textbook phrasing.
+- Added concrete, playful details (dons copying manuscripts, charging students) and a deadpan line about the comparison.
+- Dropped the 'not X but Y' framing and the abstract closing line in favour of a plainer ending.
+- Expanded the receipt line to name the sources used for the added dates.
+- **Facts added:** Tenochtitlan is traditionally dated to 1325, about 230 years after teaching at Oxford is first recorded.; Oxford's first colleges (University, Balliol, Merton) were established between 1249 and 1264.; Henry II's 1167 ban on English students attending the University of Paris boosted Oxford's growth.; Oxford has no single founding date; 1096 is the earliest evidence of teaching.
+- **Facts removed:** The phrase 'contemporaneous and invisible to one another' was replaced with plainer wording; no factual claim was removed.
+- **Flag for author:** 1096 is the earliest evidence of teaching per Oxford's own history page, not a founding date. The text now says 'sometime before 1096' in the opening; the author may want to confirm that phrasing.; The 1325 founding of Tenochtitlan is the traditional chronology, sourced from oral tradition recorded later. It is stated as 'traditionally dated' in the text.; Sources cited in the receipt were checked by web search, but the author should confirm the Smithsonian and Oxford pages still match the wording.
