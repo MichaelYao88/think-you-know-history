@@ -920,3 +920,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** OED earliest evidence for hunky-dory is 1866, in The Galaxy (George Wakeman, 'Live Metaphors').; 'Hunky' traced to Dutch 'honk' (home/goal in New York children's games).; Anatoly Liberman (University of Minnesota) questioned whether honcho-dori is a street name.
 - **Facts removed:** Claim that the first recorded use is from 1862 (not supported; OED evidence is 1866).
 - **Flag for author:** Original 1862 date conflicts with OED evidence (1866); changed to 1866. Author should confirm.; Sources found also mention a 1864 Civil War letter and 1864 political banner use; not added to keep the piece short, and could be used if the author wants an earlier date.; Sources disagree on whether a Yokohama street called Honcho-dori existed (Wordorigins says yes, Grammarphobia/Liberman doubt the name); article wording avoids asserting either way. Author may want to check.; The 'honcho-dori means main street' gloss from the original was kept as the popular claim; its accuracy is disputed by Liberman.
+
+## 2026-12-08 — Did the atomic bombs end the war? (F071)
+
+*Tone: serious (Subject is the atomic bombings of Hiroshima and Nagasaki, which caused mass civilian death; kept a plainspoken tone with no jokes.)*
+
+- Reworked openings and sentence structure throughout, merging the two Eisenhower passages into one paragraph
+- Replaced vague phrasing with dated specifics (Soviet declaration 8 August, Manchuria invasion next day)
+- Added the Strategic Bombing Survey's actual conclusion and the 15 August broadcast and 2 September signing
+- Replaced stock framing and vague closers with plain prose, kept the core argument and the revisionist-versus-traditional structure
+- **Facts added:** Soviet declaration of war on 8 August 1945 and invasion of Manchuria on 9 August; US Strategic Bombing Survey concluded Japan would likely surrender before 31 December 1945 even without the bombs, Soviet entry or invasion; Hirohito's radio broadcast on 15 August and formal signing aboard USS Missouri on 2 September 1945
+- **Facts removed:** Claim that Eisenhower was 'Supreme Allied Commander in Europe' (his 1945 title was Supreme Commander, Allied Expeditionary Force); Claim that Eisenhower was 'briefed on the bomb' (not verified; removed)
+- **Flag for author:** Eisenhower's Mandate for Change publication year (1963) and the Stimson exchange are from memory; the author should confirm the Stimson recollection against the memoir; Asada Sadao and Richard Frank full names added from memory; confirm; Receipt line was extended with the USSBS 1946 report; confirm the citation details; Bernstein's work is cited without a title or year in the original; not added
