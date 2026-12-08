@@ -213,15 +213,15 @@ That arc, from prosecutor to prince of darkness, is how the ultimate evil found 
 ### R34. Hell developed later
 <!-- code: F141 -->
 
-The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
+Hell as most people picture it, with pitchforks, lakes of fire and a devil in charge of the paperwork, is a late arrival. The Hebrew Bible doesn't have it. Its afterlife is Sheol, a dim, dusty underworld where everyone ends up, saints and scoundrels alike, and nobody seems to be having a good time.
 
-Sheol is a shadowy place where the dead go, good and bad alike. The idea of a place of punishment for the wicked appears in texts like 1 Enoch, Daniel, and 2 Maccabees, and develops further in the New Testament. Gehenna, the valley outside Jerusalem, became a metaphor for it.
+Punishment for the wicked shows up later, in texts such as 1 Enoch, Daniel and 2 Maccabees, and it grows further in the New Testament. The name that eventually stuck, Gehenna, comes from the Valley of Hinnom just outside Jerusalem, a place with a dreadful reputation already in older scripture (2 Kings 23:10 links it to child sacrifice). Writers borrowed its name for the fiery destination, and the rest followed.
 
-The timeline matters: the Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, Persian dualism.
+The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, by Persian dualism. Dante's *Inferno*, written around 1308 to 1320, with its nine circles and sinners sorted by sin, came much later and did a great deal to lock in the picture most of us still carry around.
 
-Say "developed," not "invented."
+So "developed" is the right word. Hell was assembled over several centuries, not handed down whole.
 
-*Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
+*Receipt: 1 Enoch; Daniel 12; 2 Maccabees; 2 Kings 23:10; Dante, Inferno.*
 
 ### R31. "Let he who is without sin" is a later addition
 <!-- code: F142 -->

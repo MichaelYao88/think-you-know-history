@@ -1508,3 +1508,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Shortened sentences and varied rhythm; removed the em dash from the opening
 - **Facts added:** Septuagint translators rendered ha-satan as diabolos ('slanderer'), the source of the English word 'devil' (verified via Wikipedia's Satan article; a separate web search failed with a rate-limit error)
 - **Flag for author:** Persian/Zoroastrian influence is a scholarly hypothesis, not settled; rewritten as 'one possible influence'. Author may want a citation.; Belial as 'a chief of the dark spirits' follows the original wording; not independently re-checked against the Scrolls text.; Receipt line now lists Septuagint as a source for the added fact; author should confirm the source list.
+
+## 2026-12-08 — R34. Hell developed later (F141)
+
+*Tone: playful*
+
+- Reopened with a concrete image of popular hell imagery instead of the flat thesis sentence
+- Recast the Sheol-to-hell timeline as the central surprise and tightened the sentences
+- Replaced the meta line about the word 'invented' with a closing line in plain prose
+- Varied sentence length and kept the same argument, structure and receipt line
+- **Facts added:** Gehenna takes its name from the Valley of Hinnom outside Jerusalem, which 2 Kings 23:10 links to child sacrifice; Dante's Inferno (c. 1308 to 1320) with its nine circles of hell
+- **Flag for author:** Facts added were not checked by web search in this session; they are from well-established sources but the author should confirm the Inferno dates and the 2 Kings 23:10 reference; Persian dualism influence remains a scholarly argument, kept as 'some scholars argue'; Common claim that Gehenna was a garbage dump was left out as weakly documented
