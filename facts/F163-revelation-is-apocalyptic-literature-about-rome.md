@@ -5,9 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 163
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: Revelation scholarship; historical-critical commentaries.
 ---
 

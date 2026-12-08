@@ -5,9 +5,9 @@ chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 58
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 - media
 sources: Conan Doyle, the complete Sherlock Holmes canon; The Return of Sherlock Holmes,
   1929.

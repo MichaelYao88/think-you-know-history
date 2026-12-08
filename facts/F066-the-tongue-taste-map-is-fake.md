@@ -8,7 +8,6 @@ tier: A
 theme: body
 tags:
 - body
-- myths
 sources: Hänig, 1901; Boring, Sensation and Perception in the History of Experimental
   Psychology, 1942; modern taste biology.
 ---

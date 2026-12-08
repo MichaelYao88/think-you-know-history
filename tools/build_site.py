@@ -31,12 +31,12 @@ THEMES = [
      "Myths, corrections, and the version that got edited.",
      ["columbus", "viking", "napoleon", "einstein", "ten percent", "great wall",
       "salem", "let them eat cake", "spanish flu", "iron maiden", "betsy ross",
-      "pledge of allegiance", "national anthem", "in god we trust", "december 25",
-      "trinity", "canon", "original bible", "revelation", "satan", "hell",
-      "monotheistic", "monotheism", "jesus", "pericope", "aisha", "freud",
-      "five senses", "tongue taste map", "vein blood", "testosterone", "tarrare",
-      "shaving", "knuckles", "five-second", "goldfish", "hair and nails",
+      "pledge of allegiance", "national anthem", "in god we trust",
       "pocahontas", "squanto", "cinco de mayo"]),
+    ("belief", "The Machinery of Belief",
+     "How religious ideas formed.",
+     ["december 25", "trinity", "canon", "original bible", "revelation", "satan",
+      "hell", "monotheistic", "monotheism", "jesus", "pericope", "aisha", "freud"]),
     ("media", "The Screen",
      "Movies, quotes, and the lines that were never said.",
      ["argo", "21 whitewashed", "whitewashed", "movie", "film", "hollywood",
@@ -74,9 +74,12 @@ THEMES = [
       "library of alexandria", "first author"]),
     ("system", "The Hidden System",
      "The machinery running underneath.",
-     ["prison population", "cowboys", "liberty bell", "waffle house", "eruv",
-      "oil wells", "armenia", "sterilized flies", "traffic jams", "blue is",
-      "wombats", "serial killer", "sing all the time", "mercator", "greenland"]),
+     ["liberty bell", "waffle house", "eruv", "oil wells", "armenia",
+      "sterilized flies", "traffic jams", "blue is", "wombats",
+      "sing all the time", "mercator", "greenland"]),
+    ("crime", "Crime and Punishment",
+     "Who gets counted, and who gets punished.",
+     ["prison population", "cowboys", "serial killer"]),
     ("us-history", "American History",
      "The American record.",
      ["tulsa", "martin luther king", "confederate monuments", "regime change",
@@ -166,6 +169,31 @@ def assign_themes(f):
     if not matches:
         matches = [("other", "Other", "Uncategorised.")]
     return matches
+
+RELATED_PAIRS = [
+    ("iran, 1953", "oil company became bp"),
+    ("guatemala, 1954", "coup led to a civil war"),
+    ("sultan of brunei", "richest 1%"),
+    ("turkey is the world", "ottoman empire lasted"),
+]
+
+def related_for(f, all_facts):
+    rel = []
+    for g in all_facts:
+        if g["code"] == f["code"]:
+            continue
+        if g["title"].lower() == f["title"].lower():
+            rel.append(g); continue
+        for a, b in RELATED_PAIRS:
+            if a in f["title"].lower() and b in g["title"].lower():
+                rel.append(g); break
+            if b in f["title"].lower() and a in g["title"].lower():
+                rel.append(g); break
+    seen, out = set(), []
+    for g in rel:
+        if g["code"] in seen: continue
+        seen.add(g["code"]); out.append(g)
+    return out
 
 def main():
     if FACTS.exists():
@@ -300,6 +328,10 @@ def build_site(all_facts, collections, tempo):
         body += f'<article>{md(f["body"])}</article>'
         if f["receipt"]:
             body += f'<div class="receipt"><strong>Receipts:</strong> {html.escape(f["receipt"])}</div>'
+        rel = related_for(f, all_facts)
+        if rel:
+            links = " · ".join(f'<a href="{g["slug"]}.html">{g["code"]} {html.escape(g["title"][:50])}</a>' for g in rel)
+            body += f'<div class="receipt"><strong>Related:</strong> {links}</div>'
         prev = all_facts[i-1] if i > 0 else None
         nxt = all_facts[i+1] if i+1 < len(all_facts) else None
         nav = '<div class="pager">'

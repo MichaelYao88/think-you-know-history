@@ -8,7 +8,6 @@ tier: A
 theme: body
 tags:
 - body
-- myths
 sources: standard physiology.
 ---
 

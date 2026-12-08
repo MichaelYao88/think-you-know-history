@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 148
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: 1 Enoch; Daniel 12; 2 Maccabees.
 ---
 

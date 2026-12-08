@@ -5,9 +5,9 @@ chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 90
 tier: A
-theme: system
+theme: crime
 tags:
-- system
+- crime
 sources: Radford/FGCU Report on Serial Killer Statistics, 2026; Nevin, 2007; Reyes,
   2007; James Alan Fox, Northeastern University.
 ---

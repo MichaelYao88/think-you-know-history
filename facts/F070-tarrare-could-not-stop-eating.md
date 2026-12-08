@@ -8,7 +8,6 @@ tier: A
 theme: body
 tags:
 - body
-- myths
 sources: Baron Percy's case report; medical literature on polyphagia.
 ---
 

@@ -8,7 +8,6 @@ tier: A
 theme: body
 tags:
 - body
-- myths
 sources: Orwoll et al., J Clin Endocrinol Metab, 2010 (PMC3050097).
 ---
 

@@ -5,9 +5,9 @@ chapter: Part Three — Spare Facts
 book: spare
 order: 164
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: Nicene and Constantinopolitan creeds.
 ---
 

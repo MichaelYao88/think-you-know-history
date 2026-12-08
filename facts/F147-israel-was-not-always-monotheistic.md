@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 147
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.
 ---
 

@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 146
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: Job 1–2; Zechariah 3; 1 Chronicles 21:1; 1 Enoch; Jubilees; Dead Sea Scrolls.
 ---
 

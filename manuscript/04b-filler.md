@@ -76,11 +76,11 @@ The pleasure boat was a warship. Most luxury is a conversion.
 
 Hughes died in 1976. His will left the estate to the Howard Hughes Medical Institute. Within months, a queue of people appeared claiming to be heirs, including a gas-station owner from Utah who produced a handwritten will.
 
-Hughes was an aviator, filmmaker, and industrialist who became a recluse. He set records flying around the world, ran TWA, and built a reputation for eccentricity. His estate was vast and his affairs were tangled. The institute became one of the largest medical philanthropies in the world.
+Hughes was an aviator, filmmaker, and industrialist who became a recluse. He set a round-the-world flight record in 1938, ran TWA, built the Spruce Goose, and spent his last years in darkened hotel rooms, addicted to codeine. His estate was vast and his affairs were tangled.
 
-The would-be heirs mostly did not.
+The institute became one of the largest medical philanthropies in the world. The would-be heirs mostly did not.
 
-*Receipt: Hughes estate records; contemporaneous reporting.*
+*Receipt: Hughes estate records; contemporaneous reporting; biographies.*
 
 ## Andrew Carnegie gave away about ninety percent of his fortune
 

@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 139
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 sources: Masson, The Assault on Truth; critics of Masson.
 ---
 

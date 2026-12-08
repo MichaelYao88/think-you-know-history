@@ -5,9 +5,9 @@ chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 140
 tier: A
-theme: myths
+theme: belief
 tags:
-- myths
+- belief
 - ancient
 sources: Little, DPhil, Oxford, 2023; Brown, Misquoting Muhammad.
 ---
