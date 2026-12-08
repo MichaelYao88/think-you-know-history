@@ -1116,3 +1116,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Tin Pan Alley was centred on West 28th Street in Manhattan.; The popular account of the name says it mimicked the clatter of cheap upright pianos in publishers' offices.; Music shops employed song pluggers, pianists who demonstrated new songs to sell sheet music; George Gershwin was one.
 - **Facts removed:** No facts removed; the earlier 'Tin Pan Alley (New York's sheet-music publishing district)' gloss was reworded.
 - **Flag for author:** The origin of the name 'Tin Pan Alley' is disputed. The Wikipedia article gives the piano-clatter story as the most popular account but notes conflicting versions (Monroe Rosenfeld vs. the Harry von Tilzer anecdote). The text presents it as the usual account; the author may want to check wording.; Web search was rate-limited (429), so the facts were checked via the Wikipedia article only, not a second source.; Length rose to about 1.5x the original (about 2,400 characters now), within the 70% guideline but close to it; the author may want to trim.
+
+## 2026-12-08 — FEMA uses the Waffle House Index to judge hurricane damage (F093)
+
+*Tone: playful*
+
+- Reopened with a conversational hook and recast the green/yellow/red levels as plain sentences
+- Rewrote the origin paragraph around Fugate's 2004 coinage and his later FEMA role, with a wry note on the 24/7 chain
+- Added Katrina (Dellinger, 2006) and Joplin (2011) examples as context for how the index spread
+- Kept the heading, code comment, video line and verdict; expanded the receipt to name the sources used
+- **Facts added:** Fugate coined the index in August 2004 after Hurricane Charley, while heading Florida's Division of Emergency Management; Matt Dellinger's 2006 Oxford American piece used Waffle Houses to map Hurricane Katrina damage; Two Waffle Houses in Joplin, Missouri stayed open after the May 2011 tornado
+- **Flag for author:** Facts were checked against the Wikipedia article on the Waffle House Index (which cites the original sources); the web search tool was rate-limited, so the primary sources were not opened directly.; The 'Video: Sam O'Nella Academy, ~14M views' line was kept from the original; the view count and 'Verdict: true' were not verified and may be out of date.; Fugate's later FEMA leadership (2009 to 2017) is stated from general knowledge, not from the fetched page; the author may want to confirm the dates.
