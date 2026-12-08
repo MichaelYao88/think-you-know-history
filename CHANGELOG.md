@@ -760,3 +760,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** The 'Crooked Man' (1893) exchange is the closest Doyle comes: 'Elementary,' said he; P. G. Wodehouse used the phrase in Psmith, Journalist, serialized 1909-1910, before the 1929 film; The Rathbone and Bruce films were Universal releases from 1939 to 1946
 - **Facts removed:** Removed the claim that the 1929 film was the first appearance of the exact phrase; Removed the 1930s-40s radio versions claim, which I did not verify
 - **Flag for author:** Radio versions of the Rathbone-Bruce series were not verified and were dropped; the author may restore them if confirmed; William Gillette's 1899 stage play is often credited with the line, but sources disagree on whether it appears in any published script, so it was left out; A 1922 Agatha Christie use was seen only in a secondary source and was left out; The 1929 film's closing dialogue is quoted from Quote Investigator and Snopes, which may differ slightly from the print script
+
+## 2026-12-08 — Beam Me Up Scotty (F059)
+
+*Tone: playful*
+
+- Reopened with a punchier deadpan line and added a 'Nobody on the bridge ever said it' joke
+- Rewrote the transporter paragraph as a budget-fix story with a wry aside about the sparkle effect
+- Replaced the stiff 'production solution' framing with Roddenberry's own rationale
+- Trimmed AI-style phrasing; no em dashes or meta commentary
+- **Facts added:** Roddenberry said the budget could not cover landing the ship, so the transporter was conceived to beam the crew down (The Making of Star Trek, 1968); The exact phrase 'Beam me up, Scotty' was in print by the mid-1970s (earliest found: Aeronautical Journal 1975, Houston Chronicle 1976); The transporter sparkle was a sprinkle of aluminum powder filmed against black and faded in and out
+- **Flag for author:** Aluminum powder detail comes from secondary sources (Wordorigins, Shapiro, WhatCulture) that differ slightly on the powder type (some say aluminum perchlorate); author should check before print; The 'page two' detail is from Roddenberry's quoted remark as reported in The Making of Star Trek; verified via secondary quotation only
