@@ -10,6 +10,7 @@ Typography:
 from __future__ import annotations
 
 import html
+import json
 import re
 import shutil
 import subprocess
@@ -116,7 +117,7 @@ def ensure_fonts() -> str:
     return text
 
 
-def fact_html(code: str, fact: dict, number: int, total: int) -> str:
+def fact_html(code: str, fact: dict, number: int, total: int, new_page: bool = False) -> str:
     meta = fact["meta"]
     title = html.escape(str(meta.get("title", code)))
     sources = html.escape(str(meta.get("sources", "")).strip())
@@ -129,8 +130,9 @@ def fact_html(code: str, fact: dict, number: int, total: int) -> str:
         if sources
         else ""
     )
+    cls = "fact new-page" if new_page else "fact"
     return f"""
-<section class="fact" id="{code}">
+<section class="{cls}" id="{code}">
   <div class="fact-number">{code}</div>
   <h1 class="fact-title">{title}</h1>
   <div class="fact-body">{body_html}</div>
@@ -139,7 +141,13 @@ def fact_html(code: str, fact: dict, number: int, total: int) -> str:
 """
 
 
-def build_html(order: list[str], facts: dict[str, dict], font_css: str) -> str:
+def build_html(
+    order: list[str],
+    facts: dict[str, dict],
+    font_css: str,
+    page_break_before: set[str] | None = None,
+) -> str:
+    page_break_before = page_break_before or set()
     toc = []
     sections = []
     for i, code in enumerate(order, 1):
@@ -148,8 +156,10 @@ def build_html(order: list[str], facts: dict[str, dict], font_css: str) -> str:
         toc.append(
             f'<li><a href="#{code}"><span class="toc-code">{code}</span> {title}</a></li>'
         )
-        sections.append(fact_html(code, fact, i, len(order)))
-        if i != len(order):
+        sections.append(
+            fact_html(code, fact, i, len(order), new_page=code in page_break_before)
+        )
+        if i != len(order) and order[i] not in page_break_before:
             sections.append('<div class="divider"><span>❧</span></div>')
 
     toc_html = "\n".join(toc)
@@ -270,6 +280,9 @@ a {{ color: inherit; text-decoration: none; }}
 }}
 .fact {{
   margin: 0;
+}}
+.fact.new-page {{
+  break-before: page;
 }}
 .fact-number {{
   font-family: 'Abril Fatface', Georgia, serif;
@@ -422,6 +435,120 @@ a {{ color: inherit; text-decoration: none; }}
 """
 
 
+MEASURE_SCRIPT = """
+<script>
+(async function () {
+  try {
+    if (document.fonts && document.fonts.ready) {
+      await document.fonts.ready;
+    }
+    await Promise.all(Array.from(document.images).map(function (img) {
+      return img.complete ? Promise.resolve() : new Promise(function (resolve) {
+        img.onload = resolve;
+        img.onerror = resolve;
+      });
+    }));
+    var facts = Array.from(document.querySelectorAll('.fact')).map(function (f) {
+      return { id: f.id, h: f.getBoundingClientRect().height };
+    });
+    var d = document.querySelector('.divider');
+    var cs = getComputedStyle(d);
+    var divider = d.getBoundingClientRect().height
+      + parseFloat(cs.marginTop)
+      + parseFloat(cs.marginBottom);
+    document.body.setAttribute('data-measure', JSON.stringify({
+      facts: facts,
+      divider: divider,
+      width: innerWidth
+    }));
+  } catch (err) {
+    document.body.setAttribute('data-measure-error', String(err));
+  }
+})();
+</script>
+"""
+
+PAGE_CONTENT_HEIGHT = 930.0  # A4 content is ~949px; keep a small safety margin.
+
+
+def measure_layout(print_html: Path, url: str, profile: Path) -> tuple[dict[str, float], float]:
+    """Measure each fact at the exact print content width."""
+    measure_html = print_html.with_name("book-measure.html")
+    source = print_html.read_text(encoding="utf-8")
+    measure_html.write_text(
+        source.replace("</body>", MEASURE_SCRIPT + "</body>"), encoding="utf-8"
+    )
+    measure_url = url.replace(print_html.name, measure_html.name)
+    cmd = [
+        str(chrome_path()),
+        "--headless=new",
+        "--disable-gpu",
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--window-size=653,1200",
+        "--force-device-scale-factor=1",
+        "--virtual-time-budget=20000",
+        f"--user-data-dir={profile}",
+        "--dump-dom",
+        measure_url,
+    ]
+    try:
+        proc = subprocess.run(
+            cmd, check=True, capture_output=True, text=True, encoding="utf-8", timeout=120
+        )
+    finally:
+        measure_html.unlink(missing_ok=True)
+
+    m = re.search(r'data-measure="([^"]*)"', proc.stdout)
+    if not m:
+        err = re.search(r'data-measure-error="([^"]*)"', proc.stdout)
+        raise SystemExit(f"Could not measure layout. {html.unescape(err.group(1)) if err else proc.stderr[-1000:]}")
+    data = json.loads(html.unescape(m.group(1)))
+    heights = {row["id"]: float(row["h"]) for row in data["facts"]}
+    print(
+        f"measured {len(heights)} facts at {data['width']}px; "
+        f"divider {data['divider']:.1f}px"
+    )
+    return heights, float(data["divider"])
+
+
+def paginate(
+    order: list[str],
+    heights: dict[str, float],
+    divider_h: float,
+    page_h: float = PAGE_CONTENT_HEIGHT,
+) -> set[str]:
+    """Start a new page when less than half the page would remain.
+
+    If the next fact still fits in the top half, keep it on the same page
+    with a divider. If less than half a page remains, omit the divider and
+    start the next fact at the top of a fresh page.
+    """
+    breaks: set[str] = set()
+    used = 0.0
+    for i, code in enumerate(order):
+        h = heights[code]
+        if i > 0:
+            remaining = page_h - used
+            must_break = remaining < page_h * 0.5
+            if used > 0 and h + divider_h > remaining:
+                must_break = True
+            if must_break:
+                breaks.add(code)
+                used = 0.0
+            elif used > 0:
+                used += divider_h
+
+        if h > page_h:
+            used = h % page_h
+            if used == 0:
+                used = page_h
+        else:
+            used += h
+
+    return breaks
+
+
 def chrome_path() -> Path:
     for p in CHROME_PATHS:
         if p.exists():
@@ -449,19 +576,27 @@ def main() -> None:
     url = f"http://127.0.0.1:{port}/books/{print_html.name}"
 
     profile = Path(tempfile.mkdtemp(prefix="book-pdf-"))
-    cmd = [
-        str(chrome_path()),
-        "--headless=new",
-        "--disable-gpu",
-        "--no-sandbox",
-        "--no-pdf-header-footer",
-        "--run-all-compositor-stages-before-draw",
-        "--virtual-time-budget=20000",
-        f"--user-data-dir={profile}",
-        f"--print-to-pdf={OUT_PDF}",
-        url,
-    ]
     try:
+        heights, divider_h = measure_layout(print_html, url, profile)
+        breaks = paginate(order, heights, divider_h)
+        print(f"page breaks before {len(breaks)} facts")
+        print_html.write_text(
+            build_html(order, facts, font_css, page_break_before=breaks),
+            encoding="utf-8",
+        )
+
+        cmd = [
+            str(chrome_path()),
+            "--headless=new",
+            "--disable-gpu",
+            "--no-sandbox",
+            "--no-pdf-header-footer",
+            "--run-all-compositor-stages-before-draw",
+            "--virtual-time-budget=20000",
+            f"--user-data-dir={profile}",
+            f"--print-to-pdf={OUT_PDF}",
+            url,
+        ]
         print("printing", url)
         subprocess.run(cmd, check=True, timeout=240)
     finally:
