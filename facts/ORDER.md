@@ -1,12 +1,12 @@
 # Suggested order
 
-1. F191 — Forks were invented in China.
-2. F198 — Why does the fork have four tines? Not three or five?
-3. F192 — Real men don't use forks
-4. F197 — Italians used to eat spaghetti with their hands
-5. F188 — Having kids makes you less happy... in some ways
-6. F162 — China's population is projected to roughly halve by 2100
-7. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
+1. F188 — Having kids makes you less happy... in some ways
+2. F162 — China's population is projected to roughly halve by 2100
+3. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
+4. F191 — Forks were invented in China.
+5. F198 — Why does the fork have four tines? Not three or five?
+6. F192 — Real men don't use forks
+7. F197 — Italians used to eat spaghetti with their hands
 8. F080 — Australia has the highest gambling losses per person
 9. F159 — Australia has the highest cocaine use in the world
 10. F158 — Canada has the highest cannabis use in the world
