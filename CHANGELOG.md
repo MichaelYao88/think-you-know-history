@@ -257,3 +257,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Gold price in Cairo fell from 25 to under 22 dirhams per mithqal (about 12 percent) and stayed low for roughly twelve years after the 1324 hajj (al-Umari).; Musa ran out of money on the journey home and borrowed from Cairo merchants; several lenders were never fully repaid (al-Umari, Ibn al-Dawadari, Ibn Khaldun).; Historian Warren Schultz argues the price dip was within normal fluctuations for Mamluk Egypt.
 - **Facts removed:** 'The market reportedly collapsed for years' replaced with the specific, sourced price drop, since 'collapse' overstates the evidence.
 - **Flag for author:** Musa's gold total (often given as about 18 tons, with dollar equivalents) rests on a single chain of sources and historians dispute converting it to modern money; left out.; The 'thousands of people' caravan size is retained from the original and not independently checked; the author may want to confirm the figure or give a range.; Receipt line now cites Levtzion and Hopkins (1981) and Ibn al-Dawadari as sources for the added facts; confirm the author is comfortable with these citations.
+
+## 2026-12-08 — George Washington ran one of America's biggest whiskey distilleries (F006)
+
+*Tone: serious (Subject involves slavery and enslaved labor, so the tone is plain and respectful with no jokes.)*
+
+- Rewrote the opening to lead with the 1799 output and the scale of the operation.
+- Named the Scottish manager James Anderson, his son John, and the 1797 start on Anderson's advice.
+- Reworked the will sentence to say the will freed only people Washington owned outright, after Martha's death.
+- Dropped the unverified 'closed soon after' claim and tightened the closing sentence.
+- **Facts added:** Anderson, a Scottish farm manager and experienced distiller, proposed the distillery; he ran it with his son John.; Distillery was operating by spring 1798; 1799 output was about 10,942 gallons (rounded to nearly 11,000).; Will freed only the people Washington owned outright, with freedom coming after Martha Washington's death.
+- **Facts removed:** 'The distillery closed soon after' Washington's death; I could not verify this, so it was removed.
+- **Flag for author:** Author should confirm the distillery's post-1799 history; the original 'closed soon after' claim was not verified and was removed.; Enslaved workers are named in the sources (Hanson, Peter, Nat, Daniel, James, Timothy); the article gives only the count of six, which the author may wish to expand on.; Receipt line was extended to cite the Mount Vernon Digital Encyclopedia article, which I checked; the author should confirm it fits the book's sourcing style.
