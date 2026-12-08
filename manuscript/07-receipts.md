@@ -7,21 +7,21 @@
 ### R5. India produced about a quarter of the world economy in 1700
 <!-- code: F118 -->
 
-By Angus Maddison's estimates, India accounted for roughly 23% of world output in 1700 and about 4% by 1950, after two centuries of British rule.
+Angus Maddison's estimates put India at roughly 23% of world output in 1700. By 1950 that share had shrunk to about 4%, after two centuries of British rule.
 
-In 1700 India was the world's largest textile producer. Indian cotton cloth — muslin, calico, chintz — was sold from the Red Sea to Japan. Dhaka muslin was so fine that travellers called it "woven air." The country also made silk, high-carbon wootz steel, saltpetre, indigo, and ships. Surat and Masulipatnam were major ports. Bengal was the richest province in the Mughal Empire.
+In 1700 India was the world's largest textile producer. Its cotton cloth, including muslin, calico and chintz, was sold from the Red Sea to Japan. Dhaka muslin was so fine that travellers called it "woven air." India also made silk, high-carbon wootz steel, saltpetre, indigo and ships, and ports such as Surat and Masulipatnam did a brisk trade. Bengal was the richest province of the Mughal Empire.
 
-The East India Company was founded in 1600 largely to get Indian cloth. For a century and a half, Europe bought Indian goods and paid for them in silver.
+The East India Company received its royal charter from Elizabeth I on 31 December 1600, largely to get its hands on Indian cloth. For roughly a century and a half, European buyers paid for those goods mostly in silver.
 
-Then the relationship reversed. The Battle of Plassey in 1757 gave the Company control of Bengal. It took the revenue, monopolised trade, and used Indian taxes to buy Indian goods. The Industrial Revolution gave Britain machine-made cloth. Britain protected its own market and, in India, imposed duties on Indian cloth while letting British cloth in. Indian weavers were undersold and put out of work. India was converted from a manufacturer into a supplier of raw cotton and a market for British goods.
+The balance then tipped the other way. After the Battle of Plassey on 23 June 1757, where Robert Clive's Company troops defeated the forces of the Bengal nawab, the Company effectively ran Bengal. It collected the revenue, monopolised trade and spent Indian tax money on Indian goods. Meanwhile, Britain's factories were turning out machine-made cloth. Britain protected its own market by taxing Indian cloth while British cloth came in with far less resistance. Indian weavers were undersold and lost their livelihoods, and India went from being a manufacturer to a supplier of raw cotton and a buyer of British goods.
 
-The drain was financial as well as industrial. Dadabhai Naoroji estimated that Britain extracted a large share of India's income through "home charges," pensions, and profits. Famines followed: Bengal in 1770 killed perhaps ten million people; there were major famines in 1876–78, 1896–97, and 1943. Railways and irrigation were built, but for extraction and administration, not balanced development.
+The drain was financial as well as industrial. Dadabhai Naoroji argued that Britain took a large share of India's income through "home charges," pensions and profits. Famine followed. The Bengal famine of 1770 is thought to have killed perhaps ten million people. Major famines struck again in 1876–78, 1896–97 and 1943. Estimates for the 1943 Bengal famine run from about 1.5 million deaths to around 3 million, depending on the method used. Railways and irrigation were built, but mainly to serve extraction and administration, not balanced development.
 
-By 1950, India's share of world output was about 4%.
+By 1950, India's share of world output had fallen to about 4%.
 
-The Maddison estimates are contested, but the direction of the change is not.
+Maddison's figures are debated in their details, but historians broadly agree on the direction of the change.
 
-*Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company.*
+*Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company; Famine Inquiry Commission, Report on Bengal (1945).*
 
 
 ## Part II — Coups and Client States
