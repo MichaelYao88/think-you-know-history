@@ -37,6 +37,9 @@ FILLER_CODES = {
 # Extra theme tags for facts that are clearly war-related but fall outside the
 # war chapter's keyword net.
 BOOK_ORDER = [
+    "F191",
+    "F192",
+    "F197",
     "F188",
     "F162",
     "F163",
@@ -64,7 +67,7 @@ BOOK_ORDER = [
     "F033",
     "F031",
     "F008",
-    "F187",
+    "F196",
     "F009",
     "F010",
     "F011",
@@ -91,6 +94,7 @@ BOOK_ORDER = [
     "F187",
     "F194",
     "F195",
+    "F193",
     "F041",
     "F042",
     "F043",
@@ -98,7 +102,6 @@ BOOK_ORDER = [
     "F047",
     "F049",
     "F055",
-    "F193",
     "F056",
     "F058",
     "F059",
@@ -177,11 +180,18 @@ BOOK_ORDER = [
 ]
 
 THEME_OVERRIDES = {
-    "F007": "money",  # AAirpass story is about money, not food/words
-    "F188": "system", # China poverty comparison
-    "F189": "body",   # happiness/parenthood
-    "F190": "money",  # wealth inequality
-    "F191": "money",  # wealth growth
+    "F007": "money",  # AAirpass story
+    "F186": "system", # China poverty comparison
+    "F187": "ancient",# deep human history
+    "F188": "body",   # happiness/parenthood
+    "F189": "money",  # wealth inequality
+    "F190": "money",  # wealth growth
+    "F191": "words",  # forks invented in China
+    "F192": "words",  # fork manners
+    "F193": "ancient",# wool dog
+    "F194": "ancient",# farming wheat
+    "F195": "ancient",# founder crops
+    "F197": "food",   # spaghetti by hand
 }
 
 TAG_EXTRAS = {
@@ -458,6 +468,7 @@ def main():
         ("billionaires", "Billionaires", lambda f: any(k in f["title"] for k in ["Buffett", "Sultan of Brunei", "Mansa Musa", "richest 1%"])),
         ("egypt", "Ancient Egypt", lambda f: "Egypt" in f["chapter"] or "Egypt" in f["title"] or "pyramid" in f["title"].lower() or "Cleopatra" in f["title"]),
         ("food-origins", "Food Origins", lambda f: any(k in f["title"].lower() for k in ["fortune cookie", "orange chicken", "mongolian beef", "hamburger", "tea", "coffee", "hawaiian pizza"])),
+        ("fork", "The Fork", lambda f: f["code"] in {"F191", "F192", "F197"}),
     ]
     special_cols = []
     for slug, title, pred in specials:
@@ -569,6 +580,9 @@ def build_site(all_facts, collections, tempo):
     charts_src = ROOT / "assets" / "charts"
     if charts_src.exists():
         shutil.copytree(charts_src, DOCS / "assets" / "charts")
+    images_src = ROOT / "assets" / "images"
+    if images_src.exists():
+        shutil.copytree(images_src, DOCS / "assets" / "images")
 
     for i, f in enumerate(all_facts):
         tags = " ".join(f'<a class="tag" href="../collections/theme-{t}.html">{html.escape(t)}</a>' for t in f["tags"])
@@ -709,6 +723,7 @@ main.wrap{max-width:1120px}
     body += '<h2>Reading paths</h2><div class="grid">'
     body += f'<a class="card" href="book.html"><span class="t">The Light Book</span><span class="c">{len(light)} facts in reading order</span></a>'
     body += f'<a class="card" href="final-book.html"><span class="t">Final Book</span><span class="c">{len(light)} facts, arrow-key reading</span></a>'
+    body += '<a class="card" href="collections/fork.html"><span class="t">The Fork</span><span class="c">3 facts</span></a>'
     body += '<a class="card" href="tempo.html"><span class="t">Tempo</span><span class="c">long / short alternation</span></a>'
     body += '<a class="card" href="collections/buffett.html"><span class="t">Warren Buffett</span><span class="c">collection</span></a>'
     body += '<a class="card" href="collections/egypt.html"><span class="t">Ancient Egypt</span><span class="c">collection</span></a>'

@@ -1,5 +1,5 @@
 ---
-code: F191
+code: F190
 title: The richest American's wealth grew about five times faster than the median
   household's
 chapter: Part Three — Spare Facts
