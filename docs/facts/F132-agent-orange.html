@@ -6,6 +6,20 @@
 <nav><a href="../index.html">Themes</a><a href="../tempo.html">Tempo</a><a href="../index.html#all">All facts</a><a href="../collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap"><div class="meta"><span class="code">F132</span></div><h1>Agent Orange</h1><div style="margin-bottom:24px"><a class="tag" href="../collections/theme-war.html">war</a></div><article><p>The US military sprayed an estimated 19 million gallons of herbicides over South Vietnam to destroy crops and jungle cover. Vietnam's Red Cross estimates that up to a million people have disabilities or health problems linked to it.</p>
 <p>The spraying was part of Operation Ranch Hand, which ran from 1961 to 1971. The herbicide was contaminated with dioxin, which persists in soil and in the food chain. Vietnamese and US veterans have both claimed health effects; the US has paid some veterans and cleaned up some sites, but the civilian claims remain contested.</p>
-<p>The Red Cross estimate is a range, not a body count. The science on dioxin and disease is strong; the politics of compensation is not.</p></article><div class="receipt"><strong>Receipts:</strong> US military records; Vietnam Red Cross.</div><div class="pager"><a href="F131-kill-everyone-over-ten.html">← F131 &quot;Kill everyone over ten&quot;</a><a href="F133-tiger-force-and-the-winter-soldier-hearings.html" style="text-align:right">F133 Tiger Force and the Winter Soldier hearings →</a></div></main>
+<p>The Red Cross estimate is a range, not a body count. The science on dioxin and disease is strong; the politics of compensation is not.</p></article><div class="receipt"><strong>Receipts:</strong> US military records; Vietnam Red Cross.</div><div class="pager"><a rel="prev" href="F131-kill-everyone-over-ten.html">← F131 &quot;Kill everyone over ten&quot;</a><a rel="next" href="F133-tiger-force-and-the-winter-soldier-hearings.html" style="text-align:right">F133 Tiger Force and the Winter Soldier hearings →</a></div><p class="hint"><kbd>←</kbd> <kbd>→</kbd> to page</p></main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
+
+<script>
+document.addEventListener('keydown', function (e) {
+  if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (e.key === 'ArrowLeft') {
+    var a = document.querySelector('a[rel="prev"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+  if (e.key === 'ArrowRight') {
+    var a = document.querySelector('a[rel="next"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+});
+</script>
 </body></html>

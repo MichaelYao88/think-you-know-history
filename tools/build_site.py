@@ -301,15 +301,7 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 48px;colo
 .lede{font-size:19px;color:var(--muted);max-width:620px}
 """
 
-def page(title, body, root=".", desc=""):
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
-<link rel="stylesheet" href="{root}/style.css"></head><body>
-<header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
-<nav><a href="{root}/index.html">Themes</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
-<main class="wrap">{body}</main>
-<footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
+NAV_SCRIPT = """
 <script>
 document.addEventListener('keydown', function (e) {
   if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
@@ -323,7 +315,18 @@ document.addEventListener('keydown', function (e) {
   }
 });
 </script>
-</body></html>"""
+"""
+
+def page(title, body, root=".", desc=""):
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
+<link rel="stylesheet" href="{root}/style.css"></head><body>
+<header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
+<nav><a href="{root}/index.html">Themes</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
+<main class="wrap">{body}</main>
+<footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
+""" + NAV_SCRIPT + "</body></html>"
 
 def build_site(all_facts, collections, tempo):
     if DOCS.exists(): shutil.rmtree(DOCS)

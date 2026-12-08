@@ -21,8 +21,10 @@ article p{font-size:18px}
 article img{max-width:100%;height:auto;display:block;margin:28px auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .receipt{margin:36px 0 0;padding:16px 18px;background:var(--panel);border-left:3px solid var(--accent);font-size:14px;color:var(--muted)}
 .receipt strong{color:var(--ink)}
-.pager{display:flex;justify-content:space-between;gap:16px;margin:48px 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:48px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
 .pager a{max-width:46%}
+.hint{color:var(--muted);font-size:12px;text-align:center;margin:12px 0 0;letter-spacing:.04em}
+kbd{font-family:ui-monospace,Consolas,monospace;font-size:11px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:1px 5px;background:var(--panel)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:18px 0 8px}
 .card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
 .card:hover{border-color:var(--accent)}

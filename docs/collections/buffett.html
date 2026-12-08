@@ -6,4 +6,18 @@
 <nav><a href="../index.html">Themes</a><a href="../tempo.html">Tempo</a><a href="../index.html#all">All facts</a><a href="../collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap"><div class="meta"><span class="badge">Collection</span></div><h1>Warren Buffett</h1><p class="lede">2 facts.</p><ul class="list"><li><span class="c">F001</span><a href="../facts/F001-warren-buffett-died-in-december-2026-still-in-the-house-he-bought-in-1.html">Warren Buffett died in December 2026, still in the house he bought in 1958</a></li><li><span class="c">F002</span><a href="../facts/F002-buffett-was-worth-a-few-hundred-million-at-fifty-and-about-157-billion.html">Buffett was worth a few hundred million at fifty, and about $157 billion at death</a></li></ul></main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
+
+<script>
+document.addEventListener('keydown', function (e) {
+  if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (e.key === 'ArrowLeft') {
+    var a = document.querySelector('a[rel="prev"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+  if (e.key === 'ArrowRight') {
+    var a = document.querySelector('a[rel="next"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+});
+</script>
 </body></html>
