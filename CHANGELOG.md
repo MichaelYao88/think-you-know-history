@@ -1404,3 +1404,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Allende won a plurality in the September 1970 election (CIA and National Security Archive documents); Helms notes were declassified in 1975 (National Security Archive); The CIA funded opposition parties, newspapers and strikes (Britannica); Estadio Chile is now named Estadio Víctor Jara; Jara's case: a 2018 court ruling convicted retired officers; a suspect was deported from the US in 2023 (Chilean press)
 - **Facts removed:** Removed the claim that the autopsy-based '44 times' was a flat exact count; now 'at least 44'
 - **Flag for author:** Sources disagree on the day Jara was killed (15 or 16 September 1973); the article avoids giving a day; The rifle-butt detail is only partly confirmed (a rifle-butt blow on arrival); the article now says he was beaten and his hands were targeted, per survivor testimony. Please check the original wording; The 2018 ruling and 2023 deportation come from Spanish-language press; the author should confirm the details; The 'more than 3,000 killed or disappeared' and 'tens of thousands tortured' figures are the commission counts as commonly cited; retained from the original
+
+## 2026-12-08 — R15. The top 3 leaders that stole the most money all have one thing in common (F129)
+
+*Tone: serious (The article covers the 1965-66 anti-communist killings in Indonesia and Marcos's martial-law rule, so it is kept straight and plainspoken with no jokes.)*
+
+- Reordered the opening so the US link leads, and restructured the Washington paragraph around each leader's rise
+- Replaced the hedged estimate notes with plain stated ranges for the wealth figures and the 1965-66 death toll
+- Removed the 'estimates vary widely' commentary from the receipt and updated the receipt sources
+- Kept the closing Cold War argument and the original paragraph layout
+- **Facts added:** Lumumba, the Congo's elected prime minister, was killed in 1961 with Belgian complicity; Death toll of the 1965-66 Indonesian killings generally put at about 500,000, with some estimates up to a million (checked via HRW 2017 and historical sources); Marcos fled to Hawaii in 1986 after a popular uprising
+- **Facts removed:** Commentary on estimate variability in the receipt line
+- **Flag for author:** Lumumba's 1961 killing and Belgian complicity, and Marcos's 1986 flight to Hawaii, come from general knowledge and were not checked by search in this session; please confirm.; The wealth estimates for Marcos, Mobutu and Suharto were carried over from the draft and were not re-verified; Transparency International is cited for them in the receipt.; The Indonesian death toll range (about 500,000, possibly up to 1 million) is a historians' consensus range; the 100,000 low estimates are not mentioned.

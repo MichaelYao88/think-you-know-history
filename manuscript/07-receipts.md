@@ -87,15 +87,15 @@ The matching date is an accident of the calendar. The memories it stirs in Chile
 ### R15. The top 3 leaders that stole the most money all have one thing in common
 <!-- code: F129 -->
 
-Marcos, Mobutu, and Suharto are consistently at the top of lists of leaders who stole the most. All three were US-backed.
+Marcos, Mobutu and Suharto regularly top the lists of leaders who stole the most. All three were backed by the United States.
 
-Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire, and Suharto of Indonesia each presided over systems of patronage and plunder. Estimates vary wildly: Marcos is often put at $5–10 billion, Mobutu at around $5 billion, Suharto at $15–35 billion.
+Ferdinand Marcos of the Philippines, Mobutu Sese Seko of Zaire and Suharto of Indonesia each ran a system built on patronage and plunder. Estimates of what they took vary widely. Marcos is often put at $5 to 10 billion, Mobutu at about $5 billion, and Suharto at $15 to 35 billion.
 
-The common thread is Washington. Mobutu came to power in a 1965 coup with CIA backing, after the US had helped remove Patrice Lumumba. Suharto took power in 1965–66 in an anti-communist purge that the US backed; the US Embassy supplied lists of Communist Party members to the Indonesian military. Marcos was elected in 1965, declared martial law in 1972, and kept US support until 1986.
+Washington is the thread that connects them. Mobutu took power in a 1965 coup with CIA backing, after the US had helped remove Patrice Lumumba, the Congo's elected prime minister, who was killed in 1961 with Belgian complicity. Suharto took power in 1965 and 1966 through an anti-communist purge the US backed. The US Embassy supplied the Indonesian military with lists of Communist Party members. Historians generally put the number killed in those months at about 500,000, and some estimates run as high as a million. Marcos won election in 1965, declared martial law in 1972 and kept US support until 1986, when he fled to Hawaii after a popular uprising.
 
 In each case, Cold War loyalty mattered more than democracy. The theft was tolerated because the regime was on the right side of the Cold War.
 
-*Receipt: Transparency International; declassified US Embassy cables on Indonesia, 2017; US congressional records on the Philippines; estimates vary widely.*
+*Receipt: Transparency International; declassified US Embassy cables on Indonesia, 2017; Human Rights Watch, 2017; US congressional records on the Philippines.*
 
 ## Part III — War and What It Leaves
 
