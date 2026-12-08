@@ -175,3 +175,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Buffett and Susan had three children: Susie, Howard and Peter; Susan moved to San Francisco in 1977 to pursue a singing career; Buffett and Astrid married in a 15-minute civil ceremony at Susie's Omaha home on his 76th birthday (August 30, 2006)
 - **Facts removed:** Replaced 'Susan' with 'Susie' in the Christmas card signature (the family name used in the reported card)
 - **Flag for author:** Christmas card signature: the original said 'Susan'; NYT and Guardian reporting cites 'Warren, Susie and Astrid'. Verify which spelling the author wants.; Wedding date: TODAY gives August 20; Firstpost, Tempo and Observer give August 30 (Buffett's birthday). I used August 30.; Astrid's move-in date varies by source (around 1978 vs. within a year of meeting). Not stated in the text.; Susan's stroke death in 2004 is widely reported but the original's 'died' was kept; cause added as 'stroke' per TODAY and Firstpost.; Not added (unverified or single-source): the 26-weekend visits during Susan's 2003 oral cancer, Astrid's birthplace and family history.
+
+## 2026-12-08 — Warren Buffett earned 99.9% of his wealth after age 50. (F002)
+
+*Tone: playful*
+
+- Rewrote the opening and the middle as a storyteller's narrative with dry asides (the Omaha house, the dying mill, 'slow right up until it isn't')
+- Cut em dashes and replaced the Graham and partnership detail with a clearer chronological sequence
+- Replaced the terse investment list with a short account of how the big bets came after 50
+- **Facts added:** Graham-Newman turned Buffett down in 1951; he worked at his father's brokerage and Graham hired him in 1954 (Encyclopedia of the Great Plains); Berkshire Hathaway was a New Bedford, Massachusetts textile mill that Buffett took control of in 1965; The Buffett Partnership started with $100 of Buffett's own money plus $105,000 from seven limited partners (Encyclopedia of the Great Plains; Buffett Partnership history)
+- **Facts removed:** None removed; the 99.9%, the $170-250 million range and the $157 billion figure are kept but flagged
+- **Flag for author:** The $157 billion figure at death is not confirmed by my searches. 2026 sources cite about $149 billion (Forbes 2026 list), a $168.4 billion Forbes estimate for November 2026, and the NYT says 'more than $160 billion'. Please check the figure and date.; The 1980 range of $170-250 million is an estimate. Forbes' earliest figure I found was $250 million in 1982, so the 1980 figure should be checked against a specific source.; The death date (December 1, 2026, age 96) appears in several 2026 news sources, but the article itself does not state the date; the 'when he died in December 2026' wording was added on that basis.; The 'Yahoo Finance, 2026' receipt source was kept from the original and was not verified.
