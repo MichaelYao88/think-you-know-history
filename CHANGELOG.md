@@ -725,3 +725,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Nast's first Santa ran on the Harper's Weekly cover of January 3, 1863, and was drawn in a star-spangled suit; Nast drew Santa 33 times between 1863 and 1886; Moore publicly claimed authorship of the poem in 1844; the poem was first printed anonymously in the Troy Sentinel on December 23, 1823; Irving's 1809 satire was the first major print appearance of Santa Claus as a pipe-smoking, wagon-riding figure
 - **Facts removed:** Removed the claim that Nast kept drawing Santa for thirty years, which the sources do not support
 - **Flag for author:** The 1885 Ivory Soap advertisement with a red-suited Santa is from the original draft and I could not verify it; the author should confirm or cut it; The attribution of the North Pole workshop and naughty-or-nice list to Nast is widely repeated but I did not check the exact source; the author should confirm; The Scandinavian-background detail for Sundblom and the 'wholesome and realistic' quote come from the original draft and were not re-verified; Coca-Cola's own statement that the red suit story is untrue is from the original draft and was not re-checked against the company's site
+
+## 2026-12-08 — The Inca built 25,000 miles of road without the wheel (F055)
+
+*Tone: playful*
+
+- Corrected the naming: Qhapaq Ñan is the Quechua name used by the Incas, not a Spanish name, and it is glossed as 'royal road'
+- Replaced the single length figure with the commonly cited 25,000 miles (about 40,000 km) plus the wider estimate range
+- Rewrote all four paragraphs with a dry, conversational voice and a few light jokes (Monday commute, llamas, staircase country)
+- Removed the unverified claim that the roads beat every European road; kept it as a plain comparison and added the Pan-American Highway and UNESCO 2014 context
+- **Facts added:** Estimated network length range of about 23,000 to 40,000 km, depending on how branches are counted; Qhapaq Ñan is a Quechua name meaning 'royal road' (also translated 'great road'); UNESCO listed the Qhapaq Ñan Andean Road System as a World Heritage site in 2014; The western coastal route roughly follows the modern Pan-American Highway in places
+- **Facts removed:** Claim that the Spanish called the road Qhapaq Ñan (the name is Quechua)
+- **Flag for author:** The 'wheeled toys' claim is widely repeated but I did not verify the specific Andean find; author should confirm or cite; The 150 miles a day chasqui figure is a commonly cited estimate; not independently verified; The claim that Inca moves were faster than most European roads is a comparison I could not verify and was softened to 'most roads'; author should confirm or drop; The 1532 Spanish arrival date and the fifteenth-century timing are standard but were not separately checked against a primary source
