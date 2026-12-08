@@ -1104,3 +1104,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** ViCAP established 1985 (FBI), idea credited to LAPD homicide detective Pierce Brooks, who read out-of-town newspapers for similar murders; EPA banned leaded fuel for on-road vehicles effective January 1, 1996 (EPA release, Federal Register); Full 2026 top-eight ranking (England, Russia, Australia, Japan, India, South Africa, Canada) per Radford/FGCU as reported by Visual Capitalist
 - **Facts removed:** Draft-commentary sentences about the earlier '15x' figure and Canada's rank (meta, not history)
 - **Flag for author:** Table per-million figures (e.g., UK 3.0 vs England 3.3 in text) and population estimates were not re-verified against census data; check the UK row; Nevin (2007) and Reyes (2007) lead-crime findings and James Alan Fox's hitchhiking claim were kept from the draft but not independently verified; Radford 2026 counts were confirmed only through secondary coverage (Visual Capitalist, CRBC News); the primary report was not opened; Whether Radford's 'nearly 300 active in the 1970s' and 'fewer than 50 in the 2010s' are exact is unverified beyond the same secondary coverage
+
+## 2026-12-08 — People used to sing all the time — then recordings and radio changed the habit (F091)
+
+*Tone: playful*
+
+- Rewrote openings and sentences throughout with a dry, conversational voice and concrete images (sofa with ambitions, karaoke with more nerve).
+- Replaced the 'Radio and TV killed singing' ending with a plain-spoken restatement, and removed em-dashes from the body.
+- Added the song-plugger and Tin Pan Alley name context, sourced to Wikipedia's Tin Pan Alley article, and added the street location.
+- Kept the heading, code line, structure, and receipt line; receipt now also cites Wikipedia for the added facts.
+- **Facts added:** Tin Pan Alley was centred on West 28th Street in Manhattan.; The popular account of the name says it mimicked the clatter of cheap upright pianos in publishers' offices.; Music shops employed song pluggers, pianists who demonstrated new songs to sell sheet music; George Gershwin was one.
+- **Facts removed:** No facts removed; the earlier 'Tin Pan Alley (New York's sheet-music publishing district)' gloss was reworded.
+- **Flag for author:** The origin of the name 'Tin Pan Alley' is disputed. The Wikipedia article gives the piano-clatter story as the most popular account but notes conflicting versions (Monroe Rosenfeld vs. the Harry von Tilzer anecdote). The text presents it as the usual account; the author may want to check wording.; Web search was rate-limited (429), so the facts were checked via the Wikipedia article only, not a second source.; Length rose to about 1.5x the original (about 2,400 characters now), within the 70% guideline but close to it; the author may want to trim.
