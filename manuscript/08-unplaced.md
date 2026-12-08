@@ -282,7 +282,7 @@ Treat all of this as estimates. The richest person changes from year to year, Fo
 
 *Receipt: Forbes; Federal Reserve Survey of Consumer Finances (first run 1983, with 1962-63 precursor surveys); historical net-worth series.*
 
-### S21. Forks were invented in China.
+### S21. Forks were invented in China
 <!-- code: F191 -->
 
 Forks are older than the table. The earliest known ones come from China, from the Qijia culture around 2400–1900 BCE, and they were kitchen gear for hauling meat out of a pot. Nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen where it belonged.
@@ -328,4 +328,4 @@ The forks came first, though. Thomas Coryate, an English traveler, watched Itali
 
 The shape took its time. Through the 1600s and 1700s, forks went from two tines to three and then to four, and the slight curve let them scoop soft food like peas. The four-tine fork was shaped by fashion and practicality long before anyone wound a noodle around it. Pasta explains why it feels so obvious at dinner today, even if pasta did not invent it.
 
-*Receipt: histories of tableware; pasta and fork-design histories; Coryate's* Crudities *(1611); Enciclopedia Treccani on Spadaccini.*
+*Receipt: histories of tableware; pasta and fork-design histories; Coryate's Crudities (1611); Enciclopedia Treccani on Spadaccini.*

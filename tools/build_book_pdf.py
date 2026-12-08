@@ -1,0 +1,477 @@
+#!/usr/bin/env python3
+"""Build a print-ready PDF of the curated final book.
+
+Typography:
+  - fact numbers: Abril Fatface, muted red
+  - headers: Fraunces SemiBold
+  - body: Source Serif 4, 11pt
+  - dividers: thin rule with a fleuron
+"""
+from __future__ import annotations
+
+import html
+import re
+import shutil
+import subprocess
+import tempfile
+import threading
+import time
+import urllib.request
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+import markdown
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+FACTS = ROOT / "facts"
+FONTS = ROOT / "assets" / "fonts"
+OUT_DIR = ROOT / "books"
+OUT_PDF = OUT_DIR / "think-you-know-history.pdf"
+
+FONT_CSS_URL = (
+    "https://fonts.googleapis.com/css2?"
+    "family=Abril+Fatface&"
+    "family=Fraunces:opsz,wght@9..144,600&"
+    "family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&"
+    "display=swap"
+)
+
+CHROME_PATHS = [
+    Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+    Path(r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"),
+    Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
+    Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
+]
+
+
+def book_order() -> list[str]:
+    s = (ROOT / "tools" / "build_site.py").read_text(encoding="utf-8")
+    m = re.search(r"BOOK_ORDER = \[(.*?)\n\]", s, re.S)
+    return re.findall(r'"(F\d+)"', m.group(1))
+
+
+def read_facts() -> dict[str, dict]:
+    out = {}
+    for path in sorted(FACTS.glob("F*.md")):
+        text = path.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            continue
+        _, front, body = text.split("---", 2)
+        meta = yaml.safe_load(front)
+        code = str(meta.get("code", "")).strip()
+        if not code:
+            continue
+        out[code] = {"meta": meta, "body": body.strip()}
+    return out
+
+
+def ensure_fonts() -> str:
+    """Download the Latin font subsets once and return local @font-face CSS."""
+    FONTS.mkdir(parents=True, exist_ok=True)
+    css_path = FONTS / "fonts.css"
+    if css_path.exists():
+        return css_path.read_text(encoding="utf-8")
+
+    req = urllib.request.Request(
+        FONT_CSS_URL,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/120.0.0.0 Safari/537.36"
+            )
+        },
+    )
+    css = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+
+    blocks = re.findall(
+        r"/\*\s*(latin(?:-ext)?)\s*\*/\s*@font-face\s*\{(.*?)\}", css, re.S
+    )
+    faces = []
+    for subset, block in blocks:
+        family = re.search(r"font-family:\s*'([^']+)'", block).group(1)
+        style = re.search(r"font-style:\s*([^;]+);", block).group(1).strip()
+        weight = re.search(r"font-weight:\s*([^;]+);", block).group(1).strip()
+        url = re.search(r"url\((https://[^)]+\.woff2)\)", block).group(1)
+        urange = re.search(r"unicode-range:\s*([^;]+);", block).group(1).strip()
+        slug = re.sub(r"[^a-z0-9]+", "-", f"{family}-{style}-{weight}-{subset}".lower()).strip("-")
+        fname = slug + ".woff2"
+        data = urllib.request.urlopen(url, timeout=60).read()
+        (FONTS / fname).write_bytes(data)
+        faces.append(
+            "@font-face {\n"
+            f"  font-family: '{family}';\n"
+            f"  font-style: {style};\n"
+            f"  font-weight: {weight};\n"
+            "  font-display: block;\n"
+            f"  src: url('../assets/fonts/{fname}') format('woff2');\n"
+            f"  unicode-range: {urange};\n"
+            "}"
+        )
+
+    text = "\n".join(faces) + "\n"
+    css_path.write_text(text, encoding="utf-8")
+    return text
+
+
+def fact_html(code: str, fact: dict, number: int, total: int) -> str:
+    meta = fact["meta"]
+    title = html.escape(str(meta.get("title", code)))
+    sources = html.escape(str(meta.get("sources", "")).strip())
+    body_md = fact["body"]
+    body_html = markdown.markdown(
+        body_md, extensions=["extra", "tables", "sane_lists"]
+    )
+    receipt = (
+        f'<div class="receipt"><strong>Receipts</strong> {sources}</div>'
+        if sources
+        else ""
+    )
+    return f"""
+<section class="fact" id="{code}">
+  <div class="fact-number">{code}</div>
+  <h1 class="fact-title">{title}</h1>
+  <div class="fact-body">{body_html}</div>
+  {receipt}
+</section>
+"""
+
+
+def build_html(order: list[str], facts: dict[str, dict], font_css: str) -> str:
+    toc = []
+    sections = []
+    for i, code in enumerate(order, 1):
+        fact = facts[code]
+        title = html.escape(str(fact["meta"].get("title", code)))
+        toc.append(
+            f'<li><a href="#{code}"><span class="toc-code">{code}</span> {title}</a></li>'
+        )
+        sections.append(fact_html(code, fact, i, len(order)))
+        if i != len(order):
+            sections.append('<div class="divider"><span>❧</span></div>')
+
+    toc_html = "\n".join(toc)
+    body = "\n".join(sections)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Think You Know History?</title>
+<meta name="author" content="Michael Yao">
+<meta name="description" content="A sourced factbook in {len(order)} entries.">
+<style>
+{font_css}
+:root {{
+  --ink: #1d1d1d;
+  --muted: #666;
+  --line: #d8d0c2;
+  --paper: #fbf9f4;
+  --red: #9d3f42;
+}}
+@page {{
+  size: A4;
+  margin: 22mm 21mm 24mm 21mm;
+}}
+* {{ box-sizing: border-box; }}
+html, body {{
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}}
+body {{
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+}}
+a {{ color: inherit; text-decoration: none; }}
+.cover {{
+  min-height: 235mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  break-after: page;
+  padding: 0 8mm;
+}}
+.cover-kicker {{
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 9pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10mm;
+}}
+.cover h1 {{
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 39pt;
+  line-height: 1.02;
+  margin: 0 0 8mm;
+  max-width: 150mm;
+}}
+.cover-sub {{
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 16pt;
+  color: var(--red);
+  margin: 0 0 12mm;
+}}
+.cover-rule {{
+  display: flex;
+  align-items: center;
+  gap: 10pt;
+  max-width: 90mm;
+  color: var(--red);
+  font-size: 13pt;
+}}
+.cover-rule::before, .cover-rule::after {{
+  content: "";
+  flex: 1;
+  border-top: 0.5pt solid var(--line);
+}}
+.cover-note {{
+  margin-top: 12mm;
+  font-size: 9.5pt;
+  color: var(--muted);
+  max-width: 105mm;
+}}
+.toc {{
+  break-after: page;
+}}
+.toc h1 {{
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 25pt;
+  margin: 0 0 12pt;
+  color: var(--ink);
+}}
+.toc-list {{
+  column-count: 2;
+  column-gap: 14mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 8.8pt;
+  line-height: 1.38;
+}}
+.toc-list li {{
+  break-inside: avoid;
+  margin: 0 0 4.2pt;
+}}
+.toc-code {{
+  font-family: 'Abril Fatface', Georgia, serif;
+  font-size: 8.2pt;
+  color: var(--red);
+  margin-right: 3pt;
+}}
+.fact {{
+  margin: 0;
+}}
+.fact-number {{
+  font-family: 'Abril Fatface', Georgia, serif;
+  font-weight: 400;
+  font-size: 36pt;
+  line-height: 0.95;
+  color: var(--red);
+  margin: 0 0 4pt;
+  break-after: avoid;
+}}
+.fact-title {{
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 21pt;
+  line-height: 1.12;
+  margin: 0 0 11pt;
+  color: var(--ink);
+  break-after: avoid;
+}}
+.fact-body {{
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+}}
+.fact-body p {{
+  margin: 0 0 7pt;
+  orphans: 3;
+  widows: 3;
+}}
+.fact-body p:first-child {{
+  break-before: avoid;
+}}
+.fact-body em {{ font-style: italic; }}
+.fact-body strong {{ font-weight: 600; }}
+.fact-body img {{
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 9pt 0 4pt;
+  break-inside: avoid;
+}}
+.fact-body table {{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8pt 0 10pt;
+  font-size: 9.2pt;
+  line-height: 1.32;
+  break-inside: avoid;
+}}
+.fact-body th, .fact-body td {{
+  border-bottom: 0.5pt solid var(--line);
+  padding: 3.5pt 5pt;
+  text-align: left;
+  vertical-align: top;
+}}
+.fact-body th {{
+  font-weight: 600;
+  background: #f2eee5;
+}}
+.fact-body blockquote {{
+  margin: 8pt 0 10pt 10pt;
+  padding-left: 10pt;
+  border-left: 1.2pt solid var(--line);
+  color: #444;
+  break-inside: avoid;
+}}
+.fact-body ul, .fact-body ol {{
+  margin: 0 0 8pt 16pt;
+  padding: 0;
+}}
+.fact-body li {{ margin: 0 0 3pt; }}
+.receipt {{
+  font-size: 8.4pt;
+  line-height: 1.35;
+  color: var(--muted);
+  border-top: 0.5pt solid var(--line);
+  margin-top: 10pt;
+  padding-top: 5pt;
+  break-inside: avoid;
+}}
+.receipt strong {{
+  display: block;
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-weight: 600;
+  font-size: 7.2pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 2pt;
+}}
+.divider {{
+  display: flex;
+  align-items: center;
+  gap: 10pt;
+  margin: 20pt 0 24pt;
+  color: var(--red);
+  font-size: 12pt;
+  break-inside: avoid;
+  break-after: avoid;
+}}
+.divider::before, .divider::after {{
+  content: "";
+  flex: 1;
+  border-top: 0.5pt solid var(--line);
+}}
+.colophon {{
+  break-before: page;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 220mm;
+  text-align: center;
+  color: var(--muted);
+  font-size: 9.5pt;
+  line-height: 1.5;
+}}
+.colophon .fleuron {{
+  font-size: 20pt;
+  color: var(--red);
+  margin-bottom: 10mm;
+}}
+.colophon p {{ margin: 0 0 6pt; }}
+</style>
+</head>
+<body>
+<section class="cover">
+  <div class="cover-kicker">A sourced factbook</div>
+  <h1>Think You Know History?</h1>
+  <p class="cover-sub">{len(order)} facts, in reading order</p>
+  <div class="cover-rule"><span>❧</span></div>
+  <p class="cover-note">Short, sourced entries on history, words, money, war, belief and the things that turn out to be wrong.</p>
+</section>
+
+<section class="toc">
+  <h1>Contents</h1>
+  <ol class="toc-list">
+{toc_html}
+  </ol>
+</section>
+
+{body}
+
+<section class="colophon">
+  <div class="fleuron">❧</div>
+  <p>Set in Abril Fatface, Fraunces and Source Serif 4.</p>
+  <p>Built from the Think You Know History repository. Sources are listed with each fact.</p>
+</section>
+</body>
+</html>
+"""
+
+
+def chrome_path() -> Path:
+    for p in CHROME_PATHS:
+        if p.exists():
+            return p
+    raise SystemExit("Chrome or Edge was not found.")
+
+
+def main() -> None:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    font_css = ensure_fonts()
+    order = book_order()
+    facts = read_facts()
+    missing = [c for c in order if c not in facts]
+    if missing:
+        raise SystemExit(f"Missing fact files: {missing}")
+
+    print_html = OUT_DIR / "book-print.html"
+    print_html.write_text(build_html(order, facts, font_css), encoding="utf-8")
+
+    handler = partial(SimpleHTTPRequestHandler, directory=str(ROOT))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    port = server.server_address[1]
+    url = f"http://127.0.0.1:{port}/books/{print_html.name}"
+
+    profile = Path(tempfile.mkdtemp(prefix="book-pdf-"))
+    cmd = [
+        str(chrome_path()),
+        "--headless=new",
+        "--disable-gpu",
+        "--no-sandbox",
+        "--no-pdf-header-footer",
+        "--run-all-compositor-stages-before-draw",
+        "--virtual-time-budget=20000",
+        f"--user-data-dir={profile}",
+        f"--print-to-pdf={OUT_PDF}",
+        url,
+    ]
+    try:
+        print("printing", url)
+        subprocess.run(cmd, check=True, timeout=240)
+    finally:
+        server.shutdown()
+        server.server_close()
+        shutil.rmtree(profile, ignore_errors=True)
+        print_html.unlink(missing_ok=True)
+
+    print("wrote", OUT_PDF, OUT_PDF.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    main()

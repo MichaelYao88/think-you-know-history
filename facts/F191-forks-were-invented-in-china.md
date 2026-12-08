@@ -1,6 +1,6 @@
 ---
 code: F191
-title: Forks were invented in China.
+title: Forks were invented in China
 chapter: Part Three — Spare Facts
 book: spare
 order: 185

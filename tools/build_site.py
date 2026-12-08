@@ -66,8 +66,6 @@ BOOK_ORDER = [
     "F008",
     "F196",
     "F009",
-    "F010",
-    "F011",
     "F012",
     "F013",
     "F014",
@@ -589,6 +587,10 @@ def build_site(all_facts, collections, tempo):
     images_src = ROOT / "assets" / "images"
     if images_src.exists():
         shutil.copytree(images_src, DOCS / "assets" / "images")
+    pdf_src = ROOT / "books" / "think-you-know-history.pdf"
+    if pdf_src.exists():
+        (DOCS / "books").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(pdf_src, DOCS / "books" / pdf_src.name)
 
     for i, f in enumerate(all_facts):
         tags = " ".join(f'<a class="tag" href="../collections/theme-{t}.html">{html.escape(t)}</a>' for t in f["tags"])
@@ -674,7 +676,7 @@ main.wrap{max-width:1120px}
 @media(max-width:820px){.book-shell{display:block}.book-toc{position:static;max-height:none;border-right:none;padding-right:0;margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:12px}.book-toc a{display:inline-block;margin-right:12px}}
 </style>"""
     body = book_css
-    body += '<div class="meta"><span class="badge">Final book</span></div><h1>Think You Know History?</h1>'
+    body += '<div class="meta"><span class="badge">Final book</span> <a class="tag" href="books/think-you-know-history.pdf" download>PDF</a></div><h1>Think You Know History?</h1>'
     body += f'<p class="lede">The final book — {len(light)} facts, in order. Use the arrows or ← →.</p>'
     body += '<div class="book-shell"><nav class="book-toc" id="book-toc"><div class="toc-label">Contents</div>'
     body += "".join(toc)
