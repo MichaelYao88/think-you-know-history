@@ -544,7 +544,7 @@ def page(title, body, root=".", desc=""):
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="stylesheet" href="{root}/style.css"></head><body>
 <header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
-<nav><a href="{root}/index.html">Themes</a><a href="{root}/book.html">Book</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
+<nav><a href="{root}/index.html">Themes</a><a href="{root}/book.html">Book</a><a href="{root}/final-book.html">Final Book</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
 """ + NAV_SCRIPT + "</body></html>"
@@ -610,15 +610,94 @@ def build_site(all_facts, collections, tempo):
     items = "".join(f'<li><span class="c">{x["code"]}</span><a href="facts/{x["slug"]}.html">{html.escape(x["title"])}</a></li>' for x in light)
     body = '<div class="meta"><span class="badge">Book</span></div><h1>Think You Know History?</h1>'
     body += f'<p class="lede">The light book: {len(light)} facts, in reading order.</p>'
+    body += '<p><a class="card" href="final-book.html"><span class="t">Read the final book</span><span class="c">one fact at a time, arrow keys</span></a></p>'
     body += f'<ul class="list">{items}</ul>'
     (DOCS / "book.html").write_text(page("Think You Know History? — the light book", body, root=".", desc="The light book reading order."), encoding="utf-8")
+
+    # Final-book reader: one fact at a time, arrows scoped to the book order.
+    slides = []
+    toc = []
+    for i, f in enumerate(light):
+        fact_html = md(f["body"]).replace('src="../assets/', 'src="assets/').replace('href="../assets/', 'href="assets/')
+        receipt = f'<div class="receipt"><strong>Receipts:</strong> {html.escape(f["receipt"])}</div>' if f["receipt"] else ""
+        active = " active" if i == 0 else ""
+        slides.append(
+            f'<section class="book-fact{active}" id="{f["code"]}">'
+            f'<div class="meta"><span class="code">{f["code"]}</span></div>'
+            f'<h1>{html.escape(f["title"])}</h1>'
+            f'<article>{fact_html}</article>{receipt}</section>'
+        )
+        toc.append(f'<a href="#{f["code"]}">{i + 1}. {html.escape(f["title"])}</a>')
+
+    book_css = """<style>
+main.wrap{max-width:1120px}
+.book-shell{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:start}
+.book-toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;border-right:1px solid var(--line);padding-right:16px}
+.book-toc .toc-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.book-toc a{display:block;font-size:13px;line-height:1.35;padding:4px 0;color:var(--muted)}
+.book-toc a.active{color:var(--accent);font-weight:bold}
+.book-fact{display:none}
+.book-fact.active{display:block}
+.book-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:14px}
+.book-progress{color:var(--muted);font-size:12px;letter-spacing:.06em}
+@media(max-width:820px){.book-shell{display:block}.book-toc{position:static;max-height:none;border-right:none;padding-right:0;margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:12px}.book-toc a{display:inline-block;margin-right:12px}}
+</style>"""
+    body = book_css
+    body += '<div class="meta"><span class="badge">Final book</span></div><h1>Think You Know History?</h1>'
+    body += f'<p class="lede">The final book — {len(light)} facts, in order. Use the arrows or ← →.</p>'
+    body += '<div class="book-shell"><nav class="book-toc" id="book-toc"><div class="toc-label">Contents</div>'
+    body += "".join(toc)
+    body += '</nav><div class="book-main">'
+    body += "".join(slides)
+    body += '<div class="book-nav"><a id="book-prev" href="#">← Previous</a><span class="book-progress" id="book-progress"></span><a id="book-next" href="#">Next →</a></div>'
+    body += '</div></div>'
+    body += """<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.book-fact'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.book-toc a'));
+  var prev = document.getElementById('book-prev');
+  var next = document.getElementById('book-next');
+  var progress = document.getElementById('book-progress');
+  var i = 0;
+  function fromHash(){
+    var h = location.hash.slice(1);
+    var n = slides.findIndex(function(s){ return s.id === h; });
+    return n < 0 ? 0 : n;
+  }
+  function show(n, push){
+    n = Math.max(0, Math.min(slides.length - 1, n));
+    i = n;
+    slides.forEach(function(s, k){ s.classList.toggle('active', k === n); });
+    links.forEach(function(a, k){ a.classList.toggle('active', k === n); });
+    progress.textContent = (n + 1) + ' / ' + slides.length;
+    prev.style.visibility = n === 0 ? 'hidden' : 'visible';
+    next.style.visibility = n === slides.length - 1 ? 'hidden' : 'visible';
+    prev.href = '#' + slides[Math.max(0, n - 1)].id;
+    next.href = '#' + slides[Math.min(slides.length - 1, n + 1)].id;
+    if (push) history.replaceState(null, '', '#' + slides[n].id);
+    window.scrollTo(0, 0);
+  }
+  prev.addEventListener('click', function(e){ e.preventDefault(); show(i - 1, true); });
+  next.addEventListener('click', function(e){ e.preventDefault(); show(i + 1, true); });
+  window.addEventListener('hashchange', function(){ show(fromHash(), false); });
+  document.addEventListener('keydown', function(e){
+    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1, true); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1, true); }
+  });
+  show(fromHash(), false);
+})();
+</script>"""
+    (DOCS / "final-book.html").write_text(page("Think You Know History? — final book", body, root=".", desc="The final book reading order."), encoding="utf-8")
+
 
     theme_cols = [c for c in collections if c["kind"] == "Theme"]
     cards = "".join(f'<a class="card" href="collections/{c["slug"]}.html"><span class="t">{html.escape(c["title"])}</span><span class="c">{len(c["facts"])} facts</span></a>' for c in theme_cols)
     body = '<h1>Think You Know History</h1><p class="lede">A corpus of facts, organised by theme. Read by interest, by book, or by tempo.</p>'
     body += f'<h2>Themes</h2><div class="grid">{cards}</div>'
     body += '<h2>Reading paths</h2><div class="grid">'
-    body += '<a class="card" href="book.html"><span class="t">The Light Book</span><span class="c">123 facts in reading order</span></a>'
+    body += f'<a class="card" href="book.html"><span class="t">The Light Book</span><span class="c">{len(light)} facts in reading order</span></a>'
+    body += f'<a class="card" href="final-book.html"><span class="t">Final Book</span><span class="c">{len(light)} facts, arrow-key reading</span></a>'
     body += '<a class="card" href="tempo.html"><span class="t">Tempo</span><span class="c">long / short alternation</span></a>'
     body += '<a class="card" href="collections/buffett.html"><span class="t">Warren Buffett</span><span class="c">collection</span></a>'
     body += '<a class="card" href="collections/egypt.html"><span class="t">Ancient Egypt</span><span class="c">collection</span></a>'
