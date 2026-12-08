@@ -37,6 +37,8 @@ FILLER_CODES = {
 # Extra theme tags for facts that are clearly war-related but fall outside the
 # war chapter's keyword net.
 BOOK_ORDER = [
+    "F162",
+    "F163",
     "F080",
     "F159",
     "F158",
@@ -163,8 +165,6 @@ BOOK_ORDER = [
     "F146",
     "F183",
     "F185",
-    "F162",
-    "F163",
     "F167",
     "F168",
 ]

@@ -156,7 +156,11 @@ The UN's medium variant puts China at about 770 million by 2100, down from about
 
 The cause is a fertility rate well below replacement, a legacy of the one-child policy, and rising living costs. India has already passed China as the most populous country. The projection is not a forecast of collapse; it is a forecast of ageing and shrinkage.
 
-*Receipt: UN World Population Prospects.*
+The other half of the story is Africa. The same UN projection has Africa rising from about 1.5 billion people in 2024 to about 3.8 billion in 2100. By then Africa could hold more than a third of humanity, up from about one in five today. China's share falls; Africa's rises. The demographic centre of gravity moves south.
+
+![China shrinks, Africa grows](../assets/charts/population-2100.svg)
+
+*Receipt: UN World Population Prospects, 2024; Our World in Data.*
 
 ### S12. The Book of Revelation wasn't a prediction about the future... until 1830
 <!-- code: F163 -->
