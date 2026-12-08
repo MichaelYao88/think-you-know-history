@@ -47,3 +47,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Ben Jonson mocked forks in The Devil Is an Ass (1631), a napkin-saving joke; Furcifer was coined by friend Lawrence Whitaker, and Coryat's book was Crudities (1611); By about 1708 (a century after Coryat), a knife, fork and spoon set was standard in polite English society (Keith Thomas)
 - **Facts removed:** Claim that forks were called 'gay and Italian' in period slang (could not verify; removed)
 - **Flag for author:** The 'gay and Italian' slang line was unverified and removed; the author should check if they want it back with a source; The Keith Thomas attribution comes from a TLS review excerpt; the author should confirm the 'a century later' wording against the book; Byzantium origin and 'Middle Ages' dating were kept from the original; not re-verified
+
+## 2026-12-08 — S23. Italians used to eat spaghetti with their hands (F197)
+
+*Tone: playful*
+
+- Reopened with a light joke about street food and cutlery, and gave the photo scene a deadpan closing image
+- Rewrote the second paragraph around the fork's rocky history instead of a flat disclaimer
+- Dropped the meta framing about the photo being evidence, and replaced it with a plain statement of what it shows
+- **Facts added:** 1004: Byzantine bride Maria Argyropoulina married into the Venetian doge's family and used golden forks at her wedding feast; Peter Damian later blamed her early death on it (Met Museum, The Conversation, History.com); By the 14th century forks were common in Italy, partly because they suited pasta (The Conversation, History.com citing Bee Wilson)
+- **Facts removed:** Removed the phrase 'The image is a late survival of an older habit, not evidence...' as a sentence of commentary; its substance is kept in plain prose
+- **Flag for author:** Sources differ on the wedding year: most give 1004, Italo-Americano says 1003. Used 1004.; Maria's death year and exact circumstances vary by source (plague in some accounts, divine punishment in Damian's sermon); the article does not give a death year.; Claim that the poor rarely used forks is from the original and was not verified; author should check.; Brogi photo date (c. 1890s) and public-domain credit were not verified by me; kept as in the original caption.; The article had no '*Receipt: ...*' line; the final italic line is the image caption, which was left as is.
