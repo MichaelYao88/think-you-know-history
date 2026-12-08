@@ -1139,3 +1139,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** The 1905 eruv covered only the Lower East Side, bounded by rivers and the Third Avenue Elevated; In 1959 a group of rabbis signed a 50-year lease with New York City (renewed 2009, per NY Post); The 2025 sensor system uses 142 sensors (Aware Buildings / JTA)
 - **Facts removed:** Claim that the eruv costs about $200,000 a year, paid by local synagogues with no taxpayer money (could not verify)
 - **Flag for author:** Title says 18 miles, but Aware Buildings and IoT Insider describe the Manhattan eruv as about 25 miles. Title left unchanged as instructed; please check.; The $200,000 annual cost and the no-taxpayer-money claim were not verifiable and were removed. Add back only with a source.; NPR 2019 receipt entry was carried over from the original and was not checked by me.; The 1905 founder is spelled Yehoshua Seigel here; Mintz's dissertation uses Joshua Seigel. Check the author's preferred spelling.; The 'some rabbis considered a generous reading' remark about the elevated tracks is supported by Mintz's account of rabbinic opposition, but is a characterization; confirm it fits the author's framing.
+
+## 2026-12-08 — Why does the US drop millions of sterilized flies on Panama every week? (F095)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and a wry, conversational voice (e.g. 'grim career plan', 'a numbers game').
+- Explained the sterile-mate mechanism in plainer, more concrete terms.
+- Replaced the heavy em-dash and attribution sentences with shorter, attributed clauses; kept the DOGE/USDA dispute as stated facts with sources.
+- Dropped the 'contested' meta-phrasing and closed on a short, neutral line instead of a moral.
+- **Facts added:** Sterile insect technique proposed by Edward Knipling and Raymond Bushland and adopted by USDA in 1958.; 1989 Libya outbreak controlled with sterile flies bred in Mexico; declared eradicated April 1991 at under US$100 million.; Screwworm detected on farms in Mexico in November 2024, leading USDA to halt cattle imports.
+- **Facts removed:** Meta commentary and hedging on the DOGE claim were condensed into plain attributed statements.
+- **Flag for author:** The 'kill within one to two weeks' timeline was in the original and I could not verify it; the author should check it.; Web search was rate-limited; the added facts were checked against the Wikipedia Cochliomyia article (which cites USDA, FAO and Reuters), not a primary source. The author should confirm the 1958 adoption date and the Libya cost figure against the FAO report.; The 2023 Central America spread date is kept loose because I could not verify the exact year of first detection.
