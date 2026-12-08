@@ -238,7 +238,11 @@ The 1777 Flag Resolution did not specify the arrangement of the stars, which is 
 
 Studies that follow the same people over time keep finding a small happiness dip after a first child. In many rich countries, parents report lower life satisfaction than non-parents, especially in the first years. The size depends on policy: where parental leave, childcare, and family support are generous, the gap shrinks or disappears.
 
-The costs are concrete: sleep, money, housework, and lost free time. The benefits are less about moment-to-moment mood and more about meaning. Parents report more purpose and more moments of joy, even when their average happiness is lower. The costs and benefits simply sit in different columns.
+Two measures tell different stories. Life satisfaction — the story people tell about their life as a whole — dips modestly and usually recovers within a few years. Moment-to-moment happiness — how a person feels on an ordinary Tuesday — drops harder in the first years, when sleep is broken, time is not your own, and the house is louder. It levels out as children grow and the routine settles.
+
+Parents also report more meaning and purpose, and more moments of intense joy, even when their average mood is lower. The chart is illustrative: the shape comes from longitudinal studies, not a single happiness score. The costs and benefits simply sit in different columns.
+
+![Happiness over a lifetime and after children](../assets/charts/parenthood-happiness.svg)
 
 *Receipt: Glass, Simon, and Andersson, 2016; Baumeister et al., 2013; OECD family database.*
 

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Georgia, serif">
+  <rect width="760" height="430" fill="#fbf9f4"/>
+  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Happiness over a lifetime - and after children</text>
+  <text x="24" y="54" font-size="13" fill="#666">Illustrative scores, 0-10</text>
+  <rect x="154.0" y="78" width="136.0" height="270" fill="#efe7d7"/>
+  <text x="222.0" y="96" font-size="10.5" fill="#8a7d66" text-anchor="middle">young children</text>
+  <line x1="80" y1="340.0" x2="720" y2="340.0" stroke="#e3ddd0"/>
+  <text x="70" y="344.0" font-size="11" fill="#777" text-anchor="end">5</text>
+  <line x1="80" y1="260.0" x2="720" y2="260.0" stroke="#e3ddd0"/>
+  <text x="70" y="264.0" font-size="11" fill="#777" text-anchor="end">6</text>
+  <line x1="80" y1="180.0" x2="720" y2="180.0" stroke="#e3ddd0"/>
+  <text x="70" y="184.0" font-size="11" fill="#777" text-anchor="end">7</text>
+  <line x1="80" y1="100.0" x2="720" y2="100.0" stroke="#e3ddd0"/>
+  <text x="70" y="104.0" font-size="11" fill="#777" text-anchor="end">8</text>
+  <text x="90" y="370" font-size="11.5" fill="#444" text-anchor="middle">20</text>
+  <text x="170" y="370" font-size="11.5" fill="#444" text-anchor="middle">30</text>
+  <text x="250" y="370" font-size="11.5" fill="#444" text-anchor="middle">35</text>
+  <text x="330" y="370" font-size="11.5" fill="#444" text-anchor="middle">40</text>
+  <text x="410" y="370" font-size="11.5" fill="#444" text-anchor="middle">50</text>
+  <text x="490" y="370" font-size="11.5" fill="#444" text-anchor="middle">60</text>
+  <text x="570" y="370" font-size="11.5" fill="#444" text-anchor="middle">70</text>
+  <text x="650" y="370" font-size="11.5" fill="#444" text-anchor="middle">80</text>
+  <polyline points="90,164.0 170,188.0 250,212.0 330,220.0 410,204.0 490,180.0 570,156.0 650,164.0" fill="none" stroke="#3d6b8e" stroke-width="3"/>
+  <polyline points="90,180.0 170,228.0 250,276.0 330,260.0 410,220.0 490,188.0 570,172.0 650,180.0" fill="none" stroke="#c9353a" stroke-width="3"/>
+  <circle cx="90" cy="164.0" r="4" fill="#3d6b8e"/>
+  <circle cx="170" cy="188.0" r="4" fill="#3d6b8e"/>
+  <circle cx="250" cy="212.0" r="4" fill="#3d6b8e"/>
+  <circle cx="330" cy="220.0" r="4" fill="#3d6b8e"/>
+  <circle cx="410" cy="204.0" r="4" fill="#3d6b8e"/>
+  <circle cx="490" cy="180.0" r="4" fill="#3d6b8e"/>
+  <circle cx="570" cy="156.0" r="4" fill="#3d6b8e"/>
+  <circle cx="650" cy="164.0" r="4" fill="#3d6b8e"/>
+  <circle cx="90" cy="180.0" r="4" fill="#c9353a"/>
+  <circle cx="170" cy="228.0" r="4" fill="#c9353a"/>
+  <circle cx="250" cy="276.0" r="4" fill="#c9353a"/>
+  <circle cx="330" cy="260.0" r="4" fill="#c9353a"/>
+  <circle cx="410" cy="220.0" r="4" fill="#c9353a"/>
+  <circle cx="490" cy="188.0" r="4" fill="#c9353a"/>
+  <circle cx="570" cy="172.0" r="4" fill="#c9353a"/>
+  <circle cx="650" cy="180.0" r="4" fill="#c9353a"/>
+  <text x="640" y="158.0" font-size="11.5" fill="#3d6b8e" text-anchor="end">Life satisfaction</text>
+  <text x="640" y="174.0" font-size="11.5" fill="#c9353a" text-anchor="end">Momentary happiness</text>
+  <text x="24" y="404" font-size="10.5" fill="#777">Source: illustrative shape from Luhmann et al. (2012), Dyrdal et al. (2011),</text>
+  <text x="24" y="420" font-size="10.5" fill="#777">Baumeister et al. (2013), and the life-course happiness literature.</text>
+</svg>
