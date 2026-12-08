@@ -245,3 +245,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Russia's voucher privatization began in October 1992 and distributed about 148 million vouchers (NPR, 2022); Loans-for-shares (1995): banks lent the Russian state money and took stakes in major oil, metals and telecom firms as collateral; the state did not repay (Moscow Times, 1995; IMF Finance & Development, 1999)
 - **Facts removed:** None removed; the existing figures and conclusions are kept as written
 - **Flag for author:** The 2024 top-1% wealth shares (Netherlands through South Africa) are carried over from the original and were not independently re-checked against the World Inequality Database; please confirm.; The 148 million voucher count rests on a single source (NPR, 2022); the author may want a second confirmation.; The receipt line now also cites NPR, 2022 for the voucher figures; confirm the citation format is acceptable.; The claim that 'nearly everyone understood' the state would not repay the loans is paraphrased from contemporary analysis; the author may prefer a softer phrasing or a direct citation.; The statement that insiders 'ended up with control of most of the firms' summarises several studies that give different percentages; the author may want a specific figure.
+
+## 2026-12-08 — Mansa Musa's wealth came from gold, salt, and the trade routes between them (F004)
+
+*Tone: playful*
+
+- Replaced the stock opening and the flat closing line with a more conversational voice and a concrete image of the caravan as a moving city.
+- Corrected the overstated 'market collapsed for years' claim to the sourced figure: gold fell from 25 to under 22 dirhams per mithqal for about twelve years.
+- Added the story of Musa running out of money on the return trip and borrowing at high interest.
+- Cut em dashes and stock phrasing; varied sentence length throughout.
+- **Facts added:** Gold price in Cairo fell from 25 to under 22 dirhams per mithqal (about 12 percent) and stayed low for roughly twelve years after the 1324 hajj (al-Umari).; Musa ran out of money on the journey home and borrowed from Cairo merchants; several lenders were never fully repaid (al-Umari, Ibn al-Dawadari, Ibn Khaldun).; Historian Warren Schultz argues the price dip was within normal fluctuations for Mamluk Egypt.
+- **Facts removed:** 'The market reportedly collapsed for years' replaced with the specific, sourced price drop, since 'collapse' overstates the evidence.
+- **Flag for author:** Musa's gold total (often given as about 18 tons, with dollar equivalents) rests on a single chain of sources and historians dispute converting it to modern money; left out.; The 'thousands of people' caravan size is retained from the original and not independently checked; the author may want to confirm the figure or give a range.; Receipt line now cites Levtzion and Hopkins (1981) and Ibn al-Dawadari as sources for the added facts; confirm the author is comfortable with these citations.
