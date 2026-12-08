@@ -1267,3 +1267,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Mexico banned further American immigration to Texas in 1830 (Law of April 6, 1830); Treaty of Guadalupe Hidalgo was signed in February 1848; Mexicans in the ceded land became US citizens unless they moved south of the new border within one year
 - **Facts removed:** None; the original facts were kept, only reworded
 - **Flag for author:** Web search was unavailable (HTTP 429), so the added facts were checked only from memory and a partial Wikipedia fetch. Please verify the 1830 law date and the one-year citizenship clause before publication.; Not added but worth checking: the 1829 decree reportedly exempted Texas from abolition for a time. I could not verify this, so it is left out.; The Anglo-to-Mexican-born ratio in 1836 is stated only as 'far outnumbered' because I could not confirm an exact figure.; The receipt line is kept as the original sources plus the 1830 law; confirm the citation before printing.
+
+## 2026-12-08 — R23. Grant and Lincoln on the Mexican War (F136)
+
+*Tone: serious (Article covers a war fought partly to expand slavery, and slavery is the core of its conclusion; kept a plain, respectful tone with no jokes.)*
+
+- Rewrote every paragraph with new sentence structure and openings; removed the rhetorical clipped style
+- Turned the Spot Resolutions paragraph into a clearer account of what Lincoln asked and why it was contested
+- Kept all quotations and the closing line, reworded the closing line to avoid a reversal construction
+- Added source to receipt line for the Spot Resolutions
+- **Facts added:** Spot Resolutions introduced December 22, 1847; Resolutions were a set of eight questions; Thornton Affair (April 1846) occurred in disputed land between the Nueces and Rio Grande; House never debated or adopted the resolutions; Lincoln was not renominated for a second term in 1848
+- **Facts removed:** Lincoln described as attacking the war 'as a young congressman' replaced with first-term congressman from Illinois, and the war's timing stated
+- **Flag for author:** Quotations from Grant's Personal Memoirs were carried over from the draft and not re-checked against the text; the author should confirm wording and page.; Verified via Wikipedia 'Spot Resolutions' only; the author may want to confirm against the Congressional Globe.; Tone decision: serious, because slavery is central to the argument. Change to playful only if the author disagrees.
