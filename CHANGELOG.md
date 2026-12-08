@@ -1486,3 +1486,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Kuntillet Ajrud was excavated by Ze'ev Meshel in 1975-76 and is a caravan stop in northeastern Sinai dating to about 800 BCE; Its blessing inscriptions name 'Yahweh of Samaria' and 'Yahweh of Teman' alongside 'his Asherah'
 - **Facts removed:** Removed the 'safe statement' framing and the separate summary sentence about the site, folding the content into the narrative
 - **Flag for author:** Whether Kuntillet Ajrud was a religious shrine or a secular waystation is disputed (Judith Hadley argues it had no shrine or cult objects); the text states only the inscriptions and the caravan-stop function, so the author may want to confirm the wording; The 'dualistic cosmology' gloss and the 516 BCE Temple date were kept from the original and not independently re-verified in this pass
+
+## 2026-12-08 — Zoroastrianism gave the world the cosmic duel between good and evil (F139)
+
+*Tone: playful*
+
+- Rewrote the opening with a deadpan note on Zoroaster's unknown birth date and kept the dating range as stated
+- Recast the theology as a readable setup and added a light joke about renovation at the end of time
+- Turned the Persia paragraph into a storyteller's aside about Cyrus and the Hebrew Bible
+- Removed the stiff colon-led openers and dash-heavy phrasing; structure and receipt kept
+- **Facts added:** Most scholars favour a date near 1000 BCE for Zoroaster (Wikipedia, 'Zoroaster'); Nietzsche named his Thus Spoke Zarathustra (1885) after Zoroaster, using the name ironically (Wikipedia, 'Zoroaster'); The Achaemenid Empire was the largest state the region had yet seen (general standard history; no specific figure given)
+- **Flag for author:** Dating range: the source text says 1500 to 600 BCE; Wikipedia mentions 1500 to 500 BCE as the outer range. Please confirm which end to use.; 'Largest state the region had yet seen' is a general characterization, not a sourced figure; check against your preferred history if you want it tighter.
