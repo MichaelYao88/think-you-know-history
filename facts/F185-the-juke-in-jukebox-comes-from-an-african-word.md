@@ -1,6 +1,6 @@
 ---
 code: F185
-title: The jukebox is named after the juke joint
+title: The Juke in Jukebox comes from an African word.
 chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 49

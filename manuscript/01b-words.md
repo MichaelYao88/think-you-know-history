@@ -205,7 +205,7 @@ One popular theory says *Yankee* comes from "John Cheese" — a Dutch insult for
 
 *Receipt: Oxford English Dictionary; Dutch Janke and Jan Kees.*
 
-## The jukebox is named after the juke joint
+## The Juke in Jukebox comes from an African word.
 <!-- code: F185 -->
 
 *Jukebox* comes from *juke joint*, the rowdy roadside bars and dance halls of the Jim Crow South. *Juke* (or *joog*) is a Gullah word for disorderly, rowdy behavior, probably from West African words such as Wolof *dzug* or Bambara *jugu*, meaning "wicked" or "disorderly." Enslaved Africans brought the word to the Sea Islands of Georgia and South Carolina.

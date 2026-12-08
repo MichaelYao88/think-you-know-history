@@ -8,13 +8,13 @@ tier: A
 theme: us-history
 tags:
 - us-history
-sources: UNICEF, A Familiar Face, 2017; WHO Mortality Database, 2026; Our World in
-  Data.
+sources: WHO Mortality Database via Our World in Data, 2026 (latest year, 2015–2023);
+  UNICEF estimates for India, China, and Nigeria.
 ---
 
 For a rich country, unusually.
 
-The US child homicide rate is about 3 to 5 per 100,000 children aged 0–19 — roughly six to twenty times Western Europe's, and about three times Russia's or China's. But the hemisphere matters more: El Salvador's rate is about 38, and Venezuela's and Brazil's are about 17. America is an outlier among rich countries and unremarkable next to its neighbours.
+The US child homicide rate is about 4.8 per 100,000 children aged 0–19 in the latest data — roughly ten to forty times Western Europe's, and about five to ten times Russia's or China's. But the hemisphere matters more: Venezuela's rate is about 21, El Salvador's about 15, and Brazil's about 9. America is an outlier among rich countries and unremarkable next to its neighbours.
 
 ![Child homicide rate by country](../assets/charts/child-homicide.svg)
 

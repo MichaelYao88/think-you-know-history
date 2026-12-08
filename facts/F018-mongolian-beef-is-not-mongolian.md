@@ -1,6 +1,6 @@
 ---
 code: F018
-title: Mongolian beef is from Taiwan, not Mongolia
+title: Mongolian beef is not Mongolian
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 19

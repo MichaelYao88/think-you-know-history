@@ -29,8 +29,8 @@
 27. F052 — Gladiators rarely fought to the death
 28. F053 — Roman gladiators were mostly vegetarian
 29. F016 — Hawaiian Pizza is not from Hawaii
-30. F017 — Orange chicken was invented in Hawaii in 1987, for American mouths
-31. F018 — Mongolian beef is from Taiwan, not Mongolia
+30. F017 — Orange Chicken is Hawaiian
+31. F018 — Mongolian beef is not Mongolian
 32. F019 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined
 33. F020 — Who drinks the most tea? It's not India, China, or the UK.
 34. F021 — The guillotine was invented to be humane — and it was used for 17,000 executions in a single year
@@ -53,7 +53,7 @@
 51. F181 — Rickshaw is short for a Japanese "person-power vehicle"
 52. F182 — Juggernaut comes from a Hindu god
 53. F183 — Pundit comes from a Hindi word for a scholar
-54. F185 — The jukebox is named after the juke joint
+54. F185 — The Juke in Jukebox comes from an African word.
 55. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
 56. F041 — You don't use only ten percent of your brain
 57. F042 — Einstein never failed math
@@ -70,73 +70,73 @@
 68. F061 — Machiavelli never wrote "the ends justify the means"
 69. F063 — A woman discovered the universe is left-handed
 70. F064 — The oldest university in the world isn't Oxford
-71. F066 — The tongue taste map is fake
-72. F067 — Vein blood isn't blue
-73. F068 — Humans have more than five senses
-74. F069 — Older men in Hong Kong have more testosterone than older men in America
-75. F070 — Tarrare could not stop eating
-76. F071 — Did the atomic bombs end the war?
-77. F072 — Why do some nations stay poor?
-78. F073 — Most Confederate monuments went up in the 1900s and 1920s
-79. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-80. F078 — Arabic numerals are not from the Middle East
-81. F079 — Chinese girls are now taller than American girls.
-82. F081 — Is America dangerous for children?
-83. F082 — War Plan Red was the US plan to invade Canada
-84. F083 — In 1976 the US and North Korea almost went to war over a tree
-85. F085 — Blue is weirdly rare in nature
-86. F086 — Wombats produce cube-shaped droppings
-87. F087 — Abraham Lincoln is the only president with a patent
-88. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-89. F089 — Black travelers needed a Green Book to survive Route 66
-90. F090 — Is the US really the serial killer capital of the world?
-91. F091 — People used to sing all the time — then recordings and radio changed the habit
-92. F092 — How many democracies has the US overthrown since WWII?
-93. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-94. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
-95. F095 — Why does the US drop millions of sterilized flies on Panama every week?
-96. F096 — A grandmother digging for copper cut off Armenia's internet
-97. F097 — There are fake buildings in LA hiding whaaat?
-98. F147 — Pocahontas was kidnapped, held for ransom, and never returned
-99. F148 — Squanto
-100. F149 — The US prison population
-101. F150 — A quarter of cowboys may have been Black
-102. F151 — The Liberty Bell didn't get its name until 50 years later
-103. F153 — "In God We Trust" is pretty recent
-104. F154 — The Pledge of Allegiance is pretty recent
-105. F155 — The US national anthem is set to a drinking song
-106. F156 — Most Mexicans do not celebrate Cinco de Mayo
-107. F157 — Texas and California were Mexico
-108. F160 — Immigrants commit far less crimes than citizens in Texas
-109. F161 — Immigrants commit less crime than native-born people — in most rich countries
-110. F138 — Israel was not always monotheistic
-111. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
-112. F140 — Satan was a prosecutor
-113. F141 — Hell developed later
-114. F142 — "Let he who is without sin" is a later addition
-115. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
-116. F144 — Freud's seduction theory
-117. F146 — Where did White Jesus come from?
-118. F158 — Canada has the highest cannabis use in the world
-119. F162 — China's population is projected to roughly halve by 2100
-120. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
-121. F164 — The Trinity is not stated in the Bible
-122. F167 — The Russians and Greeks celebrate different days for Christmas and Easter
-123. F168 — Betsy Ross probably didn't make the first flag
-124. F118 — India produced about a quarter of the world economy in 1700
-125. F122 — The Gas Company BP hides a crazy past
-126. F124 — Guatemala, 1954
-127. F126 — The US infected Guatemalans with syphilis
-128. F127 — Chile, 1973
-129. F129 — The top 3 leaders that stole the most money all have one thing in common
-130. F132 — Agent Orange
-131. F133 — Tiger Force and the Winter Soldier hearings
-132. F134 — US soldiers and French women, 1944–45
-133. F135 — Eisenhower thought the bomb was unnecessary
-134. F136 — Grant on the Mexican War
-135. F137 — Lincoln's "Spot Resolutions"
-136. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
-137. F170 — The Romans didn't have toilet paper -- they had a public sponge on a stick
+71. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
+72. F170 — The Romans didn't have toilet paper -- they had a public sponge on a stick
+73. F066 — The tongue taste map is fake
+74. F067 — Vein blood isn't blue
+75. F068 — Humans have more than five senses
+76. F069 — Older men in Hong Kong have more testosterone than older men in America
+77. F070 — Tarrare could not stop eating
+78. F071 — Did the atomic bombs end the war?
+79. F072 — Why do some nations stay poor?
+80. F073 — Most Confederate monuments went up in the 1900s and 1920s
+81. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+82. F078 — Arabic numerals are not from the Middle East
+83. F079 — Chinese girls are now taller than American girls.
+84. F081 — Is America dangerous for children?
+85. F082 — War Plan Red was the US plan to invade Canada
+86. F083 — In 1976 the US and North Korea almost went to war over a tree
+87. F085 — Blue is weirdly rare in nature
+88. F086 — Wombats produce cube-shaped droppings
+89. F087 — Abraham Lincoln is the only president with a patent
+90. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+91. F089 — Black travelers needed a Green Book to survive Route 66
+92. F090 — Is the US really the serial killer capital of the world?
+93. F091 — People used to sing all the time — then recordings and radio changed the habit
+94. F092 — How many democracies has the US overthrown since WWII?
+95. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+96. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
+97. F095 — Why does the US drop millions of sterilized flies on Panama every week?
+98. F096 — A grandmother digging for copper cut off Armenia's internet
+99. F097 — There are fake buildings in LA hiding whaaat?
+100. F147 — Pocahontas was kidnapped, held for ransom, and never returned
+101. F148 — Squanto
+102. F149 — The US prison population
+103. F150 — A quarter of cowboys may have been Black
+104. F151 — The Liberty Bell didn't get its name until 50 years later
+105. F153 — "In God We Trust" is pretty recent
+106. F154 — The Pledge of Allegiance is pretty recent
+107. F155 — The US national anthem is set to a drinking song
+108. F156 — Most Mexicans do not celebrate Cinco de Mayo
+109. F157 — Texas and California were Mexico
+110. F160 — Immigrants commit far less crimes than citizens in Texas
+111. F161 — Immigrants commit less crime than native-born people — in most rich countries
+112. F118 — India produced about a quarter of the world economy in 1700
+113. F122 — The Gas Company BP hides a crazy past
+114. F124 — Guatemala, 1954
+115. F126 — The US infected Guatemalans with syphilis
+116. F127 — Chile, 1973
+117. F129 — The top 3 leaders that stole the most money all have one thing in common
+118. F132 — Agent Orange
+119. F133 — Tiger Force and the Winter Soldier hearings
+120. F134 — US soldiers and French women, 1944–45
+121. F135 — Eisenhower thought the bomb was unnecessary
+122. F136 — Grant on the Mexican War
+123. F137 — Lincoln's "Spot Resolutions"
+124. F138 — Israel was not always monotheistic
+125. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
+126. F140 — Satan was a prosecutor
+127. F141 — Hell developed later
+128. F142 — "Let he who is without sin" is a later addition
+129. F143 — You probably can't get STDs from a toilet seat. Why did we believe this?
+130. F144 — Freud's seduction theory
+131. F146 — Where did White Jesus come from?
+132. F158 — Canada has the highest cannabis use in the world
+133. F162 — China's population is projected to roughly halve by 2100
+134. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
+135. F164 — The Trinity is not stated in the Bible
+136. F167 — The Russians and Greeks celebrate different days for Christmas and Easter
+137. F168 — Betsy Ross probably didn't make the first flag
 138. F026 — Quarantine means forty days
 139. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
 140. F036 — "Sinister" started as "left"
