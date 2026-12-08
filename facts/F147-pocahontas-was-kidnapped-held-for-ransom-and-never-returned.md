@@ -3,7 +3,7 @@ code: F147
 title: Pocahontas was kidnapped, held for ransom, and never returned
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 147
+order: 146
 tier: A
 theme: myths
 tags:

@@ -1,6 +1,6 @@
 ---
 code: F056
-title: Argo whitewashed its hero — and the real story is better
+title: Argo
 chapter: Chapter 5 — The Movies Lied
 book: stocking
 order: 67

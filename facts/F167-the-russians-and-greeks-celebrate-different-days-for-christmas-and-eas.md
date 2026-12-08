@@ -3,7 +3,7 @@ code: F167
 title: The Russians and Greeks celebrate different days for Christmas and Easter
 chapter: Part Three — Spare Facts
 book: spare
-order: 176
+order: 175
 tier: A
 theme: belief
 tags:

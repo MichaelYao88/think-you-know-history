@@ -1,12 +1,13 @@
 ---
 code: F046
 title: The Great Wall isn't visible from space with the naked eye
-chapter: Chapter 3 — School Was Wrong
+chapter: Filler
 book: stocking
 order: 57
 tier: A
-theme: myths
+theme: filler
 tags:
+- filler
 - myths
 sources: NASA astronaut statements; Yang Liwei, 2003; orbital imagery.
 ---

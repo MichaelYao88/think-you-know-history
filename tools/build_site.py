@@ -28,7 +28,7 @@ MOVE_TO_BACK = {"F077"}
 
 # Facts reclassified as filler: tagged "filler" and moved to the end of their book.
 FILLER_CODES = {
-    "F026", "F029", "F030", "F032", "F036", "F044", "F048", "F054", "F057", "F060", "F062", "F067", "F074", "F075", "F077", "F151", "F153", "F164",
+    "F026", "F029", "F030", "F032", "F036", "F044", "F046", "F048", "F054", "F057", "F060", "F062", "F067", "F074", "F075", "F077", "F151", "F153", "F164",
     "F084", "F112", "F114", "F115", "F116", "F117",
     "F119", "F120", "F121", "F130", "F131",
     "F145", "F165", "F166", "F171", "F172", "F173",
@@ -52,6 +52,7 @@ BOOK_ORDER = [
     "F176",
     "F002",
     "F001",
+    "F034",
     "F003",
     "F004",
     "F006",
@@ -86,7 +87,6 @@ BOOK_ORDER = [
     "F042",
     "F043",
     "F045",
-    "F046",
     "F047",
     "F049",
     "F055",
@@ -98,7 +98,6 @@ BOOK_ORDER = [
     "F064",
     "F169",
     "F170",
-    "F034",
     "F035",
     "F066",
     "F068",
@@ -150,7 +149,6 @@ BOOK_ORDER = [
     "F132",
     "F133",
     "F134",
-    "F135",
     "F136",
     "F137",
     "F181",
@@ -521,6 +519,7 @@ REDIRECTS = {
     "F123-the-oil-company-became-bp": "F122-the-gas-company-bp-hides-a-crazy-past",
     "F125-the-coup-led-to-a-civil-war-that-killed-about-200-000": "F124-guatemala-1954",
     "F128-nixon-make-the-economy-scream": "F127-chile-1973",
+    "F135-eisenhower-thought-the-bomb-was-unnecessary": "F071-did-the-atomic-bombs-end-the-war",
 }
 
 NAV_SCRIPT = """

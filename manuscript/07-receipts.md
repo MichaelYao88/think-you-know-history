@@ -140,19 +140,6 @@ Liberation and occupation can be the same experience.
 
 *Receipt: J. Robert Lilly, Taken by Force, 2007; Mary Louise Roberts, What Soldiers Do, 2013; France 24, 2019.*
 
-### R22. Eisenhower thought the bomb was unnecessary
-<!-- code: F135 -->
-
-He later wrote that Japan was already defeated and that using the bomb was unnecessary.
-
-Eisenhower was Supreme Allied Commander in Europe, not in the Pacific, but he was briefed on the bomb. In *Mandate for Change*, he recalled telling Secretary of War Henry Stimson that Japan was already defeated and that dropping the bomb was unnecessary.
-
-His view was moral and military: the surrender was inevitable, and the bomb was not needed to force it. Other commanders disagreed, and the debate is still live.
-
-The military consensus was not unanimous.
-
-*Receipt: Eisenhower, Mandate for Change.*
-
 ### R23. Grant on the Mexican War
 <!-- code: F136 -->
 

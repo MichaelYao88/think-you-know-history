@@ -14,7 +14,7 @@ The Mouseion was a royal institution, paid for by the Ptolemies. The budget cuts
 The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE. By then the institution had been shrinking for centuries. The dramatic story of one fire is a later simplification.
 
 *Receipt: scholarship on the Mouseion and the Serapeum; Plutarch, Caesar; Ammianus Marcellinus.*
-### The Romans didn't have toilet paper -- they had a public sponge on a stick
+### The Romans used a sponge on a stick
 <!-- code: F170 -->
 
 Public latrines, shared sponges on sticks, and sewer systems. The Cloaca Maxima still drains part of Rome.

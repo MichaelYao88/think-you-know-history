@@ -3,7 +3,7 @@ code: F137
 title: Lincoln's "Spot Resolutions"
 chapter: Part III — War and What It Leaves
 book: receipts
-order: 137
+order: 136
 tier: A
 theme: war
 tags:
