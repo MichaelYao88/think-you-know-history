@@ -1,9 +1,9 @@
 ---
-code: F146
+code: F140
 title: Satan was a prosecutor
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 146
+order: 140
 tier: A
 theme: belief
 tags:

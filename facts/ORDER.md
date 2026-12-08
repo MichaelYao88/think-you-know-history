@@ -137,17 +137,17 @@
 135. F135 — Eisenhower thought the bomb was unnecessary
 136. F136 — Grant on the Mexican War
 137. F137 — Lincoln's "Spot Resolutions"
-138. F138 — The toilet-seat myth covered for incest
-139. F139 — Freud's seduction theory
-140. F140 — Aisha's age
-141. F141 — Why Jesus is depicted as a white European
-142. F142 — Pocahontas was kidnapped, held for ransom, and never returned
-143. F143 — Squanto
-144. F144 — "Let he who is without sin" is a later addition
-145. F145 — Zoroastrianism gave the world the cosmic duel between good and evil
-146. F146 — Satan was a prosecutor
-147. F147 — Israel was not always monotheistic
-148. F148 — Hell developed later
+138. F138 — Israel was not always monotheistic
+139. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
+140. F140 — Satan was a prosecutor
+141. F141 — Hell developed later
+142. F142 — "Let he who is without sin" is a later addition
+143. F143 — The toilet-seat myth covered for incest
+144. F144 — Freud's seduction theory
+145. F145 — Aisha's age
+146. F146 — Why Jesus is depicted as a white European
+147. F147 — Pocahontas was kidnapped, held for ransom, and never returned
+148. F148 — Squanto
 149. F149 — The US prison population
 150. F150 — A quarter of cowboys may have been Black
 151. F151 — The Liberty Bell got its name from abolitionists

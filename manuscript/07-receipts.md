@@ -280,6 +280,70 @@ The question was about geography. The answer was about slavery.
 
 ## Part IV — The Machinery of Denial
 
+### R33. Israel was not always monotheistic
+
+Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
+
+Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon — "the divine council," "the sons of God," the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
+
+The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
+
+How much was borrowed is debated. Some scholars argue for direct Zoroastrian influence on resurrection, judgment, and the figure of Satan. Others say the ideas developed internally and the parallels are coincidental or later. The safe statement: Judaism adapted and transformed ideas from its imperial neighbours, as every religion does.
+
+The exile did not invent monotheism. It sharpened it.
+
+*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.*
+
+### Zoroastrianism gave the world the cosmic duel between good and evil
+
+Zoroastrianism is one of the oldest surviving religions built around a single good god and a single evil adversary. It was founded by Zarathustra (Zoroaster), whose dates are disputed — somewhere between 1500 and 600 BCE.
+
+The theology: Ahura Mazda, the wise lord, is the source of all good. Angra Mainyu (Ahriman), the destructive spirit, is his adversary. The world is a battlefield between truth (*asha*) and lie (*druj*). Humans have free will and must choose. At the end there is a final judgment, a resurrection of the dead, and the renovation of the world (*Frashokereti*).
+
+That package — cosmic dualism, free will, judgment, resurrection, heaven and hell, a savior — is strikingly close to the later Abrahamic religions. The question is how much came from Persia and how much developed independently.
+
+The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Great took Babylon in 539 BCE and let the Jews return to Jerusalem. For two centuries, Judaism lived inside a Persian world.
+
+*Receipt: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid Empire.*
+
+### R32. Satan was a prosecutor
+
+In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
+
+He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. He is not the devil yet: he has a job, and he works for God.
+
+The shift is visible in a small textual detail. In 2 Samuel 24:1, God incites David to take a census. In 1 Chronicles 21:1, written later, it is "Satan" who incites him. The adversary has become an independent agent.
+
+In the Second Temple period, the figure grows. 1 Enoch and Jubilees develop a demonology with named leaders. The Dead Sea Scrolls describe a world divided between the spirit of light and the spirit of darkness, led by Belial. By the New Testament, Satan is the tempter, the ruler of demons, and the enemy of God.
+
+That arc — prosecutor to prince of darkness — is the story of how the ultimate evil entered the Abrahamic imagination. Persian dualism is one of the forces behind it.
+
+*Receipt: Job 1–2; Zechariah 3; 1 Chronicles 21:1; 1 Enoch; Jubilees; Dead Sea Scrolls.*
+
+### R34. Hell developed later
+
+The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
+
+Sheol is a shadowy place where the dead go, good and bad alike. The idea of a place of punishment for the wicked appears in texts like 1 Enoch, Daniel, and 2 Maccabees, and develops further in the New Testament. Gehenna, the valley outside Jerusalem, became a metaphor for it.
+
+The timeline matters: the Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, Persian dualism.
+
+Say "developed," not "invented."
+
+*Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
+
+### R31. "Let he who is without sin" is a later addition
+
+The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
+
+The story of the woman caught in adultery does not appear in the oldest Greek manuscripts — including Papyrus 66, Papyrus 75, Sinaiticus, and Vaticanus. It shows up in later copies, often with marks indicating doubt. Augustine complained that it was being added by scribes.
+
+It became canonical in the West and was included in the King James Version. Modern critical editions print it in brackets or in a footnote. Its textual status is disputed, but its absence from the earliest witnesses is not.
+
+The most quoted verse is an edit.
+
+*Receipt: textual criticism; earliest Gospel manuscripts; Augustine, Contra Pelagium.
+
 ### R25. The toilet-seat myth covered for incest
 
 In the 1890s, doctors confronted an epidemic of gonorrhoea in young girls. The alternative to "toilet seats did it" was admitting that white, middle-class fathers were infecting their daughters. So they built the fomite myth — toilet seats, sponges, linens — and kept it as the primary explanation from the 1890s until about 1944.
@@ -350,70 +414,6 @@ The helpful native was a survivor of the slave trade.
 
 *Receipt: early colonial records.*
 
-### R31. "Let he who is without sin" is a later addition
-
-The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
-
-The story of the woman caught in adultery does not appear in the oldest Greek manuscripts — including Papyrus 66, Papyrus 75, Sinaiticus, and Vaticanus. It shows up in later copies, often with marks indicating doubt. Augustine complained that it was being added by scribes.
-
-It became canonical in the West and was included in the King James Version. Modern critical editions print it in brackets or in a footnote. Its textual status is disputed, but its absence from the earliest witnesses is not.
-
-The most quoted verse is an edit.
-
-*Receipt: textual criticism; earliest Gospel manuscripts; Augustine, Contra Pelagium.
-
-### Zoroastrianism gave the world the cosmic duel between good and evil
-
-Zoroastrianism is one of the oldest surviving religions built around a single good god and a single evil adversary. It was founded by Zarathustra (Zoroaster), whose dates are disputed — somewhere between 1500 and 600 BCE.
-
-The theology: Ahura Mazda, the wise lord, is the source of all good. Angra Mainyu (Ahriman), the destructive spirit, is his adversary. The world is a battlefield between truth (*asha*) and lie (*druj*). Humans have free will and must choose. At the end there is a final judgment, a resurrection of the dead, and the renovation of the world (*Frashokereti*).
-
-That package — cosmic dualism, free will, judgment, resurrection, heaven and hell, a savior — is strikingly close to the later Abrahamic religions. The question is how much came from Persia and how much developed independently.
-
-The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Great took Babylon in 539 BCE and let the Jews return to Jerusalem. For two centuries, Judaism lived inside a Persian world.
-
-*Receipt: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid Empire.*
-
-### R32. Satan was a prosecutor
-
-In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
-
-He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. He is not the devil yet: he has a job, and he works for God.
-
-The shift is visible in a small textual detail. In 2 Samuel 24:1, God incites David to take a census. In 1 Chronicles 21:1, written later, it is "Satan" who incites him. The adversary has become an independent agent.
-
-In the Second Temple period, the figure grows. 1 Enoch and Jubilees develop a demonology with named leaders. The Dead Sea Scrolls describe a world divided between the spirit of light and the spirit of darkness, led by Belial. By the New Testament, Satan is the tempter, the ruler of demons, and the enemy of God.
-
-That arc — prosecutor to prince of darkness — is the story of how the ultimate evil entered the Abrahamic imagination. Persian dualism is one of the forces behind it.
-
-*Receipt: Job 1–2; Zechariah 3; 1 Chronicles 21:1; 1 Enoch; Jubilees; Dead Sea Scrolls.*
-
-### R33. Israel was not always monotheistic
-
-Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
-
-Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon — "the divine council," "the sons of God," the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
-
-The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
-
-How much was borrowed is debated. Some scholars argue for direct Zoroastrian influence on resurrection, judgment, and the figure of Satan. Others say the ideas developed internally and the parallels are coincidental or later. The safe statement: Judaism adapted and transformed ideas from its imperial neighbours, as every religion does.
-
-The exile did not invent monotheism. It sharpened it.
-
-*Receipt: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.*
-
-### R34. Hell developed later
-
-The modern idea of eternal punishment develops in the Second Temple period. The Hebrew Bible's Sheol is a neutral underworld.
-
-Sheol is a shadowy place where the dead go, good and bad alike. The idea of a place of punishment for the wicked appears in texts like 1 Enoch, Daniel, and 2 Maccabees, and develops further in the New Testament. Gehenna, the valley outside Jerusalem, became a metaphor for it.
-
-The timeline matters: the Hebrew Bible has Sheol, not hell. The fire-and-torment version is a Second Temple development, shaped by apocalyptic literature and, some scholars argue, Persian dualism.
-
-Say "developed," not "invented."
-
-*Receipt: 1 Enoch; Daniel 12; 2 Maccabees.*
-
 ## Part V — Numbers That Don't Add Up
 
 ### R35. The US prison population
@@ -422,9 +422,11 @@ The United States has about 5% of the world's people and about 20% of its prison
 
 The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums, and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
 
-The rate is the story, not the total.
+Criminologists have repeatedly found that longer sentences have little or no effect on crime rates. The evidence points the other way: certainty of apprehension matters more than severity of punishment. The National Research Council's 2014 review concluded that the prison boom had a modest effect on crime and that the extra years were not cost-effective.
 
-*Receipt: World Prison Brief; Bureau of Justice Statistics.*
+The US prison population rose while crime fell — but the fall is better explained by policing, demographics, lead exposure, and the economy. The rate is the story, not the total.
+
+*Receipt: World Prison Brief; Bureau of Justice Statistics; National Research Council, The Growth of Incarceration in the United States, 2014.*
 
 ### R36. A quarter of cowboys may have been Black
 
