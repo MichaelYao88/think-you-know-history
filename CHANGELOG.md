@@ -421,3 +421,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Pliny the Elder called gladiators hordearii (barley eaters); 2014 PLOS ONE isotope study of the Ephesus gladiator cemetery found a mostly plant-based, carbohydrate-rich diet and extra subcutaneous fat
 - **Facts removed:** Claim that the emperor or editor paid for the losses (not verified); Generic "high-carb diet" wording, replaced by the documented barley diet
 - **Flag for author:** Dropped the claim that the sponsor paid for the losses because I could not verify it; the author may want to source it if they want it back; Did not include the commonly cited ratio of defeated gladiators who died (roughly 1 in 5 early, 1 in 4 later), because it rests on a single secondary citation I could not check directly; Left out the debate over which direction the pollice verso thumb signal pointed, to keep the piece short; the author may want a sentence on it; Receipt line now adds Pliny the Elder and Lösch et al. (PLOS ONE, 2014); the author should confirm the citation format matches the book's house style
+
+## 2026-12-08 — Roman gladiators were mostly vegetarian (F053)
+
+*Tone: playful*
+
+- Rewrote the opening to lead with a contrast to the meat-eating gladiator image instead of a plain study summary
+- Split the text into three paragraphs and reworded the isotope and ash-drink explanation in plainer, varied sentences
+- Replaced the unsupported claim that meat was expensive with the study's finding that the diet was built for bulk and stamina
+- Removed the em dashes and the flat 'Why?' question opener
+- **Facts added:** Cemetery found in 1993 and dates to the 2nd and 3rd centuries AD; the study examined 22 gladiators (Lösch et al., PLOS ONE 2014); Pliny the Elder describes the ash tonic in his Natural History; Roman writers called gladiators 'hordearii' ('barley men'), a nickname tied to their barley-heavy diet
+- **Facts removed:** Claim that meat was expensive and the diet was cheap (not supported by the study; the authors and commentators say the diet was about bulk and stamina, not poverty); Claim that the diet was good for bone density (the study points to calcium from the ash drink, while the barley-heavy diet alone would have been short on calcium)
+- **Flag for author:** Author should confirm the 'cheap' and 'meat was expensive' idea was dropped intentionally; no source in the check supports it; The Pliny attribution comes from secondary sources citing Natural History (XXXVI.203 and XVIII.72); the wording of the ash tonic is secondary sources' summary, not a direct quote; The 'barley men' translation is standard but 'barley eaters' is also used; kept 'barley men' per Bible History Daily and Pharmaceutical Journal usage
