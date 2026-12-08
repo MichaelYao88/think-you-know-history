@@ -863,3 +863,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Aristotle's five-sense list appears in De Anima, c. 350 BC.; Charles Sherrington coined the term 'proprioception' in 1906.; Aristotle explicitly rejected the idea of a sixth sense.
 - **Facts removed:** None removed. The 'census' contrast was reworded into a plainer closing sentence.
 - **Flag for author:** The claim that some lists run past twenty senses is from the original and is not independently verified here; author should confirm or cite a list.; The sense of time is kept as an original example; it is commonly listed in popular lists but is not an established sensory system.; Whether humans have magnetoreception is genuinely disputed; the text states this as unresolved rather than asserting either way.
+
+## 2026-12-08 — Older men in Hong Kong have more testosterone than older men in America (F069)
+
+*Tone: playful*
+
+- Rewrote the opening and reordered the paragraphs around a pub-quiz hook and a wry note on the Asian men in the US not getting the bump
+- Expanded the body composition paragraph with the aromatase and SHBG mechanism and the study's own caveat that BMI does not explain every gap
+- Added the clinical hypogonadism comparison and removed the stiff closing summary line in favor of a plain sentence
+- **Facts added:** Study participants came mostly from existing observational cohorts (several on bone health and fractures), per the paper's methods; Hypogonadism cutoff of 230 ng/dl: about 3% of Hong Kong and Japanese men vs 5 to 6% of US white and Swedish men (Orwoll et al. 2010 results); Authors' caveat that BMI did not explain every between-group difference
+- **Facts removed:** None
+- **Flag for author:** The 230 ng/dl hypogonadism threshold is the cutoff used in this study; other guidelines use different thresholds, so the author may want to say 'the study's cutoff' as written; The paper gives the Hong Kong and Japan difference as about 16% in the results and about 20% in the abstract; the article keeps the 16 to 20 percent range
