@@ -1,6 +1,6 @@
 ---
 code: F200
-title: American and Australian soldiers raped Japanese women during the occupation
+title: The Occupation of Japan after WW2
 chapter: Part III — War and What It Leaves
 book: receipts
 order: 140

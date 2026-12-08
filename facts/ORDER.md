@@ -125,7 +125,7 @@
 123. F129 — The top 3 leaders that stole the most money all have one thing in common
 124. F133 — Tiger Force and the Winter Soldier hearings
 125. F134 — US soldiers and French women, 1944–45
-126. F200 — American and Australian soldiers raped Japanese women during the occupation
+126. F200 — The Occupation of Japan after WW2
 127. F181 — Rickshaw is short for a Japanese "person-power vehicle"
 128. F182 — Juggernaut comes from a Hindu god
 129. F138 — Israel was not always monotheistic

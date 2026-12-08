@@ -133,7 +133,7 @@ Liberation and occupation can be the same experience.
 
 *Receipt: J. Robert Lilly, Taken by Force, 2007; Mary Louise Roberts, What Soldiers Do, 2013; France 24/AFP, 2019 and 2024.*
 
-### R22. American and Australian soldiers raped Japanese women during the occupation
+### R22. The Occupation of Japan after WW2
 <!-- code: F200 -->
 
 During the Allied occupation of Japan, from 1945 to 1952, the Japanese government set up the Recreation and Amusement Association, a system of brothels staffed by women recruited to shield ordinary women from the occupiers. The brothels were closed in early 1946. Rapes continued.
