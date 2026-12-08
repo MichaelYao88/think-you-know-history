@@ -630,3 +630,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Updated the receipt line to add the 2023 Arranz-Otaegui and Roe review that supports the new context
 - **Facts added:** Daniel Zohary and Maria Hopf coined the term 'founder crops' in their 1988 book on Old World plant domestication; Barley and lentil appear to have been cultivated before the other six founder crops, which are documented later; Chickpea remained rare throughout the Neolithic
 - **Flag for author:** Confirm the 1988 publication year and the full first names (Daniel Zohary, Maria Hopf) of the book's authors; the search source gave surnames and 'end of the 1980s' only; The 2023 review is a revisionist critique; the caveat about barley and lentil being cultivated first is stated as the review's finding, so the author may wish to soften it if preferred; The 7000 to 5000 BCE European date range is carried over from the original and was not independently re-verified
+
+## 2026-12-08 — Cannabis may be the first plant ever domesticated (F201)
+
+*Tone: playful*
+
+- Reopened with a conversational lead that frames cannabis against the Fertile Crescent crops
+- Replaced the terse fact list with flowing sentences and added wry asides (recipe without a kitchen, Swiss Army knife, smoking gun, dispensary)
+- Recast the uncertainty as the author's own point instead of a note on the wording
+- Trimmed the closing into a short plain verdict
+- **Facts added:** 2021 study overturned the older Central Asian origin theory in favor of East Asia (verified: Ren et al., Science Advances, and Nature news); Study's 95 percent confidence interval for the domestication date is about 6,458 to 15,728 years ago (verified in the paper); Ritual and intoxicating use of cannabis documented in western China at least 2,500 years ago (stated in the paper)
+- **Facts removed:** Dropped the explicit 'eight founder crops' count from the Fertile Crescent comparison
+- **Flag for author:** The Receipt line now cites Nature news coverage (July 2021); the author may prefer to cite only the paper.; The 'eight founder crops' count was dropped; the author may want it back with a citation.
