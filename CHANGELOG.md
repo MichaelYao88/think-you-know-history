@@ -444,3 +444,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Added Etymonline and Merriam-Webster to the receipt for the new facts
 - **Facts added:** Greek mys meant both mouse and muscle, so the comparison was also made in Greek; Latin musculus also gave English mussel, the shellfish, by a similar shape comparison
 - **Flag for author:** Article is very short; the Saturday Evening Post and Etymonline say the Romans and Greeks made the comparison, but the exact origin date of the metaphor is not documented, so none was added; Etymonline notes that muscular and mousy are relatives; left out for length, could be added if the author wants more context
+
+## 2026-12-08 — Disaster means bad star (F028)
+
+*Tone: playful*
+
+- Reopened with a sentence that leads with the word's origin and adds a joke about astrology baggage
+- Rewrote the worldview paragraph as a wry remark about a fossil from a sky-run world
+- Added a Shakespeare reference and a closing deadpan punchline about blaming Jupiter
+- Kept the heading, code comment, and receipt line unchanged
+- **Facts added:** English adoption of the word in the 1590s, via French (verified against OED and etymology sources); In King Lear, Gloucester blames the sun, moon and stars for his troubles (line confirmed via OED quotation of 1608 Shakespeare)
+- **Flag for author:** Shakespeare line attribution to Gloucester is from memory of the play, cross-checked only against the OED quotation; author may want to confirm the exact act/scene if citing it
