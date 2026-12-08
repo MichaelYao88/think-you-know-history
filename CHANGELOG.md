@@ -1519,3 +1519,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Varied sentence length and kept the same argument, structure and receipt line
 - **Facts added:** Gehenna takes its name from the Valley of Hinnom outside Jerusalem, which 2 Kings 23:10 links to child sacrifice; Dante's Inferno (c. 1308 to 1320) with its nine circles of hell
 - **Flag for author:** Facts added were not checked by web search in this session; they are from well-established sources but the author should confirm the Inferno dates and the 2 Kings 23:10 reference; Persian dualism influence remains a scholarly argument, kept as 'some scholars argue'; Common claim that Gehenna was a garbage dump was left out as weakly documented
+
+## 2026-12-08 — R31. "Let he who is without sin" is a later addition (F142)
+
+*Tone: playful*
+
+- Reopened with a plainer lead and a livelier aside on the story's popularity and the scholarly marks scribes used
+- Corrected Augustine's claim: he said scribes removed the passage, not added it; receipt changed from Contra Pelagium to De adulterinis coniugiis
+- Rewrote sentences and closing line with a deadpan punchline; removed the stock 'most quoted verse' phrasing
+- Softened 'oldest surviving manuscripts' to 'among the oldest' and reworded the disputed-status sentence
+- **Facts added:** Papyrus 66 and Papyrus 75 date to around 200 CE; Codex Bezae (c. 400 CE, Greek-Latin) is the first Greek manuscript containing the passage; Jerome's Latin Vulgate includes the passage
+- **Facts removed:** Augustine 'complained that it was being added by scribes' (he claimed the opposite: removal); Receipt citation 'Contra Pelagium' (not the source for Augustine's remark)
+- **Flag for author:** Augustine's remark is in De adulterinis coniugiis (Book 2); section numbers vary between sources (2.6.17, 2.7.6), so no section number is given. Author should confirm the exact citation.; Dates for Codex Bezae (c. 400 vs 400s to 500s) vary by source; the article uses 'around 400'.; Some fringe sites claim Codex Sinaiticus is a forgery; not supported by mainstream scholarship and not mentioned in the text.

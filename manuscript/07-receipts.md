@@ -226,15 +226,17 @@ So "developed" is the right word. Hell was assembled over several centuries, not
 ### R31. "Let he who is without sin" is a later addition
 <!-- code: F142 -->
 
-The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
+The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.
 
-The story of the woman caught in adultery does not appear in the oldest Greek manuscripts — including Papyrus 66, Papyrus 75, Sinaiticus, and Vaticanus (the oldest surviving New Testament manuscripts). It shows up in later copies, often with marks indicating doubt. Augustine complained that it was being added by scribes.
+Few stories in the Gospels are more beloved than the woman caught in adultery, which is exactly why its absence from the oldest copies causes such a stir. Papyrus 66 and Papyrus 75, both from around 200 CE, leave it out. So do Codex Sinaiticus and Codex Vaticanus, two fourth-century manuscripts. Those four are among the oldest surviving New Testament texts. When the story does turn up in later copies, scribes often marked it with asterisks or obeli, the old scholarly symbols meaning "this may not belong here."
 
-It became canonical in the West and was included in the King James Version. Modern critical editions print it in brackets or in a footnote. Its textual status is disputed, but its absence from the earliest witnesses is not.
+Augustine, writing around 400, noticed the gap and offered an explanation that tells you more about his era than about John. In his view, "men of little faith" had deleted the passage, worried that wives would read the story as a hall pass. So Augustine was not complaining about scribes adding the story. He was complaining about scribes removing it.
 
-The most quoted verse is an edit.
+The first Greek manuscript to contain the passage is Codex Bezae, a Greek-Latin copy from around 400 CE. It then spread through the Western church, and Jerome's Latin Vulgate includes it. It also made it into the King James Version. Modern critical editions of the Greek New Testament print it in double square brackets. Its textual status is disputed, but its absence from the earliest witnesses is not.
 
-*Receipt: textual criticism; earliest Gospel manuscripts; Augustine, Contra Pelagium.
+The line people quote most, "let him who is without sin cast the first stone," is the part that arrived late to the party.
+
+*Receipt: textual criticism; earliest Gospel manuscripts; Augustine, De adulterinis coniugiis.*
 
 ### You probably can't get STDs from a toilet seat. Why did we believe this?
 <!-- code: F143 -->
