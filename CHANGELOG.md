@@ -129,3 +129,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Bill was submitted by the First Troop Philadelphia City Cavalry, which had crossed the Delaware with Washington; Washington's diary mentions the dinner; Bill included dinner, fruit, relishes, olives and a line for broken glassware; Convention opened in May 1787 and met in a room with windows kept shut for secrecy
 - **Facts removed:** Claim that the 55 attendees were the party givers; the bill lists 55 gentlemen guests of the troop; Attribution of the bill to the tavern records
 - **Flag for author:** Original said 55 men threw the party and the bill was in tavern records; sources (Teaching American History, The American Founding) place it with the First Troop Philadelphia City Cavalry, so the source line was changed. Author should confirm.; Not all 55 attendees are confirmed as delegates; the article now says many guests were delegates, based on Washington's diary and the troop's account. Author may want to check.; Total of the gentlemen's dinners (about 89 pounds, 4 shillings, 2 pence) was not added because the currency is uncertain; left out.; The May opening date and the windows-shut-for-secrecy detail are from general knowledge of the Convention, not checked against a search source; author may want to verify.; The 'more than 45 gallons' figure and the exact bottle count for 8 whiskey are from press and archival accounts; not added.
+
+## 2026-12-08 — "Vaccine" comes from cows (F037)
+
+*Tone: playful*
+
+- Replaced the flat etymology opening with a wry note on how the word now covers flu and rabies shots
+- Retold Jenner's 1796 experiment as a short concrete story with named people and cow
+- Removed the em dash and restructured sentences, ending on a light image rather than a moral
+- Kept the heading, code comment, structure, and receipt line unchanged
+- **Facts added:** Milkmaid Sarah Nelmes and her cow Blossom as the source of the cowpox material; James Phipps was eight years old and was tested with smallpox in July 1796; Pasteur's 1881 extension of 'vaccination' was made partly in honour of Jenner
+- **Flag for author:** Pasteur 1881 date and his honouring of Jenner were checked against one history chapter (smallpoxbook.com, Chapter 6); author should confirm against a primary or standard source; Phipps's age, Nelmes, Blossom and the May/July 1796 dates were cross-checked against WHO and other history sources; consistent across them; The 'dairy belief' framing follows Jenner's own account of the folk notion; the 1798 date is from the existing receipt and was not re-verified; The receipt line was left as is; no new source was added

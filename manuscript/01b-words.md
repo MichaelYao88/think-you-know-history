@@ -123,9 +123,11 @@ The linguistic bias is still there: "left" is sinister, "right" is right.
 ## "Vaccine" comes from cows
 <!-- code: F037 -->
 
-It comes from Latin *vaccinus*, "of a cow," from *vacca*, "cow." Edward Jenner used cowpox — *variolae vaccinae* — to protect people against smallpox in 1796. The material came from cows, so the method took the name.
+Vaccine comes from the Latin *vaccinus*, "of a cow," from *vacca*, "cow." It is an odd origin for a word now stuck to everything from flu shots to rabies boosters.
 
-Louis Pasteur later extended "vaccine" to other immunisations, and the cow connection faded from view.
+In 1796, English doctor Edward Jenner tested a dairy belief that cowpox protected against smallpox. He took matter from a cowpox sore on the hand of milkmaid Sarah Nelmes, who had caught it from a cow named Blossom, and scratched it into the arm of eight-year-old James Phipps. The boy felt poorly for a few days, then recovered. In July, Jenner exposed him to smallpox, and he stayed healthy. Jenner had called the material *variolae vaccinae*, "smallpox of the cow," and his 1798 inquiry helped the name stick.
+
+Louis Pasteur widened "vaccination" in 1881 to cover inoculations against every sort of infection, partly as a nod to Jenner. By then the cow had quietly left the story, though the word still carries her around.
 
 *Receipt: Oxford English Dictionary; Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae, 1798.*
 
