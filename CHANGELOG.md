@@ -397,3 +397,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Thucydides 4.80: about 2,000 helots selected for freedom in 424 BC were later killed, with no record of how; Plutarch wrote roughly five centuries after the events he describes; Helots came largely from peoples Sparta conquered in Messenia
 - **Facts removed:** Stated that the krypteia was an annual institution as settled fact (now attributed to Plutarch and flagged as disputed)
 - **Flag for author:** Scholars (e.g. Nafissi, 2015) argue the krypteia's helot killings and the annual declaration of war may be later constructions by Aristotle/Plutarch; the author should confirm the wording of the annual-practice claim; 'Roughly six or seven to one' population ratio is kept from the original; it is a widely cited estimate, not a census figure, and the author may want to add the range source; Messenian conquest dates (8th to 7th century BC) were not added because they were not checked
+
+## 2026-12-08 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta (F051)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence structure, adding dry asides (the sales pitch, the ill-tempered boss, soap opera court).
+- Corrected the 'tyrant' claim: the word was not Persian and was not originally an insult; Greeks applied it to Persian kings.
+- Added the 484 BCE Babylon revolt as a historical caveat to the tolerance argument, stated as history rather than commentary.
+- Softened the Greek slavery sentence to specific facts (helots in Sparta, slaves in Athens) and dropped the 'treated women as property' generalization.
+- **Facts added:** Cyrus Cylinder dated to 539 BCE and excavated in Babylon in 1879 (Hormuzd Rassam).; Book of Esther's Ahasuerus is usually identified with Xerxes.; Xerxes crushed a Babylonian revolt in 484 BCE; Herodotus reports a statue removed from a Babylonian temple, and modern scholars dispute the extent of punishment and destruction.; Tyrannos was probably borrowed from an Asia Minor language (Lydian is the usual suggestion) and originally meant sole ruler without moral condemnation.
+- **Facts removed:** The claim that 'tyrant' was a Greek word about Persians specifically, presented as a neutral description (inaccurate as stated).
+- **Flag for author:** The Lydian origin of tyrannos is a common scholarly suggestion, not settled; an etymology dictionary (eDiAna) disputes the Anatolian loanword theory, so the text says 'probably borrowed from a language of Asia Minor'. Author should check.; Xerxes/Babylon 484 BCE: the Herodotus statue detail (Herodotus may refer to a statue of a man, not Marduk) is debated; the text attributes the claim to Herodotus. Author should check wording.; Esther's 'soap opera' and 'premise fits the period' are interpretive; author may wish to keep or cut.; Ezra 6 (temple completion c. 516 BCE under Darius) is taken from the original article; not re-verified here.
