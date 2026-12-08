@@ -713,3 +713,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Hangings took place between June and September 1692; Giles Corey was 71 and refused to enter a plea, which is why he was pressed to death
 - **Facts removed:** Flat claim that the panic ended when the governor's wife was accused, replaced by a note that historians cite several causes
 - **Flag for author:** Corey's age of 71 comes from the Salem Witch Museum chronology only; confirm against a primary or academic source before publication; The governor's wife was accused in October 1692 (Massachusetts Archives, Norton); the article now says the panic 'lost steam' then, since some trials continued into 1693
+
+## 2026-12-08 — Coca-Cola didn't invent the red-suited Santa (F049)
+
+*Tone: playful*
+
+- Reopened with a wry framing of the Coca-Cola myth and rewrote every paragraph's sentence structure and openings
+- Corrected 'kept drawing him for thirty years' to the verified 33 drawings between 1863 and 1886
+- Replaced the em-dash-heavy asides with commas and periods and cut the closing reversal into a plainer sentence
+- Kept the title, code comment, section layout, and the Receipt line, extended only to cite the sources used for added facts
+- **Facts added:** Nast's first Santa ran on the Harper's Weekly cover of January 3, 1863, and was drawn in a star-spangled suit; Nast drew Santa 33 times between 1863 and 1886; Moore publicly claimed authorship of the poem in 1844; the poem was first printed anonymously in the Troy Sentinel on December 23, 1823; Irving's 1809 satire was the first major print appearance of Santa Claus as a pipe-smoking, wagon-riding figure
+- **Facts removed:** Removed the claim that Nast kept drawing Santa for thirty years, which the sources do not support
+- **Flag for author:** The 1885 Ivory Soap advertisement with a red-suited Santa is from the original draft and I could not verify it; the author should confirm or cut it; The attribution of the North Pole workshop and naughty-or-nice list to Nast is widely repeated but I did not check the exact source; the author should confirm; The Scandinavian-background detail for Sundblom and the 'wholesome and realistic' quote come from the original draft and were not re-verified; Coca-Cola's own statement that the red suit story is untrue is from the original draft and was not re-checked against the company's site
