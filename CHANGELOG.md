@@ -793,3 +793,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Cut the em dashes and rewrote sentences so the explanation of 'left-handed' reads as a conversation
 - **Facts added:** Experiment was carried out at the National Bureau of Standards in Washington (NIST sources); Cobalt-60 cooled to about 0.003 K above absolute zero (NIST sources); Wu received the first Wolf Prize in Physics in 1978, twenty-one years after the Nobel went to Lee and Yang (Wolf Foundation / NIST sources)
 - **Flag for author:** The body's line 'the universe, at the level of the weak force, has a handedness' simplifies parity violation in beta decay; kept as the core argument, but the author may want to check the framing against the title's 'the universe is left-handed'; Original text said the lab was 'near absolute zero' without a figure; the 0.003 K figure comes from the NIST history page and should be checked against the author's preferred source
+
+## 2026-12-08 — The oldest university in the world isn't Oxford (F064)
+
+*Tone: playful*
+
+- Reopened the intro with a joke about Oxford arriving late and reordered the opening facts
+- Rewrote the founder paragraph as a storyteller's sequence (father, inheritance, school) with a sourced caveat on the founding story
+- Recast the library paragraph around the manuscripts and Ibn Khaldun, and closed with a deadpan Oxford-at-a-party line
+- Added the Bologna and Oxford dates so the age gap is concrete, and expanded the receipt to match the new sources
+- **Facts added:** Fatima's father was a merchant who moved the family from Kairouan, Tunisia, to Fez; Her sister Mariam shared the inheritance; The library holds about 4,000 manuscripts, including Ibn Khaldun's Muqaddimah; Bologna opened in 1088 and Oxford began teaching around 1096
+- **Flag for author:** Sources conflict on the library manuscripts: one source says the 9th-century Quran is on camel skin, another on gazelle parchment, so I left that detail out; Historians disagree on the founding year (857 or 859) and some doubt the sister-founder story; I kept this as a plain historical caveat, the author may want to confirm wording; Oxford's 1096 date is approximate (usually given as 'around 1096'), and the 'more than two centuries' gap is derived from the 859 founding date
