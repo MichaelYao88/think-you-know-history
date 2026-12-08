@@ -11,14 +11,14 @@ tags:
 sources: Smith, The Early History of God; Kuntillet Ajrud inscriptions; Boyce, Zoroastrians.
 ---
 
-Israelite religion was henotheistic (worshipping one god while accepting others exist); monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
+For much of its early history, Israel was less a one-god shop than a family business with one senior partner. Scholars call this henotheism: worshipping one god while accepting that other gods exist. Monotheism came later, and it took centuries to arrive. The Babylonian exile gave it a push. Whether Persian influence helped is debated, not proven.
 
-Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon — "the divine council," "the sons of God," the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
+The archaeological record backs up the messier picture. In 1975 and 1976, Ze'ev Meshel's team dug up Kuntillet Ajrud, a hilltop caravan stop in northeastern Sinai that dates to about 800 BCE. Travelers scratched blessings onto the storage jars, the ancient equivalent of signing the guest book. Several of them invoke "Yahweh and his Asherah," and some name "Yahweh of Samaria" or "Yahweh of Teman." Whether Asherah was a goddess, a wooden cult pole, or something else is still argued over. The Hebrew Bible keeps its own traces of a crowded sky, in phrases like "the divine council," "the sons of God," and the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
 
-This is why the early Torah can mention other gods as real presences, while later books written in the Second Temple period, hundreds of years later, increasingly treat them as idols or as nothing. The Second Temple was the Jerusalem temple rebuilt after the Babylonian exile, completed around 516 BCE; it stood until the Romans destroyed it in 70 CE. The Judaism that took shape around it was more strictly monotheistic.
+That is why the early Torah can treat other gods as real presences, while books written in the Second Temple period, centuries later, mostly treat them as idols or as nothing at all. That temple was the Jerusalem sanctuary rebuilt after the Babylonian exile, finished around 516 BCE and destroyed by the Romans in 70 CE. The Judaism that grew up around it was far stricter about one god.
 
-The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus (the Persian king who took Babylon in 539 BCE) allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
+The Babylonian exile (586 to 539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, Jews met a vast imperial religion and a dualistic cosmology, a worldview split between good and evil powers. When Cyrus, the Persian king who took Babylon in 539 BCE, let them go home and rebuild the Temple, they came back with a sharper monotheism, plus a fuller cast of angels and demons.
 
-How much was borrowed is debated. Some scholars argue for direct Zoroastrian influence on resurrection, judgment, and the figure of Satan. Others say the ideas developed internally and the parallels are coincidental or later. The safe statement: Judaism adapted and transformed ideas from its imperial neighbours, as every religion does.
+Historians still argue about how much was borrowed. Some see direct Zoroastrian influence behind ideas of resurrection, judgment, and the figure of Satan. Others think those ideas grew from within Judaism, and that the parallels are coincidental or later. The defensible position is plainer: Judaism absorbed and reshaped ideas from its imperial neighbours, as every religion does.
 
-The exile did not invent monotheism. It sharpened it.
+The exile did not invent monotheism. It put an edge on it.

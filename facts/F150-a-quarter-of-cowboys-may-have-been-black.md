@@ -10,15 +10,14 @@ tags:
 - media
 - crime
 - us-history
-sources: ''
+sources: Texas cattle-drive scholarship; Bass Reeves records; National Cowboy Museum;
+  Encyclopedia of Oklahoma History and Culture (Reeves entry).
 ---
 
-Historians estimate as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood mostly left them out. Bass Reeves, born enslaved, became a deputy US marshal and reportedly arrested thousands.
+Historians estimate that as many as one in four cowboys on the big cattle drives were Black. Many were also Mexican. Hollywood, which turned the cowboy into a national myth, mostly left them out. Bass Reeves, born enslaved, went on to become a deputy US marshal, and he is credited with more than 3,000 arrests.
 
-The drives ran from Texas to Kansas and beyond between the 1860s and 1880s. Black cowboys worked as trail hands, cooks, and wranglers; some were trail bosses. The work was hard, low-paid, and dangerous.
+The drives moved cattle from Texas north to Kansas and beyond, mostly between the 1860s and the 1880s. One of the best-known routes, the Chisholm Trail, ended in Abilene, Kansas. Black cowboys signed on as trail hands, cooks and wranglers (the men who looked after the spare horses), and a few rose to trail boss. The pay was poor, the hours were brutal, and the work could kill you.
 
-Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory (the federal territory that became Oklahoma). He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
+Reeves was born enslaved in Arkansas and escaped to Indian Territory, the federal land that became the state of Oklahoma in 1907. In 1875 he was hired as a deputy under the federal court at Fort Smith, which made him one of the first Black deputy marshals west of the Mississippi. He served for decades and was known for his disguises and his stubbornness. A popular story says he inspired the Lone Ranger. A historian who wrote his biography drew the comparison, but the direct link is not documented.
 
-The estimate is a range, but the erasure is not.
-
-*Receipt: Texas cattle-drive scholarship; Bass Reeves records; National Cowboy Museum.
+The counts vary from historian to historian, but the erasure is not in doubt.

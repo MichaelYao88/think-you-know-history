@@ -9,13 +9,13 @@ theme: belief
 tags:
 - belief
 sources: the Avesta; Mary Boyce, Zoroastrians; standard histories of the Achaemenid
-  Empire.
+  Empire; Wikipedia, "Zoroaster" (dating, Nietzsche).
 ---
 
-Zoroastrianism is one of the oldest surviving religions built around a single good god and a single evil adversary. It was founded by Zarathustra (Zoroaster), whose dates are disputed — somewhere between 1500 and 600 BCE.
+Zoroastrianism is one of the oldest religions still around that pits one good god against one evil rival. Its founder, Zarathustra (the Greeks called him Zoroaster), is hard to pin down. Estimates of when he lived run from about 1500 to 600 BCE, and most scholars today lean toward something near 1000 BCE. He left no birth certificate, so take your pick.
 
-The theology: Ahura Mazda, the wise lord, is the source of all good. Angra Mainyu (Ahriman), the destructive spirit, is his adversary. The world is a battlefield between truth (*asha*) and lie (*druj*). Humans have free will and must choose. At the end there is a final judgment, a resurrection of the dead, and the renovation of the world (*Frashokereti*).
+Here is the basic setup. Ahura Mazda, the Wise Lord, is the source of everything good. Angra Mainyu (Ahriman), the Destructive Spirit, is his opponent and general troublemaker. The world is a battlefield between *asha* (truth, order) and *druj* (lie, deceit), and humans get free will, which mostly means they are stuck picking a side. At the end of time comes a final judgment, the dead rise, and the world gets renovated (*Frashokereti*), a home-improvement project with cosmic stakes.
 
-That package — cosmic dualism, free will, judgment, resurrection, heaven and hell, a savior — is strikingly close to the later Abrahamic religions. The question is how much came from Persia and how much developed independently.
+Heaven and hell, judgment, resurrection, a savior, and a universe split between good and evil: that bundle looks awfully familiar to anyone raised on Sunday school. Whether Persia supplied those ideas to Judaism, Christianity and Islam, or whether they grew up on their own, is still argued over. Nietzsche borrowed the name for *Thus Spoke Zarathustra* (1885), though he used it to mock the whole good-versus-evil business.
 
-The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Great took Babylon in 539 BCE and let the Jews return to Jerusalem. For two centuries, Judaism lived inside a Persian world.
+Persia was no small player. The Achaemenid Empire ruled the Near East from the sixth century BCE, the largest state the region had yet seen. Cyrus the Great took Babylon in 539 BCE and let the Jews go home to Jerusalem, a gesture that earned him a glowing review in the Hebrew Bible. For roughly two centuries, Judaism developed inside a Persian-run world.

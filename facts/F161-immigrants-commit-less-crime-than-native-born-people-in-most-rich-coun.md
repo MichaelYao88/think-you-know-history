@@ -12,18 +12,18 @@ sources: Butcher and Piehl, 2007; Sampson, "Rethinking Crime and Immigration," 2
   Light and Miller, 2018; Cato Institute Texas analysis.
 ---
 
-The pattern shows up again and again: in the US, the UK, Canada, and Australia, immigrants are convicted or incarcerated at lower rates than the native-born population.
+Here is a pattern that keeps turning up. In the US, the UK, Canada and Australia, immigrants are convicted and locked up at lower rates than people born in the country. It is a stubborn result, and an awkward one for anyone who prefers the story of the dangerous newcomer.
 
-In the US, the incarceration rate for immigrants is well below the native-born rate, and it has been for decades. A 2007 study by Butcher and Piehl found that immigrants were less likely to be institutionalised than similar native-born Americans. Robert Sampson's work reached the same conclusion: immigration is associated with lower crime, not higher.
+Take the United States. Immigrants have been incarcerated at well below the native-born rate for decades. In a 2007 study, Butcher and Piehl found that immigrants were less likely to end up institutionalised than comparable native-born Americans. Robert Sampson reached a similar conclusion: more immigration tends to go with less crime, not more.
 
-Several mechanisms help explain the pattern, and they overlap:
+Why would that be? Several mechanisms seem to be at work, and they overlap:
 
-- **Self-selection.** People who uproot their lives to move for work tend to be motivated, risk-averse, and connected to a network. The journey itself selects for persistence.
-- **Work or leave.** Work-visa immigrants are usually employed, and losing the job can mean losing the visa. The stakes of a criminal record are higher.
-- **Deportation risk.** For undocumented immigrants, a conviction can mean removal. That is a powerful deterrent.
-- **Community ties.** Immigrant communities often have dense social networks that monitor behaviour and shame offenders.
-- **Age and employment.** Young men are the highest-crime demographic, but employment is protective. Immigrants who are working are less likely to offend.
+- **Self-selection.** Packing up your life to move abroad for work takes nerve, patience and a decent network. The journey itself filters for people who stick at things.
+- **Work or leave.** Many work-visa holders have a job, and losing it can cost them the visa. A criminal record puts a lot on the line.
+- **Deportation risk.** For undocumented immigrants, a conviction can mean removal, which concentrates the mind wonderfully.
+- **Community ties.** Immigrant communities often have tight social networks, and a neighbour who notices your comings and goings is a harder audience than a stranger in a big city.
+- **Age and employment.** Young men are the most crime-prone group nearly everywhere, but a steady job is protective. Working immigrants offend less often.
 
-The "most crimes are committed by unemployed people" version is too simple. Most unemployed people do not commit crimes, and most crimes are not committed by the unemployed. But employment, stakes, and social ties are real protective factors, and immigration policy selects for people who have them.
+The idea that most crime is committed by the unemployed is too simple to be useful. Most unemployed people never commit a crime, and most crimes are not committed by the unemployed. Employment, stakes and social ties do matter, though, and immigration policy tends to select for people who have plenty of all three.
 
-The caveats: "immigrant" is a broad category; data quality varies; convictions measure policing as well as offending; and some specific groups or contexts buck the trend. The general pattern, across countries that invite workers, is lower crime.
+The caveats are real. "Immigrant" covers a huge range of people, data quality varies, convictions reflect policing as well as offending, and some groups and places do buck the trend. Still, across countries that invite workers in, the general pattern is lower crime.

@@ -8,9 +8,12 @@ tier: A
 theme: words
 tags:
 - words
-sources: Oxford English Dictionary; Latin dictionaries.
+sources: Oxford English Dictionary; Latin dictionaries; Etymonline (muscle, mussel);
+  Merriam-Webster (muscle).
 ---
 
-The Latin *musculus* means "little mouse." A flexing muscle looked like a mouse moving under the skin.
+Flex your biceps and you're technically flexing a rodent. Latin *musculus* means "little mouse," because a muscle moving under the skin looked like one scurrying.
 
-The metaphor is old and it stuck: we still say "muscle" without thinking about rodents.
+The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
+
+The metaphor stuck, so every trip to the gym is a rodent-lifting session.

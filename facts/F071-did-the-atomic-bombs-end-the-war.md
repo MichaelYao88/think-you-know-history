@@ -9,13 +9,16 @@ theme: war
 tags:
 - war
 sources: Hasegawa, Racing the Enemy, 2005; Bernstein; Asada and Frank; Eisenhower,
-  Mandate for Change.
+  Mandate for Change; US Strategic Bombing Survey, Japan's Struggle to End the War,
+  1946.
 ---
 
-The traditional story is that Hiroshima and Nagasaki forced Japan to surrender. The revisionist case, put most forcefully by Tsuyoshi Hasegawa in *Racing the Enemy*, is that the Soviet declaration of war and the invasion of Manchuria were the decisive shock.
+The traditional account holds that the atomic bombs dropped on Hiroshima (6 August 1945) and Nagasaki (9 August 1945) forced Japan to surrender. A revisionist case, made most forcefully by Tsuyoshi Hasegawa in *Racing the Enemy*, holds that the Soviet declaration of war on 8 August, and the invasion of Manchuria that followed within hours, was the decisive shock.
 
-Hasegawa argues that the bombs alone would not have forced surrender, and that Soviet entry alone might have ended the war before the planned invasion of Japan. Japan's leadership was already looking for a way out; the Soviet entry destroyed the last hope of a mediated peace. The bombs added urgency. The Soviet invasion removed the strategy.
+Hasegawa argues that the bombs alone would not have forced a surrender, and that Soviet entry alone might have ended the war before the planned invasion of Japan. Japan's leadership was already looking for a way out, hoping Moscow could broker a negotiated peace. Soviet entry ended that hope. The bombs added urgency; the invasion removed the options.
 
-This is not settled history. Asada and Frank (two historians who contest Hasegawa) argue the bombs mattered more. Bernstein's work complicates the Strategic Bombing Survey's claim (the US postwar survey of bombing effectiveness) that Japan would have surrendered without either. Eisenhower later wrote that Japan was already defeated and the bomb was unnecessary. He was Supreme Allied Commander in Europe, not in the Pacific, but he was briefed on the bomb. In *Mandate for Change*, he recalled telling Secretary of War Henry Stimson that Japan was already defeated and that dropping the bomb was unnecessary. His view was moral and military: surrender was inevitable, and the bomb was not needed to force it. Other commanders disagreed, and the debate is still live.
+The question is not settled. Asada Sadao and Richard Frank, among others, argue that the bombs mattered more. Barton Bernstein has complicated the findings of the US Strategic Bombing Survey, a postwar study that concluded Japan would almost certainly have surrendered before the end of 1945 even without the bombs, Soviet entry or an invasion. Dwight Eisenhower, who commanded Allied forces in Europe rather than in the Pacific, later wrote in *Mandate for Change* (1963) that he had told Secretary of War Henry Stimson that Japan was already defeated and that the bomb was unnecessary. His view was both moral and military: surrender was coming, and the bomb was not needed to force it. Other commanders disagreed, and the debate is still live.
 
-The strongest version of the argument is not "the bomb did nothing." It is that the end of the war had several causes, and the official story picks one.
+The strongest version of the argument is not that the bomb did nothing. It is that the war ended for several reasons at once, and the official story picks just one of them.
+
+Japan's surrender was announced by Emperor Hirohito in a radio broadcast on 15 August, and the formal signing took place aboard the USS Missouri in Tokyo Bay on 2 September.

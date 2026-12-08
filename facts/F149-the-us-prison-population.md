@@ -9,13 +9,14 @@ theme: crime
 tags:
 - crime
 sources: World Prison Brief; Bureau of Justice Statistics; National Research Council,
-  The Growth of Incarceration in the United States, 2014.
+  The Growth of Incarceration in the United States, 2014; The Sentencing Project,
+  Mass Incarceration Trends (2026).
 ---
 
-The United States has about 5% of the world's people and about 20% of its prisoners. China has fewer prisoners despite four times the population.
+Americans make up roughly 5 percent of the world's population and about 20 percent of its prisoners. China has four times as many people and locks up fewer.
 
-The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums (fixed minimum sentences set by statute), and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
+The US incarceration rate hovers around 600 per 100,000 residents, which puts it at or near the top of the global table. It was a different country in 1972, when the imprisonment rate was 93 per 100,000. The boom that followed came from the war on drugs, mandatory minimums (fixed sentences set by statute that judges cannot go below) and longer sentences across the board. Today nearly 2 million people sit in prisons and jails, and close to 6 million more are under some form of correctional supervision, probation and parole included.
 
-Criminologists have repeatedly found that longer sentences have little or no effect on crime rates. The evidence points the other way: certainty of apprehension matters more than severity of punishment. The National Research Council's 2014 review concluded that the prison boom had a modest effect on crime and that the extra years were not cost-effective.
+Criminologists keep finding that longer sentences do little to lower crime. What deters people is the likelihood of getting caught, which matters far more than how harsh the punishment is. The National Research Council's 2014 review reached much the same verdict: the prison buildup had a modest effect on crime, and the extra years bought little for the money.
 
-The US prison population rose while crime fell — but the fall is better explained by policing, demographics, lead exposure, and the economy. The rate is the story, not the total.
+Here is the awkward part for the tough-on-crime camp. Prison counts climbed while crime fell, but the fall is better explained by better policing, shifting demographics, the removal of lead from gasoline and paint, and a strong economy. Read the rate, not the headcount. The headcount grows whenever the country does.

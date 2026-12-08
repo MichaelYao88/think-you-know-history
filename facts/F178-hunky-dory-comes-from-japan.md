@@ -9,7 +9,8 @@ theme: ancient
 tags:
 - ancient
 - words
-sources: Oxford English Dictionary; etymological dictionaries.
+sources: Oxford English Dictionary; etymological dictionaries; Grammarphobia blog
+  (Anatoly Liberman's comments on honcho-dori).
 ---
 
-One popular story takes *hunky-dory* from Japanese *honcho-dori*, "main street," picked up by American sailors in Yokohama. It is a good yarn, but the Oxford English Dictionary and most etymologists are not convinced. The first recorded use is from 1862, in an American context, and the origin is still uncertain. Treat the Japanese story as a theory, not a fact.
+Ask around and someone will tell you that *hunky-dory* comes from Japanese *honcho-dori*, roughly "main street," which American sailors supposedly picked up in Yokohama. It is a fine yarn, with sailors, a port and a street full of bars. The trouble is the paper trail. The earliest evidence the Oxford English Dictionary has turns up in 1866, in *The Galaxy*, where a writer on slang admits he cannot make sense of the word. Most etymologists now favor a homegrown origin: *hunky*, American slang for "safe" or "fine," probably from the Dutch *honk*, the home base in New York children's games, with *-dory* tacked on for the rhyme. As for the Yokohama link, one etymologist has pointed out that *honcho-dori* means something closer to "the street where the head honcho lives" than a proper street name. Treat the Japanese story as a theory, not a fact.

@@ -9,11 +9,16 @@ tier: A
 theme: ancient
 tags:
 - ancient
-sources: NASA Apollo mission records.
+sources: NASA Apollo mission records; The Planetary Society, "How much did the Apollo
+  program cost?"; U.S. Navy All Hands, "Goodbye to a Legend" (2017).
 ---
 
-Twelve men. All American. All in a four-year window that closed more than half a century ago.
+Twelve men have walked on the Moon. All of them were American, and all of them managed it in a four-year window that closed more than fifty years ago. Nobody has been back since.
 
-There were six landings: Apollo 11, 12, 14, 15, 16, 17. Apollo 13 never landed. The program was cancelled because it was expensive and the political point had been made. The last man on the Moon, Gene Cernan, died in 2017.
+Six missions landed: Apollo 11, 12, 14, 15, 16 and 17. Apollo 13 was supposed to be the third landing, but an oxygen tank blew up on the way out, and the crew spent the rest of the trip improvising their way home with a spacecraft that was never meant to carry them that far. They made it. The last man to leave a bootprint on the surface, Gene Cernan, commanded Apollo 17 and died in January 2017 at the age of 82.
 
-Why did we stop? The Moon was a Cold War trophy, and once the trophy was on the shelf, the budget moved to other things: Skylab (America's first space station), the shuttle, satellites. The rockets were hand-built, the supply chain was fragile, and the public got bored. Apollo cost about $25 billion in 1960s dollars — roughly $250 billion today. NASA's current plan to return is called Artemis.
+Before climbing back into the lunar module for the last time, Cernan traced his daughter's initials, TDC, into the dust. As far as anyone knows, they are still there.
+
+So why did we stop? The Moon had been a Cold War trophy, and once it was on the shelf, nobody was in a hurry to dust it off. Congress trimmed the budget, and in 1970 the last three planned missions, Apollo 18, 19 and 20, were cancelled. The money drifted toward Skylab (America's first space station), the space shuttle and a growing fleet of satellites. The rockets had been built largely by hand, the supply chain was fragile, and at its peak the program had employed more than 400,000 people across NASA and its contractors, a workforce that was not easy to keep together once the finish line had been crossed.
+
+The price tag was about $25.4 billion in the money of the day. In today's dollars that comes to roughly $250 to $310 billion, depending on which inflation index you use. NASA's plan to return is called Artemis.

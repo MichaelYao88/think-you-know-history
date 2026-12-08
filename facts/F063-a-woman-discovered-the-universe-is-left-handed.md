@@ -8,13 +8,14 @@ tier: A
 theme: myths
 tags:
 - myths
-sources: Wu et al., Physical Review, 1957; Nobel Prize 1957.
+sources: Wu et al., Physical Review, 1957; Nobel Prize 1957; NIST, "The Reversal of
+  Parity Law in Nuclear Physics"; Wolf Foundation, Wolf Prize in Physics 1978.
 ---
 
-In 1956, Chien-Shiung Wu ran an experiment that changed physics. The question was whether the weak force respects mirror symmetry — whether the universe looks the same in a mirror.
+In 1956, Chien-Shiung Wu ran an experiment that rearranged physics. The question sounds like something you'd ask a bored undergraduate: does nature treat a process and its mirror image the same way? Most physicists assumed it did, at least for the weak force. Wu set out to check.
 
-Wu took cobalt-60 and cooled it to near absolute zero, aligning the nuclei in a magnetic field. Then she measured where the electrons came out. They came out preferentially in one direction. The mirror image did not match. The universe, at the level of the weak force, is left-handed.
+Her subject was cobalt-60, a radioactive isotope that spits out electrons as it decays. To make the experiment work, the nuclei had to line up, which meant chilling them to about 0.003 degrees above absolute zero and sitting them in a magnetic field. The work happened at the National Bureau of Standards in Washington, which had the low-temperature lab the job required. Then she counted where the electrons went. Far more flew out in one direction than the other. The mirror image did not match. At the level of the weak force, the universe has a handedness.
 
-"Left-handed" is a physics term: the direction of the electron emission is correlated with the direction of the nuclear spin, and the correlation has a handedness. Before Wu, physicists assumed parity was conserved — that physics looked the same in a mirror. After Wu, that assumption was dead.
+"Left-handed" is physics shorthand. The direction the electrons fly out is tied to the direction the nuclei are spinning, and that tie has a sense of direction to it. Before Wu, physicists took for granted that parity was conserved, meaning physics would look the same in a mirror. After Wu, that comfortable assumption was gone.
 
-Tsung-Dao Lee and Chen-Ning Yang had proposed the theory. They received the 1957 Nobel Prize. Wu did not.
+Tsung-Dao Lee and Chen-Ning Yang came up with the theory and suggested the experiment. They got the 1957 Nobel Prize. Wu, who did the hard part, did not. The Wolf Prize in Physics finally came her way in 1978, twenty-one years later, which is a long wait for a consolation prize.

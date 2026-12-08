@@ -9,13 +9,16 @@ theme: food
 tags:
 - food
 - words
-sources: Canadian Encyclopedia; BBC, 2017; Satellite Restaurant history.
+sources: Canadian Encyclopedia; BBC, 2017; Satellite Restaurant history; CBC Radio,
+  2017 and 2018.
 ---
 
-Sam Panopoulos, a Greek-born Canadian restaurateur, put pineapple on a pizza at the Satellite Restaurant in Chatham, Ontario, in 1962.
+In 1962, Sam Panopoulos, a Greek-born restaurateur in Chatham, Ontario, put pineapple on a pizza and started an argument that has never quite ended.
 
-He and his brothers ran a diner serving burgers, breakfast, and Americanized Chinese food. The sweet-and-sour combinations in the Chinese dishes gave him the idea. He opened a can of pineapple, added ham, and tried it.
+He and his brothers ran the Satellite Restaurant, a diner that served burgers, all-day breakfast, and Americanized Chinese food. Those sweet-and-sour dishes gave him the idea. Panopoulos had come to Canada from Greece in 1954, aged 20, and he approached the kitchen like a lab. He opened a can of pineapple, added ham, and tried it.
 
-The name did not come from Hawaii. It came from the brand of canned pineapple: "Hawaiian." The tiki craze of the late 1950s and early 1960s made the name fit the mood, but the can did the naming. Hawaii had become a US state in 1959, and pineapple was suddenly fashionable.
+The name owed little to the islands themselves. It came from the can, which was labelled "Hawaiian." Hawaii had only become a state in 1959, and the tiki craze was at its height, so the word suited the mood. Germany has a rival claim: Toast Hawaii, an open sandwich of ham, pineapple, and cheese, was popular there in the 1950s.
 
-Customers initially told him he was crazy. Within months they were ordering it. He never trademarked it. In 2017, Iceland's president said he was "fundamentally opposed" to pineapple on pizza; Canada's prime minister, Justin Trudeau, defended it as a Southwestern Ontario creation.
+Customers were sure he had lost his mind. A couple of months later, they were going crazy for it, so it went on the menu. Panopoulos never patented the pizza. He later said he wished he had, though mostly he was just glad people liked it.
+
+Then, in 2017, Iceland's president, Guðni Jóhannesson, told a group of schoolchildren that he was "fundamentally opposed" to pineapple on pizza and would ban it if he could. He later admitted he had gone too far, since he had no such power. Canadian Prime Minister Justin Trudeau declared himself on #TeamPineapple and praised "this delicious Southwestern Ontario creation." Panopoulos thought the Icelandic president was simply wrong, pointing out that Iceland doesn't grow many pineapples but has plenty of fish.

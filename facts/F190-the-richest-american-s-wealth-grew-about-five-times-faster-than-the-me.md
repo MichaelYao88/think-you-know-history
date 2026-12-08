@@ -9,14 +9,14 @@ tier: A
 theme: money
 tags:
 - money
-sources: Forbes; Federal Reserve Survey of Consumer Finances; historical net-worth
-  series.
+sources: Forbes; Federal Reserve Survey of Consumer Finances (first run 1983, with
+  1962-63 precursor surveys); historical net-worth series.
 ---
 
-Since 1960, the richest American's fortune has grown from about $1 billion (J. Paul Getty) to about $244 billion (Elon Musk) — roughly 24 times in inflation-adjusted dollars. Median household net worth rose from about $53,000 to about $193,000 — roughly four times. The richest American's wealth grew about five to six times faster than the typical household's.
+Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at five or six times the pace of the typical family.
 
-The chart plots both in 2024 dollars with separate linear scales — billions for the richest, thousands for the median — because a single linear axis would flatten the median line to zero. The gap is the story: the richest person's wealth is now about 1,300 times the median household's, up from about 200 times in 1960.
+The chart plots both in 2024 dollars on separate linear scales, billions for the richest person and thousands for the median. A single axis would squash the median line flat against zero, so the split is a necessity, not a design flourish. The real story is the gap. The richest person's wealth is now about 1,300 times the median household's, up from roughly 200 times in 1960.
 
-These are estimates. The richest person changes; Forbes valuations move with markets; SCF medians are survey-based; the early figures are reconstructed. The direction is robust.
+Treat all of this as estimates. The richest person changes from year to year, Forbes valuations swing with the stock market, and the median comes from the Federal Reserve's Survey of Consumer Finances, which is a sample survey and not a census. The early numbers are reconstructed: Forbes first published its 400 list in September 1982, and the Fed's survey began in 1983, with earlier precursor surveys from 1962 and 1963. The overall direction holds up anyway.
 
 ![Richest American vs median household wealth, 1960-2024](../assets/charts/richest-vs-median.svg)

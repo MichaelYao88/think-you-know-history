@@ -8,11 +8,14 @@ tier: A
 theme: words
 tags:
 - words
-sources: Thomas Coryat, Coryat's Crudities, 1611; histories of table manners.
+sources: Thomas Coryat, Coryat's Crudities, 1611; Ben Jonson, The Devil Is an Ass,
+  1631; Keith Thomas, In Pursuit of Civility, 2018; histories of table manners.
 ---
 
-Forks reached Italy through Byzantium in the Middle Ages, and by the sixteenth century Italian elites used them at table. English travelers found the custom absurd. A fork was a foreign, Italian affectation; a real man used his hands.
+Forks made their way to Italy from Byzantium in the Middle Ages, and by the sixteenth century Italian gentlemen were using them at dinner. English visitors thought this was enormously funny. A fork was a continental affectation, and any sensible Englishman knew that the proper way to eat was with his hands.
 
-The hand was the manly tool: it could tear bread, lift meat, and take what it wanted. A fork implied a man was too delicate to touch his own meat, or too eager to copy Italian manners. The objection was not only cleanliness; it was manliness.
+Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own dinner, or too eager to ape Italian manners. Nobody was really arguing about hygiene. The objection was about manliness, dressed up as etiquette.
 
-Thomas Coryat brought a fork home from Italy in 1608 and was mocked for it. His nickname was "Furcifer" — fork-bearer. The insult was about manliness as much as manners: fork users were called effeminate, dainty, and unmanly. In the slang of the time, forks were "gay and Italian" — the modern words are ours, but the sneer was the same. A man with a fork was not a proper man. The fork won anyway.
+In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. His friends were merciless. One of them, Lawrence Whitaker, started calling him "Furcifer," Latin for "fork-bearer," as a joke about nothing but the cutlery. Coryat wrote up the whole business in his 1611 travel book, *Crudities*. The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins. Forks were a punchline for a generation.
+
+The fork won anyway, though slowly. Even in 1700 the English were notorious for eating with their fingers. A century after Coryat, though, a knife, fork, and spoon set was standard in polite company, and the men who had laughed at him had quietly picked one up.

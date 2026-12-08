@@ -5,11 +5,11 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 48
 tier: A
-theme: war
+theme: words
 tags:
-- war
 - words
-sources: Oxford English Dictionary; Tagalog bundok; Philippine-American War.
+sources: Oxford English Dictionary; Merriam-Webster; Tagalog bundok; Philippine-American
+  War.
 ---
 
-*Boondocks* comes from Tagalog *bundok*, "mountain." American soldiers in the Philippine-American War brought it home to mean remote, rural country — the sticks. The word is a souvenir of empire.
+*Boondocks* is a Tagalog word that hitched a ride home from a war. It comes from *bundok*, "mountain." American soldiers fighting in the Philippines (the war ran from 1899 to 1902, much of it in the countryside) used it for remote, wild terrain, then carried it back to the States, where it still means the sticks. The first U.S. dictionary listing dates to about 1909. Empire leaves odd souvenirs, and this one is a hillside.
