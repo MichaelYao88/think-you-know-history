@@ -1552,3 +1552,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Specified the 1981 dismissal and the Yale talk that triggered it
 - **Facts added:** Lecture given April 21, 1896, to the Society for Psychiatry and Neurology in Vienna; Krafft-Ebing chaired the session and reportedly called the talk a 'scientific fairy tale' (per Freud's letter); Official minutes recorded only the title of the lecture; Letter to Fliess dated September 21, 1897; Masson dismissed in fall 1981 after a June 1981 Yale talk
 - **Flag for author:** The 'scientific fairy tale' remark and the minutes detail come from Freud's letters and later scholarship (Masson; Standard Edition editor notes); the author may want to cite the primary sources directly; Press reports describe Masson's dismissal as tied to his Yale remarks; check the wording 'after a June talk at Yale' against the author's preferred account
+
+## 2026-12-08 — Where did White Jesus come from? (F146)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence rhythms, and added dry asides about Renaissance painters and the Sunday school poster
+- Replaced the em-dash asides and semicolon-heavy lists with plain commas and periods
+- Tightened the closing into a concrete image rather than a bare one-line verdict
+- Kept the same five-paragraph layout, heading, code line, and receipt structure
+- **Facts added:** Warner Sallman was a Chicago commercial illustrator when he painted Head of Christ (1940)
+- **Flag for author:** Web search was rate-limited (429) during the session; the Sallman illustrator fact was checked against the Wikipedia article on Warner Sallman only.; Good Shepherd (beardless youthful Jesus) and Pantocrator-as-template claims are unchanged from the original and were not re-verified this session.; Sales figure for Head of Christ (Wikipedia cites over 500 million copies; Newsweek 2007 called it likely the most reproduced religious artwork) was not added because it is a sales claim, not an audited count. The original hundreds-of-millions wording was kept, as it is consistent with that figure.; Possible WWII distribution of Head of Christ to US servicemen is widely repeated but was not verified, so it was left out.
