@@ -1,6 +1,6 @@
 ---
 code: F156
-title: Cinco de Mayo is not Mexican Independence Day
+title: Most Mexicans do not celebrate Cinco de Mayo
 chapter: Part Three — Spare Facts
 book: spare
 order: 156

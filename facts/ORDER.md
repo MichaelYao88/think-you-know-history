@@ -155,7 +155,7 @@
 153. F153 — "In God We Trust" is pretty recent
 154. F154 — The Pledge of Allegiance is pretty recent
 155. F155 — The US national anthem is set to a drinking song
-156. F156 — Cinco de Mayo is not Mexican Independence Day
+156. F156 — Most Mexicans do not celebrate Cinco de Mayo
 157. F157 — Texas and California were Mexico
 158. F158 — Canada tops cannabis; Australia tops cocaine
 159. F159 — Immigrants are less likely to be convicted than citizens — in Texas
