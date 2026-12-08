@@ -1162,3 +1162,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code comment, video line, image-free structure and paragraph layout unchanged
 - **Facts added:** Turkey and Azerbaijan blockades mean Georgia is Armenia's main land route to the outside world (checked against Wikipedia, Armenia-Georgia relations)
 - **Flag for author:** Web search and fetch were rate-limited (HTTP 429) for most of this session, so the incident details were not re-verified: the woman's name, age 75, the location near a railway outside Tbilisi, the several-hour outage and the 'millions of dollars' repair estimate were kept from the original and need the author's check against the BBC/Reuters 2011 reports; The 'Video: Half as Interesting' line and its view count and verdict were kept as given and are not verified; The added Receipt entry cites the Wikipedia Armenia-Georgia relations page for border context; the blockade wording there is sourced to Turkey and Azerbaijan blockades, but the author may prefer a primary source
+
+## 2026-12-08 — There are fake buildings in LA hiding whaaat? (F097)
+
+*Tone: playful*
+
+- Rewrote the opening and every paragraph with new sentence structure and a wry aside about oil under the lawns
+- Cut the em-dashes and the 'not X but Y' closer, replacing them with plainer sentences and a short deadpan close
+- Turned the list of disguised sites into prose with concrete images (windowless office block, painted mural)
+- Added dated context on the Beverly Hills field and the 2003 lawsuit in plain, non-joking prose
+- **Facts added:** Beverly Hills Oil Field first drilled in July 1900 (Wikipedia); About 97 active wells run from four drilling islands (Wikipedia); 2003 parents' lawsuit over the Beverly Hills High site, dismissed 2006-2007 after air samples showed nothing unusual (Wikipedia)
+- **Facts removed:** Em-dash aside describing Pico-Robertson as a historic Jewish enclave (reworded as a neighbourhood with a large Jewish community)
+- **Flag for author:** Could not verify the Cardiff Tower details: the synagogue styling, 1966 build date, 2001 rebuild and current ownership by Pacific Coast Energy. Web search was rate-limited and Wikipedia has no Cardiff Tower page. Author to check.; 'More than 40 wells' inside the Cardiff derrick is unverified; the Wikipedia field article gives no per-derrick count.; Packard Well Site and the Beverly Center rig are unverified; the Beverly Center is not in the Pico drilling-island locations I checked. Author to check or cut.; Tower of Hope details (derrick, sound-absorbing sheath, painted flowers) are from the draft and not confirmed by my source, which only links an illustrated article on it. Author to check.; The 'since the 1890s' opening relies on Wikipedia's LA City Oil Field history (oil discovered 1893), not checked against a primary source.
