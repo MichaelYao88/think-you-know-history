@@ -978,3 +978,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Brahmagupta wrote the first known arithmetic rules for zero in 628 CE; Fibonacci learned the system in Béjaïa, where his father ran the Pisan merchants' customs post; The word 'zero' comes via Italian from Arabic sifr, which is also the root of 'cipher'
 - **Facts removed:** Removed the repeated sentence about zero as a placeholder (the duplicate paragraph)
 - **Flag for author:** Al-Khwarizmi's date (around 825) is approximate; sources vary from the early 820s to about 830; The Latin 'Algoritmi de numero Indorum' is a later, altered translation of his lost Arabic text; the article only names the Latinised form; Some historians argue zero may have appeared in Cambodia before India; the article keeps the widely taught India attribution, so the author may want to add a caveat; Receipt line now cites Brahmagupta and Fibonacci sources; confirm this is the citation style the book wants
+
+## 2026-12-08 — Chinese girls are now taller than American girls. (F079)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and a dry, conversational voice aimed at the height-gap numbers
+- Replaced the unverified 'tenfold' growth claim with the World Bank's eightfold per-capita figure (1978 to 2005)
+- Reworded the girls' paragraph: girls gained less than boys in cm, so 'especially large' was dropped
+- Cut em dashes to zero and removed the closing moral; kept all figures, structure, heading and code line
+- **Facts added:** China lifted close to 800 million people out of extreme poverty since 1978/1980, about three-quarters of the global reduction (World Bank, 2022); Per-person GDP grew roughly eightfold 1978 to 2005 (World Bank, Hofman and Wu, 2009); The Netherlands, tallest nation, averaged about 184 cm for 19-year-old men in 2019 (NCD-RisC, Lancet 2020)
+- **Facts removed:** Claim that China's per-capita economy grew roughly tenfold after 1980 (replaced with the verified eightfold figure); Claim that girls' gains were especially large (girls gained about 6 cm versus boys' 8 cm; the source supports no stronger claim)
+- **Flag for author:** Rising-diet and sanitation/disease-control causes are the original author's general explanation; they are widely cited but I did not verify specific figures for them; The 'stunting fell' claim is general and not quantified; the author may want a specific figure from the Lancet paper; The receipt now also cites the World Bank 2022 report; confirm the author accepts this added source
