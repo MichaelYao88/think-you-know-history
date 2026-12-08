@@ -1,9 +1,9 @@
 ---
-code: F186
+code: F188
 title: China was poorer than most of Africa 50 years ago
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 91
+order: 93
 tier: A
 theme: system
 tags:

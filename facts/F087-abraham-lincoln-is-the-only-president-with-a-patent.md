@@ -3,7 +3,7 @@ code: F087
 title: Abraham Lincoln is the only president with a patent
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 98
+order: 100
 tier: A
 theme: us-history
 tags:

@@ -3,7 +3,7 @@ code: F083
 title: In 1976 the US and North Korea almost went to war over a tree
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 95
+order: 97
 tier: A
 theme: system
 tags:

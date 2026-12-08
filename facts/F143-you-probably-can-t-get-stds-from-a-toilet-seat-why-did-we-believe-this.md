@@ -3,7 +3,7 @@ code: F143
 title: You probably can't get STDs from a toilet seat. Why did we believe this?
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 142
+order: 144
 tier: A
 theme: myths
 tags:

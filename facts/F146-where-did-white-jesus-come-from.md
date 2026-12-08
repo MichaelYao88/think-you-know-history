@@ -3,7 +3,7 @@ code: F146
 title: Where did White Jesus come from?
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 145
+order: 147
 tier: A
 theme: belief
 tags:

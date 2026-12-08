@@ -3,7 +3,7 @@ code: F177
 title: Buckaroo is from Spanish
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 41
+order: 42
 tier: A
 theme: words
 tags:

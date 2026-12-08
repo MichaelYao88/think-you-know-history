@@ -3,7 +3,7 @@ code: F018
 title: Mongolian beef is not Mongolian
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 19
+order: 20
 tier: A
 theme: food
 tags:

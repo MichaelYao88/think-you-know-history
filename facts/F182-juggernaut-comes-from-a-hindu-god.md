@@ -3,7 +3,7 @@ code: F182
 title: Juggernaut comes from a Hindu god
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 46
+order: 47
 tier: A
 theme: words
 tags:

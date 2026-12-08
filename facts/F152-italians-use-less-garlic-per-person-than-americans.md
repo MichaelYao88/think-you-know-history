@@ -3,7 +3,7 @@ code: F152
 title: Italians use less garlic per person than Americans
 chapter: Part Three — Spare Facts
 book: spare
-order: 160
+order: 162
 tier: A
 theme: food
 tags:

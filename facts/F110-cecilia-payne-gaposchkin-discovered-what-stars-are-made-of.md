@@ -3,7 +3,7 @@ code: F110
 title: Cecilia Payne-Gaposchkin discovered what stars are made of
 chapter: Filler, for When You Need It
 book: stocking
-order: 121
+order: 123
 tier: A
 theme: filler
 tags:

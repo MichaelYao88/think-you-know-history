@@ -3,7 +3,7 @@ code: F071
 title: Did the atomic bombs end the war?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 82
+order: 84
 tier: A
 theme: war
 tags:

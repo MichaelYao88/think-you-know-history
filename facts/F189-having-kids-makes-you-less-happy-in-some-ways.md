@@ -1,9 +1,9 @@
 ---
-code: F188
+code: F189
 title: Having kids makes you less happy... in some ways
 chapter: Part Three — Spare Facts
 book: spare
-order: 177
+order: 179
 tier: A
 theme: body
 tags:

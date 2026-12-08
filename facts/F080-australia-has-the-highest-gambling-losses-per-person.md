@@ -3,7 +3,7 @@ code: F080
 title: Australia has the highest gambling losses per person
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 92
+order: 94
 tier: A
 theme: system
 tags:

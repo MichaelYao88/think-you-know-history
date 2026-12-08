@@ -3,7 +3,7 @@ code: F178
 title: Hunky-dory comes from Japan
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 42
+order: 43
 tier: A
 theme: ancient
 tags:

@@ -3,7 +3,7 @@ code: F175
 title: 'Samar: the "sex for food" claim'
 chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
-order: 186
+order: 188
 tier: A
 theme: myths
 tags:

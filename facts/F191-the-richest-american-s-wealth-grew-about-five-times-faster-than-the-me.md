@@ -1,10 +1,10 @@
 ---
-code: F190
+code: F191
 title: The richest American's wealth grew about five times faster than the median
   household's
 chapter: Part Three — Spare Facts
 book: spare
-order: 179
+order: 181
 tier: A
 theme: money
 tags:

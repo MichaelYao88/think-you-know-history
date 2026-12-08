@@ -3,7 +3,7 @@ code: F023
 title: Is the Hamburger German or American?
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 24
+order: 25
 tier: A
 theme: food
 tags:

@@ -3,7 +3,7 @@ code: F082
 title: War Plan Red was the US plan to invade Canada
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 94
+order: 96
 tier: A
 theme: system
 tags:

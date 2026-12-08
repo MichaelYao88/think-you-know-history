@@ -3,7 +3,7 @@ code: F126
 title: The US infected Guatemalans with syphilis
 chapter: Part II — Coups and Client States
 book: receipts
-order: 129
+order: 131
 tier: A
 theme: empire
 tags:
