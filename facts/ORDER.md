@@ -77,34 +77,34 @@
 75. F072 — Why do some nations stay poor?
 76. F073 — Most Confederate monuments went up in the 1900s and 1920s
 77. F074 — Tulsa, 1921
-78. F075 — When Britain abolished slavery, it paid the slave owners
-79. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-80. F078 — Arabic numerals are not from the Middle East
-81. F079 — Chinese girls are now taller than American girls.
-82. F080 — Australia has the highest gambling losses per person
-83. F081 — Is America dangerous for children?
-84. F082 — War Plan Red was the US plan to invade Canada
-85. F083 — In 1976 the US and North Korea almost went to war over a tree
-86. F085 — Blue is weirdly rare in nature
-87. F086 — Wombats produce cube-shaped droppings
-88. F087 — Abraham Lincoln is the only president with a patent
-89. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-90. F089 — Black travelers needed a Green Book to survive Route 66
-91. F090 — Is the US really the serial killer capital of the world?
-92. F091 — People used to sing all the time — then recordings and radio changed the habit
-93. F092 — How many democracies has the US overthrown since WWII?
-94. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-95. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
-96. F095 — The US drops millions of sterilized flies on Panama every week
-97. F096 — A grandmother digging for copper cut off Armenia's internet
-98. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
-99. F026 — Quarantine means forty days
-100. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
-101. F044 — Napoleon wasn't short
-102. F054 — Cahokia was as big as London — and then it was gone
-103. F057 — 21 whitewashed the blackjack team — and the real story is better
-104. F060 — Darth Vader never said "Luke, I am your father"
-105. F062 — Rosalind Franklin took the photograph that showed DNA's shape
+78. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+79. F078 — Arabic numerals are not from the Middle East
+80. F079 — Chinese girls are now taller than American girls.
+81. F080 — Australia has the highest gambling losses per person
+82. F081 — Is America dangerous for children?
+83. F082 — War Plan Red was the US plan to invade Canada
+84. F083 — In 1976 the US and North Korea almost went to war over a tree
+85. F085 — Blue is weirdly rare in nature
+86. F086 — Wombats produce cube-shaped droppings
+87. F087 — Abraham Lincoln is the only president with a patent
+88. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+89. F089 — Black travelers needed a Green Book to survive Route 66
+90. F090 — Is the US really the serial killer capital of the world?
+91. F091 — People used to sing all the time — then recordings and radio changed the habit
+92. F092 — How many democracies has the US overthrown since WWII?
+93. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+94. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
+95. F095 — The US drops millions of sterilized flies on Panama every week
+96. F096 — A grandmother digging for copper cut off Armenia's internet
+97. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
+98. F026 — Quarantine means forty days
+99. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
+100. F044 — Napoleon wasn't short
+101. F054 — Cahokia was as big as London — and then it was gone
+102. F057 — 21 whitewashed the blackjack team — and the real story is better
+103. F060 — Darth Vader never said "Luke, I am your father"
+104. F062 — Rosalind Franklin took the photograph that showed DNA's shape
+105. F075 — When Britain abolished slavery, it paid the slave owners
 106. F077 — Africa is about fourteen times the size of Greenland
 107. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas
 108. F099 — The Ottoman Empire lasted until 1922 — the same year as the BBC

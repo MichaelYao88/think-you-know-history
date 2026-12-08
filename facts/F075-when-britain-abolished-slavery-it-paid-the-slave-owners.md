@@ -1,12 +1,13 @@
 ---
 code: F075
 title: When Britain abolished slavery, it paid the slave owners
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Filler
 book: stocking
 order: 85
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: UK Treasury records; UCL Legacies of British Slave-ownership.
 ---

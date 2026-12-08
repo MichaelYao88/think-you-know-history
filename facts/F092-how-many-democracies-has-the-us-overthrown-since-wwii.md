@@ -29,7 +29,7 @@ The clearest cases of elected governments removed with US support:
 
 The contested cases:
 
-| Country, year | Elected leader | What happened | Why it is debated |
+| Country, year | Leader | What happened | Why it is debated |
 |---|---|---|---|
 | Honduras, 2009 | Manuel Zelaya | Military coup; the US condemned it but did not call it a coup and kept aid flowing | Zelaya was accused of trying to extend his term; Washington's role was ambiguous. |
 | Bolivia, 2019 | Evo Morales | Military pressure forced him to resign after a disputed election; the US backed the interim government | The OAS fraud claim is contested; it was not a classic US-run coup. |
@@ -39,6 +39,8 @@ The contested cases:
 | Dominican Republic, 1965 | Juan Bosch | US invaded to stop Bosch's return | Bosch had been elected in 1962 but overthrown in 1963; the intervention was framed as protecting lives. |
 | Argentina, 1976 | Isabel Perón | Military coup; the US backed the junta | Perón's government was in crisis; the coup had domestic support. |
 | Turkey, 1980 | Süleyman Demirel | Military coup; the US backed the junta | Turkey was a NATO ally; the coup was framed as restoring order. |
+| Indonesia, 1965–67 | Sukarno | Anti-communist purge; Suharto took power with US support | Sukarno's "guided democracy" was not a full democracy; the US backed the military but did not run the takeover. |
+| Philippines, 1986 | Ferdinand Marcos | Marcos declared martial law in 1972; the US backed him until it withdrew support during People Power in 1986 | Marcos was elected, then became a dictator; the US helped remove him, not install him. |
 
 The debate is usually about three things: whether the target was a democracy, whether the US ran the operation or merely backed it, and whether the result was a coup or a popular uprising.
 
