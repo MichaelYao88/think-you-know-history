@@ -1,9 +1,9 @@
 ---
-code: F165
+code: F164
 title: The canon was contested
 chapter: Part Three — Spare Facts
 book: spare
-order: 165
+order: 164
 tier: A
 theme: belief
 tags:

@@ -14,17 +14,8 @@ The big wave came between 1880 and 1920, mostly from Sicily, Campania, and Calab
 
 *Receipt: Italian regional cookery; immigration history.*
 
-### S2. Betsy Ross probably didn't make the first flag
 
-There is no contemporary evidence. The story was made public in 1870 by her grandson, William Canby, nearly a century after the fact.
-
-Canby told the story to the Historical Society of Pennsylvania. It was repeated during the 1876 centennial and became a national myth. The flag Ross is said to have made — the circle of thirteen stars — is one of several designs from the period.
-
-The 1777 Flag Resolution did not specify the arrangement of the stars, which is why there are so many versions.
-
-*Receipt: Canby's 1870 account; flag scholarship.*
-
-### S3. "In God We Trust" became the motto in 1956
+### S3. "In God We Trust" is pretty recent
 
 It first appeared on paper money in 1957. It is not a founding-era motto.
 
@@ -32,7 +23,7 @@ The phrase had appeared on coins since the Civil War — on the two-cent piece i
 
 *Receipt: US Treasury; congressional record, 1956.*
 
-### S4. The Pledge of Allegiance was written in 1892
+### S4. The Pledge of Allegiance is pretty recent
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
@@ -40,7 +31,7 @@ Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Com
 
 *Receipt: Bellamy's original text; 1954 congressional record.*
 
-### S5. The national anthem is set to a drinking song
+### S5. The US national anthem is set to a drinking song
 
 "The Star-Spangled Banner" was written by Francis Scott Key in 1814, but it did not become the national anthem until 1931. The tune is "To Anacreon in Heaven," from a London gentlemen's club.
 
@@ -163,3 +154,13 @@ One theory ties it to Sol Invictus, the Roman sun god, whose feast was on Decemb
 The Orthodox churches that use the Julian calendar still celebrate on January 7.
 
 *Receipt: early Christian calendars; liturgical history.*
+
+### S2. Betsy Ross probably didn't make the first flag
+
+There is no contemporary evidence. The story was made public in 1870 by her grandson, William Canby, nearly a century after the fact.
+
+Canby told the story to the Historical Society of Pennsylvania. It was repeated during the 1876 centennial and became a national myth. The flag Ross is said to have made — the circle of thirteen stars — is one of several designs from the period.
+
+The 1777 Flag Resolution did not specify the arrangement of the stars, which is why there are so many versions.
+
+*Receipt: Canby's 1870 account; flag scholarship.*

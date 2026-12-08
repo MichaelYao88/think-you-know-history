@@ -1,9 +1,9 @@
 ---
-code: F167
+code: F166
 title: December 25 is not in the Bible
 chapter: Part Three — Spare Facts
 book: spare
-order: 167
+order: 166
 tier: A
 theme: belief
 tags:

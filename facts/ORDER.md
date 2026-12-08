@@ -152,21 +152,21 @@
 150. F150 — A quarter of cowboys may have been Black
 151. F151 — The Liberty Bell didn't get its name until 50 years later
 152. F152 — Italians use less garlic per person than Americans
-153. F153 — Betsy Ross probably didn't make the first flag
-154. F154 — "In God We Trust" became the motto in 1956
-155. F155 — The Pledge of Allegiance was written in 1892
-156. F156 — The national anthem is set to a drinking song
-157. F157 — Cinco de Mayo is not Mexican Independence Day
-158. F158 — Texas and California were Mexico
-159. F159 — Canada tops cannabis; Australia tops cocaine
-160. F160 — Immigrants are less likely to be convicted than citizens — in Texas
-161. F161 — Immigrants commit less crime than native-born people — in most rich countries
-162. F162 — China's population is projected to roughly halve by 2100
-163. F163 — Revelation is apocalyptic literature about Rome
-164. F164 — The Trinity is not stated in the Bible
-165. F165 — The canon was contested
-166. F166 — There is no "original" Bible
-167. F167 — December 25 is not in the Bible
+153. F153 — "In God We Trust" is pretty recent
+154. F154 — The Pledge of Allegiance is pretty recent
+155. F155 — The US national anthem is set to a drinking song
+156. F156 — Cinco de Mayo is not Mexican Independence Day
+157. F157 — Texas and California were Mexico
+158. F158 — Canada tops cannabis; Australia tops cocaine
+159. F159 — Immigrants are less likely to be convicted than citizens — in Texas
+160. F160 — Immigrants commit less crime than native-born people — in most rich countries
+161. F161 — China's population is projected to roughly halve by 2100
+162. F162 — Revelation is apocalyptic literature about Rome
+163. F163 — The Trinity is not stated in the Bible
+164. F164 — The canon was contested
+165. F165 — There is no "original" Bible
+166. F166 — December 25 is not in the Bible
+167. F167 — Betsy Ross probably didn't make the first flag
 168. F168 — The Library of Alexandria did not burn in one fire
 169. F169 — Romans had public toilets
 170. F170 — The Titanic door could have held both of them

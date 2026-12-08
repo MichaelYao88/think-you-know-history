@@ -1,9 +1,9 @@
 ---
-code: F155
-title: The Pledge of Allegiance was written in 1892
+code: F154
+title: The Pledge of Allegiance is pretty recent
 chapter: Part Three — Spare Facts
 book: spare
-order: 155
+order: 154
 tier: A
 theme: myths
 tags:

@@ -1,9 +1,9 @@
 ---
-code: F163
+code: F162
 title: Revelation is apocalyptic literature about Rome
 chapter: Part Three — Spare Facts
 book: spare
-order: 163
+order: 162
 tier: A
 theme: belief
 tags:

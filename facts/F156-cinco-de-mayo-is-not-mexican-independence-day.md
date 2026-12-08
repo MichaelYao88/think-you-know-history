@@ -1,9 +1,9 @@
 ---
-code: F157
+code: F156
 title: Cinco de Mayo is not Mexican Independence Day
 chapter: Part Three — Spare Facts
 book: spare
-order: 157
+order: 156
 tier: A
 theme: myths
 tags:

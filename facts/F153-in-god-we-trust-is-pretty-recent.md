@@ -1,9 +1,9 @@
 ---
-code: F154
-title: '"In God We Trust" became the motto in 1956'
+code: F153
+title: '"In God We Trust" is pretty recent'
 chapter: Part Three — Spare Facts
 book: spare
-order: 154
+order: 153
 tier: A
 theme: myths
 tags:

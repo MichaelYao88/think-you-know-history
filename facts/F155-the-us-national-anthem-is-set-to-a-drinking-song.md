@@ -1,9 +1,9 @@
 ---
-code: F156
-title: The national anthem is set to a drinking song
+code: F155
+title: The US national anthem is set to a drinking song
 chapter: Part Three — Spare Facts
 book: spare
-order: 156
+order: 155
 tier: A
 theme: myths
 tags:
