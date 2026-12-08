@@ -30,7 +30,7 @@ So the US is the capital, but the "15x" figure is wrong, and Canada is not #2. T
 
 Several factors help explain the US lead, and they are hard to separate:
 
-- **Recording.** The US has the FBI's ViCAP database, decades of centralised classification, accessible police and prison records, and a media culture that documents killers. Countries with weaker records may have cases that were never identified or counted.
+- **Recording.** The US has the FBI's ViCAP (Violent Criminal Apprehension Program) database, decades of centralised classification, accessible police and prison records, and a media culture that documents killers. Countries with weaker records may have cases that were never identified or counted.
 - **Definition.** The Radford data counts two or more victims in separate events. Other countries use three or more, or different time gaps. A stricter definition lowers the count.
 - **Guns.** The US has far more firearms, which makes violence more lethal.
 - **Lead.** The lead-crime hypothesis links childhood lead exposure to later violent crime. Rick Nevin (2007) and Jessica Wolpaw Reyes (2007) found that the rise and fall of leaded gasoline tracked violent crime about 20 years later. Leaded gas was phased out in the US by 1996. The hypothesis is contested, but it fits the timing of the serial-killer boom and decline.

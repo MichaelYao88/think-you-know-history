@@ -17,7 +17,7 @@ Historians estimate as many as one in four cowboys on the big cattle drives were
 
 The drives ran from Texas to Kansas and beyond between the 1860s and 1880s. Black cowboys worked as trail hands, cooks, and wranglers; some were trail bosses. The work was hard, low-paid, and dangerous.
 
-Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory. He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
+Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory (the federal territory that became Oklahoma). He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
 
 The estimate is a range, but the erasure is not.
 

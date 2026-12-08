@@ -20,7 +20,7 @@ The big wave came between 1880 and 1920, mostly from Sicily, Campania, and Calab
 
 It first appeared on paper money in 1957. It is not a founding-era motto.
 
-The phrase had appeared on coins since the Civil War — on the two-cent piece in 1864, during a wave of religious sentiment. It became the official national motto in 1956, at the height of the Cold War, as a contrast to "godless communism." The Knights of Columbus lobbied for it. The same era added "under God" to the Pledge.
+The phrase had appeared on coins since the Civil War — on the two-cent piece in 1864, during a wave of religious sentiment. It became the official national motto in 1956, at the height of the Cold War, as a contrast to "godless communism." The Knights of Columbus (a Catholic fraternal-benefit society) lobbied for it. The same era added "under God" to the Pledge.
 
 *Receipt: US Treasury; congressional record, 1956.*
 
@@ -29,7 +29,7 @@ The phrase had appeared on coins since the Civil War — on the two-cent piece i
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
-Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Companion* — to sell flags to schools for the 400th anniversary of Columbus. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus.
+Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Companion* — to sell flags to schools for the 400th anniversary of Columbus. The original salute was a raised arm, changed during the Second World War because it looked like a fascist salute. "Under God" was added during the Cold War, after a campaign by the Knights of Columbus (a Catholic fraternal-benefit society).
 
 *Receipt: Bellamy's original text; 1954 congressional record.*
 
@@ -169,7 +169,7 @@ For most of Christian history, readers applied it to their own world — usually
 
 The future-forecast version came later. In 1585 the Jesuit Francisco Ribera, working for the Counter-Reformation, argued that most of Revelation described a still-future Antichrist. That took the pope out of the text. His reading stayed marginal for centuries.
 
-Then, around 1830, John Nelson Darby — an Anglo-Irish clergyman and a founder of the Plymouth Brethren — built it into a system: dispensations, a secret rapture, a future seven-year tribulation, a literal millennium. Darby's dispensationalism turned Revelation into a timeline.
+Then, around 1830, John Nelson Darby — an Anglo-Irish clergyman and a founder of the Plymouth Brethren (a strict evangelical Protestant movement) — built it into a system: dispensations, a secret rapture, a future seven-year tribulation, a literal millennium (Christ's thousand-year reign). Darby's dispensationalism turned Revelation into a timeline.
 
 It crossed the Atlantic and became American evangelical common sense — through the Scofield Reference Bible (1909), Moody Bible Institute, Dallas Theological Seminary, Hal Lindsey's *The Late Great Planet Earth* (1970), and the *Left Behind* novels. The "Antichrist is alive now" genre is a nineteenth-century import, not the original reading.
 
@@ -213,7 +213,7 @@ For the New Testament, the great early manuscripts are Sinaiticus and Vaticanus,
 
 The date of Jesus's birth is not given. December 25 was settled centuries later, for reasons that are still argued about.
 
-One theory ties it to Sol Invictus, the Roman sun god, whose feast was on December 25. Another ties it to Saturnalia, the December festival. A third argues it was calculated from the date of the Annunciation — nine months after March 25. The earliest record of December 25 as Christmas is from the fourth century.
+One theory ties it to Sol Invictus, the Roman sun god, whose feast was on December 25. Another ties it to Saturnalia (a Roman midwinter festival), the December festival. A third argues it was calculated from the date of the Annunciation (the announcement of Jesus's conception, 25 March) — nine months after March 25. The earliest record of December 25 as Christmas is from the fourth century.
 
 The Orthodox churches that use the Julian calendar still celebrate Christmas on January 7. The same calendar split applies to Easter: the Orthodox calculate it using the Julian calendar and the older paschal rules, so it usually falls on a different Sunday from the Western Easter.
 

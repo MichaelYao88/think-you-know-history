@@ -14,7 +14,7 @@ sources: World Prison Brief; Bureau of Justice Statistics; National Research Cou
 
 The United States has about 5% of the world's people and about 20% of its prisoners. China has fewer prisoners despite four times the population.
 
-The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums, and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
+The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums (fixed minimum sentences set by statute), and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
 
 Criminologists have repeatedly found that longer sentences have little or no effect on crime rates. The evidence points the other way: certainty of apprehension matters more than severity of punishment. The National Research Council's 2014 review concluded that the prison boom had a modest effect on crime and that the extra years were not cost-effective.
 

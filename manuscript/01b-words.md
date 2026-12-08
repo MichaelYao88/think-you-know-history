@@ -3,7 +3,7 @@
 ## Ketchup is a Chinese word
 <!-- code: F024 -->
 
-The word comes from Hokkien Chinese *kê-tsiap*, a fermented fish sauce, carried through Malay *kicap* into English. The first English ketchups were not tomato at all — they were mushroom, walnut, or anchovy sauces.
+The word comes from Hokkien (a southern Chinese dialect) *kê-tsiap*, a fermented fish sauce, carried through Malay *kicap* into English. The first English ketchups were not tomato at all — they were mushroom, walnut, or anchovy sauces.
 
 Tomato ketchup came later, in the nineteenth century, when American cooks sweetened it and bottled it. Heinz put it in a glass bottle in 1876. The tomato version won because it was cheap, shelf-stable, and sweet enough to sell to children.
 
@@ -132,7 +132,7 @@ Louis Pasteur later extended "vaccine" to other immunisations, and the cow conne
 ## To boycott someone is to treat them like Captain Boycott
 <!-- code: F038 -->
 
-In 1880, Irish tenants in County Mayo organised a campaign of shunning against Charles Boycott, a land agent for Lord Erne. Boycott refused to reduce rents, and the Land League told neighbours to cut him off: no labour, no service, no conversation. Shops in Ballinrobe stopped serving him; his blacksmith, laundress, and postman were warned off; even his twelve-year-old messenger was stopped on the road.
+In 1880, Irish tenants in County Mayo organised a campaign of shunning against Charles Boycott, a land agent for Lord Erne. Boycott refused to reduce rents, and the Land League (an Irish tenant-farmers' movement) told neighbours to cut him off: no labour, no service, no conversation. Shops in Ballinrobe stopped serving him; his blacksmith, laundress, and postman were warned off; even his twelve-year-old messenger was stopped on the road.
 
 It worked. Boycott wrote to *The Times* in October 1880 that "my ruin is openly avowed as the object of the Land League unless I throw up everything and leave the country." He said he could hardly desert Lord Erne and that his own property was sunk in the estate. The government sent fifty Orangemen from Ulster to harvest his crops, protected by a regiment of Hussars and more than 1,000 constables. The operation cost about £10,000 to save about £500 of crops. Boycott left Ireland on 1 December 1880.
 
@@ -173,7 +173,7 @@ One popular story takes *hunky-dory* from Japanese *honcho-dori*, "main street,"
 ## Hurricane is a Mayan word — or is it?
 <!-- code: F180 -->
 
-The word entered English from Spanish *huracán*, which came from the Taíno *hurakán*, a storm deity. The Maya had a storm god, *Hunraqan*, and some writers link the two, but the linguistic trail points to the Taíno and the Caribbean. "Hurricane" is a Caribbean word with a Maya cousin, not a Maya loanword.
+The word entered English from Spanish *huracán*, which came from the Taíno (pre-Columbian Caribbean people) *hurakán*, a storm deity. The Maya had a storm god, *Hunraqan*, and some writers link the two, but the linguistic trail points to the Taíno and the Caribbean. "Hurricane" is a Caribbean word with a Maya cousin, not a Maya loanword.
 
 *Receipt: Oxford English Dictionary; Taíno hurakán; Maya Hunraqan.*
 
@@ -187,7 +187,7 @@ The word entered English from Spanish *huracán*, which came from the Taíno *hu
 ## Juggernaut comes from a Hindu god
 <!-- code: F182 -->
 
-*Juggernaut* comes from *Jagannāth* (Hindi, from Sanskrit *Jagannātha*), "Lord of the Universe," a title of Krishna. The English word came from the huge chariot at the Jagannath temple in Puri, India, pulled during the Rath Yatra. British observers turned the name into a byword for an irresistible, crushing force. The old story that devotees threw themselves under the wheels was largely a British exaggeration.
+*Juggernaut* comes from *Jagannāth* (Hindi, from Sanskrit *Jagannātha*), "Lord of the Universe," a title of Krishna. The English word came from the huge chariot at the Jagannath temple in Puri, India, pulled during the Rath Yatra (the annual chariot festival at Puri). British observers turned the name into a byword for an irresistible, crushing force. The old story that devotees threw themselves under the wheels was largely a British exaggeration.
 
 *Receipt: Oxford English Dictionary; Hindi Jagannāth.*
 
@@ -208,7 +208,7 @@ One popular theory says *Yankee* comes from "John Cheese" — a Dutch insult for
 ## The Juke in Jukebox comes from an African word.
 <!-- code: F185 -->
 
-*Jukebox* comes from *juke joint*, the rowdy roadside bars and dance halls of the Jim Crow South. *Juke* (or *joog*) is a Gullah word for disorderly, rowdy behavior, probably from West African words such as Wolof *dzug* or Bambara *jugu*, meaning "wicked" or "disorderly." Enslaved Africans brought the word to the Sea Islands of Georgia and South Carolina.
+*Jukebox* comes from *juke joint*, the rowdy roadside bars and dance halls of the Jim Crow South. *Juke* (or *joog*) is a Gullah (Sea Islands African American creole) word for disorderly, rowdy behavior, probably from West African words such as Wolof *dzug* or Bambara *jugu*, meaning "wicked" or "disorderly." Enslaved Africans brought the word to the Sea Islands of Georgia and South Carolina.
 
 By the late nineteenth and early twentieth centuries, informal spots where workers gathered to drink, gamble, and dance to blues and ragtime were called juke joints or juke houses. In the 1930s, coin-operated phonographs replaced live bands in many of these venues. The machines became "jukeboxes" — literally the music boxes inside juke joints.
 

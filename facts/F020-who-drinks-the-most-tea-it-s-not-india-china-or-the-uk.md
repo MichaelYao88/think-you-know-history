@@ -18,4 +18,4 @@ India and China drink more tea in total; the UK is the country most associated w
 
 How did that happen? Coffee used to be the Ottoman drink. Istanbul's coffeehouses were famous from the sixteenth century, and coffee came through Yemen. After the empire fell, the coffee routes were disrupted, and the new Republic wanted to stop spending foreign currency on imports. So it built a domestic tea industry in Rize, on the wet Black Sea coast: Law 407 in 1924, a state tea company in 1947, import restrictions, and a long campaign to get people to drink the local leaf. By the 1950s, tea had overtaken coffee.
 
-The tea is served in a tulip-shaped glass, strong and dark, with sugar cubes on the side. The popular story that Atatürk personally ordered the nation to switch is not documented. What is documented is the agricultural policy and the economics.
+The tea is served in a tulip-shaped glass, strong and dark, with sugar cubes on the side. The popular story that Atatürk (Turkey's founding president) personally ordered the nation to switch is not documented. What is documented is the agricultural policy and the economics.

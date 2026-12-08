@@ -14,7 +14,7 @@ sources: Manhattan Eruv (eruv.nyc); Rabbi Adam Mintz, "The Manhattan Eruv"; JTA,
 
 The Manhattan eruv is a symbolic boundary — mostly fishing line strung between lampposts and buildings, plus existing walls and fences — that encloses most of the borough. It lets observant Jews carry keys, food, and push strollers on Shabbat.
 
-Jewish law forbids carrying objects from a private domain into a public one on the Sabbath. An eruv is a legal fiction: it treats the enclosed public area as a shared private courtyard, so carrying is permitted inside the wire. The idea goes back to the Talmud.
+Jewish law forbids carrying objects from a private domain into a public one on the Sabbath. An eruv is a legal fiction: it treats the enclosed public area as a shared private courtyard, so carrying is permitted inside the wire. The idea goes back to the Talmud (the rabbinic compendium of Jewish law).
 
 The first Manhattan eruv was created in 1905 by Rabbi Yehoshua Seigel. A borough-wide eruv followed in 1962; the modern Upper West Side eruv began in 1999 under Rabbi Adam Mintz and expanded to cover most of Manhattan.
 

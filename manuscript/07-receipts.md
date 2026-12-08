@@ -188,13 +188,13 @@ The question was about geography, but the answer was about slavery.
 ### R33. Israel was not always monotheistic
 <!-- code: F138 -->
 
-Israelite religion was henotheistic; monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
+Israelite religion was henotheistic (worshipping one god while accepting others exist); monotheism developed over centuries. The Babylonian exile was a catalyst. Persian influence is debated, not proven.
 
 Archaeology has found inscriptions mentioning "Yahweh and his Asherah," suggesting a consort or cult symbol. The Hebrew Bible itself contains traces of a broader pantheon — "the divine council," "the sons of God," the gods of the nations. Early Israelites worshipped Yahweh as their national god, not necessarily as the only god.
 
 This is why the early Torah can mention other gods as real presences, while later books written in the Second Temple period, hundreds of years later, increasingly treat them as idols or as nothing. The Second Temple was the Jerusalem temple rebuilt after the Babylonian exile, completed around 516 BCE; it stood until the Romans destroyed it in 70 CE. The Judaism that took shape around it was more strictly monotheistic.
 
-The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
+The Babylonian exile (586–539 BCE) and the Persian period that followed changed the scale of the question. In Babylon, the Jews encountered a vast imperial religion and a dualistic cosmology. When Cyrus (the Persian king who took Babylon in 539 BCE) allowed them to return and rebuild the Temple, they came back with a sharper monotheism and a more developed angelology and demonology.
 
 How much was borrowed is debated. Some scholars argue for direct Zoroastrian influence on resurrection, judgment, and the figure of Satan. Others say the ideas developed internally and the parallels are coincidental or later. The safe statement: Judaism adapted and transformed ideas from its imperial neighbours, as every religion does.
 
@@ -220,11 +220,11 @@ The Persian Empire ruled the Near East from the sixth century BCE. Cyrus the Gre
 
 In the Hebrew Bible, *ha-satan* means "the accuser" — a prosecutor in God's heavenly court, not God's rival.
 
-He appears in Job as a member of the divine council, testing Job with God's permission. In Zechariah he stands to accuse. He is not the devil yet: he has a job, and he works for God.
+He appears in Job as a member of the divine council (the heavenly assembly around Yahweh), testing Job with God's permission. In Zechariah he stands to accuse. He is not the devil yet: he has a job, and he works for God.
 
 The shift is visible in a small textual detail. In 2 Samuel 24:1, God incites David to take a census. In 1 Chronicles 21:1, written later, it is "Satan" who incites him. The adversary has become an independent agent.
 
-In the Second Temple period, the figure grows. 1 Enoch and Jubilees develop a demonology with named leaders. The Dead Sea Scrolls describe a world divided between the spirit of light and the spirit of darkness, led by Belial. By the New Testament, Satan is the tempter, the ruler of demons, and the enemy of God.
+In the Second Temple period, the figure grows. 1 Enoch and Jubilees develop a demonology with named leaders. The Dead Sea Scrolls describe a world divided between the spirit of light and the spirit of darkness, led by Belial (a leader of the spirits of darkness). By the New Testament, Satan is the tempter, the ruler of demons, and the enemy of God.
 
 That arc — prosecutor to prince of darkness — is the story of how the ultimate evil entered the Abrahamic imagination. Persian dualism is one of the forces behind it.
 
@@ -248,7 +248,7 @@ Say "developed," not "invented."
 
 The Pericope Adulterae (John 7:53–8:11) is absent from the earliest manuscripts. It is a later insertion.
 
-The story of the woman caught in adultery does not appear in the oldest Greek manuscripts — including Papyrus 66, Papyrus 75, Sinaiticus, and Vaticanus. It shows up in later copies, often with marks indicating doubt. Augustine complained that it was being added by scribes.
+The story of the woman caught in adultery does not appear in the oldest Greek manuscripts — including Papyrus 66, Papyrus 75, Sinaiticus, and Vaticanus (the oldest surviving New Testament manuscripts). It shows up in later copies, often with marks indicating doubt. Augustine complained that it was being added by scribes.
 
 It became canonical in the West and was included in the King James Version. Modern critical editions print it in brackets or in a footnote. Its textual status is disputed, but its absence from the earliest witnesses is not.
 
@@ -273,7 +273,7 @@ The explanation held until antibiotics made the question less urgent. It is a ca
 
 The seduction theory was Freud's first big claim about the origins of neurosis: that his patients' adult symptoms traced back to childhood sexual abuse, usually by a father or an older relative. He built it in the 1890s from case histories of women who came to him with hysteria and described sexual experiences in childhood. In 1896 he presented "The Aetiology of Hysteria" to the Vienna medical society; the reception was cold.
 
-Within a year he had abandoned it. In a letter to Wilhelm Fliess in 1897 he wrote that he no longer believed his patients' accounts. He replaced the seduction theory with the Oedipus complex and the idea of infantile fantasy: the seduction was, in his new view, often a fantasy rather than an event. That shift is one of the most consequential in the history of psychology.
+Within a year he had abandoned it. In a letter to Wilhelm Fliess (Freud's friend and confidant) in 1897 he wrote that he no longer believed his patients' accounts. He replaced the seduction theory with the Oedipus complex and the idea of infantile fantasy: the seduction was, in his new view, often a fantasy rather than an event. That shift is one of the most consequential in the history of psychology.
 
 Jeffrey Masson's *The Assault on Truth* (1984) argued that Freud caved to professional pressure and abandoned real evidence of abuse. Masson had been the projects director of the Freud Archives; he was dismissed after presenting his thesis. Critics say Freud had genuine scientific doubts and that Masson overstated the case. The debate is still live: how much of the abandonment was theory, and how much was the desire not to offend the profession.
 
@@ -293,7 +293,7 @@ This is a real academic debate, and a theological minefield. Handle with extreme
 
 The historical Jesus was a Middle Eastern Jew. The blond, blue-eyed image is medieval and Byzantine European iconography.
 
-Early Christian art showed Jesus with dark hair and a beard, in the style of a Mediterranean man. The Byzantine *Christ Pantocrator* — the stern, bearded figure — became the template. In the Renaissance, European artists used local models: pale skin, light hair, Northern European features.
+Early Christian art showed Jesus with dark hair and a beard, in the style of a Mediterranean man. The Byzantine *Christ Pantocrator* ("Ruler of All," the stern bearded icon type) became the template. In the Renaissance, European artists used local models: pale skin, light hair, Northern European features.
 
 The image hardened in the nineteenth and twentieth centuries. Warner Sallman's *Head of Christ* (1940) was printed in hundreds of millions of copies and became the default American Jesus. Missionaries carried European images around the world.
 
@@ -339,7 +339,7 @@ The helpful native was a survivor of the slave trade.
 
 The United States has about 5% of the world's people and about 20% of its prisoners. China has fewer prisoners despite four times the population.
 
-The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums, and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
+The US rate is about 600 per 100,000, among the highest in the world. The boom began in the 1970s with the war on drugs, mandatory minimums (fixed minimum sentences set by statute), and longer sentences. The US has about 2 million people in prisons and jails, plus millions more on probation or parole.
 
 Criminologists have repeatedly found that longer sentences have little or no effect on crime rates. The evidence points the other way: certainty of apprehension matters more than severity of punishment. The National Research Council's 2014 review concluded that the prison boom had a modest effect on crime and that the extra years were not cost-effective.
 
@@ -354,7 +354,7 @@ Historians estimate as many as one in four cowboys on the big cattle drives were
 
 The drives ran from Texas to Kansas and beyond between the 1860s and 1880s. Black cowboys worked as trail hands, cooks, and wranglers; some were trail bosses. The work was hard, low-paid, and dangerous.
 
-Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory. He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
+Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory (the federal territory that became Oklahoma). He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
 
 The estimate is a range, but the erasure is not.
 

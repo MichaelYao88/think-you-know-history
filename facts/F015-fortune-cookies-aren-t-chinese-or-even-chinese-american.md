@@ -16,4 +16,4 @@ They are not Chinese, and they are not Chinese-American. They were popularised b
 
 Hagiwara ran the tea garden and served the cookies with tea. Chinese restaurants took them up because they were cheap, cheerful, and gave the customer something to do while the check arrived. They are rare in China. When an American manufacturer tried selling them there in the 1990s, they were reportedly judged "too American."
 
-The cookie itself is a thin, sweet, folded wafer — a Japanese senbei-style cracker, not a Chinese pastry.
+The cookie itself is a thin, sweet, folded wafer — a Japanese senbei (rice cracker), not a Chinese pastry.

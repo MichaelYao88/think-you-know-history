@@ -11,7 +11,7 @@ tags:
 sources: UNESCO; Guinness World Records.
 ---
 
-She founded al-Qarawiyyin in Fez in 859. UNESCO and Guinness recognise it as the oldest continuously operating university in the world.
+Fatima al-Fihri founded al-Qarawiyyin in Fez in 859. UNESCO and Guinness recognise it as the oldest continuously operating university in the world.
 
 She was the daughter of a wealthy merchant, and she used her inheritance to build a mosque and a school. The school grew into a centre of learning, with teaching in theology, law, grammar, and astronomy.
 

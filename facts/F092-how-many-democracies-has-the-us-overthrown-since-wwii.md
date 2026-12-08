@@ -32,7 +32,7 @@ The contested cases:
 | Country, year | Leader | What happened | Why it is debated |
 |---|---|---|---|
 | Honduras, 2009 | Manuel Zelaya | Military coup; the US condemned it but did not call it a coup and kept aid flowing | Zelaya was accused of trying to extend his term; Washington's role was ambiguous. |
-| Bolivia, 2019 | Evo Morales | Military pressure forced him to resign after a disputed election; the US backed the interim government | The OAS fraud claim is contested; it was not a classic US-run coup. |
+| Bolivia, 2019 | Evo Morales | Military pressure forced him to resign after a disputed election; the US backed the interim government | The OAS (Organization of American States) fraud claim is contested; it was not a classic US-run coup. |
 | Venezuela, 2002 | Hugo Chávez | Brief coup; the US knew of it and tacitly backed it | The coup collapsed in two days; direct US involvement is disputed. |
 | Ukraine, 2014 | Viktor Yanukovych | Maidan protests; parliament removed him; the US backed the protesters | It was a popular uprising, not a US coup; Yanukovych fled. |
 | Egypt, 2013 | Mohamed Morsi | Military coup; the US did not call it a coup | US law required aid cuts if it used the word "coup." |
@@ -50,7 +50,7 @@ Other cases often cited:
 | Iraq, 1963 | Abd al-Karim Qasim | CIA-backed Ba'ath coup | Qasim was a military ruler, not an elected democrat. |
 | Ghana, 1966 | Kwame Nkrumah | CIA-linked military coup | Nkrumah was elected; the coup had domestic support and the US role is debated. |
 | Cambodia, 1970 | Norodom Sihanouk | US-backed coup by Lon Nol | Sihanouk was a monarch, not an elected leader. |
-| Nicaragua, 1981–90 | Sandinista government | US funded the Contras | The Sandinistas were elected in 1984; Washington saw them as Marxist. |
+| Nicaragua, 1981–90 | Sandinista government | US funded the Contras (anti-Sandinista rebels) | The Sandinistas were elected in 1984; Washington saw them as Marxist. |
 | Grenada, 1983 | Maurice Bishop | US invasion after a factional coup | Bishop was a revolutionary, not an elected democrat. |
 | Panama, 1989 | Manuel Noriega | US invasion | Noriega was a military dictator; the US installed an elected government. |
 | Afghanistan, 2001 | Taliban | US invasion | The Taliban were not elected; the US installed a new government. |

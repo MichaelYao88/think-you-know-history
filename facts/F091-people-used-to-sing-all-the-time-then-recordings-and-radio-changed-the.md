@@ -16,7 +16,7 @@ Before the phonograph, if you wanted music, you made it. People sang all the tim
 
 They sang at work, in church, at home, at school, and in the street. Work songs set the pace for hauling, harvesting, and rowing. Hymns were sung by congregations, not listened to. Parlour songs were sung around a piano. Lullabies were sung by parents, not played from a speaker.
 
-The piano was a household appliance. Sheet music was a mass market: Tin Pan Alley publishers churned out songs for people to play and sing themselves. A family evening might be a few people around an instrument, making harmony.
+The piano was a household appliance. Sheet music was a mass market: Tin Pan Alley (New York's sheet-music publishing district) publishers churned out songs for people to play and sing themselves. A family evening might be a few people around an instrument, making harmony.
 
 Then the phonograph (1877) and radio (1920s) made professional music cheap and constant. Television (1950s) added another screen. Music moved from something you did to something you consumed. The amateur disappeared from the centre of the culture; the professional singer took the stage.
 

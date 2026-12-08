@@ -20,6 +20,6 @@ For most of Christian history, readers applied it to their own world — usually
 
 The future-forecast version came later. In 1585 the Jesuit Francisco Ribera, working for the Counter-Reformation, argued that most of Revelation described a still-future Antichrist. That took the pope out of the text. His reading stayed marginal for centuries.
 
-Then, around 1830, John Nelson Darby — an Anglo-Irish clergyman and a founder of the Plymouth Brethren — built it into a system: dispensations, a secret rapture, a future seven-year tribulation, a literal millennium. Darby's dispensationalism turned Revelation into a timeline.
+Then, around 1830, John Nelson Darby — an Anglo-Irish clergyman and a founder of the Plymouth Brethren (a strict evangelical Protestant movement) — built it into a system: dispensations, a secret rapture, a future seven-year tribulation, a literal millennium (Christ's thousand-year reign). Darby's dispensationalism turned Revelation into a timeline.
 
 It crossed the Atlantic and became American evangelical common sense — through the Scofield Reference Bible (1909), Moody Bible Institute, Dallas Theological Seminary, Hal Lindsey's *The Late Great Planet Earth* (1970), and the *Left Behind* novels. The "Antichrist is alive now" genre is a nineteenth-century import, not the original reading.

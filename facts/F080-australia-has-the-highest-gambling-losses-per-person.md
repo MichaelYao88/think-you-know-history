@@ -14,6 +14,6 @@ sources: H2 Gambling Capital; national gambling statistics; Australian Gambling 
 
 The average Australian adult loses about A$1,635 a year to gambling. The runner-up is Hong Kong, at about A$1,284; Singapore is third at about A$1,180.
 
-Australia has a long relationship with gambling: pokies in pubs, betting apps, a cultural comfort with the punt. The pokies are the biggest source. They were legalised state by state from the 1950s onward, and they are now in almost every pub and club. The machines are designed to be fast, immersive, and hard to leave.
+Australia has a long relationship with gambling: pokies (poker machines) in pubs, betting apps, a cultural comfort with the punt (betting). The pokies are the biggest source. They were legalised state by state from the 1950s onward, and they are now in almost every pub and club. The machines are designed to be fast, immersive, and hard to leave.
 
 The result is that the house wins more per person there than anywhere else. Reform campaigns have repeatedly tried to limit pokies, with limited success.
