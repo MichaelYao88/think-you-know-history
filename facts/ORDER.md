@@ -114,35 +114,35 @@
 112. F084 — Traffic jams can appear out of nowhere
 113. F077 — Africa is about fourteen times the size of Greenland
 114. F118 — India produced about a quarter of the world economy in 1700
-115. F114 — When Britain abolished slavery, it paid the slave owners
-116. F115 — Haiti was billed for its own freedom
-117. F116 — Leopold II ran the Congo as a private fief
-118. F117 — The 1958 Brussels World's Fair had a "human zoo"
-119. F122 — The Gas Company BP hides a crazy past
-120. F124 — Guatemala, 1954
-121. F126 — The US infected Guatemalans with syphilis
-122. F127 — Chile, 1973
-123. F129 — The top 3 leaders that stole the most money all have one thing in common
-124. F132 — Agent Orange
-125. F133 — Tiger Force and the Winter Soldier hearings
-126. F134 — US soldiers and French women, 1944–45
-127. F135 — Eisenhower thought the bomb was unnecessary
-128. F136 — Grant on the Mexican War
-129. F137 — Lincoln's "Spot Resolutions"
-130. F138 — Israel was not always monotheistic
-131. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
-132. F140 — Satan was a prosecutor
-133. F141 — Hell developed later
-134. F142 — "Let he who is without sin" is a later addition
-135. F143 — The toilet-seat myth covered for incest
-136. F144 — Freud's seduction theory
-137. F145 — Aisha's age
-138. F146 — Why Jesus is depicted as a white European
-139. F147 — Pocahontas was kidnapped, held for ransom, and never returned
-140. F148 — Squanto
-141. F149 — The US prison population
-142. F150 — A quarter of cowboys may have been Black
-143. F151 — The Liberty Bell didn't get its name until 50 years later
+115. F122 — The Gas Company BP hides a crazy past
+116. F124 — Guatemala, 1954
+117. F126 — The US infected Guatemalans with syphilis
+118. F127 — Chile, 1973
+119. F129 — The top 3 leaders that stole the most money all have one thing in common
+120. F132 — Agent Orange
+121. F133 — Tiger Force and the Winter Soldier hearings
+122. F134 — US soldiers and French women, 1944–45
+123. F135 — Eisenhower thought the bomb was unnecessary
+124. F136 — Grant on the Mexican War
+125. F137 — Lincoln's "Spot Resolutions"
+126. F138 — Israel was not always monotheistic
+127. F139 — Zoroastrianism gave the world the cosmic duel between good and evil
+128. F140 — Satan was a prosecutor
+129. F141 — Hell developed later
+130. F142 — "Let he who is without sin" is a later addition
+131. F143 — The toilet-seat myth covered for incest
+132. F144 — Freud's seduction theory
+133. F145 — Aisha's age
+134. F146 — Why Jesus is depicted as a white European
+135. F147 — Pocahontas was kidnapped, held for ransom, and never returned
+136. F148 — Squanto
+137. F149 — The US prison population
+138. F150 — A quarter of cowboys may have been Black
+139. F151 — The Liberty Bell didn't get its name until 50 years later
+140. F114 — When Britain abolished slavery, it paid the slave owners
+141. F115 — Haiti was billed for its own freedom
+142. F116 — Leopold II ran the Congo as a private fief
+143. F117 — The 1958 Brussels World's Fair had a "human zoo"
 144. F119 — Europe drew the map of Africa without Africans
 145. F120 — Amritsar, 1919
 146. F121 — The Bengal famine killed about three million people

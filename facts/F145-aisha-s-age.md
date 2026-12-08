@@ -3,7 +3,7 @@ code: F145
 title: Aisha's age
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 137
+order: 133
 tier: A
 theme: belief
 tags:

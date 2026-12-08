@@ -1,12 +1,13 @@
 ---
 code: F115
 title: Haiti was billed for its own freedom
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 116
+order: 141
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: Marlene Daut, Haiti's Paper War; French and Haitian archives.
 ---

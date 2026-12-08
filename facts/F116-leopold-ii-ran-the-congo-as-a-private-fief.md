@@ -1,12 +1,13 @@
 ---
 code: F116
 title: Leopold II ran the Congo as a private fief
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 117
+order: 142
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: Hochschild, King Leopold's Ghost; Congo reform movement photographs.
 ---

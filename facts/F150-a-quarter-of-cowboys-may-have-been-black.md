@@ -3,7 +3,7 @@ code: F150
 title: A quarter of cowboys may have been Black
 chapter: Part V — Numbers That Don't Add Up
 book: receipts
-order: 142
+order: 138
 tier: A
 theme: media
 tags:

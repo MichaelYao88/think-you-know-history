@@ -24,54 +24,6 @@ The Maddison estimates are contested. The direction is not.
 *Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company.*
 
 
-### R1. When Britain abolished slavery, it paid the slave owners
-<!-- code: F114 -->
-
-The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
-
-The money was not paid in cash from the treasury. The government borrowed it, largely from the Rothschild family, and issued bonds. The compensation records are still searchable: the UCL Legacies of British Slave-ownership database lists the owners, the estates, and the amounts. Some of the families are still prominent.
-
-The Act also imposed a period of "apprenticeship" on the freed people — a transition that looked a lot like forced labour. From 1834 to 1838, most of the formerly enslaved in the Caribbean worked unpaid for their former owners, up to 45 hours a week. It was abolished early, in 1838, after protests.
-
-When full freedom came, many stayed on the plantations as wage labourers because there was no land to buy. Others pooled their savings and bought land together, founding "free villages." In some colonies, planters replaced them with indentured labourers from India and China. The compensation shaped what freedom looked like for the people who received none of it.
-
-The debt was refinanced and not fully settled until 2015. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this.
-
-*Receipt: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.*
-
-### R2. Haiti was billed for its own freedom
-<!-- code: F115 -->
-
-In 1825, France demanded 150 million francs from Haiti for diplomatic recognition — later reduced to 90 million. Haiti borrowed to pay it and spent generations servicing the debt, finishing only in the 1950s.
-
-The demand came with a French fleet off the coast. Haiti had won independence in 1804 after a slave revolt, and France wanted compensation for the plantation owners who had lost their property. The young republic had no choice but to borrow from French banks at ruinous rates.
-
-The payments starved the state. Roads, schools, and courts went unfunded for a century. The 2010 earthquake hit a country that had already been drained for 150 years.
-
-*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
-
-### R3. Leopold II ran the Congo as a private fief
-<!-- code: F116 -->
-
-The Congo Free State was, for a time, the personal property of the Belgian king. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary widely.
-
-Leopold got the territory at the Berlin Conference of 1884–85 by promising to suppress the slave trade and open the region to free trade. Instead, his agents set rubber quotas. Villages that missed them were burned; people who resisted were killed or had their hands cut off. The severed hands were sometimes used as proof that bullets had been spent.
-
-The Congo Reform Association and writers like Mark Twain and Arthur Conan Doyle publicised the evidence. Belgium annexed the territory in 1908, but the extraction continued.
-
-*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
-
-### R4. The 1958 Brussels World's Fair had a "human zoo"
-<!-- code: F117 -->
-
-The fair included a Congolese village exhibit, with Congolese people on display. It was not a medieval curiosity. It happened after the Holocaust, in a European capital, at a world's fair.
-
-The exhibit was presented as an educational display of "authentic" Congolese life. Visitors threw coins. The Congolese participants were housed in a compound and told to perform. Belgium was still ruling the Congo, and the fair was a showcase for the empire.
-
-It was not unique: similar displays had been part of European expositions since the nineteenth century. What made 1958 notable was the timing — the year before the Congo's independence movement forced the issue.
-
-*Receipt: contemporary press; Belgian colonial archive.*
-
 ## Part II — Coups and Client States
 
 ### R9. The Gas Company BP hides a crazy past
@@ -412,6 +364,54 @@ The name is a political act.
 *Receipt: Liberty Bell history; abolitionist publications.*
 
 ## Filler
+
+### R1. When Britain abolished slavery, it paid the slave owners
+<!-- code: F114 -->
+
+The Slavery Abolition Act of 1833 freed about 800,000 enslaved people. It also paid about £20 million — roughly 40% of annual government spending — to about 46,000 slave owners, as compensation for their "property." The enslaved received nothing.
+
+The money was not paid in cash from the treasury. The government borrowed it, largely from the Rothschild family, and issued bonds. The compensation records are still searchable: the UCL Legacies of British Slave-ownership database lists the owners, the estates, and the amounts. Some of the families are still prominent.
+
+The Act also imposed a period of "apprenticeship" on the freed people — a transition that looked a lot like forced labour. From 1834 to 1838, most of the formerly enslaved in the Caribbean worked unpaid for their former owners, up to 45 hours a week. It was abolished early, in 1838, after protests.
+
+When full freedom came, many stayed on the plantations as wage labourers because there was no land to buy. Others pooled their savings and bought land together, founding "free villages." In some colonies, planters replaced them with indentured labourers from India and China. The compensation shaped what freedom looked like for the people who received none of it.
+
+The debt was refinanced and not fully settled until 2015. British taxpayers were still paying for the abolition of slavery within the lifetime of most people reading this.
+
+*Receipt: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.*
+
+### R2. Haiti was billed for its own freedom
+<!-- code: F115 -->
+
+In 1825, France demanded 150 million francs from Haiti for diplomatic recognition — later reduced to 90 million. Haiti borrowed to pay it and spent generations servicing the debt, finishing only in the 1950s.
+
+The demand came with a French fleet off the coast. Haiti had won independence in 1804 after a slave revolt, and France wanted compensation for the plantation owners who had lost their property. The young republic had no choice but to borrow from French banks at ruinous rates.
+
+The payments starved the state. Roads, schools, and courts went unfunded for a century. The 2010 earthquake hit a country that had already been drained for 150 years.
+
+*Receipt: Marlene Daut, Haiti's Paper War; French and Haitian archives.*
+
+### R3. Leopold II ran the Congo as a private fief
+<!-- code: F116 -->
+
+The Congo Free State was, for a time, the personal property of the Belgian king. Forced rubber collection was enforced with mutilation, including severed hands. Millions died; estimates vary widely.
+
+Leopold got the territory at the Berlin Conference of 1884–85 by promising to suppress the slave trade and open the region to free trade. Instead, his agents set rubber quotas. Villages that missed them were burned; people who resisted were killed or had their hands cut off. The severed hands were sometimes used as proof that bullets had been spent.
+
+The Congo Reform Association and writers like Mark Twain and Arthur Conan Doyle publicised the evidence. Belgium annexed the territory in 1908, but the extraction continued.
+
+*Receipt: Hochschild, King Leopold's Ghost; Congo reform movement photographs.*
+
+### R4. The 1958 Brussels World's Fair had a "human zoo"
+<!-- code: F117 -->
+
+The fair included a Congolese village exhibit, with Congolese people on display. It was not a medieval curiosity. It happened after the Holocaust, in a European capital, at a world's fair.
+
+The exhibit was presented as an educational display of "authentic" Congolese life. Visitors threw coins. The Congolese participants were housed in a compound and told to perform. Belgium was still ruling the Congo, and the fair was a showcase for the empire.
+
+It was not unique: similar displays had been part of European expositions since the nineteenth century. What made 1958 notable was the timing — the year before the Congo's independence movement forced the issue.
+
+*Receipt: contemporary press; Belgian colonial archive.*
 
 ### R6. Europe drew the map of Africa without Africans
 <!-- code: F119 -->

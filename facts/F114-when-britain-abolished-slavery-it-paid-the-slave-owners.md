@@ -1,12 +1,13 @@
 ---
 code: F114
 title: When Britain abolished slavery, it paid the slave owners
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 115
+order: 140
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: UK Treasury records; UCL Legacies of British Slave-ownership; the 1833 Act.
 ---

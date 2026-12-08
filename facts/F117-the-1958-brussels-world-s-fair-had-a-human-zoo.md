@@ -1,12 +1,13 @@
 ---
 code: F117
 title: The 1958 Brussels World's Fair had a "human zoo"
-chapter: Part I — Empire and the Ledger
+chapter: Filler
 book: receipts
-order: 118
+order: 143
 tier: A
-theme: empire
+theme: filler
 tags:
+- filler
 - empire
 sources: contemporary press; Belgian colonial archive.
 ---
