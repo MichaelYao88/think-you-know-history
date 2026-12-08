@@ -117,3 +117,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Cut the em dash and tidy-moral framing; kept the Times quotation, figures and conclusion
 - **Facts added:** The shunning idea came from Charles Stewart Parnell's speech at Ennis on 19 September 1880; Boycott later became a land agent in Suffolk and died there in 1897
 - **Flag for author:** Cost and crop value vary by source: the article keeps about £10,000 for about £500 of crops (Wikipedia), while some sources give about £350 of crops. Author should confirm the figure to use; Some sources credit Fr John O'Malley with coining the word boycott (DIB says 'probably'); not added to the text; The claim that Boycott sought £6,000 compensation from Gladstone was kept from the draft but not separately verified; Added 'Dictionary of Irish Biography' to the receipt line; the author should confirm the source citation
+
+## 2026-12-08 — The Founding Fathers' farewell party had an enormous tab (F005)
+
+*Tone: playful*
+
+- Reopened with the event and host (First Troop Philadelphia City Cavalry) instead of the opening claim that 55 men threw the party
+- Turned the bare drinks list into a wry aside about the bill and the broken glassware
+- Rewrote the tavern-party paragraph with dry humor and tied the drinking to the four-month Convention
+- Corrected the source line: the bill belongs to the troop's records, not the tavern's
+- **Facts added:** Bill was submitted by the First Troop Philadelphia City Cavalry, which had crossed the Delaware with Washington; Washington's diary mentions the dinner; Bill included dinner, fruit, relishes, olives and a line for broken glassware; Convention opened in May 1787 and met in a room with windows kept shut for secrecy
+- **Facts removed:** Claim that the 55 attendees were the party givers; the bill lists 55 gentlemen guests of the troop; Attribution of the bill to the tavern records
+- **Flag for author:** Original said 55 men threw the party and the bill was in tavern records; sources (Teaching American History, The American Founding) place it with the First Troop Philadelphia City Cavalry, so the source line was changed. Author should confirm.; Not all 55 attendees are confirmed as delegates; the article now says many guests were delegates, based on Washington's diary and the troop's account. Author may want to check.; Total of the gentlemen's dinners (about 89 pounds, 4 shillings, 2 pence) was not added because the currency is uncertain; left out.; The May opening date and the windows-shut-for-secrecy detail are from general knowledge of the Convention, not checked against a search source; author may want to verify.; The 'more than 45 gallons' figure and the exact bottle count for 8 whiskey are from press and archival accounts; not added.
