@@ -1184,3 +1184,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Tightened the closing paragraph into plain statements instead of a moral line.
 - **Facts added:** Matoaka was probably born around 1596.; The rescue story is absent from Smith's 1608 account and first appears in his 1624 Generall Historie.
 - **Flag for author:** Web search and fetch were unavailable (rate-limited/transport error), so the birth year c.1596 and the 1608/1624 Smith detail are unverified. Please check against Smith's texts or Encyclopedia Virginia before publication.; Receipt line now also cites Smith's 1608 and 1624 works; confirm these are the editions you want credited.
+
+## 2026-12-08 — R30. Squanto (F148)
+
+*Tone: serious (Covers kidnapping and sale into slavery, plus epidemic deaths of his people; kept plainspoken with no jokes.)*
+
+- Rewrote the opening and restructured the piece around the 1614 kidnapping, the 1619 return, and his role with the Pilgrims
+- Removed the unverified 1605 capture claim, since historians doubt the Weymouth captive was the same man
+- Fixed the 'a epidemic' typo and dropped the closing moral line in favour of a plain account
+- Kept the heading, code comment and receipt line unchanged
+- **Facts added:** Hunt lured about 20 Patuxet men aboard under the pretence of trade, and they were sold in Málaga, Spain; The Pokanoket-Pilgrim treaty of 1621 was brokered with Tisquantum interpreting; He died in 1622 of a fever contracted while guiding a trading voyage, with Governor Bradford at his side
+- **Facts removed:** The 1605 kidnapping by English explorers (historians consider it unlikely to be the same man)
+- **Flag for author:** Web search was rate-limited; facts were checked against the Wikipedia Squanto article only. The author should verify against primary sources (Bradford, Winslow, Gorges) and a scholarly source such as Philbrick or Salisbury.; The Málaga friars' ransom is given as 'reportedly' because the sources are secondhand.; The 'likely carried by earlier European visitors' cause of the epidemic is the standard historical view but is not a settled identification of the pathogen.; The existing receipt line 'early colonial records' is vague and was not changed; the author should supply specific sources.; Numbers such as 'about 20' men and '20 months' come from the original draft or secondary accounts and should be checked.
