@@ -642,3 +642,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** 2021 study overturned the older Central Asian origin theory in favor of East Asia (verified: Ren et al., Science Advances, and Nature news); Study's 95 percent confidence interval for the domestication date is about 6,458 to 15,728 years ago (verified in the paper); Ritual and intoxicating use of cannabis documented in western China at least 2,500 years ago (stated in the paper)
 - **Facts removed:** Dropped the explicit 'eight founder crops' count from the Fertile Crescent comparison
 - **Flag for author:** The Receipt line now cites Nature news coverage (July 2021); the author may prefer to cite only the paper.; The 'eight founder crops' count was dropped; the author may want it back with a citation.
+
+## 2026-12-08 — Indigenous Americans got wool from a dog, not a sheep (F193)
+
+*Tone: playful*
+
+- Reopened with a joke about pre-Columbian Americans having no sheep to shear, then restructured the breed description around the dogs.
+- Folded the isolation practice and the wool blending into one sentence each, with the dogs' decline stated plainly.
+- Rewrote the extinction paragraph in a straight tone, since it concerns colonial suppression and mass disease; humor kept out of it.
+- Replaced the 'few pelts' claim with the single known pelt (Mutton) and its history.
+- **Facts added:** Woolly dog wool was often blended with mountain goat wool.; The only known pelt of the breed belonged to a dog named Mutton, cared for by George Gibbs during the Northwest Boundary Survey; Mutton died in 1859 and the pelt is at the Smithsonian.; Colonial epidemics, forced removals and bans on traditional practices, not just trade blankets, are cited as the causes of the breed's loss (per Lin et al., Science, 2023).
+- **Facts removed:** 'A few pelts' replaced with 'one known pelt', per the 2023 Science paper.
+- **Flag for author:** Source paper says the last woolly dogs likely lived in the late 19th or early 20th century; I kept 'by the early twentieth century' from the original, but the author may want 'late nineteenth or early twentieth century'.; Original says the dogs were small and white; I kept this from the draft but did not verify the color or size in the sources I checked. Please confirm.; Caption (Paul Kane 1856 painting, public domain) left unchanged and not independently verified.
