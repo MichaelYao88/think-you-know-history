@@ -140,3 +140,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code comment, structure, and receipt line unchanged
 - **Facts added:** Milkmaid Sarah Nelmes and her cow Blossom as the source of the cowpox material; James Phipps was eight years old and was tested with smallpox in July 1796; Pasteur's 1881 extension of 'vaccination' was made partly in honour of Jenner
 - **Flag for author:** Pasteur 1881 date and his honouring of Jenner were checked against one history chapter (smallpoxbook.com, Chapter 6); author should confirm against a primary or standard source; Phipps's age, Nelmes, Blossom and the May/July 1796 dates were cross-checked against WHO and other history sources; consistent across them; The 'dairy belief' framing follows Jenner's own account of the folk notion; the 1798 date is from the existing receipt and was not re-verified; The receipt line was left as is; no new source was added
+
+## 2026-12-08 — The first author known by name was a woman (F065)
+
+*Tone: playful*
+
+- Reopened with a punchy hook about signing her name when other scribes did not, and dropped the stiff encyclopedia framing.
+- Added wry asides: the name reads like a job title, and the poem reads like a political comeback with a grudge.
+- Added authorship caveat stated as history: surviving copies date about six centuries later and some scholars doubt attribution.
+- Restructured sentences throughout and removed em dashes and stock phrasing; kept the heading, code line, and closing conclusion.
+- **Facts added:** Her name means 'high priestess, ornament of heaven' in Sumerian; scholars think it was likely a title-name taken on appointment.; The surviving texts were written down about six centuries after her lifetime, in a later Sumerian dialect.; Some Assyriologists doubt she wrote all works attributed to her.
+- **Facts removed:** Changed the date 'around 2280 BCE' to 'around 2300 BCE', the commonly given date for her floruit.
+- **Flag for author:** Excavation year of the Disk of Enheduanna: Penn Museum says 1926, Live Science and Wikipedia say 1927. Text says 'the 1920s'; author should confirm.; Date change from 2280 to 2300 BCE is based on web sources (Wikipedia gives fl. c. 2300 BCE); author should confirm.; Original receipt source J. R. Roberts, The Earliest Semitic Pantheon was not verified by me; kept as the author supplied it.; Added receipt sources Penn Museum Expedition Magazine and Wikipedia were checked via web search; author should confirm they belong in the citation list.
