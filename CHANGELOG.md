@@ -1000,3 +1000,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Recast the growth paragraph around the 1978 reform start and the poverty-reduction figure
 - **Facts added:** Only Guinea-Bissau and Uganda had lower GDP per capita than China in 1980 (World Bank data, via secondary source check); Market reforms began in 1978 under Deng Xiaoping; World Bank estimates close to 800 million people left extreme poverty over the following decades (2022 report)
 - **Flag for author:** The 2023 figure of about $12,600 and the Italy comparison were kept from the draft and not separately re-verified; the author should confirm them against the World Bank series; The Guinea-Bissau/Uganda detail comes from a secondary chart source citing World Bank data; the author may want to confirm against the primary World Bank series
+
+## 2026-12-08 — Is America dangerous for children? (F081)
+
+*Tone: serious (Article covers child homicide and a racial disparity in killings of children; kept a plain, straight tone with no jokes.)*
+
+- Replaced the opening quip with a plain answer and restructured the country comparison paragraph
+- Replaced the unverified Venezuela/El Salvador figures with the UNICEF 2015 numbers and dated them
+- Recast the US vs Western Europe ratio using the WHO country values it now cites
+- Clarified the UNICEF racial gap as 2015 data for boys aged 10 to 19 and attributed the top-ten ranking to UNICEF
+- **Facts added:** UNICEF 2017 report used 2015 data for boys aged 10 to 19 (verified in UNICEF DATA 'Violent deaths' and 'A Familiar Face'); Brazil's rate of about 9 per 100,000 under-20s is from WHO 2024 data via Our World in Data (verified)
+- **Facts removed:** China's child homicide rate comparison (no current figure in the WHO/OWID source; 2015 UNICEF value was 1); Venezuela ~21 and El Salvador ~15 rates (did not match UNICEF 2015 figures of 20 and 27); 'Ten to forty times Western Europe' range (the upper figure does not match current WHO country values)
+- **Flag for author:** Author's claim that guns are 'the main difference' between the US and rich peers is a causal argument, not checked against a source; please confirm or soften.; Source mismatch: the receipt originally cited UNICEF estimates for India, China and Nigeria, which do not appear in the article; I rewrote the receipt to match the sources actually used.; Venezuela and El Salvador figures are 2015 UNICEF values and are not comparable to the 2024 WHO US figure; the author may want current data (WHO 2024 has no value for either country).; The 'ten to twenty-five times' ratio is derived from OWID country values (US 4.8 vs roughly 0.2 to 0.5) and should be checked if the author wants a single figure.; The 'top ten most deadly countries' ranking is UNICEF's own hypothetical framing, now attributed to UNICEF.
