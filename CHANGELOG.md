@@ -233,3 +233,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Replaced the stiff estimate language with direct sentences and a deadpan close; no em-dashes
 - **Facts added:** Forbes first published its 400 richest Americans list in September 1982, so pre-1982 richest-person figures are reconstructed; The Federal Reserve's Survey of Consumer Finances was first run in 1983, with precursor surveys in 1962 and 1963
 - **Flag for author:** Arithmetic check: 24x wealth vs roughly 4x median gives about 6x (or about 6.7x using 3.6x), so 'five to six times faster' is at the low end; the author may want 'about six times'. Left unchanged.; The claim that J. Paul Getty was the richest American in 1960 is carried over from the draft and was not independently verified; confirm the benchmark.; The 1960 median (about $53,000) is a reconstruction from pre-1983 surveys; the author should confirm the basis and dollar year.; Receipt line now cites the 1962-63 precursor surveys; confirm the author wants them in the source line.
+
+## 2026-12-08 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States (F003)
+
+*Tone: playful*
+
+- Reopened with a wry framing of US wealth concentration as a runner-up rather than a champion
+- Rebuilt the country list as a climb past the US figure and added a plain-English note on the 55% South Africa figure
+- Rewrote the Russia paragraph around the voucher scheme and the 1995 loans-for-shares deal, with a deadpan line on the state's repayment
+- Cut em dashes, the 'not X but Y' closer and the stock 'legacy' phrasing; closing line now states the US position directly
+- **Facts added:** Russia's voucher privatization began in October 1992 and distributed about 148 million vouchers (NPR, 2022); Loans-for-shares (1995): banks lent the Russian state money and took stakes in major oil, metals and telecom firms as collateral; the state did not repay (Moscow Times, 1995; IMF Finance & Development, 1999)
+- **Facts removed:** None removed; the existing figures and conclusions are kept as written
+- **Flag for author:** The 2024 top-1% wealth shares (Netherlands through South Africa) are carried over from the original and were not independently re-checked against the World Inequality Database; please confirm.; The 148 million voucher count rests on a single source (NPR, 2022); the author may want a second confirmation.; The receipt line now also cites NPR, 2022 for the voucher figures; confirm the citation format is acceptable.; The claim that 'nearly everyone understood' the state would not repay the loans is paraphrased from contemporary analysis; the author may prefer a softer phrasing or a direct citation.; The statement that insiders 'ended up with control of most of the firms' summarises several studies that give different percentages; the author may want a specific figure.
