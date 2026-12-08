@@ -16,7 +16,7 @@ The pattern shows up again and again: in the US, the UK, Canada, and Australia, 
 
 In the US, the incarceration rate for immigrants is well below the native-born rate, and it has been for decades. A 2007 study by Butcher and Piehl found that immigrants were less likely to be institutionalised than similar native-born Americans. Robert Sampson's work reached the same conclusion: immigration is associated with lower crime, not higher.
 
-Why? Several mechanisms, and they overlap:
+Several mechanisms help explain the pattern, and they overlap:
 
 - **Self-selection.** People who uproot their lives to move for work tend to be motivated, risk-averse, and connected to a network. The journey itself selects for persistence.
 - **Work or leave.** Work-visa immigrants are usually employed, and losing the job can mean losing the visa. The stakes of a criminal record are higher.

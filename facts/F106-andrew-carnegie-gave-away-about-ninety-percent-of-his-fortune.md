@@ -18,4 +18,4 @@ He made the money in steel, using the Bessemer process and vertical integration.
 
 He spent the later years giving it away — about 2,500 libraries, plus Carnegie Hall, the Peace Palace at The Hague, and a pile of universities and pensions.
 
-The library is the monument. The steel is the footnote.
+The library is the monument; the steel mills are a footnote.

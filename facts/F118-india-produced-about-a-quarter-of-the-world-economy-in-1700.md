@@ -24,4 +24,4 @@ The drain was financial as well as industrial. Dadabhai Naoroji estimated that B
 
 By 1950, India's share of world output was about 4%.
 
-The Maddison estimates are contested. The direction is not.
+The Maddison estimates are contested, but the direction of the change is not.

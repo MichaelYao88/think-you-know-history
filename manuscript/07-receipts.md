@@ -19,7 +19,7 @@ The drain was financial as well as industrial. Dadabhai Naoroji estimated that B
 
 By 1950, India's share of world output was about 4%.
 
-The Maddison estimates are contested. The direction is not.
+The Maddison estimates are contested, but the direction of the change is not.
 
 *Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company.*
 
@@ -78,7 +78,7 @@ Allende was a democratically elected socialist. The Nixon administration opposed
 
 The stadium in Santiago became a detention and torture centre. Víctor Jara, a folk singer and theatre director, was arrested the day after the coup and held in Estadio Chile. Soldiers beat him for days, smashed his hands with a rifle butt, and shot him 44 times. He was 40. His case was still being prosecuted half a century later.
 
-The date is a coincidence. The memory is not.
+The date is a coincidence, but the memory is not.
 
 *Receipt: Rettig and Valech reports; Helms notes, declassified; US Senate Church Committee report; Chilean court records on Víctor Jara.*
 
@@ -179,7 +179,7 @@ In 1847, a young congressman named Abraham Lincoln challenged President Polk to 
 
 Polk had claimed that Mexico attacked US troops on US soil. Lincoln's resolutions demanded the evidence. The spot was disputed — the US had moved troops into contested territory. Lincoln's opposition to the war cost him politically at the time.
 
-The question was about geography. The answer was about slavery.
+The question was about geography, but the answer was about slavery.
 
 *Receipt: Congressional Globe, 1847.*
 
@@ -356,7 +356,7 @@ The drives ran from Texas to Kansas and beyond between the 1860s and 1880s. Blac
 
 Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory. He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
 
-The estimate is a range. The erasure is not.
+The estimate is a range, but the erasure is not.
 
 *Receipt: Texas cattle-drive scholarship; Bass Reeves records; National Cowboy Museum.
 

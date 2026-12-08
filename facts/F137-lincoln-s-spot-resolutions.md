@@ -15,4 +15,4 @@ In 1847, a young congressman named Abraham Lincoln challenged President Polk to 
 
 Polk had claimed that Mexico attacked US troops on US soil. Lincoln's resolutions demanded the evidence. The spot was disputed — the US had moved troops into contested territory. Lincoln's opposition to the war cost him politically at the time.
 
-The question was about geography. The answer was about slavery.
+The question was about geography, but the answer was about slavery.

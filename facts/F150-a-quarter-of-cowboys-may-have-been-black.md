@@ -19,6 +19,6 @@ The drives ran from Texas to Kansas and beyond between the 1860s and 1880s. Blac
 
 Bass Reeves was born enslaved in Arkansas, escaped, and became a deputy US marshal in Indian Territory. He worked for decades and was known for disguise and persistence. The "Lone Ranger" connection is a popular claim, not a documented one.
 
-The estimate is a range. The erasure is not.
+The estimate is a range, but the erasure is not.
 
 *Receipt: Texas cattle-drive scholarship; Bass Reeves records; National Cowboy Museum.
