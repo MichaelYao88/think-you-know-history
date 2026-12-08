@@ -338,3 +338,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Humans reached Wrangel Island around 1600 BCE (about 3,600 years ago); A 2024 study argues the mammoths may have died out centuries before humans arrived; Wrangel was cut off by rising seas roughly 10,000 to 12,000 years ago; Population estimated at roughly 300 to 1,000 animals
 - **Facts removed:** Claim that the mammoths probably died after humans reached the island (contradicted by the sources); Claim that the population was 'a few hundred at most'; Comparison to the Indus Valley cities taking shape
 - **Flag for author:** The article's 'true dwarf' framing conflicts with later research; the rewrite says 'modestly smaller' rather than 'dwarfs'. Please confirm the author wants this correction.; The 2024 study on the timing of extinction is cited from secondary sources only; I did not confirm its authors or journal, so the article does not name it.; The population range (300 to 1,000) and the 1,600 BCE human arrival date come from secondary summaries; verify against the primary papers before print.; The receipt line is unchanged; no new source was added.
+
+## 2026-12-08 — Cleopatra lived closer to us than to the pyramids — and she was not Egyptian (F011)
+
+*Tone: playful*
+
+- Rewrote all four body paragraphs with new sentence structure, wry asides and a deadpan close, keeping the same four-paragraph layout
+- Replaced the awkward 'older than the Roman Republic would ever be' line with concrete dates for Cleopatra's birth and Augustus's 27 BCE transition to empire
+- Recast the Alexandria paragraph around Diodorus's population figure and Cleopatra's language learning, removing the abrupt list-style sentences
+- Updated the receipt line to cite the new sources and kept the heading and code comment unchanged
+- **Facts added:** Great Pyramid was the tallest human-made structure for roughly 3,800 years (verified); Cleopatra born around 69 BCE (verified; sources give 70/69); Augustus ended the Roman Republic and became emperor in 27 BCE; Cleopatra died three years earlier (widely documented; not separately searched)
+- **Facts removed:** Vague claim that the Great Pyramid was 'older than the Roman Republic would ever be' (replaced with dated comparison)
+- **Flag for author:** Alexandria population: Diodorus's figure of about 300,000 free inhabitants is the usual citation, but modern estimates vary widely (roughly 300,000 up to several hundred thousand or more); author may want to check the wording; 'Tourist guides at Giza in her lifetime' and the pre-Cleopatra graffiti inside the pyramid came from the original draft and were not independently verified; softened to 'sightseers were wandering around Giza' and kept the graffiti line as written; 'The last pharaoh was a Greek' follows the usual convention that Cleopatra VII was the last ruler of Egypt's Ptolemaic line; Ptolemy XV Caesarion was nominally co-ruler and is sometimes cited instead; Cleopatra's 'first of her line to learn Egyptian' rests on Plutarch (Life of Antony 27); this is the standard source but it is a single ancient claim
