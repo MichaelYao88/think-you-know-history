@@ -1291,3 +1291,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Texas DPS data was obtained through a public records request (Cato 2021 brief); Cato is a libertarian think tank; CIS (tighter limits) disputed the analysis in 2022 by arguing the undocumented population was undercounted and some convictions were omitted; Several peer-reviewed studies report similar patterns nationally (cited in Cato's 2021 brief)
 - **Facts removed:** 'Advocacy-adjacent source' commentary, replaced with a factual description of Cato's position
 - **Flag for author:** Tone: playful was chosen, but the subject is contested immigration policy. The humor is dry and aimed at the statistics and the debate, not at immigrants. The author may prefer a plainer, serious tone.; Homicide rates (3.1, 2.2, 1.3 per 100,000) and arrest rates (2,895.7, 1,948.3, 1,433.6) were kept from the original and not verified against the Cato 2021 brief. Cato's 2021 brief states illegal immigrants were 27.7 percent less likely to be convicted of homicide; 2.2 vs 3.1 works out to about 29 percent, so please check rounding.; The 756.4 per 100,000 robustness figure was kept from the original and not verified; the brief excerpts I reviewed did not show it.; The 'Texas is the only state' claim is confirmed by the Cato 2021 brief, but it is Cato's characterization of Texas DPS record-keeping, so the author may want to confirm with DPS directly.; The Center for Immigration Studies 2022 report is cited in the receipt line; its title was confirmed in search results, but the author should check the exact wording.
+
+## 2026-12-08 — S10. Immigrants commit less crime than native-born people — in most rich countries (F161)
+
+*Tone: playful*
+
+- Reopened with a punchier lead and a wry note on the fear narrative, and tightened the US paragraph
+- Rewrote the five mechanism bullets in livelier, more concrete language while keeping all five
+- Recast the unemployment myth paragraph and the caveats paragraph with shorter, varied sentences and removed em dashes
+- Kept the heading, code line, structure, and receipt unchanged
+- **Flag for author:** Web verification failed (search returned 429, fetch timed out), so no new facts were added. Recommend the author check the Butcher and Piehl 2007 and Sampson 2008 citations and the Cato Texas analysis before publication, and consider adding verified context (for example, the 2007 paper's specific incarceration figures).; The Cato Institute Texas analysis in the receipt could not be checked; confirm it exists as cited.
