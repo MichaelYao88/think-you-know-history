@@ -1633,3 +1633,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Tsujiura senbei, a folded savory cracker with a fortune, was sold near Kyoto by the 1870s (Jennifer 8. Lee; Smithsonian); Japanese Americans' internment in 1942 closed many Japanese bakeries, and Chinese American manufacturers filled the gap (Smithsonian); Wonton Food tried selling fortune cookies in China in the early 1990s and quit; 'too American' quote attributed to a company VP (Snopes; Time)
 - **Facts removed:** None removed; the original 'too American' claim was kept and attributed to the company
 - **Flag for author:** Hagiwara's 1910-1914 date and his role as first to popularise the cookie are contested (Benkyodo, several Los Angeles bakeries claim similar origins); the text presents this as disputed; The 'Golden Gate Park records' receipt source was in the original and was not verified by me; author should confirm; Time (2017) reports Chinese diners eating the fortunes; this is a single report and the author may want to confirm it; The 1870s Kyoto date rests on Jennifer 8. Lee's account and an 1878 illustrated storybook; treat as reported rather than firmly dated
+
+## 2026-12-08 — S17. Betsy Ross probably didn't make the first flag (F168)
+
+*Tone: playful*
+
+- Rewrote the opening around the lack of contemporary evidence and the 1870 reveal, with a concrete, wry tone
+- Added a light joke about the story sticking like a loose thread, plus a deadpan close on the star-arrangement question
+- Recast the 1876 centennial sentence and the Flag Resolution point as a more conversational storyline
+- Kept the title, the code comment, the structure, and the Receipt line unchanged
+- **Facts added:** Betsy Ross was an upholsterer by trade; The Flag Resolution was passed by Congress on June 14, 1777
+- **Flag for author:** Web search was unavailable (HTTP 429 from the search provider), so the two added facts are from memory and were not verified online. Please check them before publication.; The heading is '###' rather than '##'; left unchanged as instructed to keep the heading exactly as is.; The Receipt line was left as is; it does not cite the new facts, and no new sources were added.
