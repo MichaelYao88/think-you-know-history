@@ -1231,3 +1231,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Pledge first recited in schools on October 12, 1892; Bellamy designed the pledge to take about 15 seconds; 1923 National Flag Conference changed "my Flag" to "the Flag of the United States" (for foreign-born pupils); "Under God" added partly as a Cold War contrast with communist state atheism; Eisenhower signed on June 14, 1954
 - **Facts removed:** Original article's dash-set aside about the Youth's Companion
 - **Flag for author:** Authorship of the 1892 pledge is disputed: a 2022 account by Fred Shapiro and Barry Popik credits a 13-year-old Kansas schoolboy, Frank E. Bellamy, with a near-identical text. Article still names Francis Bellamy as author; author may want a caveat.; Receipt line cites Wikipedia as a source for the added facts; verify against primary sources (Congressional Record, Smithsonian) before publication.; Knights of Columbus role is stated as a campaign for the change, as in the original; the exact 1951-53 chronology was not added.
+
+## 2026-12-08 — S4. The US national anthem is set to a drinking song (F155)
+
+*Tone: playful*
+
+- Reopened with the tune and the 1931 gap in one sentence, instead of a dry two-fact opener
+- Replaced the unsupported 'trained club singer' explanation with the actual range and amateur origin of the tune
+- Rewrote the Key origin story as a short narrative with a deadpan image of the bombardment watched from a ship
+- Cut the em dashes and repeated sentence openers; kept the heading, code line, three-paragraph layout and receipt line
+- **Facts added:** Key watched the Fort McHenry bombardment from a truce ship, held aboard until the attack was over, after seeking the release of Dr. William Beanes; The bombardment lasted about 25 hours; The poem was first titled 'Defence of Fort M'Henry' and printed in Baltimore newspapers within about a week; The tune came from a London club of amateur musicians (the Anacreontic Society) and covers more than an octave
+- **Facts removed:** Claim that the melody was written for a trained club singer (not supported by sources checked; replaced with the amateur-club origin)
+- **Flag for author:** Web search was rate-limited (429); facts were checked against the English Wikipedia article on The Star-Spangled Banner only, not independent sources. Please verify before publication.; Original text said the melody was written for a trained club singer; I could not confirm this and removed it. Confirm if the author wants it back.; Congress passed the bill 3 March 1931 (Hoover signed on 3 or 4 March depending on source); the text gives only the year.; The receipt line was left unchanged; it does not yet cite the Wikipedia-listed sources used for the added facts.
