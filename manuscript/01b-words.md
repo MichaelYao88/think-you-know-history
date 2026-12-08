@@ -176,9 +176,9 @@ Ask around and someone will tell you that *hunky-dory* comes from Japanese *honc
 ## Boondocks is a Filipino word
 <!-- code: F179 -->
 
-*Boondocks* comes from Tagalog *bundok*, "mountain." American soldiers in the Philippine-American War brought it home to mean remote, rural country — the sticks. The word is a souvenir of empire.
+*Boondocks* is a Tagalog word that hitched a ride home from a war. It comes from *bundok*, "mountain." American soldiers fighting in the Philippines (the war ran from 1899 to 1902, much of it in the countryside) used it for remote, wild terrain, then carried it back to the States, where it still means the sticks. The first U.S. dictionary listing dates to about 1909. Empire leaves odd souvenirs, and this one is a hillside.
 
-*Receipt: Oxford English Dictionary; Tagalog bundok; Philippine-American War.*
+*Receipt: Oxford English Dictionary; Merriam-Webster; Tagalog bundok; Philippine-American War.*
 
 ## Hurricane is a Mayan word — or is it?
 <!-- code: F180 -->

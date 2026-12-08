@@ -1313,3 +1313,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** About 66 passes sold under the unlimited terms (per Wikipedia, citing contemporary reporting); 2004 Neiman Marcus catalog offer of the unlimited pass for $3 million; no buyers (per Wikipedia); Rothstein's daughter Caroline wrote about the case in The Guardian, 2019 (headline quoted from Wikipedia's citation)
 - **Facts removed:** Unverified quote that Rothstein wishes he had never bought the pass; Statement that the $1 million annual cost applied to each pass holder (source says combined)
 - **Flag for author:** Original 'about $1 million a year each' conflicts with the Wikipedia wording ('more than $1 million annually' for the two combined); I used the combined reading. Author should check the primary source (Los Angeles Times, 2012).; The 10,000-plus flight count and the 'flew to Ontario for a sandwich' detail are retained from the draft and not independently verified by me; the author should confirm against the LA Times piece.; The Caroline Rothstein relationship ('daughter') is inferred from the Guardian headline ('My father...'); confirm before print.; The 2004 Neiman Marcus offer and the 66-pass count come from Wikipedia, not a primary source I could open; web search was rate-limited, so verify before print.; Original 'Rothstein has said he wishes...' quote was removed because I could not verify it.
+
+## 2026-12-08 — Boondocks is a Filipino word (F179)
+
+*Tone: playful*
+
+- Reopened with a punchier framing (the word 'hitched a ride home from a war') and cut the stiff 'souvenir of empire' line into a closing wry beat
+- Dropped the em dash and restructured into shorter sentences
+- Added the war's dates and the rough country context, and noted where the word went after the war
+- **Facts added:** Philippine-American War ran 1899 to 1902, mostly fought in the countryside (Wikipedia; Environment & Society Portal); First U.S. dictionary listing of 'boondocks' dates to about 1909 (OED earliest evidence, Webster's New International Dictionary; Merriam-Webster)
+- **Flag for author:** The 1909 date is the OED's earliest dictionary evidence; Wordorigins.org cites an earlier-known printed use in a 1914 soldier's letter and an 1905 glossary entry in MacKinlay's Tagalog handbook. Author may want to confirm which framing to use.; 'Much of it in the countryside' is a paraphrase of guerrilla fighting in rural areas; not a precise statistic. Author may want to check wording.; Receipt line now cites Merriam-Webster, which I checked via search; no other sources were added.
