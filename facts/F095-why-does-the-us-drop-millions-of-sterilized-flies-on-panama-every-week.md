@@ -1,6 +1,6 @@
 ---
 code: F095
-title: The US drops millions of sterilized flies on Panama every week
+title: Why does the US drop millions of sterilized flies on Panama every week?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 104

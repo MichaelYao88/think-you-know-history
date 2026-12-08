@@ -1,7 +1,6 @@
 ---
 code: F097
-title: Los Angeles hides oil wells inside fake buildings, including one disguised
-  as a synagogue
+title: There are fake buildings in LA hiding whaaat?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 106

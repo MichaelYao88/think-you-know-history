@@ -20,10 +20,10 @@
 18. F017 — Orange chicken was invented in Hawaii in 1987, for American mouths
 19. F018 — Mongolian beef is from Taiwan, not Mongolia
 20. F019 — There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut, Taco Bell, and Wendy's combined
-21. F020 — Turkey is the world's number-one tea drinker per person
+21. F020 — Who drinks the most tea? It's not India, China, or the UK.
 22. F021 — The guillotine was invented to be humane — and it was used for 17,000 executions in a single year
 23. F022 — Woodstock wasn't in Woodstock
-24. F023 — The hamburger is German in name and patty, American in sandwich
+24. F023 — Is the Hamburger German or American?
 25. F024 — Ketchup is a Chinese word
 26. F025 — The sandwich is named after a gambler
 27. F027 — Muscle means little mouse
@@ -34,76 +34,76 @@
 32. F033 — Mortgage means "death pledge"
 33. F034 — "Pineapple" first meant "pine cone"
 34. F035 — "Candidate" meant someone in a white toga
-35. F036 — "Sinister" started as "left"
-36. F037 — "Vaccine" comes from cows
-37. F038 — To boycott someone is to treat them like Captain Boycott
-38. F039 — "Literally" has been used figuratively for centuries
-39. F177 — Buckaroo is from Spanish
-40. F178 — Hunky-dory comes from Japan
-41. F179 — Boondocks is a Filipino word
-42. F180 — Hurricane is a Mayan word — or is it?
-43. F181 — Rickshaw is short for a Japanese "person-power vehicle"
-44. F182 — Juggernaut comes from a Hindu god
-45. F183 — Pundit comes from a Hindi word for a scholar
-46. F184 — Yankee means "John Cheese" — the folk etymology
-47. F185 — The jukebox is named after the juke joint
-48. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
-49. F041 — You don't use only ten percent of your brain
-50. F042 — Einstein never failed math
-51. F043 — Your brain doesn't stop developing at 25
-52. F045 — Vikings never wore horned helmets
-53. F046 — The Great Wall isn't visible from space with the naked eye
-54. F047 — Salem's witches were hanged, not burned
-55. F048 — The iron maiden is a nineteenth-century fake
-56. F049 — Coca-Cola didn't invent the red-suited Santa
-57. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
-58. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
-59. F052 — Gladiators rarely fought to the death
-60. F053 — Roman gladiators were mostly vegetarian
-61. F055 — The Inca built 25,000 miles of road without the wheel
-62. F056 — Argo whitewashed its hero — and the real story is better
-63. F058 — Sherlock never said 'Elementary, my dear Watson'
-64. F059 — "Beam me up, Scotty" was never said
-65. F061 — Machiavelli never wrote "the ends justify the means"
-66. F063 — A woman discovered the universe is left-handed
-67. F064 — The oldest university in the world isn't Oxford
-68. F065 — The first author known by name was a woman
-69. F066 — The tongue taste map is fake
-70. F067 — Vein blood isn't blue
-71. F068 — Humans have more than five senses
-72. F069 — Older men in Hong Kong have more testosterone than older men in America
-73. F070 — Tarrare could not stop eating
-74. F071 — Did the atomic bombs end the war?
-75. F072 — Why do some nations stay poor?
-76. F073 — Most Confederate monuments went up in the 1900s and 1920s
-77. F074 — Tulsa, 1921
-78. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-79. F078 — Arabic numerals are not from the Middle East
-80. F079 — Chinese girls are now taller than American girls.
-81. F080 — Australia has the highest gambling losses per person
-82. F081 — Is America dangerous for children?
-83. F082 — War Plan Red was the US plan to invade Canada
-84. F083 — In 1976 the US and North Korea almost went to war over a tree
-85. F085 — Blue is weirdly rare in nature
-86. F086 — Wombats produce cube-shaped droppings
-87. F087 — Abraham Lincoln is the only president with a patent
-88. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-89. F089 — Black travelers needed a Green Book to survive Route 66
-90. F090 — Is the US really the serial killer capital of the world?
-91. F091 — People used to sing all the time — then recordings and radio changed the habit
-92. F092 — How many democracies has the US overthrown since WWII?
-93. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-94. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
-95. F095 — The US drops millions of sterilized flies on Panama every week
-96. F096 — A grandmother digging for copper cut off Armenia's internet
-97. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
-98. F026 — Quarantine means forty days
-99. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
-100. F044 — Napoleon wasn't short
-101. F054 — Cahokia was as big as London — and then it was gone
-102. F057 — 21 whitewashed the blackjack team — and the real story is better
-103. F060 — Darth Vader never said "Luke, I am your father"
-104. F062 — Rosalind Franklin took the photograph that showed DNA's shape
+35. F037 — "Vaccine" comes from cows
+36. F038 — To boycott someone is to treat them like Captain Boycott
+37. F039 — "Literally" has been used figuratively for centuries
+38. F177 — Buckaroo is from Spanish
+39. F178 — Hunky-dory comes from Japan
+40. F179 — Boondocks is a Filipino word
+41. F180 — Hurricane is a Mayan word — or is it?
+42. F181 — Rickshaw is short for a Japanese "person-power vehicle"
+43. F182 — Juggernaut comes from a Hindu god
+44. F183 — Pundit comes from a Hindi word for a scholar
+45. F184 — Yankee means "John Cheese" — the folk etymology
+46. F185 — The jukebox is named after the juke joint
+47. F040 — Columbus didn't prove the Earth was round — and he never set foot in the United States
+48. F041 — You don't use only ten percent of your brain
+49. F042 — Einstein never failed math
+50. F043 — Your brain doesn't stop developing at 25
+51. F045 — Vikings never wore horned helmets
+52. F046 — The Great Wall isn't visible from space with the naked eye
+53. F047 — Salem's witches were hanged, not burned
+54. F048 — The iron maiden is a nineteenth-century fake
+55. F049 — Coca-Cola didn't invent the red-suited Santa
+56. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
+57. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
+58. F052 — Gladiators rarely fought to the death
+59. F053 — Roman gladiators were mostly vegetarian
+60. F055 — The Inca built 25,000 miles of road without the wheel
+61. F056 — Argo whitewashed its hero — and the real story is better
+62. F058 — Sherlock never said 'Elementary, my dear Watson'
+63. F059 — "Beam me up, Scotty" was never said
+64. F061 — Machiavelli never wrote "the ends justify the means"
+65. F063 — A woman discovered the universe is left-handed
+66. F064 — The oldest university in the world isn't Oxford
+67. F065 — The first author known by name was a woman
+68. F066 — The tongue taste map is fake
+69. F067 — Vein blood isn't blue
+70. F068 — Humans have more than five senses
+71. F069 — Older men in Hong Kong have more testosterone than older men in America
+72. F070 — Tarrare could not stop eating
+73. F071 — Did the atomic bombs end the war?
+74. F072 — Why do some nations stay poor?
+75. F073 — Most Confederate monuments went up in the 1900s and 1920s
+76. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+77. F078 — Arabic numerals are not from the Middle East
+78. F079 — Chinese girls are now taller than American girls.
+79. F080 — Australia has the highest gambling losses per person
+80. F081 — Is America dangerous for children?
+81. F082 — War Plan Red was the US plan to invade Canada
+82. F083 — In 1976 the US and North Korea almost went to war over a tree
+83. F085 — Blue is weirdly rare in nature
+84. F086 — Wombats produce cube-shaped droppings
+85. F087 — Abraham Lincoln is the only president with a patent
+86. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+87. F089 — Black travelers needed a Green Book to survive Route 66
+88. F090 — Is the US really the serial killer capital of the world?
+89. F091 — People used to sing all the time — then recordings and radio changed the habit
+90. F092 — How many democracies has the US overthrown since WWII?
+91. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+92. F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
+93. F095 — Why does the US drop millions of sterilized flies on Panama every week?
+94. F096 — A grandmother digging for copper cut off Armenia's internet
+95. F097 — There are fake buildings in LA hiding whaaat?
+96. F026 — Quarantine means forty days
+97. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
+98. F036 — "Sinister" started as "left"
+99. F044 — Napoleon wasn't short
+100. F054 — Cahokia was as big as London — and then it was gone
+101. F057 — 21 whitewashed the blackjack team — and the real story is better
+102. F060 — Darth Vader never said "Luke, I am your father"
+103. F062 — Rosalind Franklin took the photograph that showed DNA's shape
+104. F074 — Tulsa, 1921
 105. F075 — When Britain abolished slavery, it paid the slave owners
 106. F077 — Africa is about fourteen times the size of Greenland
 107. F098 — The Sultan of Brunei is rich because Brunei sits on oil and gas

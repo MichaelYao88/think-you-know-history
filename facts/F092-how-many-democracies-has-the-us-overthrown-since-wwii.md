@@ -42,6 +42,21 @@ The contested cases:
 | Indonesia, 1965–67 | Sukarno | Anti-communist purge; Suharto took power with US support | Sukarno's "guided democracy" was not a full democracy; the US backed the military but did not run the takeover. |
 | Philippines, 1986 | Ferdinand Marcos | Marcos declared martial law in 1972; the US backed him until it withdrew support during People Power in 1986 | Marcos was elected, then became a dictator; the US helped remove him, not install him. |
 
+Other cases often cited:
+
+| Country, year | Leader | What happened | Why it is debated |
+|---|---|---|---|
+| Syria, 1949 | Shukri al-Quwatli | CIA-backed coup by Husni al-Za'im | Quwatli was elected; Syria's democracy was fragile and the coup was one of several. |
+| Iraq, 1963 | Abd al-Karim Qasim | CIA-backed Ba'ath coup | Qasim was a military ruler, not an elected democrat. |
+| Ghana, 1966 | Kwame Nkrumah | CIA-linked military coup | Nkrumah was elected; the coup had domestic support and the US role is debated. |
+| Cambodia, 1970 | Norodom Sihanouk | US-backed coup by Lon Nol | Sihanouk was a monarch, not an elected leader. |
+| Nicaragua, 1981–90 | Sandinista government | US funded the Contras | The Sandinistas were elected in 1984; Washington saw them as Marxist. |
+| Grenada, 1983 | Maurice Bishop | US invasion after a factional coup | Bishop was a revolutionary, not an elected democrat. |
+| Panama, 1989 | Manuel Noriega | US invasion | Noriega was a military dictator; the US installed an elected government. |
+| Afghanistan, 2001 | Taliban | US invasion | The Taliban were not elected; the US installed a new government. |
+| Iraq, 2003 | Saddam Hussein | US invasion | Saddam was a dictator; the US installed a new government. |
+| Libya, 2011 | Muammar Gaddafi | US/NATO intervention | Gaddafi was a dictator; the intervention led to state collapse. |
+
 The debate is usually about three things: whether the target was a democracy, whether the US ran the operation or merely backed it, and whether the result was a coup or a popular uprising.
 
 Not all were democracies in the full sense, and some were coups the US supported rather than ran. The definitions matter: "democracy" is a spectrum, and "overthrow" can mean a CIA coup, a military invasion, or backing a local general.

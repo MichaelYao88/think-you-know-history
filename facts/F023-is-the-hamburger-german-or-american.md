@@ -1,6 +1,6 @@
 ---
 code: F023
-title: The hamburger is German in name and patty, American in sandwich
+title: Is the Hamburger German or American?
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 24

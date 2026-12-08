@@ -28,7 +28,7 @@ MOVE_TO_BACK = {"F077"}
 
 # Facts reclassified as filler: tagged "filler" and moved to the end of their book.
 FILLER_CODES = {
-    "F026", "F030", "F044", "F054", "F057", "F060", "F062", "F075",
+    "F026", "F030", "F036", "F044", "F054", "F057", "F060", "F062", "F074", "F075", "F077",
     "F084", "F112", "F114", "F115", "F116", "F117",
     "F119", "F120", "F121", "F130", "F131",
     "F145", "F165", "F166", "F171", "F172", "F173",

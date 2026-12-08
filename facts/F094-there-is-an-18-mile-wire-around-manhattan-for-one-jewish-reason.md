@@ -1,6 +1,6 @@
 ---
 code: F094
-title: An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
+title: There is an 18-mile wire around Manhattan for one Jewish reason.
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
 order: 103

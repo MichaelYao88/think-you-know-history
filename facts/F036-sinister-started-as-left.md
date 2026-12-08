@@ -1,12 +1,13 @@
 ---
 code: F036
 title: '"Sinister" started as "left"'
-chapter: Chapter 1b — Words Are Weird
+chapter: Filler
 book: stocking
 order: 37
 tier: A
-theme: words
+theme: filler
 tags:
+- filler
 - words
 sources: Oxford English Dictionary; Roman augury.
 ---

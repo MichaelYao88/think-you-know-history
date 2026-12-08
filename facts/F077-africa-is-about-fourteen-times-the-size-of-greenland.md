@@ -1,12 +1,13 @@
 ---
 code: F077
 title: Africa is about fourteen times the size of Greenland
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Filler
 book: stocking
 order: 87
 tier: A
-theme: system
+theme: filler
 tags:
+- filler
 - system
 sources: standard geography; Mercator, 1569; projection mathematics.
 ---
