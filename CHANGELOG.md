@@ -1451,3 +1451,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Home Ministry ordered police to prepare comfort facilities three days after the surrender (Aug 1945).; RAA formed in late August 1945 as a state-backed association.; First RAA brothel opened September 20, 1945.
 - **Facts removed:** Brothels closed in early 1946 (replaced with March 1946, when they were placed off limits).
 - **Flag for author:** Sources give 25 or 27 March 1946 for the off-limits order; the text says only March 1946. Author may wish to confirm the exact date.; The RAA founding date varies by source (Aug 23, 26 or 28); the text says late August 1945.; Figures on rapes, convictions and police reports (57, 23, 40 to 330 a day, 1,548 cases, 3,500) and the book titles/citations were kept as the author wrote them and were not independently verified beyond Walsh's book and Dower/Fujime attributions.
+
+## 2026-12-08 — Rickshaw is short for a Japanese "person-power vehicle" (F181)
+
+*Tone: playful*
+
+- Reopened with the word's construction and a blunt punchline about the name instead of a definitional opener
+- Added a wry aside on why man-power beat horse-power in Tokyo
+- Reworked the origin into a single story arc and shortened the closing line, with no moral tag
+- Updated the receipt to list the sources used for the new facts
+- **Facts added:** Rickshaws appeared in Tokyo around 1869, credited to Izumi Yosuke and two partners; First recorded English use of the word is 1879; Pulling a passenger by man was cheaper than keeping a horse
+- **Flag for author:** Websearch was rate-limited; I verified the facts by fetching the Wikipedia 'Rickshaw' page, which cites Merriam-Webster for 1879 and Seidensticker for 1869. Please check against the primary sources before publication.; The 1869 date and the Izumi Yosuke attribution are the 'most widely accepted' theory, not settled fact; other claimants exist (e.g. Jonathan Goble, Albert Tolman, James Birch). The text says 'usually credited' to hedge this.; The cost comparison (man cheaper than horse) comes from the same Wikipedia source and is general rather than a specific figure; confirm if you want a number.; Not verified against the OED directly; the receipt line still names the OED as the original source.
