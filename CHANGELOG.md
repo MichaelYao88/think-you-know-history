@@ -1541,3 +1541,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Stated the 1890s to 1944 timeline and the Sacco argument as history, not commentary
 - Removed rhetorical flourishes and em-dashes, keeping the Popenoe letter and its quotes as originally given
 - **Flag for author:** Web search and fetch were unavailable (HTTP 429 rate limit), so no new facts were added and nothing was verified online.; Unverified from the original: the exact 1931 Popenoe letter wording ('all this talk about innocent infection', 'largely a bugaboo'), the claim that the reply defended the myth, and the 1944 end date. Please check against Sacco's book or archival sources.; Sacco's claims about the myth's class and race targeting are kept as stated by the author and should be checked against the book's page references.
+
+## 2026-12-08 — R26. Freud's seduction theory (F144)
+
+*Tone: serious (Subject is childhood sexual abuse and its history in clinical theory; kept a plainspoken, respectful tone with no jokes.)*
+
+- Reopened with the 1890s claim and tightened the lecture, reception and retreat into one narrative
+- Replaced stock phrasing with direct sentences of varied length
+- Added the lecture date, the chair's reported remark and the minutes detail
+- Specified the 1981 dismissal and the Yale talk that triggered it
+- **Facts added:** Lecture given April 21, 1896, to the Society for Psychiatry and Neurology in Vienna; Krafft-Ebing chaired the session and reportedly called the talk a 'scientific fairy tale' (per Freud's letter); Official minutes recorded only the title of the lecture; Letter to Fliess dated September 21, 1897; Masson dismissed in fall 1981 after a June 1981 Yale talk
+- **Flag for author:** The 'scientific fairy tale' remark and the minutes detail come from Freud's letters and later scholarship (Masson; Standard Edition editor notes); the author may want to cite the primary sources directly; Press reports describe Masson's dismissal as tied to his Yale remarks; check the wording 'after a June talk at Yale' against the author's preferred account
