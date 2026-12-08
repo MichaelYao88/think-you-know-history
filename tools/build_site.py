@@ -36,6 +36,132 @@ FILLER_CODES = {
 
 # Extra theme tags for facts that are clearly war-related but fall outside the
 # war chapter's keyword net.
+BOOK_ORDER = [
+    "F080",
+    "F159",
+    "F007",
+    "F015",
+    "F152",
+    "F038",
+    "F005",
+    "F037",
+    "F065",
+    "F177",
+    "F184",
+    "F176",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F006",
+    "F008",
+    "F009",
+    "F010",
+    "F011",
+    "F012",
+    "F013",
+    "F014",
+    "F050",
+    "F051",
+    "F052",
+    "F053",
+    "F016",
+    "F017",
+    "F018",
+    "F019",
+    "F020",
+    "F021",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "F027",
+    "F028",
+    "F029",
+    "F031",
+    "F032",
+    "F033",
+    "F034",
+    "F035",
+    "F039",
+    "F178",
+    "F179",
+    "F180",
+    "F181",
+    "F182",
+    "F183",
+    "F185",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F045",
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F055",
+    "F056",
+    "F058",
+    "F059",
+    "F061",
+    "F063",
+    "F064",
+    "F066",
+    "F067",
+    "F068",
+    "F069",
+    "F070",
+    "F071",
+    "F072",
+    "F073",
+    "F076",
+    "F078",
+    "F079",
+    "F081",
+    "F082",
+    "F083",
+    "F085",
+    "F086",
+    "F087",
+    "F088",
+    "F089",
+    "F090",
+    "F091",
+    "F092",
+    "F093",
+    "F094",
+    "F095",
+    "F096",
+    "F097",
+    "F147",
+    "F148",
+    "F149",
+    "F150",
+    "F151",
+    "F153",
+    "F154",
+    "F155",
+    "F156",
+    "F157",
+    "F160",
+    "F161",
+    "F138",
+    "F139",
+    "F140",
+    "F141",
+    "F142",
+    "F143",
+    "F144",
+    "F146",
+    "F158",
+    "F162",
+    "F163",
+    "F164",
+    "F167",
+    "F168",
+]
+
 TAG_EXTRAS = {
     "F073": ["war"],  # Confederate monuments
     "F082": ["war"],  # War Plan Red
@@ -279,16 +405,15 @@ def main():
             text = "---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n\n" + f["body"] + "\n"
             (FACTS / f"{f['slug']}.md").write_text(text, encoding="utf-8")
 
-    # Reading order: keep the normal run, then the back-of-book material.
-    ordered = []
-    for book in ["stocking", "receipts", "spare", "extras"]:
-        group = [f for f in all_facts if f["book"] == book]
-        def is_back(f):
-            return f["code"] in FILLER_CODES or f["code"] in MOVE_TO_BACK or "filler" in f["tags"]
-        normal = [f for f in group if not is_back(f)]
-        back = [f for f in group if is_back(f)]
-        ordered.extend(normal + back)
-    all_facts = ordered
+    # Reading order: the curated light book first, then the remaining facts,
+    # then everything tagged filler at the very end.
+    book_index = {code: i for i, code in enumerate(BOOK_ORDER)}
+    light = [f for f in all_facts if f["code"] in book_index]
+    light.sort(key=lambda f: book_index[f["code"]])
+    rest = [f for f in all_facts if f["code"] not in book_index
+            and f["code"] not in FILLER_CODES and "filler" not in f["tags"]]
+    filler = [f for f in all_facts if f["code"] in FILLER_CODES or "filler" in f["tags"]]
+    all_facts = light + rest + filler
 
     (FACTS / "ORDER.md").write_text(
         "# Suggested order\n\n" + "\n".join(f"{i}. {f['code']} — {f['title']}" for i, f in enumerate(all_facts, 1)) + "\n",
