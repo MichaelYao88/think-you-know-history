@@ -186,3 +186,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Graham-Newman turned Buffett down in 1951; he worked at his father's brokerage and Graham hired him in 1954 (Encyclopedia of the Great Plains); Berkshire Hathaway was a New Bedford, Massachusetts textile mill that Buffett took control of in 1965; The Buffett Partnership started with $100 of Buffett's own money plus $105,000 from seven limited partners (Encyclopedia of the Great Plains; Buffett Partnership history)
 - **Facts removed:** None removed; the 99.9%, the $170-250 million range and the $157 billion figure are kept but flagged
 - **Flag for author:** The $157 billion figure at death is not confirmed by my searches. 2026 sources cite about $149 billion (Forbes 2026 list), a $168.4 billion Forbes estimate for November 2026, and the NYT says 'more than $160 billion'. Please check the figure and date.; The 1980 range of $170-250 million is an estimate. Forbes' earliest figure I found was $250 million in 1982, so the 1980 figure should be checked against a specific source.; The death date (December 1, 2026, age 96) appears in several 2026 news sources, but the article itself does not state the date; the 'when he died in December 2026' wording was added on that basis.; The 'Yahoo Finance, 2026' receipt source was kept from the original and was not verified.
+
+## 2026-12-08 — Warren Buffett died in December 2026, still in the house he bought in 1958 (F001)
+
+*Tone: playful*
+
+- Reopened with plainer, punchier sentences and a wry line about the house as a striking choice for a man worth about $157 billion
+- Merged the cancer and succession details into a tighter paragraph and clarified the chairman/CEO timeline
+- Replaced the closing inheritance line with a shorter, less hedged version and removed the em dash
+- Updated the receipt line to list the sources behind the added facts
+- **Facts added:** House was built in 1921 as a Dutch Colonial on a corner lot (AP, Fortune); Buffett ranked the house third among his best investments, behind his two wedding rings, in his 2010 shareholder letter (Fortune); 2012 prostate cancer treatment was 44 days of radiation, ending in September 2012 (CNBC, Reuters)
+- **Facts removed:** None removed in substance; the 'remained chairman emeritus' line was expanded into the chairman timeline (Sept 2026, Howard Buffett succeeded him)
+- **Flag for author:** Berkshire's 1 Dec 2026 release says Buffett entrusted his Berkshire holdings to his children (Susie, Howard, Peter). The article's claim that most shares were pledged to philanthropy is kept from the original but is not fully consistent with that wording. Please check the claim and its source.; The Susan Buffett obituaries (2004) and Buffett biographies receipt sources are from the original and were not verified by me.; Sources disagree on the purchase age (Fortune says 28, Omaha Exploration says 27); I left age out of the text.; The 2010 letter ranking was checked through press coverage (Fortune), not the letter itself.
