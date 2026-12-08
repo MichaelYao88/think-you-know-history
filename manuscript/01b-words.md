@@ -153,11 +153,11 @@ He did not go quietly. He later asked Gladstone for compensation, claiming he ha
 ## "Literally" has been used figuratively for centuries
 <!-- code: F039 -->
 
-The complaint that people are ruining "literally" is much newer than the usage. Writers including Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain used it as hyperbole.
+Grumbling about people "ruining" *literally* is far newer than the habit itself. Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used it as hyperbole, and none of them seems to have lost a wink of sleep over it.
 
-The word has always had a tendency to intensify rather than to mean "exactly." The literal sense is still there; the figurative sense is not a recent corruption.
+The word has always liked turning the volume up. The literal sense is still there, but the figurative one has been around since at least 1769, when Frances Brooke wrote that a man was "literally to feed among the lilies." The objections only arrived in the early twentieth century, when Ambrose Bierce (1909) found the practice intolerable and H.W. Fowler (1926) was just as cross. So the figurative sense is no recent corruption. It is simply older than the complaints.
 
-*Receipt: Oxford English Dictionary; citations in Austen, Brontë, Dickens, and Twain.*
+*Receipt: Oxford English Dictionary; Frances Brooke, The History of Emily Montague (1769); Ambrose Bierce, Write It Right (1909); H.W. Fowler, Dictionary of Modern English Usage (1926); citations in Austen, Brontë, Dickens, and Twain.*
 
 ## Buckaroo is from Spanish
 <!-- code: F177 -->

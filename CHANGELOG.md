@@ -897,3 +897,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Earliest documented use is an 1827 letter from Texas spelling the word bakhara (Green's Dictionary of Slang, citing W. B. Dewees); The buck spelling is folk etymology, a link to the male deer (Merriam-Webster, as summarized in secondary sources)
 - **Facts removed:** Dash-separated definition of buckaroo as a cowboy (folded into the prose)
 - **Flag for author:** Merriam-Webster folk-etymology claim was checked only through a secondary summary, not the M-W entry itself; author should confirm before publishing; The OED dates the Dewees letter 1852 (the year it was printed) rather than 1827; the article uses 1827, the date of writing per Green's and other sources. Author may want to confirm which date to use
+
+## 2026-12-08 — "Literally" has been used figuratively for centuries (F039)
+
+*Tone: playful*
+
+- Reopened with a wry line about complaints being newer than the usage and reworked the body into a short storytelling arc
+- Replaced the flat thesis sentences with a dated timeline: 1769 figurative use, then early-20th-century objections
+- Kept the original conclusion (the figurative sense is not a recent corruption) and restated it in plainer, less formulaic prose
+- Expanded the receipt line to cite the sources used for the added dates and quotes
+- **Facts added:** Earliest figurative use of 'literally' dates to 1769, Frances Brooke, The History of Emily Montague; Ambrose Bierce criticised the figurative use in Write It Right (1909); H.W. Fowler criticised it in Dictionary of Modern English Usage (1926)
+- **Flag for author:** Bierce and Fowler are paraphrased, not quoted; the 1909 and 1926 dates are from Slate and Mental Floss summaries of the books and were not checked against the original printings; Brooke's 1769 date is from the OED citation and Wordorigins/Mental Floss; the author may want to confirm against the OED entry for literally, adv.
