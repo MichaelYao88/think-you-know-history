@@ -198,3 +198,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** House was built in 1921 as a Dutch Colonial on a corner lot (AP, Fortune); Buffett ranked the house third among his best investments, behind his two wedding rings, in his 2010 shareholder letter (Fortune); 2012 prostate cancer treatment was 44 days of radiation, ending in September 2012 (CNBC, Reuters)
 - **Facts removed:** None removed in substance; the 'remained chairman emeritus' line was expanded into the chairman timeline (Sept 2026, Howard Buffett succeeded him)
 - **Flag for author:** Berkshire's 1 Dec 2026 release says Buffett entrusted his Berkshire holdings to his children (Susie, Howard, Peter). The article's claim that most shares were pledged to philanthropy is kept from the original but is not fully consistent with that wording. Please check the claim and its source.; The Susan Buffett obituaries (2004) and Buffett biographies receipt sources are from the original and were not verified by me.; Sources disagree on the purchase age (Fortune says 28, Omaha Exploration says 27); I left age out of the text.; The 2010 letter ranking was checked through press coverage (Fortune), not the letter itself.
+
+## 2026-12-08 — "Pineapple" first meant "pine cone" (F034)
+
+*Tone: playful*
+
+- Rewrote all three paragraphs with new openings and a light, wry voice; removed em dashes and the original 'English is the odd one out' framing
+- Corrected the claim that most languages use 'ananas': Spanish uses piña and Brazilian Portuguese uses abacaxi
+- Added the Columbus/Guadeloupe and Spanish piña context and the Tupi gloss 'excellent fruit'
+- Updated the receipt line to list the sources used for the added facts
+- **Facts added:** Columbus encountered the pineapple on Guadeloupe in November 1493; the Spanish called it piña for its pine-cone resemblance; The separate 'pinecone' word for the pine tree's fruit became standard in the 18th century, leaving 'pineapple' for the fruit; Brazilian Portuguese uses abacaxi; Spanish uses piña, which also means pine cone
+- **Facts removed:** The claim that English is the odd one out, since Spanish (piña) and Brazilian Portuguese (abacaxi) do not use a form of ananas
+- **Flag for author:** Original claim 'most other languages use ananas' was not accurate as stated; Spanish and Brazilian Portuguese differ. Author should confirm the revised framing.; The 18th-century date for 'pinecone' comes from Merriam-Webster's word history; the author may want to confirm before print.; 'Excellent fruit' gloss for Tupi nanas is from a 2021 Biodiversity Heritage Library article; other sources give 'fragrant' for related forms, so the gloss may vary by source.
