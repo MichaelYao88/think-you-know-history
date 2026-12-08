@@ -285,8 +285,10 @@ article p{font-size:18px}
 article img{max-width:100%;height:auto;display:block;margin:28px auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .receipt{margin:36px 0 0;padding:16px 18px;background:var(--panel);border-left:3px solid var(--accent);font-size:14px;color:var(--muted)}
 .receipt strong{color:var(--ink)}
-.pager{display:flex;justify-content:space-between;gap:16px;margin:48px 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:48px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
 .pager a{max-width:46%}
+.hint{color:var(--muted);font-size:12px;text-align:center;margin:12px 0 0;letter-spacing:.04em}
+kbd{font-family:ui-monospace,Consolas,monospace;font-size:11px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:1px 5px;background:var(--panel)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:18px 0 8px}
 .card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
 .card:hover{border-color:var(--accent)}
@@ -308,6 +310,19 @@ def page(title, body, root=".", desc=""):
 <nav><a href="{root}/index.html">Themes</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
+<script>
+document.addEventListener('keydown', function (e) {
+  if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (e.key === 'ArrowLeft') {
+    var a = document.querySelector('a[rel="prev"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+  if (e.key === 'ArrowRight') {
+    var a = document.querySelector('a[rel="next"]');
+    if (a) { e.preventDefault(); location.href = a.href; }
+  }
+});
+</script>
 </body></html>"""
 
 def build_site(all_facts, collections, tempo):
@@ -335,9 +350,10 @@ def build_site(all_facts, collections, tempo):
         prev = all_facts[i-1] if i > 0 else None
         nxt = all_facts[i+1] if i+1 < len(all_facts) else None
         nav = '<div class="pager">'
-        nav += f'<a href="{prev["slug"]}.html">← {prev["code"]} {html.escape(prev["title"][:60])}</a>' if prev else '<span></span>'
-        nav += f'<a href="{nxt["slug"]}.html" style="text-align:right">{nxt["code"]} {html.escape(nxt["title"][:60])} →</a>' if nxt else '<span></span>'
+        nav += f'<a rel="prev" href="{prev["slug"]}.html">← {prev["code"]} {html.escape(prev["title"][:60])}</a>' if prev else '<span></span>'
+        nav += f'<a rel="next" href="{nxt["slug"]}.html" style="text-align:right">{nxt["code"]} {html.escape(nxt["title"][:60])} →</a>' if nxt else '<span></span>'
         nav += '</div>'
+        nav += '<p class="hint"><kbd>←</kbd> <kbd>→</kbd> to page</p>'
         body += nav
         (DOCS / "facts" / f"{f['slug']}.html").write_text(page(f'{f["code"]} · {f["title"]}', body, root="..", desc=f["title"]), encoding="utf-8")
 
