@@ -666,3 +666,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Lowell Thomas's 1936 preface to Dale Carnegie's book is the source that attached the 10 percent figure to James; James never gave a percentage; The Einstein Archives has been unable to locate the Einstein quote; A 2013 Michael J. Fox Foundation survey found about two-thirds of Americans believed the myth
 - **Facts removed:** None; the existing facts are retained, reworded
 - **Flag for author:** The 2013 survey figure is reported as 65 percent in some sources and as almost two-thirds in others; the wording 'about two-thirds' is used, please confirm if you want the exact figure; The James essay is dated 1907 in most sources but 1908 in some (BBC Future, Speechneurolab); kept 1907 as in the original
+
+## 2026-12-08 — Einstein never failed math (F042)
+
+*Tone: playful*
+
+- Reopened with a punchier opener and a wry line on why the myth persists
+- Clarified that Einstein did not enter Zurich directly, and explained the failed 1895 entrance exam
+- Restructured paragraphs and recast the 1905 sentence with a light aside about his spare time
+- Updated the receipt line to list the sources used for the added facts
+- **Facts added:** At 16 he failed the Zurich Polytechnic entrance exam, mainly on languages and general subjects, while doing well in math and physics; He spent a year at the Aarau cantonal school to prepare, and that school briefly reversed its grading scale
+- **Facts removed:** Removed the implication that he entered Zurich Polytechnic straight away (he got in only after Aarau)
+- **Flag for author:** Sources differ on the timing and details of the Aarau grading-scale reversal (Snopes says briefly, Ripley's places it in 1896); the article says only that it was briefly reversed, so the author may want to confirm; Claim that he wrote the 1905 papers in his spare time is a widely repeated characterization, not verified against a primary source here; author may wish to check wording
