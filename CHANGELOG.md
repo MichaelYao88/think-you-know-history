@@ -539,3 +539,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Woodstock town and neighbouring Wallkill both refused permission, forcing the move to Bethel.; The name was kept because the town had been an artists' colony linked to Bob Dylan.; The promoters kept the film and recording rights; the Wadleigh documentary repaid their losses.
 - **Facts removed:** 'Half a million' attendance figure (replaced with the reported roughly 400,000).; 'About sixty miles' distance (sources give about 50 miles).
 - **Flag for author:** Attendance: sources cite about 400,000 to 450,000 for the crowd; 'half a million' is a common popular figure. Author may want to confirm the wording.; Distance: sources (BBC, HISTORY.com) say about 50 miles; the original said 60. Confirm the figure you prefer.; Monday morning Hendrix performance and the 'feedback-drenched' description are widely documented but the description is interpretive; check it matches the author's voice.; Wadleigh documentary repaying promoters is per Britannica ('more than made their money back'); exact figures not added.
+
+## 2026-12-08 — Is the Hamburger German or American? (F023)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence structure, and added a light wry aside about the missing bun
+- Corrected White Castle dating: the chain opened in 1921; 1916 was the year Anderson started his first stand, not the founding of White Castle
+- Added Hamburg steak's 1870s American menu context and the 1876 Centennial Exposition, and gave the Tatar legend a plainer, lighter treatment
+- Kept all claimant dates, the 1904 St. Louis link, the heading, code line and receipt line, with sources added for the new facts
+- **Facts added:** Hamburg steak appeared on New York and San Francisco menus by the 1870s (checked: 1872 San Francisco, 1873 New York); Hamburg steak was served at the 1876 Centennial Exposition in Philadelphia (checked: Time 2016 feature); Anderson sold burgers from a converted streetcar in Wichita from 1916; first White Castle opened in Wichita in 1921 selling burgers for a nickel (checked: Kansas Historical Society, Wichita Eagle)
+- **Facts removed:** Walter Anderson co-founded White Castle in 1916 (incorrect; the partnership and first White Castle date to 1921)
+- **Flag for author:** The attribution of the modern bun to Walter Anderson was kept from the draft but not verified in my checks; please confirm or soften.; The founding date of White Castle is given as 1921 without a month; sources differ on March versus September 1921.; Claimant dates for Louis' Lunch (1900), Davis (1880s), Nagreen and Menches (1885) were kept as in the draft; they are commonly cited but contested, and were not re-verified individually.
