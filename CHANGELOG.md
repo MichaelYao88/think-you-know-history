@@ -106,3 +106,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Northern macro-area holds about 46.6 percent of Italy's population (ISTAT, 2023); Over four million Italians reached the US between 1880 and 1914; roughly 80 percent came from southern Italy; ISMEA per capita garlic consumption in Italy: 0.75 to 0.82 kg in 2021 to 2023; USDA per capita garlic availability in the US: about 2 pounds a year (2023 figure 2.08 lb)
 - **Facts removed:** US garlic consumption of 1.3 to 1.4 kg per person (could not be verified); Claim that northern Italy is the 'more populous half' (ISTAT shows about 47 percent)
 - **Flag for author:** The US figure in the draft (1.3 to 1.4 kg) could not be verified; the replacement is USDA ERS fresh-garlic availability, which is a different measure from ISMEA apparent consumption, so the comparison is directional only. Please check the basis before publication.; ISMEA and USDA numbers are not on identical bases (Italian apparent consumption vs US availability including imports), so the size of the gap is uncertain; only the direction is claimed.; The 'four million' and 'four in five from the south' figures come from secondary sources (academic thesis and regional history texts) citing the 1880 to 1914 immigration statistics; the author may want to confirm against a primary source such as the US Immigration Commission reports.; Sicily, Campania and Calabria as the main source regions is consistent with the sources reviewed, but the exact regional ranking varies by period.
+
+## 2026-12-08 — To boycott someone is to treat them like Captain Boycott (F038)
+
+*Tone: playful*
+
+- Rewrote every sentence and reordered the opening so the story starts with the tenants' plan and the shunning
+- Replaced stiff phrasing with conversational asides and a dry closing line about the cost of the harvest
+- Corrected attribution: the Orangemen were volunteers from an Ulster relief fund, while the government supplied the escort
+- Cut the em dash and tidy-moral framing; kept the Times quotation, figures and conclusion
+- **Facts added:** The shunning idea came from Charles Stewart Parnell's speech at Ennis on 19 September 1880; Boycott later became a land agent in Suffolk and died there in 1897
+- **Flag for author:** Cost and crop value vary by source: the article keeps about £10,000 for about £500 of crops (Wikipedia), while some sources give about £350 of crops. Author should confirm the figure to use; Some sources credit Fr John O'Malley with coining the word boycott (DIB says 'probably'); not added to the text; The claim that Boycott sought £6,000 compensation from Gladstone was kept from the draft but not separately verified; Added 'Dictionary of Irish Biography' to the receipt line; the author should confirm the source citation
