@@ -1243,3 +1243,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Key watched the Fort McHenry bombardment from a truce ship, held aboard until the attack was over, after seeking the release of Dr. William Beanes; The bombardment lasted about 25 hours; The poem was first titled 'Defence of Fort M'Henry' and printed in Baltimore newspapers within about a week; The tune came from a London club of amateur musicians (the Anacreontic Society) and covers more than an octave
 - **Facts removed:** Claim that the melody was written for a trained club singer (not supported by sources checked; replaced with the amateur-club origin)
 - **Flag for author:** Web search was rate-limited (429); facts were checked against the English Wikipedia article on The Star-Spangled Banner only, not independent sources. Please verify before publication.; Original text said the melody was written for a trained club singer; I could not confirm this and removed it. Confirm if the author wants it back.; Congress passed the bill 3 March 1931 (Hoover signed on 3 or 4 March depending on source); the text gives only the year.; The receipt line was left unchanged; it does not yet cite the Wikipedia-listed sources used for the added facts.
+
+## 2026-12-08 — S5. Most Mexicans do not celebrate Cinco de Mayo (F156)
+
+*Tone: playful*
+
+- Reopened with the Grito de Dolores contrast and reworked the holiday comparison into a tighter, more conversational paragraph
+- Rebuilt the battle and aftermath paragraph around the numbers and the French return, with a dry close on the beer-company angle
+- Replaced the 'one state out of 32' line with a clearer note that Mexico has 31 states plus Mexico City, and tied it to the September holiday
+- Removed all em-dashes and AI-style framing; kept the heading, code comment, three-part layout and receipt line
+- **Facts added:** Battle of Puebla was fought by General Ignacio Zaragoza's army against the French; Mexican force of about 4,000 faced roughly 6,000 to 8,000 French (widely cited range); French returned in 1863 with about 30,000 troops, took Mexico City and installed Maximilian, who ruled 1864 to 1867 and was executed in 1867
+- **Facts removed:** Phrase 'one state out of 32' replaced with the federal-entities wording (31 states plus Mexico City)
+- **Flag for author:** Web search was rate-limited; the added facts were checked against the English Wikipedia Cinco de Mayo article and its cited sources, not a second independent source; Sources disagree on whether the first US celebration was in Columbia, California, in 1862 or 1863; I did not add this detail; Sources disagree on the date Juarez made the holiday official (May 9 or September 8, 1862); I did not add this detail; The 'beer companies helped popularise it' claim is from the original draft and is consistent with sources; the author may want to check the exact decade
