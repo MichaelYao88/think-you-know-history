@@ -990,3 +990,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** China lifted close to 800 million people out of extreme poverty since 1978/1980, about three-quarters of the global reduction (World Bank, 2022); Per-person GDP grew roughly eightfold 1978 to 2005 (World Bank, Hofman and Wu, 2009); The Netherlands, tallest nation, averaged about 184 cm for 19-year-old men in 2019 (NCD-RisC, Lancet 2020)
 - **Facts removed:** Claim that China's per-capita economy grew roughly tenfold after 1980 (replaced with the verified eightfold figure); Claim that girls' gains were especially large (girls gained about 6 cm versus boys' 8 cm; the source supports no stronger claim)
 - **Flag for author:** Rising-diet and sanitation/disease-control causes are the original author's general explanation; they are widely cited but I did not verify specific figures for them; The 'stunting fell' claim is general and not quantified; the author may want a specific figure from the Lancet paper; The receipt now also cites the World Bank 2022 report; confirm the author accepts this added source
+
+## 2026-12-08 — China was poorer than most of Africa 50 years ago (F186)
+
+*Tone: playful*
+
+- Reopened with the 1980 comparison and named the only two African countries poorer than China then
+- Replaced stacked clauses with shorter, varied sentences and a light aside about Italy
+- Recast the growth paragraph around the 1978 reform start and the poverty-reduction figure
+- **Facts added:** Only Guinea-Bissau and Uganda had lower GDP per capita than China in 1980 (World Bank data, via secondary source check); Market reforms began in 1978 under Deng Xiaoping; World Bank estimates close to 800 million people left extreme poverty over the following decades (2022 report)
+- **Flag for author:** The 2023 figure of about $12,600 and the Italy comparison were kept from the draft and not separately re-verified; the author should confirm them against the World Bank series; The Guinea-Bissau/Uganda detail comes from a secondary chart source citing World Bank data; the author may want to confirm against the primary World Bank series
