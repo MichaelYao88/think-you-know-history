@@ -362,3 +362,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Tenochtitlan is traditionally dated to 1325, about 230 years after teaching at Oxford is first recorded.; Oxford's first colleges (University, Balliol, Merton) were established between 1249 and 1264.; Henry II's 1167 ban on English students attending the University of Paris boosted Oxford's growth.; Oxford has no single founding date; 1096 is the earliest evidence of teaching.
 - **Facts removed:** The phrase 'contemporaneous and invisible to one another' was replaced with plainer wording; no factual claim was removed.
 - **Flag for author:** 1096 is the earliest evidence of teaching per Oxford's own history page, not a founding date. The text now says 'sometime before 1096' in the opening; the author may want to confirm that phrasing.; The 1325 founding of Tenochtitlan is the traditional chronology, sourced from oral tradition recorded later. It is stated as 'traditionally dated' in the text.; Sources cited in the receipt were checked by web search, but the author should confirm the Smithsonian and Oxford pages still match the wording.
+
+## 2026-12-08 — Tenochtitlan was cleaner and better planned than most European cities (F013)
+
+*Tone: serious (Article centres on the conquest and destruction of Tenochtitlan and the mass death that followed (smallpox, population collapse), so the tone is plainspoken with no jokes.)*
+
+- Restructured every paragraph and opened on the arrival of Spanish forces instead of the city's amenities list
+- Replaced the 'estimates vary' hedge with the accepted range stated plainly
+- Added the 1520 smallpox death of Cuitláhuac and the 13 August 1521 fall of the city as concrete context
+- Varied sentence length and reworded the stock comparisons and the 'not a village' framing
+- **Facts added:** Cuitláhuac, Tenochtitlan's emperor, died of smallpox in late 1520 after about eighty days in power; Tenochtitlan fell to the Spanish and their allies on 13 August 1521 after a months-long siege; The city lay on Lake Texcoco
+- **Facts removed:** 'Estimates vary' hedge (replaced by the plain 90 to 95 percent range); Flat 'cleaner than London or Paris' comparison softened to 'by most accounts'
+- **Flag for author:** The 200,000 population figure for Tenochtitlan is a scholarly estimate (other figures run higher); the author may want to say 'an estimated 200,000'.; Claim that London and Paris were filthier than Tenochtitlan is a comparative judgement in the sources, not a measured figure; author should confirm wording.; Tlatelolco market 'tens of thousands a day' and the Chapultepec aqueduct are unchanged from the draft and were not verified in this pass.; The 'more damage than any of these' smallpox claim reflects scholarly consensus but is an interpretive judgement.
