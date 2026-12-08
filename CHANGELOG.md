@@ -828,3 +828,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Sponge tool was called a tersorium, roughly 'a wiping thing' (Smithsonian, Zeldovich 2021); Cloaca Maxima was built mainly to drain the marshy Forum and emptied into the Tiber (Koloski-Ostrow 2015; Taylor); Rome had about 144 public latrines in the early 4th century CE (notitia regionum, cited by McKeown/OUP and Taylor)
 - **Facts removed:** Removed the claim that the Romans had no shame about the setting, replaced with the more defensible 'didn't seem to mind'
 - **Flag for author:** Cloaca Maxima date: sources say 'most sources' put it in the sixth century BCE; the article keeps the 'traditionally dated' hedge. Author may want to confirm the wording.; Sponge was probably shared, per Koloski-Ostrow and Taylor, but Taylor notes it is impossible to confirm whether sponges were communal. Wording is 'probably'; author may check.; Seneca's Ep. 70 anecdote about a sponge stick was left out because it is a suicide account and not in keeping with this chapter's detail level.
+
+## 2026-12-08 — "Candidate" meant someone in a white toga (F035)
+
+*Tone: playful*
+
+- Reopened with the Roman campaign-toga image instead of the etymology lede
+- Added a wry aside about the toga not making anyone honest, only easy to spot
+- Rewrote sentences and paragraph flow; cut the stiff 'The whiteness signalled' phrasing
+- Updated receipt line to cite the Oxford Classical Dictionary and Merriam-Webster
+- **Facts added:** Office seekers' togas were whitened, reportedly with chalk (Oxford Classical Dictionary, Etymonline, The Atlantic 1988); English adopted 'candidate' around 1600 (Merriam-Webster, Etymonline)
+- **Flag for author:** Chalk whitening is widely repeated but described as 'probably' by Etymonline; the exact bleaching method is not firmly documented, so it is hedged as 'reportedly'. Author may want to confirm or cut.; Oxford Classical Dictionary also notes the official name was petitor and rivals were competitores; not added to keep length down.

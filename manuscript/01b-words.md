@@ -113,11 +113,11 @@ Most languages went another way. Many use some form of "ananas," which comes fro
 ## "Candidate" meant someone in a white toga
 <!-- code: F035 -->
 
-It comes from Latin *candidatus*, from *candidus*, "bright white." Roman men running for office wore a specially bleached white toga — the *toga candida* — when they appeared in the forum. The whiteness signalled purity and public visibility.
+Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
 
-The word stuck to the person, not the garment. We still call them candidates, even though nobody is wearing the toga.
+The word stuck to the man, not the laundry. English picked it up around 1600, by which point the color symbolism had mostly faded. It did not make anyone honest, but it made them easy to spot in a crowd, which is still the main job of a candidate. Nobody has worn chalky laundry to a rally in two thousand years, yet we still call them candidates.
 
-*Receipt: Oxford English Dictionary; Roman electoral practice.*
+*Receipt: Oxford English Dictionary; Oxford Classical Dictionary (candidatus); Merriam-Webster (first known use, 1600); Roman electoral practice.*
 
 ## "Sinister" started as "left"
 <!-- code: F036 -->
