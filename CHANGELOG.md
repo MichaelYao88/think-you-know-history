@@ -503,3 +503,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Canton Restaurant opened in San Francisco in 1849 during the Gold Rush, seating about 300; The Chinese Exclusion Act of 1882 barred most Chinese laborers, and restaurant ownership became one route for merchants; Nixon's 1972 visit to Beijing boosted American demand for Chinese food
 - **Facts removed:** Removed the 'not a rival' and 'not a brand' framing; no factual claims removed
 - **Flag for author:** The 45,000 figure is attributed to the Chinese American Restaurant Association in sources, but the receipt cites Committee of 100/EIU 2021; author should check which source supports the number; The $28.7 billion (IBISWorld) and $55 billion McDonald's US sales figures were not verified by me; please check against the cited sources; The 1972 Nixon demand claim comes from one food-history article (Time, 2016, sponsored content); the causal link is widely repeated but not heavily documented; The 'about half' ratio is arithmetic from the two unverified figures above
+
+## 2026-12-08 — Who drinks the most tea? It's not India, China, or the UK. (F020)
+
+*Tone: playful*
+
+- Reopened the barbershop/café list with a stronger comic setup and a 'personal statement' punchline
+- Rebuilt the coffee-to-tea history as a narrative with the failed Bursa trial as a setback
+- Corrected the 1947 'state tea company' to the first tea factory in Rize
+- Reworked the Atatürk paragraph into a dry closing aside, keeping the caveat as history
+- **Facts added:** 1888 Ottoman tea trial in Bursa with Japanese seedlings failed on local conditions; Coffee supply via Yemen was disrupted after the empire's collapse; First tea factory in Rize opened in 1947 (replaces 'state tea company in 1947')
+- **Facts removed:** 'State tea company' in 1947 (sources show a factory, not a company; the state enterprise came later, 1971/1973)
+- **Flag for author:** Bursa 1888 trial, Law 407 (1924) and 1947 Rize factory checked against tb.org.tr and Wikipedia; Wikipedia's Bursa failure cause is worded as 'land unsuitable', tb.org.tr as 'ecological conditions', so the cause is stated generally; Per-capita 3.16 kg, 96% daily drinkers, and 245 million cups/day were kept from the draft and not independently re-verified; author should check against the current ITC/source figures; Added 'Turkish Tea Board' and 'Wikipedia' to the receipt line; the Wikipedia article itself carries citation-needed tags on some claims, so the author may want a stronger source
