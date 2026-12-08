@@ -374,3 +374,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Cuitláhuac, Tenochtitlan's emperor, died of smallpox in late 1520 after about eighty days in power; Tenochtitlan fell to the Spanish and their allies on 13 August 1521 after a months-long siege; The city lay on Lake Texcoco
 - **Facts removed:** 'Estimates vary' hedge (replaced by the plain 90 to 95 percent range); Flat 'cleaner than London or Paris' comparison softened to 'by most accounts'
 - **Flag for author:** The 200,000 population figure for Tenochtitlan is a scholarly estimate (other figures run higher); the author may want to say 'an estimated 200,000'.; Claim that London and Paris were filthier than Tenochtitlan is a comparative judgement in the sources, not a measured figure; author should confirm wording.; Tlatelolco market 'tens of thousands a day' and the Chapultepec aqueduct are unchanged from the draft and were not verified in this pass.; The 'more damage than any of these' smallpox claim reflects scholarly consensus but is an interpretive judgement.
+
+## 2026-12-08 — Every man who has walked on the Moon did it between 1969 and 1972. We never went back. (F014)
+
+*Tone: playful*
+
+- Reopened with a punchier hook and restructured the paragraphs around the landings, the trophy-on-the-shelf joke, and the budget story
+- Added the Apollo 13 near-disaster, the Cernan TDC lunar-dust detail and the 1970 cancellation of Apollo 18 to 20 as light color
+- Replaced the cost figure with the nominal $25.4 billion and a plain inflation range; kept the Artemis line and the Receipt structure
+- **Facts added:** Apollo 13 oxygen tank failure forced an abort; crew returned safely; Gene Cernan traced daughter's initials (TDC) in lunar dust before leaving on Apollo 17; Cernan died Jan 16, 2017, aged 82; Apollo peak workforce of more than 400,000 people (NASA and contractors); Apollo 18, 19 and 20 cancelled in 1970 budget cuts; Apollo cost $25.4 billion nominal; roughly $250 to $310 billion in today's dollars depending on inflation index
+- **Facts removed:** Claim that the public got bored (replaced with budget and trophy framing)
+- **Flag for author:** Apollo 18, 19 and 20 cancellation in 1970 was not confirmed by my search results; it is well known but the author should check the exact year and wording; Today's-dollar range ($250 to $310 billion) reflects different inflation indexes (Wikipedia/NASA-based $257B for 2020 dollars vs Planetary Society $309B for 2025 dollars); confirm the range is acceptable; Original text said 'the public got bored' and 'the supply chain was fragile'; the latter and 'hand-built' rockets were kept as in the draft but not separately verified
