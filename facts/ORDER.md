@@ -10,10 +10,10 @@
 8. F037 — "Vaccine" comes from cows
 9. F065 — The first author known by name was a woman
 10. F177 — Buckaroo is from Spanish
-11. F184 — Yankee means "John Cheese" — the folk etymology
+11. F184 — Yankee means "John Cheese"
 12. F176 — Warren Buffett was polyamorous
-13. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
-14. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
+13. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
+14. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
 15. F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States
 16. F004 — Mansa Musa's wealth came from gold, salt, and the trade routes between them
 17. F006 — George Washington ran one of America's biggest whiskey distilleries

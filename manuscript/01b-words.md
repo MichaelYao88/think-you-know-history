@@ -132,9 +132,11 @@ Louis Pasteur later extended "vaccine" to other immunisations, and the cow conne
 ## To boycott someone is to treat them like Captain Boycott
 <!-- code: F038 -->
 
-In 1880, Irish tenants in County Mayo organised a campaign of shunning against Charles Boycott, a land agent for Lord Erne. Boycott refused to reduce rents, and the Land League told neighbours to cut him off: no labour, no service, no conversation.
+In 1880, Irish tenants in County Mayo organised a campaign of shunning against Charles Boycott, a land agent for Lord Erne. Boycott refused to reduce rents, and the Land League told neighbours to cut him off: no labour, no service, no conversation. Shops in Ballinrobe stopped serving him; his blacksmith, laundress, and postman were warned off; even his twelve-year-old messenger was stopped on the road.
 
-The campaign worked. Boycott's name became the word for the tactic, and it spread to other languages. He is one of the few people whose name became a verb because his neighbours refused to speak to him.
+It worked. Boycott wrote to *The Times* in October 1880 that "my ruin is openly avowed as the object of the Land League unless I throw up everything and leave the country." He said he could hardly desert Lord Erne and that his own property was sunk in the estate. The government sent fifty Orangemen from Ulster to harvest his crops, protected by a regiment of Hussars and more than 1,000 constables. The operation cost about £10,000 to save about £500 of crops. Boycott left Ireland on 1 December 1880.
+
+He did not go quietly. He later sought compensation from Gladstone, claiming he had lost £6,000. The campaign made him the verb: to boycott. It also strengthened the Land League and helped push land reform onto the British agenda. Boycott's own view was that he had been ruined by a conspiracy; the tenants' view was that they had found a weapon that worked.
 
 *Receipt: Oxford English Dictionary; Land League records; contemporaneous press.*
 
@@ -196,10 +198,10 @@ The word entered English from Spanish *huracán*, which came from the Taíno *hu
 
 *Receipt: Oxford English Dictionary; Hindi paṇḍit.*
 
-## Yankee means "John Cheese" — the folk etymology
+## Yankee means "John Cheese"
 <!-- code: F184 -->
 
-One old story says *Yankee* comes from "John Cheese" — a Dutch insult for English settlers, *Jan Kees* (John Cheese). It is a good story, but the etymology is disputed. The more accepted explanations trace *Yankee* to Dutch *Janke* ("Little Jan") or *Jan Kees*, a nickname for Dutch colonists that English speakers applied to New Englanders. The "cheese" part is folk etymology, not settled fact.
+One popular theory says *Yankee* comes from "John Cheese" — a Dutch insult for English settlers, *Jan Kees* (John Cheese). It is a popular story, but there are other explanations. The more accepted ones trace *Yankee* to Dutch *Janke* ("Little Jan") or *Jan Kees*, a nickname for Dutch colonists that English speakers applied to New Englanders; another derives it from a Native American pronunciation of "English." The "cheese" part is folk etymology, not settled fact.
 
 *Receipt: Oxford English Dictionary; Dutch Janke and Jan Kees.*
 
