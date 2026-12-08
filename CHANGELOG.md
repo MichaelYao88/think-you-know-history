@@ -433,3 +433,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Cemetery found in 1993 and dates to the 2nd and 3rd centuries AD; the study examined 22 gladiators (Lösch et al., PLOS ONE 2014); Pliny the Elder describes the ash tonic in his Natural History; Roman writers called gladiators 'hordearii' ('barley men'), a nickname tied to their barley-heavy diet
 - **Facts removed:** Claim that meat was expensive and the diet was cheap (not supported by the study; the authors and commentators say the diet was about bulk and stamina, not poverty); Claim that the diet was good for bone density (the study points to calcium from the ash drink, while the barley-heavy diet alone would have been short on calcium)
 - **Flag for author:** Author should confirm the 'cheap' and 'meat was expensive' idea was dropped intentionally; no source in the check supports it; The Pliny attribution comes from secondary sources citing Natural History (XXXVI.203 and XVIII.72); the wording of the ash tonic is secondary sources' summary, not a direct quote; The 'barley men' translation is standard but 'barley eaters' is also used; kept 'barley men' per Bible History Daily and Pharmaceutical Journal usage
+
+## 2026-12-08 — Muscle means little mouse (F027)
+
+*Tone: playful*
+
+- Opened with a second-person gym image instead of a flat definition
+- Added the Greek mys double meaning as the bridge between the two languages
+- Replaced the closing observation with a deadpan gym punchline
+- Added Etymonline and Merriam-Webster to the receipt for the new facts
+- **Facts added:** Greek mys meant both mouse and muscle, so the comparison was also made in Greek; Latin musculus also gave English mussel, the shellfish, by a similar shape comparison
+- **Flag for author:** Article is very short; the Saturday Evening Post and Etymonline say the Romans and Greeks made the comparison, but the exact origin date of the metaphor is not documented, so none was added; Etymonline notes that muscular and mousy are relatives; left out for length, could be added if the author wants more context
