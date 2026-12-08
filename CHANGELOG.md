@@ -1151,3 +1151,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Sterile insect technique proposed by Edward Knipling and Raymond Bushland and adopted by USDA in 1958.; 1989 Libya outbreak controlled with sterile flies bred in Mexico; declared eradicated April 1991 at under US$100 million.; Screwworm detected on farms in Mexico in November 2024, leading USDA to halt cattle imports.
 - **Facts removed:** Meta commentary and hedging on the DOGE claim were condensed into plain attributed statements.
 - **Flag for author:** The 'kill within one to two weeks' timeline was in the original and I could not verify it; the author should check it.; Web search was rate-limited; the added facts were checked against the Wikipedia Cochliomyia article (which cites USDA, FAO and Reuters), not a primary source. The author should confirm the 1958 adoption date and the Libya cost figure against the FAO report.; The 2023 Central America spread date is kept loose because I could not verify the exact year of first detection.
+
+## 2026-12-08 — A grandmother digging for copper cut off Armenia's internet (F096)
+
+*Tone: playful*
+
+- Reopened the story with the spade-finds-cable beat and a deadpan line about email instead of a plain narrative opening
+- Rewrote the Armenia connectivity paragraph to explain why Georgia is the key route (landlocked, blockaded borders)
+- Replaced the closing moral sentence with a dry image of one pair of hands after copper, with no lesson stated
+- Kept the heading, code comment, video line, image-free structure and paragraph layout unchanged
+- **Facts added:** Turkey and Azerbaijan blockades mean Georgia is Armenia's main land route to the outside world (checked against Wikipedia, Armenia-Georgia relations)
+- **Flag for author:** Web search and fetch were rate-limited (HTTP 429) for most of this session, so the incident details were not re-verified: the woman's name, age 75, the location near a railway outside Tbilisi, the several-hour outage and the 'millions of dollars' repair estimate were kept from the original and need the author's check against the BBC/Reuters 2011 reports; The 'Video: Half as Interesting' line and its view count and verdict were kept as given and are not verified; The added Receipt entry cites the Wikipedia Armenia-Georgia relations page for border context; the blockade wording there is sourced to Turkey and Azerbaijan blockades, but the author may prefer a primary source
