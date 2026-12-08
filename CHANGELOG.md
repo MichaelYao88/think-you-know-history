@@ -1598,3 +1598,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Removed AI-style phrasing and em dashes; kept the title, code comment, structure and receipt line.
 - **Facts added:** Russia adopted the Gregorian calendar for civil purposes in 1918 while the Russian Church kept the Julian calendar (so Russian Christmas is January 7).; The Church of Greece adopted the Revised Julian calendar in 1924 for fixed feasts, so Greeks celebrate Christmas on December 25, while Easter is still computed by Julian rules.; The Chronography of 354 is the source that lists December 25 as the feast of Sol Invictus and as the date of Christmas.
 - **Flag for author:** Title says Russians and Greeks celebrate Easter on different days, but both churches compute Easter with the Julian rules and usually share an Easter Sunday. Title was left unchanged as required; the author may want to revise it. The body now states this plainly.; The heading is '### ' (level 3), not '## ' as the brief describes; it was kept exactly as in the original.; The Sol Invictus/Chronography of 354 link and the Annunciation theory are widely cited but scholars debate how established the December 25 feast was before Christmas; the author may want to check the exact wording.; Receipt line was extended to cite the Russian (1918) and Greek (1924) calendar reforms; the author should confirm the sources they want listed.
+
+## 2026-12-08 — S11. China's population is projected to roughly halve by 2100 (F162)
+
+*Tone: playful*
+
+- Corrected figures to the UN WPP 2024 medium variant: China 2100 about 633 million (was 770), Japan 2100 about 77 million (was 74), Japan 2024 about 124 million (was 125)
+- Rewrote openings and sentence rhythm; added dry asides on the dinner-table opener and India's lost crown
+- Replaced the 'not a forecast of collapse' reversal with a plain statement; removed em dashes and cliches
+- Kept heading, code comment, image line, structure and receipt line unchanged
+- **Facts added:** China's population peaked around 2021 at about 1.43 billion (UN WPP 2024); Japan's population peaked near 128 million in 2010 (UN WPP 2024); China's one-child policy ran from 1980 to 2015
+- **Facts removed:** Original China 2100 figure of about 770 million (not in WPP 2024 medium variant); Original Japan 2100 figure of about 74 million and 2024 figure of about 125 million (WPP 2024 gives about 77 million and about 124 million)
+- **Flag for author:** The original numbers did not match WPP 2024 medium variant; I replaced them with the UN figures. Please confirm you want the 2024 revision rather than an earlier one.; Africa's 2024 population of about 1.5 billion and 'roughly one in five' share were kept from the original; the 2100 figure (3.8 billion, over a third of humanity) was checked against UN data, but the 2024 figure was not separately verified.; The low-variant figure of about 406 million for China comes from UNdata (405.6 million).
