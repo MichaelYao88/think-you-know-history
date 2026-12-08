@@ -183,9 +183,11 @@ Ask around and someone will tell you that *hunky-dory* comes from Japanese *honc
 ## Hurricane is a Mayan word — or is it?
 <!-- code: F180 -->
 
-The word entered English from Spanish *huracán*, which came from the Taíno (pre-Columbian Caribbean people) *hurakán*, a storm deity. The Maya had a storm god, *Hunraqan*, and some writers link the two, but the linguistic trail points to the Taíno and the Caribbean. "Hurricane" is a Caribbean word with a Maya cousin, not a Maya loanword.
+Ask a pub quiz crowd where "hurricane" comes from and someone will confidently say Maya, probably while waving vaguely toward Mexico. Half right is the most irritating kind of right. English got the word from Spanish *huracán*, and the Spanish picked it up in the Caribbean after Columbus arrived in 1492. The Taíno, the pre-Columbian people of those islands, used *hurakán* for a storm deity, and that is where the trail starts.
 
-*Receipt: Oxford English Dictionary; Taíno hurakán; Maya Hunraqan.*
+The Maya had their own storm god, *Hunraqan* (Huracán in modern Spanish spelling), who appears in the Popol Vuh, the creation book of the K'iche' Maya of the Guatemalan highlands. The name looks a lot like the Taíno one, and some writers have connected the two. Still, the words came into Spanish and English through the Caribbean, not through Maya speakers. "Hurricane" is a Caribbean word with a Maya cousin, not a Maya loanword.
+
+*Receipt: Oxford English Dictionary; Taíno hurakán; Maya Hunraqan; Popol Vuh (Wikipedia entry, K'iche' mythology).*
 
 ## Rickshaw is short for a Japanese "person-power vehicle"
 <!-- code: F181 -->

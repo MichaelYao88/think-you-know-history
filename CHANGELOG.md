@@ -1323,3 +1323,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Added the war's dates and the rough country context, and noted where the word went after the war
 - **Facts added:** Philippine-American War ran 1899 to 1902, mostly fought in the countryside (Wikipedia; Environment & Society Portal); First U.S. dictionary listing of 'boondocks' dates to about 1909 (OED earliest evidence, Webster's New International Dictionary; Merriam-Webster)
 - **Flag for author:** The 1909 date is the OED's earliest dictionary evidence; Wordorigins.org cites an earlier-known printed use in a 1914 soldier's letter and an 1905 glossary entry in MacKinlay's Tagalog handbook. Author may want to confirm which framing to use.; 'Much of it in the countryside' is a paraphrase of guerrilla fighting in rural areas; not a precise statistic. Author may want to check wording.; Receipt line now cites Merriam-Webster, which I checked via search; no other sources were added.
+
+## 2026-12-08 — Hurricane is a Mayan word — or is it? (F180)
+
+*Tone: playful*
+
+- Opened with a pub-quiz scene and a wry line about being half right, replacing the flat definitional opener
+- Reworded the etymology chain into a clearer step-by-step trail: Taíno, then Spanish, then English
+- Added the Popol Vuh as the source of the Maya storm god and identified the K'iche' people of the highlands
+- Cut the em dashes from the body text and extended the receipt line to cite the Popol Vuh entry
+- **Facts added:** Spanish picked up the word in the Caribbean after Columbus arrived in 1492; The Maya storm god Hunraqan/Huracán appears in the Popol Vuh, the K'iche' Maya creation book from the Guatemalan highlands
+- **Flag for author:** Could not verify the first English recorded use of 'hurricane' (OED date) because the search tool was rate-limited, so no date was added; The original claim that the Taíno used hurakán for a storm deity was kept as written; I did not independently verify it, so the author should confirm it; The Popol Vuh/Huracán link comes from Wikipedia's K'iche' mythology listing; the author may want a scholarly source before the book goes to print
