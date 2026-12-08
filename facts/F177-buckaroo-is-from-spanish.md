@@ -5,10 +5,12 @@ chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 46
 tier: A
-theme: words
+theme: us-history
 tags:
+- us-history
 - words
-sources: Oxford English Dictionary; Spanish vaquero.
+sources: Oxford English Dictionary; Spanish vaquero; Green's Dictionary of Slang (Dewees,
+  1827); Merriam-Webster (folk etymology).
 ---
 
-*Buckaroo* is an English corruption of Spanish *vaquero*, a cowboy — from *vaca*, "cow." English speakers in the Southwest heard *vaquero* and turned it into *buckaroo*. The word is not native to the American West; it is Spanish with an English accent.
+Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were vaqueros, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*, and the *buck* in the modern spelling is folk etymology, a mix-up with the male deer. The word is not native to the American West. It is Spanish with an English accent and a borrowed deer.

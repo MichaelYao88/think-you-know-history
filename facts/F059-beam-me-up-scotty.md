@@ -8,9 +8,10 @@ tier: A
 theme: media
 tags:
 - media
-sources: Star Trek episode transcripts.
+sources: Star Trek episode transcripts; Gene Roddenberry, The Making of Star Trek
+  (1968); Wordorigins.org, "beam me up, Scotty."
 ---
 
-Not in that form. The closest variants in the original series are "Beam us up, Scotty" and "Scotty, beam me up." The exact phrase became a catchphrase through parody, fan culture, and repetition.
+Not in that exact form, at least not on screen. The closest the original series came were "Beam us up, Scotty" and "Scotty, beam me up." The full line took shape later, through parody and fan repetition, and it was in print by the mid-1970s. Nobody on the bridge ever said it, which hasn't stopped anyone else.
 
-The transporter was a production solution: it was cheaper to beam the crew down than to land a shuttle every week.
+The transporter was a budget fix. Gene Roddenberry admitted the show couldn't afford to land a starship on every alien world, so the crew got beamed down instead, which also got the story moving by page two. The sparkle was cheap too: a sprinkle of aluminum powder filmed against black, then faded in and out.

@@ -8,11 +8,12 @@ tier: A
 theme: ancient
 tags:
 - ancient
-sources: Lehner, Giza workers' village excavations; workers' cemetery.
+sources: Lehner, Giza workers' village excavations; workers' cemetery; Herodotus,
+  Histories 2.124.
 ---
 
-Excavations at Giza found a workers' village, bakeries, breweries, and a cemetery with evidence of medical care. The workers were fed, housed, and buried with respect. Some were buried near the pyramids they built.
+Excavations at Giza have turned up a workers' village with bakeries, breweries, and a cemetery showing signs of medical care. The crew was fed, housed, and buried with real respect. A few were laid to rest within sight of the pyramids they had built, a perk most modern contractors never offer.
 
-The workforce was large — estimates run to 20,000 or more — and the build took roughly twenty years. The diet was bread, beer, fish, and onions. There is evidence of treated injuries and healed bones, which means the state was keeping its workers alive.
+Estimates of the workforce vary, but most Egyptologists land somewhere between roughly 10,000 and 25,000 people, and the building took twenty years or so. Their menu leaned on bread, beer, fish, and onions, and the village middens hold plenty of cattle, sheep, and goat bones, so nobody was living on scraps. Treated injuries and healed bones suggest the state was keeping its workers in working order, which is hard to square with a disposable labour force.
 
-The "slaves" story goes back to Herodotus. The evidence points to a state that could organise tens of thousands of paid workers, feed them, and bury them.
+The slave story traces back to Herodotus, who wrote roughly 2,000 years after the pyramids went up. He described the king forcing all Egyptians into gangs of 100,000 men, each gang working three months at a stretch, a number few specialists think could have worked on one pyramid at once. The workers left their own signatures, too. Graffiti on the monuments names work gangs such as the "Friends of Khufu" and the "Drunkards of Menkaure," which sounds less like a chain gang and more like a works outing.

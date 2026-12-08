@@ -11,8 +11,10 @@ tags:
 sources: early colonial records.
 ---
 
-Tisquantum was kidnapped, taken to England, later captured and sold in Spain, escaped, and made his way back. He translated for the Pilgrims.
+In 1614 an English sea captain, Thomas Hunt, lured about 20 Patuxet men aboard his ship with promises of trade. Tisquantum, later known to the Pilgrims as Squanto, was one of them. Hunt sold them as slaves in Málaga, Spain.
 
-He was taken by English explorers in 1605 and again in 1614. The second time he was sold into slavery in Spain; he escaped to England, then returned to New England in 1619. By then, a epidemic had killed most of his people. He was one of the last Patuxet.
+Local friars reportedly ransomed some of the captives. Tisquantum learned English, made his way to England, and eventually got back across the Atlantic. When he returned in 1619, his village was empty. Disease, likely carried by earlier European visitors, had killed nearly everyone, and he was the last of the Patuxet.
 
-The helpful native was a survivor of the slave trade.
+He went to live with the Pokanoket. When the Mayflower colonists arrived in 1620, his English made him indispensable. In 1621 he interpreted the first meetings between the Pilgrims and the Pokanoket leader Massasoit, which led to a peace treaty. He spent about 20 months with the colony, showing settlers how to plant corn with fish as fertilizer.
+
+He died in 1622 of a fever caught while guiding a trading voyage. Governor William Bradford stayed with him until the end.

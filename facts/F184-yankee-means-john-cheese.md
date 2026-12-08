@@ -8,7 +8,10 @@ tier: A
 theme: words
 tags:
 - words
-sources: Oxford English Dictionary; Dutch Janke and Jan Kees.
+sources: Oxford English Dictionary; Online Etymology Dictionary; American Heritage
+  Dictionary; Wordorigins.org (James Wolfe letter, 19 June 1758).
 ---
 
-One popular theory says *Yankee* comes from "John Cheese" — a Dutch insult for English settlers, *Jan Kees* (John Cheese). It is a popular story, but there are other explanations. The more accepted ones trace *Yankee* to Dutch *Janke* ("Little Jan") or *Jan Kees*, a nickname for Dutch colonists that English speakers applied to New Englanders; another derives it from a Native American pronunciation of "English." The "cheese" part is folk etymology, not settled fact.
+Ask around and someone will tell you *Yankee* began as "John Cheese," a Dutch jab at English settlers (*Jan Kees*). It's a fine story, but it isn't the most popular explanation. That honor goes to *Janke* ("Little Jan"), a Dutch diminutive of the common name Jan. The word turns up in print in 1683, when Dutch settlers in New York used it to needle English colonists in Connecticut. A less likely theory credits a Native American mangling of "English," though no matching form has turned up in the records.
+
+The word got its big break in 1758, when British General James Wolfe wrote that he could spare "two companies of Yankees." He meant it as an insult. American colonists took it anyway, and after the fighting at Lexington and Concord in 1775 they wore it with pride. The "cheese" part is folk etymology, the kind of story too good to check.

@@ -10,17 +10,18 @@ tags:
 - empire
 - war
 sources: CIA declassified history; PBSuccess files; Nick Cullather, Secret History;
-  UN truth commission, 1999; United Fruit annual reports.
+  UN truth commission, 1999; United Fruit annual reports; Wikipedia articles "Guatemalan
+  Revolution" and "Guatemalan Civil War".
 ---
 
-The CIA overthrew elected president Jacobo Árbenz after his land reform took unused land from the United Fruit Company. The operation was code-named PBSuccess.
+In 1954 the CIA helped overthrow Jacobo Árbenz, Guatemala's elected president, after his land reform took idle land from the United Fruit Company. The operation was code-named PBSuccess.
 
-Árbenz's Decree 900 in 1952 expropriated unused land and distributed it to peasants. United Fruit lost about 400,000 acres; the compensation was based on the company's own tax valuation, which it had undervalued. The company lobbied Washington. The Eisenhower administration saw a Soviet foothold.
+Árbenz's Decree 900, passed in June 1952, expropriated uncultivated land on large estates and handed it to landless peasants. United Fruit lost more than 400,000 acres. The compensation was pegged to the value the company had declared for tax purposes, a figure the company had itself kept low. The firm then lobbied hard in Washington, where the Eisenhower administration saw a Soviet foothold in Central America.
 
-United Fruit was not a small player. By 1950 its annual profits were about $65 million — roughly twice the revenue of the Guatemalan government — and it was the largest landowner in the country. Its record included the 1928 Banana Massacre in Colombia, where the army killed hundreds of striking workers after the company called in the state.
+United Fruit was no small player. By 1950 its annual profits reached about $65 million, roughly twice the revenue of the Guatemalan government, and it was the country's largest landowner. Its record also included the 1928 Banana Massacre in Colombia, when the army fired on striking banana workers after the company asked the government to step in. Estimates of the dead vary widely.
 
-The CIA spent a few million dollars, trained a small exile force under Castillo Armas, ran a radio propaganda campaign, and bombed the capital. Árbenz resigned in June 1954. Castillo Armas took power, reversed the land reform, and the country slid into a civil war that killed about 200,000 people.
+The CIA's initial budget was about $2.7 million, with later estimates of the total between $5 and $7 million. It trained a small exile force under Carlos Castillo Armas, ran a radio campaign called "The Voice of Liberation," and bombed Guatemala City. Árbenz resigned in late June 1954. Castillo Armas reversed the land reform and returned the seized land to United Fruit and the big landowners. Six years later, in 1960, the country slid into a civil war that lasted until 1996 and killed or disappeared an estimated 40,000 to 200,000 people.
 
-The war pitted the military and paramilitary groups against leftist guerrillas and, often, Mayan villages. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. A UN truth commission found that the state committed acts of genocide against the Maya. In 1999, President Bill Clinton said US support for the Guatemalan military had been "wrong."
+The war pitted the army and its paramilitary allies against leftist guerrillas and, too often, against Maya villages that had no part in the fighting. The worst violence came in the late 1970s and early 1980s, when the army burned villages and massacred civilians. The UN-backed truth commission later found that state forces were responsible for the great majority of abuses and that the state had committed acts of genocide against the Maya. In 1999, during a visit to Guatemala, President Bill Clinton said US support for the Guatemalan military had been "wrong."
 
-The coup was the first chapter, not the last. The banana company was a foreign policy actor.
+The coup began a much longer story. The banana company had been a foreign policy player in its own right.

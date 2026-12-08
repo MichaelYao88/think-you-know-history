@@ -8,18 +8,20 @@ tier: A
 theme: belief
 tags:
 - belief
+- words
 sources: Revelation scholarship; Francisco Ribera, 1585; John Nelson Darby, dispensational
-  writings, 1830s; Scofield Reference Bible, 1909.
+  writings, 1830s; Scofield Reference Bible, 1909; Wikipedia entries for Francisco
+  Ribera de Villacastín and John Nelson Darby.
 ---
 
-Most of the New Testament expects the end soon, but Revelation is not a coded timetable for our own headlines. It is a first-century text aimed at Rome.
+Plenty of people treat Revelation as a secret timetable for next week's headlines. It was written for a much earlier crowd, and its target was Rome.
 
-John wrote it near the end of the first century, probably from Patmos, to communities under pressure from the empire. Apocalyptic literature was a genre: visions, beasts, and numbers standing in for political powers. "Babylon" meant Rome; the seven hills are Rome's; 666 is probably Nero. The point was to tell persecuted Christians that the empire which seemed eternal would fall. John was not writing a timetable for the twenty-first century; he was chronicling what was already happening to the churches of his time, in the symbolic language of apocalyptic storytelling.
+John wrote it near the end of the first century, probably from the island of Patmos, to churches living under imperial pressure. Apocalyptic writing was its own genre, stuffed with visions, monsters and numbers that stood in for political powers. "Babylon" meant Rome. The seven hills were Rome's. Most scholars think the 666 points to Nero, whose name adds up to that number in Hebrew letters. The message to persecuted Christians was simple: the empire that looked eternal would not last. John was not forecasting the twenty-first century. He was describing his own, in a code his readers could crack.
 
-For most of Christian history, readers applied it to their own world — usually to the papacy. The Reformers were sure the beast was Rome's church. That reading made Revelation a weapon in the Reformation.
+For most of Christian history, readers applied the book to their own world, and the usual candidate for the beast was the papacy. The Reformers were certain the beast was the Roman church. Revelation has always been a handy fill-in-the-blank. Whoever you didn't like got to be the beast, and the Reformation made that a very popular game.
 
-The future-forecast version came later. In 1585 the Jesuit Francisco Ribera, working for the Counter-Reformation, argued that most of Revelation described a still-future Antichrist. That took the pope out of the text. His reading stayed marginal for centuries.
+The future-forecast version came from an unlikely source. In 1585 the Spanish Jesuit Francisco Ribera, writing in the Counter-Reformation, began a commentary of roughly 500 pages. He argued that most of Revelation described a still-future Antichrist, a single villain who would show up in the last three and a half years before the end. The opening chapters, he conceded, were about ancient Rome. Ribera had taken the pope out of the picture, which was the whole point. His reading stayed on the fringe for centuries.
 
-Then, around 1830, John Nelson Darby — an Anglo-Irish clergyman and a founder of the Plymouth Brethren (a strict evangelical Protestant movement) — built it into a system: dispensations, a secret rapture, a future seven-year tribulation, a literal millennium (Christ's thousand-year reign). Darby's dispensationalism turned Revelation into a timeline.
+Then, around 1830, John Nelson Darby took the future reading and built a system around it. Darby was an Anglo-Irish clergyman born in London in 1800. He had been a Church of Ireland curate until he left, persuaded that the very idea of a set-apart clergy was a sin against the Holy Spirit. In 1827 and 1828 he was part of a small group of Dublin believers who met to break bread together, and that circle grew into the Plymouth Brethren, a strict evangelical movement. Darby then assembled the full machinery: dispensations (eras God runs by different rules), a secret rapture, a seven-year tribulation, and a literal millennium, Christ's thousand-year reign. Dispensationalism turned Revelation into a timeline, and it is why he is still called the father of modern dispensationalism.
 
-It crossed the Atlantic and became American evangelical common sense — through the Scofield Reference Bible (1909), Moody Bible Institute, Dallas Theological Seminary, Hal Lindsey's *The Late Great Planet Earth* (1970), and the *Left Behind* novels. The "Antichrist is alive now" genre is a nineteenth-century import, not the original reading.
+The idea crossed the Atlantic and became ordinary American evangelical thinking. The route ran through the Scofield Reference Bible (1909), Moody Bible Institute, Dallas Theological Seminary, Hal Lindsey's *The Late Great Planet Earth* (1970), and the *Left Behind* novels. The "Antichrist is alive now" genre is a nineteenth-century import. John would not recognize it.

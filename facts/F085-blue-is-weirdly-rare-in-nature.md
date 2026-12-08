@@ -8,13 +8,14 @@ tier: A
 theme: system
 tags:
 - system
-sources: structural-color research; PLOS ONE, 2016 (obrina olivewing).
+sources: structural-color research; PLOS ONE, 2016 (obrina olivewing); Nippon.com,
+  "'Blue' for Go? Exploring Japanese Colors" (2017).
 ---
 
-True blue pigment is rare in living things. Most blue in nature is not pigment at all — it is structure. The blue morpho butterfly, the blue jay, and blue eyes get their color from the way light interferes with microscopic structures, not from a blue chemical.
+Go looking for blue in the wild and you will come up short. Most of the blue you see in nature is not paint. The blue morpho butterfly, the blue jay and your own blue eyes all get their color from microscopic structures that bounce light around until only the blue bits are left, with no blue chemical anywhere in sight.
 
-Why? Blue light is high-energy and short-wavelength. A pigment that absorbs red and yellow and reflects blue is chemically unusual. Structural color is easier: stacks of layers, ridges, or crystals can cancel out other wavelengths and leave blue.
+Why bother with structure? Blue light is high-energy and short-wavelength, and a pigment that soaks up red and yellow while throwing back blue is awkward for chemistry to build. Structure is the cheaper trick. Stack a few thin layers or carve some ridges, and the unwanted wavelengths cancel out, leaving blue behind.
 
-In 2016, researchers found the first known true blue pigment in an animal, in the obrina olivewing butterfly. Most blue is still an optical trick.
+Then came 2016, when researchers reported the first known true blue pigment in an animal, found in the obrina olivewing butterfly. So the rule still mostly holds: blue in nature is an optical trick, with a rare chemical exception or two.
 
-Blue is also often the last basic colour a language names. The *Odyssey* never uses an ordinary colour word for blue; the sea is "wine-dark." Ancient Greek had no basic term for it. Japanese uses *ao* (青) for both blue and green — traffic lights are *ao*, and so are unripe apples — while *midori* (緑) is the newer, narrower word for green. Languages tend to add colour terms in a rough order, and blue comes late.
+Blue is also often the last basic color a language gets around to naming. Homer's sea is "wine-dark" rather than blue, and scholars have long pointed out that ancient Greek lacked a basic word for it. Japanese took a different route. *Ao* (青) covers blue and green alike, so traffic lights are *ao* and so are unripe apples, while *midori* (緑) is the newer, narrower word for green. Japan's first electric traffic light went up in Hibiya, Tokyo, in 1930, and the public insisted on calling the go signal *ao* anyway. The name stuck, and it was written into law in 1947. Languages tend to add color words in a rough order, and blue usually shows up late in the line.

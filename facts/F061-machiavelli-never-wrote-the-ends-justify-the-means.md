@@ -8,11 +8,12 @@ tier: A
 theme: words
 tags:
 - words
-sources: Machiavelli, The Prince and The Discourses; concordances.
+sources: Machiavelli, The Prince and The Discourses; concordances; Britannica, "Les
+  Provinciales."
 ---
 
-It is a paraphrase of his argument, not a quote. In *The Prince* (1513), he wrote that a prince sometimes has to act against conventional virtue — be cruel, break promises, use force — to preserve the state. He also wrote *The Discourses*, which praises republican government and the rule of law.
+The line is not in Machiavelli. It is a shorthand, and a blunt one, for an argument he did make. In *The Prince* (1513), he says a ruler will sometimes have to act against conventional virtue (be cruel, break a promise, use force) if that is what keeps the state standing. He wrote the book while out of a job and living on his farm outside Florence, after the Medici government had him arrested and tortured. It wasn't published until 1532, five years after he died. He also wrote *The Discourses*, a long and admiring look at republican government and the rule of law, which is hardly the work of a man who thought principles were optional.
 
-What he actually wrote in *The Prince* is more specific: a prince must learn "how not to be good," and must be willing to use force like a lion and fraud like a fox. He also warned that cruelty should be used once, for a reason, not repeatedly.
+The actual wording is odder and more fun than the slogan. A prince, he advises, must learn "how not to be good," and should be as ready to use the lion's force as the fox's fraud. He also argued that cruelty, if it has to happen, should be done all at once and for a reason, not dribbled out over the years.
 
-The slogan flattens the tension in his work. Machiavelli was not saying anything goes. He was saying that the people who hold power face choices that ordinary morality does not prepare them for.
+The English slogan came later. It was mostly used as a weapon in 19th-century arguments about Jesuit moral theology, where critics accused the order of excusing nearly anything. That makes it a poor summary of Machiavelli, who was not saying anything goes. His point was narrower and more unsettling: people who hold power face choices that ordinary morality never prepared them for.

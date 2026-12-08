@@ -8,9 +8,11 @@ tier: A
 theme: ancient
 tags:
 - ancient
-sources: fossil and genetic evidence for Homo sapiens; early Mesopotamian writing.
+sources: Richter et al., Nature (2017) and Hublin et al., Nature (2017) on Jebel Irhoud;
+  Metropolitan Museum of Art and CDLI records of early Uruk proto-cuneiform tablets;
+  fossil and genetic evidence for Homo sapiens.
 ---
 
-Modern humans emerged in Africa roughly 200,000 years ago; recent estimates push it closer to 300,000. Writing appears around 3200 BCE in Mesopotamia, so recorded history covers only the last 5,000 years or so — about 2% of the time our species has existed.
+Our species is older than most textbooks let on, and the part we've written down is comparatively a blink. The oldest Homo sapiens fossils so far, from Jebel Irhoud in Morocco, date to about 315,000 years ago, and the older guess of 200,000 years is now looking thin. Writing showed up in southern Mesopotamia around 3300 to 3200 BCE. Do the arithmetic and recorded history covers roughly the last 5,000 years, which is about 2 percent of the time our species has been around. The other 98 percent was a long, unsupervised stretch of hunting, wandering, building, and making things up.
 
-The other 98% is prehistory: people hunted, gathered, migrated, built monuments, and told stories without leaving written records. They left tools, bones, cave art, and DNA, but no names, dates, or documents. The first written records are mostly inventories and receipts, not histories. Recorded history is not the whole human story; it is a recent, partial transcript.
+Prehistoric people left no names, no dates, and no memos. What they left behind is stone tools, bones, cave paintings, and DNA, which amounts to a lot of physical evidence and no testimony. When writing finally arrived, it wasn't epic poetry or royal chronicles. The earliest tablets from Uruk, in what is now southern Iraq, are mostly bookkeeping: barley rations, beer, and who got how much. So recorded history is less a grand chronicle than a receipt book, and a partial one. It captures the paperwork of the past, which is handy to have, but a poor stand-in for the whole human story.

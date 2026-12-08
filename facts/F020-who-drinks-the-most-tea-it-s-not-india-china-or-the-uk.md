@@ -9,13 +9,13 @@ theme: ancient
 tags:
 - ancient
 sources: International Tea Committee; Turkish Ministry of Agriculture; BBC Türkçe;
-  Anadolu Agency.
+  Anadolu Agency; Turkish Tea Board (tb.org.tr) history page; Wikipedia, "Tea in Turkey".
 ---
 
-In Turkey, tea is offered everywhere — barbershops, tattoo parlors, nail salons, clothing stores, PC cafés, saunas, the mechanic. Refusing is possible. Refusing repeatedly is a statement.
+Walk into almost any Turkish business and someone will offer you tea. Barbershop, tattoo parlor, nail salon, clothing store, PC café, sauna, or the mechanic's waiting room: the glass arrives before you've decided whether you want one. You are allowed to say no. Say no often enough, though, and it starts to look like a personal statement.
 
-India and China drink more tea in total; the UK is the country most associated with tea. Per person, Turkey is first. The numbers: about 3.16 kilograms of tea per person per year, roughly four glasses a day, 96% of the population drinking tea daily, and around 245 million cups a day nationwide.
+India and China drink more tea in total, and the UK is the country most people picture with a teapot. Per head, Turkey wins easily. Each person gets through about 3.16 kilograms a year, roughly four glasses a day. About 96 percent of the population drinks tea daily, and the country goes through around 245 million cups a day.
 
-How did that happen? Coffee used to be the Ottoman drink. Istanbul's coffeehouses were famous from the sixteenth century, and coffee came through Yemen. After the empire fell, the coffee routes were disrupted, and the new Republic wanted to stop spending foreign currency on imports. So it built a domestic tea industry in Rize, on the wet Black Sea coast: Law 407 in 1924, a state tea company in 1947, import restrictions, and a long campaign to get people to drink the local leaf. By the 1950s, tea had overtaken coffee.
+Coffee was the Ottoman drink first. Istanbul's coffeehouses were famous from the sixteenth century, and the beans came through Yemen. When the empire collapsed, that supply chain broke, and the new Republic had no appetite for spending scarce foreign currency on imports it could grow at home. Its answer was a tea industry in Rize, on the rainy Black Sea coast. Plenty went wrong first. An Ottoman trial in Bursa, using seedlings from Japan in the late 1880s, failed because the local conditions were wrong. Law 407, passed in 1924, backed tea growing in Rize and Borçka, and the first tea factory in Rize opened in 1947. Import restrictions and a long campaign to make people drink the local leaf did the rest. By the 1950s, tea had overtaken coffee.
 
-The tea is served in a tulip-shaped glass, strong and dark, with sugar cubes on the side. The popular story that Atatürk (Turkey's founding president) personally ordered the nation to switch is not documented. What is documented is the agricultural policy and the economics.
+The tea arrives in a tulip-shaped glass, strong and dark, with sugar cubes on the side. The popular story that Atatürk, Turkey's founding president, personally ordered the nation to switch is not documented. The paperwork that does survive is about farm policy and money, which is less romantic and a good deal more likely to be true.

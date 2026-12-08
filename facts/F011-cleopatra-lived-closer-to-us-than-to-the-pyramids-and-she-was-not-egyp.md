@@ -8,14 +8,15 @@ tier: A
 theme: ancient
 tags:
 - ancient
-sources: standard chronology, 2560 BCE / 30 BCE / 2026 CE; Plutarch, Life of Antony;
-  Ptolemaic genealogy.
+sources: standard chronology, 2560 BCE / 30 BCE / 2026 CE; Roman chronology (Augustus,
+  27 BCE); Plutarch, Life of Antony 27; Ptolemaic genealogy; Diodorus Siculus (Alexandria
+  population); Great Pyramid height records (Egyptian Ministry of Tourism and Antiquities).
 ---
 
-The Great Pyramid was finished around 2560 BCE. Cleopatra died in 30 BCE.
+The Great Pyramid was finished around 2560 BCE. Cleopatra died in 30 BCE. Those dates feel like they belong to the same blurry ancient fog, but they are nowhere near each other.
 
-Do the subtraction. About 2,530 years separate the pyramid from Cleopatra. About 2,050 separate her from us. She is closer to the present than to the builders.
+Do the arithmetic. About 2,530 years separate the pyramid from Cleopatra, and about 2,050 separate her from us. To Cleopatra, the pyramid's builders were already a deeper past than she is to us. She is closer to the present than to the men who built it.
 
-By the time Cleopatra was born, the Great Pyramid was already older than the Roman Republic would ever be. There were tourist guides at Giza in her lifetime. People climbed it. Someone had already carved graffiti inside it.
+When Cleopatra was born, around 69 BCE, the Great Pyramid was already some 2,500 years old. It had held the record for the tallest human-made structure for roughly 3,800 years, a streak nothing at your office is likely to match. Rome was still a republic with about four centuries behind it. Cleopatra died three years before Augustus turned that republic into an empire. Sightseers were wandering around Giza in her lifetime, and someone had already scratched graffiti inside the pyramid. Some things never change.
 
-Alexandria, her capital, was one of the largest cities in the world — perhaps 300,000 people, a lighthouse, a library, and a harbour that connected the Mediterranean to the Nile. She spoke several languages. She was Macedonian Greek, a Ptolemy, and the first of her line to learn Egyptian. The last pharaoh was a Greek.
+Alexandria, her capital, was one of the biggest cities in the world. Diodorus put its free population at around 300,000, and it boasted a lighthouse, a famous library, and a harbour linking the Mediterranean to the Nile. Cleopatra was Macedonian Greek, a Ptolemy descended from one of Alexander's generals. She was the first of her line to bother learning Egyptian, which makes her sound either very diligent or very political, and probably both. She spoke several languages. So the last pharaoh was a Greek, and she was the one who took the trouble to learn the language.

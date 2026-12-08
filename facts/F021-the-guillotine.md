@@ -8,11 +8,12 @@ tier: A
 theme: ancient
 tags:
 - ancient
-sources: French Ministry of Justice; Reign of Terror records; abolition law, 1981.
+sources: French Ministry of Justice; Reign of Terror records; abolition law, 1981;
+  UPI archive, 9 July 1981.
 ---
 
-The device was designed in 1792, named after Dr. Joseph-Ignace Guillotin, who proposed a uniform, less painful method of execution. Before it, commoners were hanged, burned, or broken on the wheel (an execution that shattered the limbs); nobles got the sword. The guillotine was supposed to be equal-opportunity death.
+Before the guillotine, French commoners were hanged, burned, or broken on the wheel, a method that smashed the limbs of the condemned. Nobles were generally given the sword. In October 1789, the physician Joseph-Ignace Guillotin proposed to the National Assembly that every condemned person be beheaded by a simple mechanical device, so that the sentence would no longer depend on rank. He did not build the machine. It was designed by the physician Antoine Louis and built by the German piano maker Tobias Schmidt. The name stuck anyway. Guillotin, who opposed the death penalty, died in 1814 of natural causes.
 
-During the Reign of Terror (the 1793–94 mass-execution phase of the French Revolution), about 17,000 people were executed by guillotine. Some estimates go as high as 40,000. In Paris alone, more than 2,600. At the peak, the blade was falling dozens of times a day. Crowds came. Vendors sold programs with the names of the condemned.
+The first person executed by the machine was Nicolas Jacques Pelletier, a highwayman, on 25 April 1792, in Paris. During the Reign of Terror (the 1793–94 mass-execution phase of the French Revolution), about 17,000 people were executed by guillotine. Some estimates of total deaths go as high as 40,000. In Paris alone, more than 2,600 people were guillotined. At the peak, the blade fell dozens of times a day. Crowds gathered to watch, and vendors sold printed lists of the condemned.
 
-France kept using it. The last public execution was in 1939. The last use at all was in 1977. It was abolished in 1981, under Mitterrand (François Mitterrand, president 1981–95), when about 63% of the French public still supported the death penalty. Robert Badinter, the justice minister, led the abolition.
+France kept using the guillotine for decades. The last public execution was in 1939. The last execution of any kind was on 10 September 1977, when Hamida Djandoubi, convicted of torturing and killing a young woman, was guillotined in Marseille. The death penalty was abolished in October 1981 under President François Mitterrand (in office 1981–95), though about 63 percent of the public still supported it. Robert Badinter, the justice minister, led the abolition.

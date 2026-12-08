@@ -9,10 +9,11 @@ theme: us-history
 tags:
 - us-history
 sources: Alex Nowrasteh, "Criminal Immigrants in Texas in 2019," Cato Institute, 2021;
-  Texas Department of Public Safety data.
+  Texas Department of Public Safety data; Center for Immigration Studies, "Misuse
+  of Data Understates Illegal Immigrant Criminality," 2022.
 ---
 
-Texas is the only state that records criminal convictions by immigration status. A Cato Institute analysis of Texas Department of Public Safety data for 2019 found that legal immigrants had the lowest conviction rate, undocumented immigrants next, and native-born Americans the highest.
+Texas is the only state that keeps criminal convictions sorted by immigration status, which makes it the one place where the stereotype can be checked against court records. The Cato Institute did the checking with 2019 data from the Texas Department of Public Safety, obtained through a public records request. The result runs opposite to the barbecue-table version of the story. Legal immigrants had the lowest conviction rate, undocumented immigrants came next, and native-born Americans had the highest.
 
 | Group | Population (2019) | Convictions | Rate per 100,000 | vs. native-born |
 |---|---:|---:|---:|---:|
@@ -20,8 +21,8 @@ Texas is the only state that records criminal convictions by immigration status.
 | Legal immigrants | 3,077,883 | 15,692 | 510 | −57.2% |
 | Illegal immigrants | 1,871,115 | 14,010 | 749 | −37.1% |
 
-Illegal immigrants were 37.1 percent less likely to be convicted than native-born Americans; legal immigrants were 57.2 percent less likely. The pattern held for homicide too: 3.1 homicide convictions per 100,000 native-born, 2.2 for illegal immigrants, and 1.3 for legal immigrants.
+Undocumented immigrants were 37.1 percent less likely to be convicted than native-born Americans. Legal immigrants were 57.2 percent less likely. Homicide follows the same order: 3.1 convictions per 100,000 native-born residents, 2.2 for undocumented immigrants, and 1.3 for legal immigrants.
 
-Arrest rates point the same way, which undercuts the "immigrant privilege" argument — that immigrants are arrested more but convicted less. Police arrested 2,895.7 native-born residents per 100,000, 1,948.3 illegal immigrants, and 1,433.6 legal immigrants.
+Arrests point the same way. This takes some air out of the "immigrant privilege" theory, which holds that immigrants get arrested more but convicted less. Police arrested 2,895.7 native-born residents per 100,000, 1,948.3 undocumented immigrants, and 1,433.6 legal immigrants. The immigrants were not arrested more often. If anything, they were arrested less.
 
-The caveats matter. This measures convictions, not all crime, and convictions reflect policing and prosecution as well as offending. The population estimates for illegal and legal immigrants are modelled; Cato's "legal immigrant" category includes naturalised citizens and temporary visa holders. Cato is an advocacy-adjacent source. A robustness check using Texas Department of Criminal Justice data raised the illegal-immigrant rate to 756.4 per 100,000 — still below the native-born rate. The direction is consistent with peer-reviewed research.
+The numbers come with fine print. They measure convictions, not crime, and convictions reflect policing and prosecution as well as what people actually did. The population estimates for undocumented and legal immigrants are modelled, and Cato's "legal immigrant" group includes naturalized citizens and temporary visa holders. Cato is a libertarian think tank that favors looser immigration limits, so its work deserves a second look. The Center for Immigration Studies, which favors tighter limits, disputed the analysis in 2022, arguing that the undocumented population was undercounted and some convictions were left out. Cato's robustness check, using Texas Department of Criminal Justice data, raised the undocumented rate to 756.4 per 100,000. That is still below the native-born rate. Several peer-reviewed studies have reported similar patterns nationally.

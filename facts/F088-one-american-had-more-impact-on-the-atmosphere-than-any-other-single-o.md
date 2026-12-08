@@ -9,12 +9,16 @@ tier: A
 theme: system
 tags:
 - system
-sources: McNeill, Something New Under the Sun; US Patent records; UNEP leaded fuel
-  phase-out, 2021.
+sources: 'McNeill, Something New Under the Sun; US Patent records; UNEP leaded fuel
+  phase-out, 2021; Kovarik, "ETHYL: How a Classic Occupational Disease Became an International
+  Public Health Disaster," Int J Occup Environ Health, 2005; BBC, 50 Things That Made
+  the Modern Economy (Tim Harford), 2017.'
 ---
 
-Thomas Midgley Jr., an American engineer, discovered in 1921 that adding tetraethyllead to gasoline stopped engine knock. He also helped develop chlorofluorocarbons (CFCs) in 1930, which were used as refrigerants and propellants.
+In 1921, an American engineer named Thomas Midgley Jr. discovered that adding tetraethyllead to gasoline stopped engines from knocking, which made carmakers very happy. In 1930 he helped develop chlorofluorocarbons (CFCs), the refrigerants and propellants that kept fridges cold and spray cans spraying for decades.
 
-Lead in gasoline poisoned people for decades; leaded fuel was phased out worldwide, and Algeria, the last country to sell it, stopped in July 2021. CFCs damaged the ozone layer and were banned by the Montreal Protocol (the 1987 ozone treaty).
+Midgley was not much of a worrier about his own exposure. He spent part of 1923 in Florida recovering from lead poisoning, which he got on the job. Ethyl gasoline had already gone on sale in Dayton, Ohio, on February 1, 1923. In October 1924, with several workers at a Standard Oil plant in New Jersey dying of lead poisoning, Midgley faced a room of reporters, poured tetraethyllead over his hands, dried them on a handkerchief and said he would not mind doing it every day. It was a bold move for a man who had recently been on a rest cure from the stuff.
 
-The historian J. R. McNeill wrote that Midgley had "more impact on the atmosphere than any other single organism in Earth history."
+Leaded gasoline poisoned people for decades before the world finally phased it out. Algeria, the last country still selling it, stopped in July 2021. CFCs, meanwhile, were chewing through the ozone layer until the 1987 Montreal Protocol, the ozone treaty, largely banned them.
+
+The historian J. R. McNeill put the verdict in a single line: Midgley had "more impact on the atmosphere than any other single organism in Earth history."

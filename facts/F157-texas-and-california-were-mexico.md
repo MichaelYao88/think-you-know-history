@@ -8,16 +8,16 @@ tier: A
 theme: us-history
 tags:
 - us-history
-sources: Mexican abolition decree, 1829; Texas Revolution scholarship; Treaty of Guadalupe
-  Hidalgo, 1848.
+sources: Mexican abolition decree, 1829; Law of April 6, 1830 on US immigration; Texas
+  Revolution scholarship; Treaty of Guadalupe Hidalgo, 1848.
 ---
 
-Mexico abolished slavery in 1829. In the 1820s and 1830s, the Mexican government invited American settlers into Texas through empresario grants — cheap land, tax breaks, and a chance to farm. Stephen F. Austin brought the first large group in 1821.
+Mexico abolished slavery in 1829, which was not the news American settlers in Texas had come for. Mexico had spent the 1820s trying to fill its northern frontier, and it offered land on generous terms through empresario grants: cheap acreage, tax breaks, and the promise of a farm of your own. Stephen F. Austin led the first big group of colonists in 1821.
 
-The settlers came mostly from the US South, and many brought enslaved people, violating Mexican law. By 1836, Anglo settlers vastly outnumbered the Mexican-born population in Texas. Tensions over slavery, immigration, tariffs, and centralised rule led to the Texas Revolution.
+Most of those settlers came from the US South, and many brought enslaved people with them, in defiance of Mexican law. Mexico banned further American immigration in 1830, and the settlers mostly carried on regardless. By the mid-1830s Anglo-American settlers far outnumbered the Mexican-born population in Texas. Arguments over slavery, immigration, tariffs, and whether Mexico should be run from the capital or by the states eventually boiled over into the Texas Revolution.
 
-Texas won independence in 1836 and joined the US in 1845. The Mexican-American War followed. California and the Southwest were taken in the peace of 1848.
+Texas won its independence in 1836 and joined the United States in 1845. A border dispute followed, and then the Mexican-American War. The peace of 1848 handed California and most of the Southwest to the US.
 
-The Treaty of Guadalupe Hidalgo made the Mexicans living in the ceded territory US citizens — the border moved over them. That is why there are Mexican-American communities in Texas, California, Arizona, and New Mexico that predate the US border. The whites were the immigrants; the Mexicans were already there.
+The Treaty of Guadalupe Hidalgo, signed in February 1848, made the Mexicans living in the ceded land US citizens, unless they chose to move south of the new line within a year. The border did not move anyone. It moved over them. That is why Mexican-American communities in Texas, California, Arizona, and New Mexico predate the US border. The Anglo arrivals were the immigrants. The Mexican families were already there.
 
-Later migration added to those communities, but the oldest Mexican-American families in the Southwest did not cross a border. The border crossed them.
+Plenty of later arrivals came north across the line, but the oldest Mexican-American families in the Southwest never had to cross anything. The line crossed them.
