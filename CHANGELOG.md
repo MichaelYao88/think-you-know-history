@@ -908,3 +908,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Expanded the receipt line to cite the sources used for the added dates and quotes
 - **Facts added:** Earliest figurative use of 'literally' dates to 1769, Frances Brooke, The History of Emily Montague; Ambrose Bierce criticised the figurative use in Write It Right (1909); H.W. Fowler criticised it in Dictionary of Modern English Usage (1926)
 - **Flag for author:** Bierce and Fowler are paraphrased, not quoted; the 1909 and 1926 dates are from Slate and Mental Floss summaries of the books and were not checked against the original printings; Brooke's 1769 date is from the OED citation and Wordorigins/Mental Floss; the author may want to confirm against the OED entry for literally, adv.
+
+## 2026-12-08 — Hunky-dory comes from Japan (F178)
+
+*Tone: playful*
+
+- Rewrote the opening and body with a conversational storyteller voice and light wit, and removed the stiff hedging.
+- Corrected the earliest-use date from 1862 to 1866 (OED earliest evidence, The Galaxy, 1 Oct 1866).
+- Added the Dutch 'honk' home-base origin of 'hunky' and the reduplicated '-dory' explanation.
+- Added the point that 'honcho-dori' is closer to 'the street where the head honcho lives' than a street name, per Anatoly Liberman.
+- **Facts added:** OED earliest evidence for hunky-dory is 1866, in The Galaxy (George Wakeman, 'Live Metaphors').; 'Hunky' traced to Dutch 'honk' (home/goal in New York children's games).; Anatoly Liberman (University of Minnesota) questioned whether honcho-dori is a street name.
+- **Facts removed:** Claim that the first recorded use is from 1862 (not supported; OED evidence is 1866).
+- **Flag for author:** Original 1862 date conflicts with OED evidence (1866); changed to 1866. Author should confirm.; Sources found also mention a 1864 Civil War letter and 1864 political banner use; not added to keep the piece short, and could be used if the author wants an earlier date.; Sources disagree on whether a Yokohama street called Honcho-dori existed (Wordorigins says yes, Grammarphobia/Liberman doubt the name); article wording avoids asserting either way. Author may want to check.; The 'honcho-dori means main street' gloss from the original was kept as the popular claim; its accuracy is disputed by Liberman.
