@@ -5,15 +5,15 @@
 ### S1. Italians use less garlic per person than Americans
 <!-- code: F152 -->
 
-What we think of as Italian food is actually Southern Italian food — and often Italian-American food. The garlic-heavy cooking most Americans know came from the south of Italy, and it spread through Italian-American immigration. Northern Italy — the more populous half — uses relatively little garlic.
+Ask an American to picture Italian food and you will likely get a bowl of garlicky pasta. That picture is really southern Italian food, filtered through the Italian-American kitchens that carried it across the Atlantic. Northern cooking, which runs on butter, cream, rice and polenta, uses very little garlic by comparison.
 
-Per person, Americans use more garlic than Italians. By the numbers: Italy consumes roughly 0.8–0.9 kg of garlic per person per year (ISMEA and CBI estimates), while the US consumes about 1.3–1.4 kg (roughly 3 lbs). Estimates vary by source, but the direction is consistent. The American food supply puts garlic in sauces, dressings, and processed food, and Italian-American cooking uses more of it than the homeland does.
+So the reputation is backwards. Italians do not eat more garlic than the rest of us. According to ISMEA, the Italian agri-food market agency, Italy's per capita consumption came to about 0.75 to 0.82 kg a year in 2021 through 2023. USDA figures put the average American at roughly 2 pounds (about 0.9 kg) of garlic a year. The two sets of numbers are measured differently, so the gap is modest, but the direction holds. Americans find garlic in sauces, salad dressings and packaged food, and Italian-American cooking ended up using more of it than the homeland ever did.
 
-Northern cooking leans on butter, cream, rice, and polenta. Southern cooking leans on olive oil, tomatoes, and garlic. The immigrants who built Italian-American restaurants in New York and Chicago mostly came from the south, so their food became "Italian" in America.
+Geography helps explain the mismatch. The North is Italy's most populous macro-area, but it holds only about 47 percent of Italians (ISTAT, 2023), so it is not quite the majority. The people who opened Italian restaurants in New York and Chicago mostly came from the south, and their menus took on the flavors of home.
 
-The big wave came between 1880 and 1920, mostly from Sicily, Campania, and Calabria — the poorest, most garlic-forward regions.
+The big migration ran roughly from 1880 to 1920. Between 1880 and 1914, more than four million Italians arrived in the United States, and about four in five of them came from the south, mostly from Sicily, Campania and Calabria. Those were among the poorest parts of Italy, and their cooking leaned hard on garlic. Americans then adopted that cooking as "Italian" without ever tasting the other half of the country.
 
-*Receipt: Italian regional cookery; immigration history.*
+*Receipt: Italian regional cookery; ISMEA and USDA ERS per capita figures; ISTAT 2023 population; immigration history.*
 
 ### S2. "In God We Trust" is pretty recent
 <!-- code: F153 -->
