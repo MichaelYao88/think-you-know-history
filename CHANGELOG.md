@@ -36,3 +36,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Thomas Coryate saw Italians using a small fork at meals in 1608 and described it in Crudities (1611); friends nicknamed him Furcifer (Pitchfork); Four-tine design usually credited to Gennaro Spadaccini, chamberlain to Ferdinand IV of Naples, late 1700s; Forks went from two tines to three and then four over the 1600s and 1700s, with a curved profile for scooping soft food
 - **Facts removed:** Unsupported claim that the people who used forks most were the ones eating long noodles; Unqualified statement that the four-tine fork was the pasta fork's model and carried north by French and English diners
 - **Flag for author:** The Spadaccini credit comes from secondary sources (Treccani as cited by popular articles); the pasta link is a popular story, not a documented order. Author should confirm wording before publication; Ferdinand IV dates (reign 1759 to 1799) and the late-1700s attribution are from secondary sources; not independently checked against a primary source; Spaghetti as a mass food in nineteenth-century Naples is broadly supported by sources on Neapolitan pasta production, but the exact timeline is not verified; Receipt line: I did not verify the Treccani entry directly; it is cited via secondary sources only
+
+## 2026-12-08 — S22. Real men don't use forks (F192)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new sentence structure and a dry, teasing voice aimed at the 17th-century sneering rather than at any person
+- Recast the Coryat nickname as a joke from a single friend (Lawrence Whitaker), which is how the sources describe it
+- Dropped the em-dashes and the 'not a proper man' style reversals, and added a closing beat on the fork becoming standard
+- **Facts added:** Ben Jonson mocked forks in The Devil Is an Ass (1631), a napkin-saving joke; Furcifer was coined by friend Lawrence Whitaker, and Coryat's book was Crudities (1611); By about 1708 (a century after Coryat), a knife, fork and spoon set was standard in polite English society (Keith Thomas)
+- **Facts removed:** Claim that forks were called 'gay and Italian' in period slang (could not verify; removed)
+- **Flag for author:** The 'gay and Italian' slang line was unverified and removed; the author should check if they want it back with a source; The Keith Thomas attribution comes from a TLS review excerpt; the author should confirm the 'a century later' wording against the book; Byzantium origin and 'Middle Ages' dating were kept from the original; not re-verified
