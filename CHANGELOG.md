@@ -955,3 +955,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Peak year was 1911, with 50 new Confederate monuments dedicated (SPLC data), roughly the 50th anniversary of the war; Civil rights-era resurgence in the 1950s and 1960s (SPLC); UDC founded in 1894; Mildred Lewis Rutherford was historian general 1911 to 1916; she urged rejecting textbooks that said the South fought to keep its slaves
 - **Facts removed:** No substantive facts removed; the original's 1900s/1920s timing, Jim Crow framing and Lost Cause definition are all kept in rewritten form
 - **Flag for author:** The 1911 figure of 50 monuments is SPLC's count from its database, which excludes battlefield, cemetery and museum markers; the author may want to cite it as SPLC data rather than a total count.; The Rutherford textbook line paraphrases her instructions as reported by civilwarmonuments.org and secondary scholarship; the author may want to verify the wording against a primary source.; The UDC's estimated monument count (roughly 450 to 700) was found but not added because the sources vary; left out deliberately.; Article length is about 75 percent longer than the original, slightly above the 70 percent guideline but well under the double cap.
+
+## 2026-12-08 — Martin Luther King Jr. was not a national hero in his lifetime (F076)
+
+*Tone: playful*
+
+- Reopened the piece with a concrete image of the 1966 poll and explained the Gallup -5 to +5 scale
+- Rewrote the FBI and holiday paragraphs with dry asides and fewer dashes
+- Recast the 'safest King' section as a deadpan observation rather than a reversal
+- Restructured the holiday-campaign paragraph around Arizona and the 1990 vote
+- **Facts added:** Gallup's 1966 measure used a -5 to +5 scale; Arizona voters rejected the paid holiday in November 1990, and the NFL moved the 1993 Super Bowl from Tempe to Pasadena in 1991
+- **Flag for author:** Conyers 1968 bill date, the fifteen-year wait, and Reagan's earlier opposition were carried over from the draft and not separately re-checked; Receipt line adds LA Times, AP and ESPN coverage; the sources were found in search and are cited for the Arizona vote and Super Bowl move only
