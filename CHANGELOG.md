@@ -326,3 +326,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Herodotus wrote about 2,000 years after the pyramids were built (Lehner, PBS NOVA interview); Village middens contain cattle, sheep, and goat bones, indicating regular meat (Lehner excavation reports); Graffiti gang names such as 'Friends of Khufu' and 'Drunkards of Menkaure', recorded by George Reisner
 - **Facts removed:** Vague 'twenty thousand or more' workforce figure, replaced by the accepted range
 - **Flag for author:** Reisner graffiti gang names were confirmed only through a secondary source (subalternosblog summary); please verify the exact wording against Reisner or Lehner before publication; The Godley translation of Herodotus 2.124 does not use the word 'slaves'; the article still says the slave story 'traces back to Herodotus', which is a later interpretation of his account. Consider rewording if strict accuracy is needed; 'Fish and onions' in the diet and the 'medical care' cemetery evidence were kept from the original and were not independently verified in this pass; Figure range of roughly 10,000 to 25,000 combines BBC (Tyldesley, 20 to 25,000 total) and a secondary summary of Lehner's 10,000 to 20,000; confirm preferred figures with the author
+
+## 2026-12-08 — Woolly mammoths were still alive when the Great Pyramid was built (F010)
+
+*Tone: playful*
+
+- Rewrote the opening and reorganized the three body paragraphs around the pyramid timeline, adding a light joke about the mammoths and the pyramids
+- Replaced the 'dwarf' framing with a note that later research found the Wrangel mammoths only modestly smaller than mainland mammoths
+- Corrected the claim that humans reached the island before the mammoths died out; the sources put human arrival around 1600 BCE, after the herd may have been extinct
+- Removed the Indus Valley comparison and the 'few hundred at most' estimate, and gave the population range plainly
+- **Facts added:** Humans reached Wrangel Island around 1600 BCE (about 3,600 years ago); A 2024 study argues the mammoths may have died out centuries before humans arrived; Wrangel was cut off by rising seas roughly 10,000 to 12,000 years ago; Population estimated at roughly 300 to 1,000 animals
+- **Facts removed:** Claim that the mammoths probably died after humans reached the island (contradicted by the sources); Claim that the population was 'a few hundred at most'; Comparison to the Indus Valley cities taking shape
+- **Flag for author:** The article's 'true dwarf' framing conflicts with later research; the rewrite says 'modestly smaller' rather than 'dwarfs'. Please confirm the author wants this correction.; The 2024 study on the timing of extinction is cited from secondary sources only; I did not confirm its authors or journal, so the article does not name it.; The population range (300 to 1,000) and the 1,600 BCE human arrival date come from secondary summaries; verify against the primary papers before print.; The receipt line is unchanged; no new source was added.
