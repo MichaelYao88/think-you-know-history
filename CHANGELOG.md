@@ -385,3 +385,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Apollo 13 oxygen tank failure forced an abort; crew returned safely; Gene Cernan traced daughter's initials (TDC) in lunar dust before leaving on Apollo 17; Cernan died Jan 16, 2017, aged 82; Apollo peak workforce of more than 400,000 people (NASA and contractors); Apollo 18, 19 and 20 cancelled in 1970 budget cuts; Apollo cost $25.4 billion nominal; roughly $250 to $310 billion in today's dollars depending on inflation index
 - **Facts removed:** Claim that the public got bored (replaced with budget and trophy framing)
 - **Flag for author:** Apollo 18, 19 and 20 cancellation in 1970 was not confirmed by my search results; it is well known but the author should check the exact year and wording; Today's-dollar range ($250 to $310 billion) reflects different inflation indexes (Wikipedia/NASA-based $257B for 2020 dollars vs Planetary Society $309B for 2025 dollars); confirm the range is acceptable; Original text said 'the public got bored' and 'the supply chain was fragile'; the latter and 'hand-built' rockets were kept as in the draft but not separately verified
+
+## 2026-12-08 — Sparta ran on enslaved people — and trained to prevent a revolt (F050)
+
+*Tone: serious (Article covers enslavement, ritualised killing of enslaved people, and a massacre of helots (Thucydides 4.80); kept a plainspoken tone with no jokes.)*
+
+- Restructured all paragraphs and opening sentences while keeping heading, code line, four-block layout and receipt line
+- Replaced the flat claim that the krypteia was an annual institution with what Plutarch reports and what historians still dispute
+- Added the Thucydides episode (about 2,000 helots freed then killed, 424 BC) and the Plutarch-versus-Thucydides dating context
+- Explained the helots' origin in conquered Messenia and why Sparta's army functioned as a garrison
+- **Facts added:** Thucydides 4.80: about 2,000 helots selected for freedom in 424 BC were later killed, with no record of how; Plutarch wrote roughly five centuries after the events he describes; Helots came largely from peoples Sparta conquered in Messenia
+- **Facts removed:** Stated that the krypteia was an annual institution as settled fact (now attributed to Plutarch and flagged as disputed)
+- **Flag for author:** Scholars (e.g. Nafissi, 2015) argue the krypteia's helot killings and the annual declaration of war may be later constructions by Aristotle/Plutarch; the author should confirm the wording of the annual-practice claim; 'Roughly six or seven to one' population ratio is kept from the original; it is a widely cited estimate, not a census figure, and the author may want to add the range source; Messenian conquest dates (8th to 7th century BC) were not added because they were not checked
