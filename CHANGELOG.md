@@ -1462,3 +1462,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Updated the receipt to list the sources used for the new facts
 - **Facts added:** Rickshaws appeared in Tokyo around 1869, credited to Izumi Yosuke and two partners; First recorded English use of the word is 1879; Pulling a passenger by man was cheaper than keeping a horse
 - **Flag for author:** Websearch was rate-limited; I verified the facts by fetching the Wikipedia 'Rickshaw' page, which cites Merriam-Webster for 1879 and Seidensticker for 1869. Please check against the primary sources before publication.; The 1869 date and the Izumi Yosuke attribution are the 'most widely accepted' theory, not settled fact; other claimants exist (e.g. Jonathan Goble, Albert Tolman, James Birch). The text says 'usually credited' to hedge this.; The cost comparison (man cheaper than horse) comes from the same Wikipedia source and is general rather than a specific figure; confirm if you want a number.; Not verified against the OED directly; the receipt line still names the OED as the original source.
+
+## 2026-12-08 — Juggernaut comes from a Hindu god (F182)
+
+*Tone: playful*
+
+- Opened with a concrete hook about what people think juggernaut means instead of a definition-first sentence
+- Split the single paragraph into three, with varied sentence lengths and a dry closing line on the myth
+- Removed the parenthetical asides and the stiff 'British observers' framing wording
+- Kept the heading, code line, core claim (Hindu origin, chariot, British exaggeration of the wheel myth) and receipt line
+- **Facts added:** Chariot is rebuilt new each year, about 14 m (45 ft) tall, taking roughly two months to build; Odoric of Pordenone, a Franciscan friar, visited India in the late 1310s and described the chariots (account dated 1321)
+- **Facts removed:** Parenthetical glosses of Rath Yatra and the Jagannath temple location were folded into prose, not removed
+- **Flag for author:** Chariot height and build time are from the Jagannath Temple, Puri Wikipedia article; the author should confirm against a primary or scholarly source before print; Odoric's visit is given as 1316 to 1318 in that source, so 'late 1310s' is a rounding; check if a precise date is wanted; The earliest English usage date of 'juggernaut' was not verified (web search was rate-limited), so no date was added
