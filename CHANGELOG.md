@@ -527,3 +527,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Guillotin proposed the reform on 10 October 1789 in the National Assembly; the machine was designed by Antoine Louis and built by Tobias Schmidt; First execution by guillotine: Nicolas Jacques Pelletier, a highwayman, 25 April 1792, Paris; Last execution in France: Hamida Djandoubi, 10 September 1977, Marseille; abolition law dated October 1981
 - **Facts removed:** Removed the 'equal-opportunity death' phrase and the claim that the device was 'designed in 1792' (it was proposed in 1789 and first used in 1792)
 - **Flag for author:** Execution totals (about 17,000 guillotined; up to 40,000 total Terror deaths; more than 2,600 in Paris) were kept from the draft and not verified against a specific source; the 40,000 figure may include non-guillotine deaths, so the author should confirm the wording; The 63 percent public support figure for 1981 was kept from the draft and not verified; The 1939 last public execution date was kept from the draft and not verified in this check (commonly given as the Eugen Weidmann execution, June 1939); Vendors selling printed lists of the condemned was kept from the draft and not verified; Guillotin's death year (1814) and natural-causes detail were taken from general references and should be checked if the author wants a citation; Receipt line was extended with the UPI archive piece (9 July 1981), which was checked; the 1981 abolition law date (9 October 1981) was taken from the French legal sources found in search
+
+## 2026-12-08 — Woodstock wasn't in Woodstock (F022)
+
+*Tone: playful*
+
+- Rewrote the opening and reordered the story: the town refusals come first, then the farm, then the lineup and money.
+- Replaced the stock phrasing with a drier, more conversational voice and removed the dash-heavy sentences.
+- Corrected the attendance from 'half a million' to roughly 400,000 and the distance from 'about sixty miles' to roughly 50 miles.
+- Kept the heading, code line, structure and receipt, and added sources for the new facts.
+- **Facts added:** Woodstock town and neighbouring Wallkill both refused permission, forcing the move to Bethel.; The name was kept because the town had been an artists' colony linked to Bob Dylan.; The promoters kept the film and recording rights; the Wadleigh documentary repaid their losses.
+- **Facts removed:** 'Half a million' attendance figure (replaced with the reported roughly 400,000).; 'About sixty miles' distance (sources give about 50 miles).
+- **Flag for author:** Attendance: sources cite about 400,000 to 450,000 for the crowd; 'half a million' is a common popular figure. Author may want to confirm the wording.; Distance: sources (BBC, HISTORY.com) say about 50 miles; the original said 60. Confirm the figure you prefer.; Monday morning Hendrix performance and the 'feedback-drenched' description are widely documented but the description is interpretive; check it matches the author's voice.; Wadleigh documentary repaying promoters is per Britannica ('more than made their money back'); exact figures not added.
