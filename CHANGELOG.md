@@ -467,3 +467,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Panopoulos came to Canada from Greece in 1954, aged 20 (Canadian Encyclopedia, BBC).; Germany's rival claim: Toast Hawaii, a ham, pineapple and cheese open sandwich popular in the 1950s (Canadian Encyclopedia).; Iceland's president later admitted he had gone too far and had no power to ban pineapple on pizza (CBC Radio, 2018).
 - **Facts removed:** Dropped the 'within months' timing in favour of the sourced 'a couple of months later' (BBC).
 - **Flag for author:** Panopoulos's age at death is reported as 82 by the Canadian Encyclopedia and 83 by the BBC; not stated in the text.; Satellite Restaurant sale date conflicts (1976 in the Canadian Encyclopedia, 1980 in the BBC); not stated in the text.; Toast Hawaii rival claim is a disputed claim, presented as a claim; author may want to confirm wording.; The Iceland president's name is spelled several ways in sources; the text uses Guðni Jóhannesson, the common form.
+
+## 2026-12-08 — Orange Chicken is Hawaiian (F017)
+
+*Tone: playful*
+
+- Reopened with the 1987 invention and a clearer hook, instead of the flat opening sentence
+- Rewrote the recipe history as a narrative (bone-in to boneless, chiles dropped) with a wry note on fried chicken and nuggets
+- Replaced the unverified $7 billion sales figure with a sourced 90 to 110 million pounds a year range
+- Added sources to the receipt line for facts that were verified
+- **Facts added:** The chain's first store opened in 1983 in the Glendale Galleria, Glendale, California, four years before the Hawaii invention; Chenpi niurou (Chinese tangerine-peel beef) is the dish the tangerine idea draws on; Panda Express has said it sells roughly 90 to 110 million pounds of orange chicken a year (figures from different years)
+- **Facts removed:** Panda Express's "about $7 billion a year in US sales" figure, which I could not verify
+- **Flag for author:** The dried-chiles removal and the claim that American palates wanted sweet over heat are from the original draft; I could not verify them against sources, so the author should check.; The Hunan origin of the tangerine chicken is described by sources as the supposed origin (food writer Haiming Liu questions it); the author may want a hedge.; Sales figure: the company's own figures vary (90 million lbs in a 2019 profile, 110 million lbs in a 2023 Oregon State piece); the range is given, but check current figures.; The 1987 Hawaii invention and Kao's French training and Taiwan birth are confirmed by NBC, NPR and Panda's own FAQ.
