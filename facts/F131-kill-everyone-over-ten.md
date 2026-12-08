@@ -3,7 +3,7 @@ code: F131
 title: '"Kill everyone over ten"'
 chapter: Filler
 book: receipts
-order: 164
+order: 163
 tier: A
 theme: filler
 tags:

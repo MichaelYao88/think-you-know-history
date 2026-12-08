@@ -3,7 +3,7 @@ code: F116
 title: Leopold II ran the Congo as a private fief
 chapter: Filler
 book: receipts
-order: 158
+order: 157
 tier: A
 theme: filler
 tags:

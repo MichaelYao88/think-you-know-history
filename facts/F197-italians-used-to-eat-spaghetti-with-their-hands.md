@@ -3,7 +3,7 @@ code: F197
 title: Italians used to eat spaghetti with their hands
 chapter: Part Three — Spare Facts
 book: spare
-order: 187
+order: 186
 tier: A
 theme: food
 tags:

@@ -3,7 +3,7 @@ code: F189
 title: If America's wealth were $10, the bottom 50% would own 2 cents
 chapter: Part Three — Spare Facts
 book: spare
-order: 183
+order: 182
 tier: A
 theme: money
 tags:

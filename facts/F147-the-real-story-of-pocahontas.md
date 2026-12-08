@@ -3,7 +3,7 @@ code: F147
 title: The real story of Pocahontas
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 151
+order: 150
 tier: A
 theme: myths
 tags:

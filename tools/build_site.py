@@ -146,6 +146,7 @@ BOOK_ORDER = [
     "F155",
     "F156",
     "F157",
+    "F136",
     "F160",
     "F161",
     "F007",
@@ -161,8 +162,6 @@ BOOK_ORDER = [
     "F132",
     "F133",
     "F134",
-    "F136",
-    "F137",
     "F181",
     "F182",
     "F138",
@@ -546,6 +545,8 @@ REDIRECTS = {
     "F125-the-coup-led-to-a-civil-war-that-killed-about-200-000": "F124-guatemala-1954",
     "F128-nixon-make-the-economy-scream": "F127-chile-1973",
     "F135-eisenhower-thought-the-bomb-was-unnecessary": "F071-did-the-atomic-bombs-end-the-war",
+    "F136-grant-on-the-mexican-war": "F136-grant-and-lincoln-on-the-mexican-war",
+    "F137-lincoln-s-spot-resolutions": "F136-grant-and-lincoln-on-the-mexican-war",
 }
 
 NAV_SCRIPT = """

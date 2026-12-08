@@ -3,7 +3,7 @@ code: F144
 title: Freud's seduction theory
 chapter: Part IV — The Machinery of Denial
 book: receipts
-order: 148
+order: 147
 tier: A
 theme: belief
 tags:

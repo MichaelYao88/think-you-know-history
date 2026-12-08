@@ -140,35 +140,18 @@ Liberation and occupation can be the same experience.
 
 *Receipt: J. Robert Lilly, Taken by Force, 2007; Mary Louise Roberts, What Soldiers Do, 2013; France 24, 2019.*
 
-### R23. Grant on the Mexican War
+### R23. Grant and Lincoln on the Mexican War
 <!-- code: F136 -->
 
-Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation."
+Ulysses S. Grant, who fought in it, called the Mexican-American War "one of the most unjust ever waged by a stronger against a weaker nation." Abraham Lincoln, then a young congressman, attacked it from the floor of the House.
 
-Grant served under Zachary Taylor in the battles of Palo Alto and Resaca de la Palma, and later under Winfield Scott in the march to Mexico City. He saw the war from the inside, and his memoirs are specific about what turned him against it.
+Grant served under Zachary Taylor at Palo Alto and Resaca de la Palma, and later under Winfield Scott in the march to Mexico City. He was "bitterly opposed" to the annexation of Texas. He called the war "one of conquest, in the interest of an institution" — slavery — and later wrote that "the Southern rebellion was largely the outgrowth of the Mexican war." He saw it as a training ground for the Civil War and a land grab for slave territory.
 
-He wrote that he was "bitterly opposed" to the annexation of Texas and that he regarded the war as "one of the most unjust ever waged by a stronger against a weaker nation." He wrote that it was "one of conquest, in the interest of an institution" — slavery — and later wrote that "the Southern rebellion was largely the outgrowth of the Mexican war." He saw the war as a training ground for the Civil War and a land grab designed to extend slave territory.
-
-Grant's indictment was not abstract. He had fought in the battles, marched through Mexican towns, and seen the war up close. His conclusion was that the United States had provoked a weak neighbour and taken its land to expand slavery.
-
-The general who won it condemned it.
-
-The US won every major battle and took half of Mexico. Grant's memoirs are one of the most quoted indictments of the war by a participant.
-
-The general who won it condemned it.
-
-*Receipt: Grant, Personal Memoirs.*
-
-### R24. Lincoln's "Spot Resolutions"
-<!-- code: F137 -->
-
-In 1847, a young congressman named Abraham Lincoln challenged President Polk to name the exact "spot" where American blood had been shed on American soil. The nickname was "Spotty Lincoln."
-
-Polk had claimed that Mexico attacked US troops on US soil. Lincoln's resolutions demanded the evidence. The spot was disputed — the US had moved troops into contested territory. Lincoln's opposition to the war cost him politically at the time.
+Lincoln's challenge was procedural and pointed. In 1847 he introduced the "Spot Resolutions," demanding that President Polk name the exact spot where American blood had been shed on American soil. Polk had claimed Mexico attacked US troops on US soil; the US had moved troops into contested territory. The nickname was "Spotty Lincoln," and his opposition cost him politically at the time.
 
 The question was about geography, but the answer was about slavery.
 
-*Receipt: Congressional Globe, 1847.*
+*Receipt: Grant, Personal Memoirs; Congressional Globe, 1847.*
 
 ## Part IV — The Machinery of Denial
 

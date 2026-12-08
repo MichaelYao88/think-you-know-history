@@ -3,7 +3,7 @@ code: F198
 title: Why does the fork have four tines? Not three or five?
 chapter: Part Three — Spare Facts
 book: spare
-order: 188
+order: 187
 tier: A
 theme: words
 tags:

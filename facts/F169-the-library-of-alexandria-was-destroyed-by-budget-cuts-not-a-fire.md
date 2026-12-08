@@ -3,7 +3,7 @@ code: F169
 title: The Library of Alexandria was destroyed by budget cuts, not a fire
 chapter: Part One B — Stocking Extras
 book: extras
-order: 189
+order: 188
 tier: A
 theme: ancient
 tags:

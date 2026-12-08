@@ -3,7 +3,7 @@ code: F172
 title: Pearl Harbor compressed and invented its timeline
 chapter: Filler
 book: extras
-order: 192
+order: 191
 tier: A
 theme: filler
 tags:
