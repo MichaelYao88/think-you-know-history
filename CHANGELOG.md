@@ -1621,3 +1621,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code line, paragraph layout and the receipt line, extending the receipt with the two Wikipedia entries used.
 - **Facts added:** Ribera's commentary ran to roughly 500 pages (Wikipedia, Francisco Ribera de Villacastin).; Darby was born in Westminster, London, in 1800 and had been a Church of Ireland curate before leaving (Wikipedia, John Nelson Darby).; The Plymouth Brethren grew out of a Dublin group meeting to break bread together in 1827 and 1828 (Wikipedia, John Nelson Darby).
 - **Flag for author:** Web search was unavailable (HTTP 429). Facts were checked against Wikipedia pages only, so the author should confirm them against a scholarly source.; Darby's exact date of leaving the Church of Ireland is uncertain (around 1831 per Wikipedia), so the article avoids giving a date for it.; The 666 = Nero Caesar identification is the scholarly majority view but is not certain; the text says 'most scholars think'.; Ribera's 1585 start date is from the source; the publication date (around 1590) was not stated in the article and was not added.
+
+## 2026-12-08 — Fortune cookies aren't Chinese or even Chinese-American (F015)
+
+*Tone: playful*
+
+- Rewrote all paragraphs with a conversational, wry voice and a concrete closing image of the cookie as a Japanese cracker with a Chinese restaurant address
+- Removed the 'not X but Y' opener and restructured the article into a clearer story: Japanese origin, internment-era shift, China's rejection
+- Kept the heading, code comment, and receipt line, adding only the sources used for the new facts
+- Presented the Hagiwara 1910-1914 date and credit as disputed, stated as history rather than commentary
+- **Facts added:** Tsujiura senbei, a folded savory cracker with a fortune, was sold near Kyoto by the 1870s (Jennifer 8. Lee; Smithsonian); Japanese Americans' internment in 1942 closed many Japanese bakeries, and Chinese American manufacturers filled the gap (Smithsonian); Wonton Food tried selling fortune cookies in China in the early 1990s and quit; 'too American' quote attributed to a company VP (Snopes; Time)
+- **Facts removed:** None removed; the original 'too American' claim was kept and attributed to the company
+- **Flag for author:** Hagiwara's 1910-1914 date and his role as first to popularise the cookie are contested (Benkyodo, several Los Angeles bakeries claim similar origins); the text presents this as disputed; The 'Golden Gate Park records' receipt source was in the original and was not verified by me; author should confirm; Time (2017) reports Chinese diners eating the fortunes; this is a single report and the author may want to confirm it; The 1870s Kyoto date rests on Jennifer 8. Lee's account and an 1878 illustrated storybook; treat as reported rather than firmly dated
