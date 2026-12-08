@@ -3,7 +3,7 @@ code: F015
 title: Fortune cookies aren't Chinese or even Chinese-American
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 17
+order: 19
 tier: A
 theme: food
 tags:

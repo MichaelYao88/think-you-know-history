@@ -3,7 +3,7 @@ code: F153
 title: '"In God We Trust" is pretty recent'
 chapter: Filler
 book: spare
-order: 163
+order: 165
 tier: A
 theme: filler
 tags:

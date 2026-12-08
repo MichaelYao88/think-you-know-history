@@ -3,7 +3,7 @@ code: F090
 title: Is the US really the serial killer capital of the world?
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 103
+order: 105
 tier: A
 theme: crime
 tags:

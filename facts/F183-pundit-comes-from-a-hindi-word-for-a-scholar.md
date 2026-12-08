@@ -3,7 +3,7 @@ code: F183
 title: Pundit comes from a Hindi word for a scholar
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 48
+order: 50
 tier: A
 theme: words
 tags:

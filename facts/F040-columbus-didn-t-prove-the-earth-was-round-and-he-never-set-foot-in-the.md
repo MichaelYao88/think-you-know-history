@@ -4,7 +4,7 @@ title: Columbus didn't prove the Earth was round — and he never set foot in th
   States
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 51
+order: 53
 tier: A
 theme: myths
 tags:

@@ -3,7 +3,7 @@ code: F163
 title: The Book of Revelation wasn't a prediction about the future... until 1830
 chapter: Part Three — Spare Facts
 book: spare
-order: 173
+order: 175
 tier: A
 theme: belief
 tags:

@@ -3,7 +3,7 @@ code: F166
 title: There is no "original" Bible
 chapter: Filler
 book: spare
-order: 176
+order: 178
 tier: A
 theme: filler
 tags:

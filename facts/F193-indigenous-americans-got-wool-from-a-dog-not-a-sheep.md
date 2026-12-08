@@ -3,7 +3,7 @@ code: F193
 title: Indigenous Americans got wool from a dog, not a sheep
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 68
+order: 70
 tier: A
 theme: ancient
 tags:

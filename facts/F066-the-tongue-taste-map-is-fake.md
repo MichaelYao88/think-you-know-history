@@ -3,7 +3,7 @@ code: F066
 title: The tongue taste map is fake
 chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
-order: 79
+order: 81
 tier: A
 theme: body
 tags:

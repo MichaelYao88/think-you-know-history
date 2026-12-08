@@ -3,7 +3,7 @@ code: F068
 title: Humans have more than five senses
 chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
-order: 81
+order: 83
 tier: A
 theme: body
 tags:

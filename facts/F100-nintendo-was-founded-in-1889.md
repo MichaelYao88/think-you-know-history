@@ -3,7 +3,7 @@ code: F100
 title: Nintendo was founded in 1889
 chapter: Filler, for When You Need It
 book: stocking
-order: 113
+order: 115
 tier: A
 theme: filler
 tags:

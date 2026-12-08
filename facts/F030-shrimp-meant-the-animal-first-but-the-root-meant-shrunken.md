@@ -3,7 +3,7 @@ code: F030
 title: '"Shrimp" meant the animal first — but the root meant "shrunken"'
 chapter: Filler
 book: stocking
-order: 32
+order: 34
 tier: A
 theme: filler
 tags:

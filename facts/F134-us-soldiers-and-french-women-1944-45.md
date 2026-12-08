@@ -3,7 +3,7 @@ code: F134
 title: US soldiers and French women, 1944–45
 chapter: Part III — War and What It Leaves
 book: receipts
-order: 136
+order: 138
 tier: A
 theme: war
 tags:

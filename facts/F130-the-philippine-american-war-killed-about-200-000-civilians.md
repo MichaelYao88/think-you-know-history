@@ -3,7 +3,7 @@ code: F130
 title: The Philippine-American War killed about 200,000 civilians
 chapter: Filler
 book: receipts
-order: 160
+order: 162
 tier: A
 theme: filler
 tags:

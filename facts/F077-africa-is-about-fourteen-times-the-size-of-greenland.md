@@ -3,7 +3,7 @@ code: F077
 title: Africa is about fourteen times the size of Greenland
 chapter: Filler
 book: stocking
-order: 90
+order: 92
 tier: A
 theme: filler
 tags:

@@ -3,7 +3,7 @@ code: F045
 title: Vikings never wore horned helmets
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 57
+order: 59
 tier: A
 theme: myths
 tags:

@@ -3,7 +3,7 @@ code: F034
 title: '"Pineapple" first meant "pine cone"'
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 36
+order: 38
 tier: A
 theme: words
 tags:

@@ -3,7 +3,7 @@ code: F025
 title: The sandwich is named after a gambler
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 27
+order: 29
 tier: A
 theme: food
 tags:

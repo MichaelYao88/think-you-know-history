@@ -3,7 +3,7 @@ code: F106
 title: Andrew Carnegie gave away about ninety percent of his fortune
 chapter: Filler, for When You Need It
 book: stocking
-order: 119
+order: 121
 tier: A
 theme: filler
 tags:

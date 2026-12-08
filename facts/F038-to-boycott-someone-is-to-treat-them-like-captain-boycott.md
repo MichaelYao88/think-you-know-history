@@ -3,7 +3,7 @@ code: F038
 title: To boycott someone is to treat them like Captain Boycott
 chapter: Chapter 1b — Words Are Weird
 book: stocking
-order: 40
+order: 42
 tier: A
 theme: words
 tags:

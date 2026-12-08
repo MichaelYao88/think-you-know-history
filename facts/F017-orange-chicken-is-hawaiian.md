@@ -3,7 +3,7 @@ code: F017
 title: Orange Chicken is Hawaiian
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 19
+order: 21
 tier: A
 theme: food
 tags:

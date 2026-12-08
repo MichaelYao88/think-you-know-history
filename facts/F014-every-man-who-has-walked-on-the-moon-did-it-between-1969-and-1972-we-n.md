@@ -4,7 +4,7 @@ title: Every man who has walked on the Moon did it between 1969 and 1972. We nev
   went back.
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 16
+order: 18
 tier: A
 theme: ancient
 tags:

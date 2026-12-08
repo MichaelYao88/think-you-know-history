@@ -3,7 +3,7 @@ code: F094
 title: There is an 18-mile wire around Manhattan for one Jewish reason.
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 107
+order: 109
 tier: A
 theme: system
 tags:

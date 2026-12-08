@@ -3,7 +3,7 @@ code: F086
 title: Wombats produce cube-shaped droppings
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 99
+order: 101
 tier: A
 theme: system
 tags:

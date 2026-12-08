@@ -3,7 +3,7 @@ code: F013
 title: Tenochtitlan was cleaner and better planned than most European cities
 chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
-order: 15
+order: 17
 tier: A
 theme: ancient
 tags:
