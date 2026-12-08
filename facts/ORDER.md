@@ -162,7 +162,7 @@
 160. F160 — Immigrants commit far less crimes than citizens in Texas
 161. F161 — Immigrants commit less crime than native-born people — in most rich countries
 162. F162 — China's population is projected to roughly halve by 2100
-163. F163 — Revelation is apocalyptic literature about Rome
+163. F163 — The Book of Revelation wasn't a prediction about the future... until 1830
 164. F164 — The Trinity is not stated in the Bible
 165. F165 — The canon was contested
 166. F166 — There is no "original" Bible
