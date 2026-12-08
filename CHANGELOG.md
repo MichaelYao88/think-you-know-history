@@ -455,3 +455,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the heading, code comment, and receipt line unchanged
 - **Facts added:** English adoption of the word in the 1590s, via French (verified against OED and etymology sources); In King Lear, Gloucester blames the sun, moon and stars for his troubles (line confirmed via OED quotation of 1608 Shakespeare)
 - **Flag for author:** Shakespeare line attribution to Gloucester is from memory of the play, cross-checked only against the OED quotation; author may want to confirm the exact act/scene if citing it
+
+## 2026-12-08 — Hawaiian Pizza is not from Hawaii (F016)
+
+*Tone: playful*
+
+- Rewrote the opening and every paragraph in a wry, conversational voice, with a few concrete jokes such as the customers 'lost his mind' line and the fish punchline.
+- Replaced the stiff 'name did not come from Hawaii' framing with the can-label explanation plus 1959 statehood and tiki context.
+- Folded the Iceland and Trudeau episode into one story, cut em-dashes and reversal-style sentences.
+- Kept the heading, code line, core argument, paragraph layout and receipt line, adding sources for the new facts.
+- **Facts added:** Panopoulos came to Canada from Greece in 1954, aged 20 (Canadian Encyclopedia, BBC).; Germany's rival claim: Toast Hawaii, a ham, pineapple and cheese open sandwich popular in the 1950s (Canadian Encyclopedia).; Iceland's president later admitted he had gone too far and had no power to ban pineapple on pizza (CBC Radio, 2018).
+- **Facts removed:** Dropped the 'within months' timing in favour of the sourced 'a couple of months later' (BBC).
+- **Flag for author:** Panopoulos's age at death is reported as 82 by the Canadian Encyclopedia and 83 by the BBC; not stated in the text.; Satellite Restaurant sale date conflicts (1976 in the Canadian Encyclopedia, 1980 in the BBC); not stated in the text.; Toast Hawaii rival claim is a disputed claim, presented as a claim; author may want to confirm wording.; The Iceland president's name is spelled several ways in sources; the text uses Guðni Jóhannesson, the common form.
