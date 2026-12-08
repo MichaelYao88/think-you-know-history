@@ -1,12 +1,13 @@
 ---
 code: F044
 title: Napoleon wasn't short
-chapter: Chapter 3 — School Was Wrong
+chapter: Filler
 book: stocking
 order: 54
 tier: A
-theme: myths
+theme: filler
 tags:
+- filler
 - myths
 sources: Napoleon's autopsy record; French revolutionary units; British cartoons.
 ---

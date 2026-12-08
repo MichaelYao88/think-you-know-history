@@ -1,13 +1,14 @@
 ---
 code: F173
 title: Ada Lovelace wrote the first published algorithm — with a caveat
-chapter: Part One B — Stocking Extras
+chapter: Filler
 book: extras
 order: 180
 tier: A
-theme: myths
+theme: filler
 tags:
-- myths
+- filler
+- system
 sources: Lovelace, Notes on the Analytical Engine, 1843.
 ---
 

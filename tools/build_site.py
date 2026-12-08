@@ -28,10 +28,10 @@ MOVE_TO_BACK = {"F077"}
 
 # Facts reclassified as filler: tagged "filler" and moved to the end of their book.
 FILLER_CODES = {
-    "F026", "F030", "F054", "F057", "F060", "F062",
-    "F084", "F114", "F115", "F116", "F117",
+    "F026", "F030", "F044", "F054", "F057", "F060", "F062",
+    "F084", "F112", "F114", "F115", "F116", "F117",
     "F119", "F120", "F121", "F130", "F131",
-    "F145", "F165", "F166", "F171", "F172",
+    "F145", "F165", "F166", "F171", "F172", "F173",
 }
 
 # Extra theme tags for facts that are clearly war-related but fall outside the
@@ -482,6 +482,10 @@ def build_site(all_facts, collections, tempo):
         for f in fs:
             body += f'<li><span class="c">{f["code"]}</span><a href="facts/{f["slug"]}.html">{html.escape(f["title"])}</a></li>'
         body += '</ul>'
+    body += f'<h3>Every fact, by code <span style="color:var(--muted);font-size:14px">{len(all_facts)}</span></h3><ul class="list">'
+    for f in sorted(all_facts, key=lambda x: x["code"]):
+        body += f'<li><span class="c">{f["code"]}</span><a href="facts/{f["slug"]}.html">{html.escape(f["title"])}</a></li>'
+    body += '</ul>'
     (DOCS / "index.html").write_text(page("Think You Know History — facts", body, root=".", desc="A fact repository."), encoding="utf-8")
 
 if __name__ == "__main__":

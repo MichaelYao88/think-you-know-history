@@ -51,56 +51,56 @@
 49. F041 — You don't use only ten percent of your brain
 50. F042 — Einstein never failed math
 51. F043 — Your brain doesn't stop developing at 25
-52. F044 — Napoleon wasn't short
-53. F045 — Vikings never wore horned helmets
-54. F046 — The Great Wall isn't visible from space with the naked eye
-55. F047 — Salem's witches were hanged, not burned
-56. F048 — The iron maiden is a nineteenth-century fake
-57. F049 — Coca-Cola didn't invent the red-suited Santa
-58. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
-59. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
-60. F052 — Gladiators rarely fought to the death
-61. F053 — Roman gladiators were mostly vegetarian
-62. F055 — The Inca built 25,000 miles of road without the wheel
-63. F056 — Argo whitewashed its hero — and the real story is better
-64. F058 — Sherlock never said 'Elementary, my dear Watson'
-65. F059 — "Beam me up, Scotty" was never said
-66. F061 — Machiavelli never wrote "the ends justify the means"
-67. F063 — A woman discovered the universe is left-handed
-68. F064 — The oldest university in the world isn't Oxford
-69. F065 — The first author known by name was a woman
-70. F066 — The tongue taste map is fake
-71. F067 — Vein blood isn't blue
-72. F068 — Humans have more than five senses
-73. F069 — Older men in Hong Kong have more testosterone than older men in America
-74. F070 — Tarrare could not stop eating
-75. F071 — Did the atomic bombs end the war?
-76. F072 — Why do some nations stay poor?
-77. F073 — Most Confederate monuments went up in the 1900s and 1920s
-78. F074 — Tulsa, 1921
-79. F075 — When Britain abolished slavery, it paid the slave owners
-80. F076 — Martin Luther King Jr. was not a national hero in his lifetime
-81. F078 — Arabic numerals are not from the Middle East
-82. F079 — Chinese girls are now taller than American girls.
-83. F080 — Australia has the highest gambling losses per person
-84. F081 — Is America dangerous for children?
-85. F082 — War Plan Red was the US plan to invade Canada
-86. F083 — In 1976 the US and North Korea almost went to war over a tree
-87. F085 — Blue is weirdly rare in nature
-88. F086 — Wombats produce cube-shaped droppings
-89. F087 — Abraham Lincoln is the only president with a patent
-90. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
-91. F089 — Black travelers needed a Green Book to survive Route 66
-92. F090 — Is the US really the serial killer capital of the world?
-93. F091 — People used to sing all the time — then recordings and radio changed the habit
-94. F092 — How many democracies has the US overthrown since WWII?
-95. F093 — FEMA uses the Waffle House Index to judge hurricane damage
-96. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
-97. F095 — The US drops millions of sterilized flies on Panama every week
-98. F096 — A grandmother digging for copper cut off Armenia's internet
-99. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
-100. F026 — Quarantine means forty days
-101. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
+52. F045 — Vikings never wore horned helmets
+53. F046 — The Great Wall isn't visible from space with the naked eye
+54. F047 — Salem's witches were hanged, not burned
+55. F048 — The iron maiden is a nineteenth-century fake
+56. F049 — Coca-Cola didn't invent the red-suited Santa
+57. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
+58. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
+59. F052 — Gladiators rarely fought to the death
+60. F053 — Roman gladiators were mostly vegetarian
+61. F055 — The Inca built 25,000 miles of road without the wheel
+62. F056 — Argo whitewashed its hero — and the real story is better
+63. F058 — Sherlock never said 'Elementary, my dear Watson'
+64. F059 — "Beam me up, Scotty" was never said
+65. F061 — Machiavelli never wrote "the ends justify the means"
+66. F063 — A woman discovered the universe is left-handed
+67. F064 — The oldest university in the world isn't Oxford
+68. F065 — The first author known by name was a woman
+69. F066 — The tongue taste map is fake
+70. F067 — Vein blood isn't blue
+71. F068 — Humans have more than five senses
+72. F069 — Older men in Hong Kong have more testosterone than older men in America
+73. F070 — Tarrare could not stop eating
+74. F071 — Did the atomic bombs end the war?
+75. F072 — Why do some nations stay poor?
+76. F073 — Most Confederate monuments went up in the 1900s and 1920s
+77. F074 — Tulsa, 1921
+78. F075 — When Britain abolished slavery, it paid the slave owners
+79. F076 — Martin Luther King Jr. was not a national hero in his lifetime
+80. F078 — Arabic numerals are not from the Middle East
+81. F079 — Chinese girls are now taller than American girls.
+82. F080 — Australia has the highest gambling losses per person
+83. F081 — Is America dangerous for children?
+84. F082 — War Plan Red was the US plan to invade Canada
+85. F083 — In 1976 the US and North Korea almost went to war over a tree
+86. F085 — Blue is weirdly rare in nature
+87. F086 — Wombats produce cube-shaped droppings
+88. F087 — Abraham Lincoln is the only president with a patent
+89. F088 — One American had "more impact on the atmosphere than any other single organism in Earth history" — with two inventions
+90. F089 — Black travelers needed a Green Book to survive Route 66
+91. F090 — Is the US really the serial killer capital of the world?
+92. F091 — People used to sing all the time — then recordings and radio changed the habit
+93. F092 — How many democracies has the US overthrown since WWII?
+94. F093 — FEMA uses the Waffle House Index to judge hurricane damage
+95. F094 — An 18-mile wire around Manhattan lets observant Jews carry things on the Sabbath
+96. F095 — The US drops millions of sterilized flies on Panama every week
+97. F096 — A grandmother digging for copper cut off Armenia's internet
+98. F097 — Los Angeles hides oil wells inside fake buildings, including one disguised as a synagogue
+99. F026 — Quarantine means forty days
+100. F030 — "Shrimp" meant the animal first — but the root meant "shrunken"
+101. F044 — Napoleon wasn't short
 102. F054 — Cahokia was as big as London — and then it was gone
 103. F057 — 21 whitewashed the blackjack team — and the real story is better
 104. F060 — Darth Vader never said "Luke, I am your father"
@@ -177,8 +177,8 @@
 175. F166 — There is no "original" Bible
 176. F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
 177. F170 — The Romans didn't have toilet paper -- they had a public sponge on a stick
-178. F173 — Ada Lovelace wrote the first published algorithm — with a caveat
-179. F171 — The Titanic door could have held both of them
-180. F172 — Pearl Harbor compressed and invented its timeline
+178. F171 — The Titanic door could have held both of them
+179. F172 — Pearl Harbor compressed and invented its timeline
+180. F173 — Ada Lovelace wrote the first published algorithm — with a caveat
 181. F174 — Did Asian American women vote for Trump more than Asian American men?
 182. F175 — Samar: the "sex for food" claim
