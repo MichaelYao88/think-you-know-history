@@ -678,3 +678,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** At 16 he failed the Zurich Polytechnic entrance exam, mainly on languages and general subjects, while doing well in math and physics; He spent a year at the Aarau cantonal school to prepare, and that school briefly reversed its grading scale
 - **Facts removed:** Removed the implication that he entered Zurich Polytechnic straight away (he got in only after Aarau)
 - **Flag for author:** Sources differ on the timing and details of the Aarau grading-scale reversal (Snopes says briefly, Ripley's places it in 1896); the article says only that it was briefly reversed, so the author may want to confirm; Claim that he wrote the 1905 papers in his spare time is a widely repeated characterization, not verified against a primary source here; author may wish to check wording
+
+## 2026-12-08 — Your brain doesn't stop developing at 25 (F043)
+
+*Tone: playful*
+
+- Replaced the plain opening with a storytelling hook about the brain clocking out at 25
+- Moved the origin of the 25 figure up front and explained it as a guess that got repeated
+- Reworked the mechanism paragraph in lighter, conversational prose and closed on a dry aside
+- Removed em dashes and shifted sentence lengths to read less templated
+- **Facts added:** The 25 figure traces to MRI studies led by Jay Giedd at the US National Institute of Mental Health, which followed participants only until about age 20; A 2025 lifespan brain-development study found its closest turning point to adulthood came around age 32, marking a shift in focus rather than a finish line
+- **Flag for author:** Journal for the 2025 lifespan study is inconsistent across sources (NPR says Nature; Daily UW says Nature Communications). Not named in the text; author should confirm and add a receipt if wanted.; The age-32 turning point comes from press coverage (NPR, Daily UW) rather than the paper itself; author should check against the original study.; The Time magazine detail about Giedd's 25 comment was left out as not fully verified.; Receipt line left unchanged; no new citation added for the 2025 study because its exact reference could not be confirmed.
