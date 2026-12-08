@@ -1255,3 +1255,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Battle of Puebla was fought by General Ignacio Zaragoza's army against the French; Mexican force of about 4,000 faced roughly 6,000 to 8,000 French (widely cited range); French returned in 1863 with about 30,000 troops, took Mexico City and installed Maximilian, who ruled 1864 to 1867 and was executed in 1867
 - **Facts removed:** Phrase 'one state out of 32' replaced with the federal-entities wording (31 states plus Mexico City)
 - **Flag for author:** Web search was rate-limited; the added facts were checked against the English Wikipedia Cinco de Mayo article and its cited sources, not a second independent source; Sources disagree on whether the first US celebration was in Columbia, California, in 1862 or 1863; I did not add this detail; Sources disagree on the date Juarez made the holiday official (May 9 or September 8, 1862); I did not add this detail; The 'beer companies helped popularise it' claim is from the original draft and is consistent with sources; the author may want to check the exact decade
+
+## 2026-12-08 — S6. Texas and California were Mexico (F157)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence rhythms, replacing the dash-heavy list-style sentences
+- Added dry asides about the land offer, the settlers ignoring the 1830 ban, and the border that 'crossed' the families
+- Split the Mexican-American War and peace-of-1848 sentence into shorter beats for a more storytelling pace
+- Updated the receipt line to cite the 1830 immigration law
+- **Facts added:** Mexico banned further American immigration to Texas in 1830 (Law of April 6, 1830); Treaty of Guadalupe Hidalgo was signed in February 1848; Mexicans in the ceded land became US citizens unless they moved south of the new border within one year
+- **Facts removed:** None; the original facts were kept, only reworded
+- **Flag for author:** Web search was unavailable (HTTP 429), so the added facts were checked only from memory and a partial Wikipedia fetch. Please verify the 1830 law date and the one-year citizenship clause before publication.; Not added but worth checking: the 1829 decree reportedly exempted Texas from abolition for a time. I could not verify this, so it is left out.; The Anglo-to-Mexican-born ratio in 1836 is stated only as 'far outnumbered' because I could not confirm an exact figure.; The receipt line is kept as the original sources plus the 1830 law; confirm the citation before printing.
