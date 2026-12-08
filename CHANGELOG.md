@@ -82,3 +82,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Queensland researchers began wastewater drug testing in 2009; the national program started in 2016 (Australian Criminal Intelligence Commission / University of Queensland); Darwin ranked among the highest cocaine-consuming cities in a later ACIC wastewater report (SBS News, 2019)
 - **Facts removed:** Claim that cocaine wastewater levels were especially high in Melbourne, which the 2019 ACIC report did not support
 - **Flag for author:** Melbourne removed: the 2019 SBS/ACIC coverage reported Sydney and Darwin as highest and Melbourne as lower. Please check against the ACIC report if Melbourne was based on a different release.; Survey figures (4.2%, 4.5%, table values) were kept from the draft and not re-verified against UNODC or AIHW.; The claim that cocaine use skews toward young adults was kept from the draft and not independently verified.; The wastewater facts were checked against ACIC and university coverage, not the primary ACIC reports; the 2016 national start date and 2009 Queensland start are widely reported but worth a quick check.
+
+## 2026-12-08 — S7. Canada has the highest cannabis use in the world (F158)
+
+*Tone: playful*
+
+- Replaced the opening stats paragraph with a lighter, conversational lead and folded the global average into it
+- Rewrote the legalisation paragraph around the UNODC trend and removed the unsupported causal and tripling claims
+- Reworded the table lead-in and closing caveat into plain prose, with one dry aside about the survey
+- Kept the heading, code line, table, and receipt line; table data unchanged
+- **Facts added:** Canada legalised recreational cannabis on 17 October 2018, the second country after Uruguay; UNODC series: Canada's national figure rose from 14.8% (2017) to 32.4% (2023); Statistics Canada suggested some of the post-legalisation rise reflects greater willingness to report use
+- **Facts removed:** Claim that legalisation made self-reporting more reliable (unsupported causal claim); Claim that the rate roughly tripled since the early 2010s (the UNODC series shows roughly 2.5 times from 2010 to 2023, and survey age bands differ)
+- **Flag for author:** Year conflict: the draft text said 2024 for Canada's 32.4%, but the table and the UNODC data file say a 2023 survey. The rewrite says 'latest UNODC figures' and does not name a year; the author should confirm the year and the source for the receipt line.; Netherlands (8.9%, 2024) and Mexico (2.1%, 2016, ages 12-65) rows were not verified against the UNODC data and were left as drafted.; Source for the Statistics Canada 2021 Health Reports citation was confirmed from a search result (Rotermann, 'Looking back from 2020'); the author should check the exact citation format.; 'Second country after Uruguay' is widely documented but was not confirmed in a fetched source; the StatCan text only says Canada was second.
