@@ -1,6 +1,6 @@
 ---
 code: F058
-title: Sherlock never said 'Elementary, my dear Watson'
+title: Elementary
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 68

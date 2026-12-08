@@ -1,12 +1,13 @@
 ---
 code: F029
 title: Salary may come from salt
-chapter: Chapter 1b — Words Are Weird
+chapter: Filler
 book: stocking
 order: 30
 tier: A
-theme: words
+theme: filler
 tags:
+- filler
 - words
 sources: Oxford English Dictionary; Roman administrative history.
 ---

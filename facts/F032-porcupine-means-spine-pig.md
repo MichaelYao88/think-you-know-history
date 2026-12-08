@@ -1,12 +1,13 @@
 ---
 code: F032
 title: Porcupine means "spine pig"
-chapter: Chapter 1b — Words Are Weird
+chapter: Filler
 book: stocking
 order: 33
 tier: A
-theme: words
+theme: filler
 tags:
+- filler
 - words
 sources: Oxford English Dictionary.
 ---

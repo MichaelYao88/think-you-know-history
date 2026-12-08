@@ -1,12 +1,13 @@
 ---
 code: F048
 title: The iron maiden is a nineteenth-century fake
-chapter: Chapter 3 — School Was Wrong
+chapter: Filler
 book: stocking
 order: 58
 tier: A
-theme: myths
+theme: filler
 tags:
+- filler
 - myths
 sources: museum analyses of surviving iron maidens.
 ---

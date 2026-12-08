@@ -1,6 +1,6 @@
 ---
 code: F059
-title: '"Beam me up, Scotty" was never said'
+title: Beam Me Up Scotty
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 69
