@@ -3,11 +3,13 @@
 ## Ketchup is a Chinese word
 <!-- code: F024 -->
 
-The word comes from Hokkien (a southern Chinese dialect) *kê-tsiap*, a fermented fish sauce, carried through Malay *kicap* into English. The first English ketchups were not tomato at all — they were mushroom, walnut, or anchovy sauces.
+Ketchup began as a salty fermented fish sauce in southern China. The word probably comes from Hokkien, where a term close to *kê-tsiap* meant the brine from pickled fish. Traders carried it into Southeast Asia, where Malay speakers called it *kicap*, and by 1711 an English merchant was praising the "best Ketchup" from Tonkin.
 
-Tomato ketchup came later, in the nineteenth century, when American cooks sweetened it and bottled it. Heinz put it in a glass bottle in 1876. The tomato version won because it was cheap, shelf-stable, and sweet enough to sell to children.
+English ketchups were made from mushrooms, walnuts, and anchovies, not tomatoes. Tomato recipes appeared in America in 1801, and the red version took off from there.
 
-*Receipt: Oxford English Dictionary; Andrew F. Smith, Pure Ketchup.*
+It won on cheapness and shelf life, and it was sweet enough to win over children. Heinz sold its first tomato ketchup in 1876, called "catsup," and switched to "ketchup" in the 1880s. The popular claim that the word comes from a Cantonese phrase for "tomato sauce" is a folk etymology, so the Hokkien origin is the better bet.
+
+*Receipt: Oxford English Dictionary; Andrew F. Smith, Pure Ketchup; Mental Floss; Language Log.*
 ## The sandwich is named after a gambler
 <!-- code: F025 -->
 

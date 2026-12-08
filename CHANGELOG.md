@@ -551,3 +551,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Hamburg steak appeared on New York and San Francisco menus by the 1870s (checked: 1872 San Francisco, 1873 New York); Hamburg steak was served at the 1876 Centennial Exposition in Philadelphia (checked: Time 2016 feature); Anderson sold burgers from a converted streetcar in Wichita from 1916; first White Castle opened in Wichita in 1921 selling burgers for a nickel (checked: Kansas Historical Society, Wichita Eagle)
 - **Facts removed:** Walter Anderson co-founded White Castle in 1916 (incorrect; the partnership and first White Castle date to 1921)
 - **Flag for author:** The attribution of the modern bun to Walter Anderson was kept from the draft but not verified in my checks; please confirm or soften.; The founding date of White Castle is given as 1921 without a month; sources differ on March versus September 1921.; Claimant dates for Louis' Lunch (1900), Davis (1880s), Nagreen and Menches (1885) were kept as in the draft; they are commonly cited but contested, and were not re-verified individually.
+
+## 2026-12-08 — Ketchup is a Chinese word (F024)
+
+*Tone: playful*
+
+- Rewrote all paragraphs with new openings and sentence structure, and removed the em dash and the 'not X but Y' construction
+- Replaced the 'fermented fish sauce' opening with a storytelling lead-in about the sauce's journey from China to England
+- Recast the tomato-ketchup section around Heinz and the reasons the tomato version won, and added a closing note on the Cantonese folk etymology
+- Kept the heading, code comment, and receipt line; added Mental Floss and Language Log to the receipt for the facts added
+- **Facts added:** First printed English mention of the word in 1690 (catchup), per the OED/Mental Floss sources; Charles Lockyer's 1711 book praising the best ketchup from Tonkin (northern Vietnam); Walnut, mushroom, and anchovy ketchups as the early English versions; An American cookbook published a tomato ketchup recipe in 1801; Heinz used the name 'catsup' and changed to 'ketchup' in the 1880s; The Cantonese 'tomato sauce' explanation is a folk etymology that linguists reject
+- **Facts removed:** Claim that Heinz put the 1876 ketchup in a glass bottle (could not verify; removed)
+- **Flag for author:** The claim that Heinz used a glass bottle in 1876 was in the draft but could not be verified in sources, so it was removed. Restore it only if the author can confirm it.; Spelling and exact form of the Hokkien term vary by source (kê-tsiap, kê-chiap, kôe-chiap); the article uses kê-tsiap as in the original.; The 1690 date for the first printed 'catchup' is reported in some sources but the OED dates the word to the 1680s; the article uses 1690 for the first printed English mention. Check against the author's preferred source.; The article says the Hokkien origin is 'the better bet'. Scholars still disagree on the exact source (Hokkien vs Malay), so this is stated as a probability.
