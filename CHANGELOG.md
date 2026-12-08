@@ -851,3 +851,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Hänig's 1901 work was done in Wilhelm Wundt's lab; Boring divided each set of numbers by its maximum before plotting; Arie Haagen-Smit's 1952 Scientific American article helped spread the map (Caltech chemist); Virginia Collings (1974) found all tastes detectable across the tongue
 - **Facts removed:** Removed the vague claim that zones were 'exaggerated almost to the point of fiction' in favour of specific evidence
 - **Flag for author:** Verified via web sources (ORA/Oxford paper, OUP Sensation & Perception essay, Wikipedia, BrainFacts): the Wundt lab link and Haagen-Smit's 1952 Scientific American piece come from secondary sources; check against the primary references before publication; Hänig is described as a doctoral student in some sources and simply as a German scientist in others; the article says 'German doctoral student', confirm if you want it stated; Collings' test sets (sugar, salt, citric acid, two bitter compounds) are from secondary summaries; the 1974 date is from the Wikipedia and Spence sources and should be checked
+
+## 2026-12-08 — Humans have more than five senses (F068)
+
+*Tone: playful*
+
+- Reopened with Aristotle and the school list, then reworked the rest of the article around that history rather than a plain definition list.
+- Added light humor (sticker on a textbook, hunger counted as a sense at 4 p.m., the sense of time as a rumor) without touching the core argument.
+- Restructured the three paragraphs and removed the closing 'census' contrast in favor of a direct statement about Aristotle's rejection of a sixth sense.
+- Updated the receipt line to cite the two sources used for the added facts.
+- **Facts added:** Aristotle's five-sense list appears in De Anima, c. 350 BC.; Charles Sherrington coined the term 'proprioception' in 1906.; Aristotle explicitly rejected the idea of a sixth sense.
+- **Facts removed:** None removed. The 'census' contrast was reworded into a plainer closing sentence.
+- **Flag for author:** The claim that some lists run past twenty senses is from the original and is not independently verified here; author should confirm or cite a list.; The sense of time is kept as an original example; it is commonly listed in popular lists but is not an established sensory system.; Whether humans have magnetoreception is genuinely disputed; the text states this as unresolved rather than asserting either way.
