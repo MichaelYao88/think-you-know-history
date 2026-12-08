@@ -13,13 +13,15 @@ It won on cheapness and shelf life, and it was sweet enough to win over children
 ## The sandwich is named after a gambler
 <!-- code: F025 -->
 
-John Montagu, the fourth Earl of Sandwich, reportedly asked for meat between two slices of bread so he could keep playing cards without stopping to eat. The story is plausible and widely repeated, though the evidence is thin.
+John Montagu, the fourth Earl of Sandwich, supposedly wanted to keep playing cards without stopping to eat, so he asked for meat tucked between two slices of bread. It's a great story, and the evidence for it is thin.
 
-The date usually given is 1762. The earl was a gambler and a politician; the table was his office as much as his pleasure. The word stuck because the meal was portable, cheap, and easy to order.
+The date usually given is 1762. The earl was a gambler and a politician, and the card table was half his office. The name stuck because the food was cheap, portable and needed no cutlery.
 
-The earl did not invent the idea of putting food between bread; he just got his name on it.
+The first known use of the word for food appears in the journal of historian Edward Gibbon, who on 24 November 1762 watched gentlemen at a London coffee house eating "a bit of cold meat, or a Sandwich." The famous tale of a minister who spent twenty-four hours at the tables comes from a French traveler's 1770 book, which never names him. Cook also named the Sandwich Islands after the earl in 1778, and they are now called Hawaii, so he has a bit more claim to fame than lunch.
 
-*Receipt: Oxford English Dictionary; Sandwich family papers.*
+Filling between bread is far older than the earl, who merely got his name attached to it. Flatbreads wrapped around fillings were eaten in the eastern Mediterranean long before he was born.
+
+*Receipt: Oxford English Dictionary; Sandwich family papers; Edward Gibbon, journal entry of 24 November 1762; Pierre-Jean Grosley, Londres (1770); Britannica, John Montagu entry.*
 
 ## Quarantine means forty days
 <!-- code: F026 -->

@@ -563,3 +563,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** First printed English mention of the word in 1690 (catchup), per the OED/Mental Floss sources; Charles Lockyer's 1711 book praising the best ketchup from Tonkin (northern Vietnam); Walnut, mushroom, and anchovy ketchups as the early English versions; An American cookbook published a tomato ketchup recipe in 1801; Heinz used the name 'catsup' and changed to 'ketchup' in the 1880s; The Cantonese 'tomato sauce' explanation is a folk etymology that linguists reject
 - **Facts removed:** Claim that Heinz put the 1876 ketchup in a glass bottle (could not verify; removed)
 - **Flag for author:** The claim that Heinz used a glass bottle in 1876 was in the draft but could not be verified in sources, so it was removed. Restore it only if the author can confirm it.; Spelling and exact form of the Hokkien term vary by source (kê-tsiap, kê-chiap, kôe-chiap); the article uses kê-tsiap as in the original.; The 1690 date for the first printed 'catchup' is reported in some sources but the OED dates the word to the 1680s; the article uses 1690 for the first printed English mention. Check against the author's preferred source.; The article says the Hokkien origin is 'the better bet'. Scholars still disagree on the exact source (Hokkien vs Malay), so this is stated as a probability.
+
+## 2026-12-08 — The sandwich is named after a gambler (F025)
+
+*Tone: playful*
+
+- Reworked the opening and the middle paragraphs with a wry tone and new sentence rhythms, keeping the same argument
+- Replaced the vague evidence line with the Gibbon 1762 journal entry as the first known use of the word for food
+- Recast the gambling tale as a French traveler's 1770 account that never names the earl
+- Closed with a shorter point that filling-between-bread predates the earl, keeping the original conclusion
+- **Facts added:** Edward Gibbon's journal entry of 24 November 1762 is the earliest known use of 'sandwich' for food; Pierre-Jean Grosley's 1770 book (Londres) describes the 24-hour gaming-table story without naming the earl; James Cook named the Sandwich Islands (now Hawaii) after the earl in 1778
+- **Flag for author:** Sandwich family papers in the receipt line is from the original draft and was not checked by me; Grosley's book is generally cited as 1770 (Lausanne edition); the author's visit to London was in 1765. Confirm the edition date if it matters for the book
