@@ -619,3 +619,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the title, code line, five-paragraph structure, and original core argument
 - **Facts added:** Mark Cohen and George Armelagos's 1984 review (Paleopathology at the Origins of Agriculture) found health declining in 19 of 21 societies that adopted farming (confirmed via Mummert et al. 2011 abstract); Mummert et al. 2011 is the stature review cited in the receipt (confirmed via DOI and PubMed); Diamond's essay was published in Discover in May 1987 (confirmed via Discover and reprint citations)
 - **Flag for author:** The Dickson Mounds figures (fourfold rise in iron-deficiency anemia, around AD 1150) were not added because they come from Diamond's essay summarising Armelagos's work; add them only if the author wants that level of detail; The article's original receipt line did not name the 1984 review or the 1987 Discover publication; the receipt was expanded to include them, so the author should confirm the citation format
+
+## 2026-12-08 — Eight crops built Western farming (F195)
+
+*Tone: playful*
+
+- Reopened with a playful 'shopping list' framing and added wry asides about the starter kit and the cookbook
+- Rebuilt the single paragraph into two, with the core package facts and European spread kept intact
+- Added a second paragraph on the origin of the term 'founder crops' and later archaeobotanical revisions
+- Updated the receipt line to add the 2023 Arranz-Otaegui and Roe review that supports the new context
+- **Facts added:** Daniel Zohary and Maria Hopf coined the term 'founder crops' in their 1988 book on Old World plant domestication; Barley and lentil appear to have been cultivated before the other six founder crops, which are documented later; Chickpea remained rare throughout the Neolithic
+- **Flag for author:** Confirm the 1988 publication year and the full first names (Daniel Zohary, Maria Hopf) of the book's authors; the search source gave surnames and 'end of the 1980s' only; The 2023 review is a revisionist critique; the caveat about barley and lentil being cultivated first is stated as the review's finding, so the author may wish to soften it if preferred; The 7000 to 5000 BCE European date range is carried over from the original and was not independently re-verified
