@@ -804,3 +804,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Added the Bologna and Oxford dates so the age gap is concrete, and expanded the receipt to match the new sources
 - **Facts added:** Fatima's father was a merchant who moved the family from Kairouan, Tunisia, to Fez; Her sister Mariam shared the inheritance; The library holds about 4,000 manuscripts, including Ibn Khaldun's Muqaddimah; Bologna opened in 1088 and Oxford began teaching around 1096
 - **Flag for author:** Sources conflict on the library manuscripts: one source says the 9th-century Quran is on camel skin, another on gazelle parchment, so I left that detail out; Historians disagree on the founding year (857 or 859) and some doubt the sister-founder story; I kept this as a plain historical caveat, the author may want to confirm wording; Oxford's 1096 date is approximate (usually given as 'around 1096'), and the 'more than two centuries' gap is derived from the 859 founding date
+
+## 2026-12-08 — The Library of Alexandria was destroyed by budget cuts, not a fire (F169)
+
+*Tone: playful*
+
+- Reopened with a concrete image of a slow leak instead of a flat thesis sentence
+- Corrected the 48 BCE conflict: Caesar fought Ptolemy XIII's forces, not Pompey (Pompey was already dead)
+- Replaced formal sentence structure with varied, conversational phrasing and a light deadpan close on the decline
+- Added the later Arab-conquest legend as context for why the single-fire story spread
+- **Facts added:** Seneca's claim that 40,000 scrolls were lost in Caesar's fire, flagged as a disputed figure; Arab-conquest burning legend (642 CE) first recorded centuries later, e.g. by Ibn al-Qifti
+- **Facts removed:** Attribution of the 48 BCE fighting to Caesar versus Pompey
+- **Flag for author:** Verify Seneca's 40,000-scroll figure and its wording; it is a contested ancient claim and was not checked against a live source; Verify Ibn al-Qifti as the earliest or a representative source for the 642 Arab-conquest legend; date of first record stated as 'centuries after the fact' without a web check; Original text said the 48 BCE fighting was between Caesar and Pompey; changed to Caesar vs Ptolemy XIII's forces. Author should confirm; Humor kept light; the Serapeum mob is stated plainly with no jokes about the victims
