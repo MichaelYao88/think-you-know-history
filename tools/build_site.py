@@ -97,7 +97,6 @@ BOOK_ORDER = [
     "F041",
     "F042",
     "F043",
-    "F045",
     "F047",
     "F049",
     "F055",
@@ -153,8 +152,8 @@ BOOK_ORDER = [
     "F007",
     "F179",
     "F180",
-    "F092",
     "F118",
+    "F092",
     "F122",
     "F124",
     "F126",
@@ -542,6 +541,7 @@ td:not(:first-child),th:not(:first-child){text-align:right;font-variant-numeric:
 # Old slugs for facts that were merged into another page. These keep the
 # old URLs working instead of returning a 404.
 REDIRECTS = {
+    "F181-rickshaw-is-short-for-a-japanese-person-power-vehicle": "F181-rickshaw-is-from-japanese",
     "F123-the-oil-company-became-bp": "F122-the-gas-company-bp-hides-a-crazy-past",
     "F125-the-coup-led-to-a-civil-war-that-killed-about-200-000": "F124-guatemala-1954",
     "F128-nixon-make-the-economy-scream": "F127-chile-1973",

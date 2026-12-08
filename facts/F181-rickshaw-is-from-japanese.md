@@ -1,6 +1,6 @@
 ---
 code: F181
-title: Rickshaw is short for a Japanese "person-power vehicle"
+title: Rickshaw is from Japanese
 chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 50

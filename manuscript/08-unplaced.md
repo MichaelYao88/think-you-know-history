@@ -95,7 +95,7 @@ Countries survey different age groups in different years, so treat the ranking a
 ### S8. Australia has the highest cocaine use in the world
 <!-- code: F159 -->
 
-Australians, by one widely cited measure, are the world's keenest cocaine users. In 2024, about 4.2% of people aged 15 to 64 had used the drug in the past year, the highest rate of any country in the global count. Australia's own household survey was a little higher still, at 4.5% for 2022–23.
+This seems like it's related to the last statistic, and maybe it is a little bit. Australians, by one widely cited measure, are the world's keenest cocaine users. In 2024, about 4.2% of people aged 15 to 64 had used the drug in the past year, the highest rate of any country in the global count. Australia's own household survey was a little higher still, at 4.5% for 2022–23.
 
 Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs in 2009, and the national monitoring program started in 2016. The samples show cocaine concentrated in the cities, with New South Wales, and Sydney in particular, consistently near the top. Darwin also ranked high in one later report. The people using it skew toward younger adults, which will surprise nobody who has ever been to a Sydney rooftop bar.
 
