@@ -966,3 +966,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Restructured the holiday-campaign paragraph around Arizona and the 1990 vote
 - **Facts added:** Gallup's 1966 measure used a -5 to +5 scale; Arizona voters rejected the paid holiday in November 1990, and the NFL moved the 1993 Super Bowl from Tempe to Pasadena in 1991
 - **Flag for author:** Conyers 1968 bill date, the fifteen-year wait, and Reagan's earlier opposition were carried over from the draft and not separately re-checked; Receipt line adds LA Times, AP and ESPN coverage; the sources were found in search and are cited for the Arizona vote and Super Bowl move only
+
+## 2026-12-08 — Arabic numerals are not from the Middle East (F078)
+
+*Tone: playful*
+
+- Reopened with the 'blame Europe for the name' angle and a concrete sandwich comparison for the 'Arabic' label
+- Merged the duplicated zero-as-placeholder sentence into one passage with a deadpan Roman-numeral line
+- Rewrote al-Khwarizmi and Fibonacci passages with sentence-length variation and no reversal constructions
+- Added a closing zero section with the Brahmagupta date and the sifr/cipher etymology
+- **Facts added:** Brahmagupta wrote the first known arithmetic rules for zero in 628 CE; Fibonacci learned the system in Béjaïa, where his father ran the Pisan merchants' customs post; The word 'zero' comes via Italian from Arabic sifr, which is also the root of 'cipher'
+- **Facts removed:** Removed the repeated sentence about zero as a placeholder (the duplicate paragraph)
+- **Flag for author:** Al-Khwarizmi's date (around 825) is approximate; sources vary from the early 820s to about 830; The Latin 'Algoritmi de numero Indorum' is a later, altered translation of his lost Arabic text; the article only names the Latinised form; Some historians argue zero may have appeared in Cambodia before India; the article keeps the widely taught India attribution, so the author may want to add a caveat; Receipt line now cites Brahmagupta and Fibonacci sources; confirm this is the citation style the book wants
