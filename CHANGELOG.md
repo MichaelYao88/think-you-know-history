@@ -874,3 +874,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Study participants came mostly from existing observational cohorts (several on bone health and fractures), per the paper's methods; Hypogonadism cutoff of 230 ng/dl: about 3% of Hong Kong and Japanese men vs 5 to 6% of US white and Swedish men (Orwoll et al. 2010 results); Authors' caveat that BMI did not explain every between-group difference
 - **Facts removed:** None
 - **Flag for author:** The 230 ng/dl hypogonadism threshold is the cutoff used in this study; other guidelines use different thresholds, so the author may want to say 'the study's cutoff' as written; The paper gives the Hong Kong and Japan difference as about 16% in the results and about 20% in the abstract; the article keeps the 16 to 20 percent range
+
+## 2026-12-08 — Tarrare could not stop eating (F070)
+
+*Tone: playful*
+
+- Rewrote the whole piece with new sentence structure and a drier, storyteller voice, keeping the Tarrare story and its order of events
+- Moved the hospital setting to Soultz-sous-Forêts in Alsace, where Percy worked, instead of Paris
+- Added a deadpan punchline to the failed courier mission and kept the child-disappearance passage plain, without jokes
+- Condensed the army, courier and cure material to stay near 1.8 times the original length
+- **Facts added:** The military hospital was at Soultz-sous-Forêts in Alsace, where Percy was surgeon-in-chief; The meal prepared for 15 labourers, which Tarrare ate in full; The golden fork he claimed to have swallowed; no fork was found at autopsy; The courier 'vital intelligence' was a note asking a colonel to confirm an earlier message had arrived
+- **Facts removed:** The claim that he was hospitalised in Paris under Percy; Graphic specifics (eating the live cat, drinking from bloodletting patients, the morgue), to keep the original level of detail
+- **Flag for author:** Sources differ on the hospital location: Wikipedia and a Bath Spa research note put it at Soultz; the original text said Paris. Please confirm.; The original line 'a whole calf' was not verified and was dropped from the rewrite; confirm if you want it back.; The courier retrieval interval is given as a day or two (demonstration) and about 30 hours (captured mission) in sources; I kept vaguer wording.; The death location (Versailles, 1798) and autopsy detail are sourced to Wikipedia and a Ripley's page, not checked against primary sources.; The receipt line's 'Baron Percy's case report' and 'medical literature on polyphagia' are kept from the original and not re-checked.
