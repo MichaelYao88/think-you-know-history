@@ -3,7 +3,7 @@ code: F050
 title: Sparta ran on enslaved people — and trained to prevent a revolt
 chapter: Chapter 4 — The Ancients Were Stranger
 book: stocking
-order: 60
+order: 61
 tier: A
 theme: ancient
 tags:

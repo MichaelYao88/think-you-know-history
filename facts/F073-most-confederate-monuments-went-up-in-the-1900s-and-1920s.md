@@ -3,7 +3,7 @@ code: F073
 title: Most Confederate monuments went up in the 1900s and 1920s
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 83
+order: 84
 tier: A
 theme: us-history
 tags:

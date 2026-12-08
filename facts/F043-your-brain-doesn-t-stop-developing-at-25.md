@@ -3,7 +3,7 @@ code: F043
 title: Your brain doesn't stop developing at 25
 chapter: Chapter 3 — School Was Wrong
 book: stocking
-order: 53
+order: 54
 tier: A
 theme: myths
 tags:

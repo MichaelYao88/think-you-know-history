@@ -3,7 +3,7 @@ code: F063
 title: A woman discovered the universe is left-handed
 chapter: Chapter 7 — She Did It First
 book: stocking
-order: 73
+order: 74
 tier: A
 theme: myths
 tags:

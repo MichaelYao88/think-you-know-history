@@ -4,7 +4,7 @@ title: One American had "more impact on the atmosphere than any other single org
   in Earth history" — with two inventions
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 98
+order: 99
 tier: A
 theme: system
 tags:

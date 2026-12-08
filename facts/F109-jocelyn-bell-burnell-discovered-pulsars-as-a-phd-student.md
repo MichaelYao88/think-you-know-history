@@ -3,7 +3,7 @@ code: F109
 title: Jocelyn Bell Burnell discovered pulsars as a PhD student
 chapter: Filler, for When You Need It
 book: stocking
-order: 119
+order: 120
 tier: A
 theme: filler
 tags:

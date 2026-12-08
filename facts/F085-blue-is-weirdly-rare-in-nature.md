@@ -3,7 +3,7 @@ code: F085
 title: Blue is weirdly rare in nature
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 95
+order: 96
 tier: A
 theme: system
 tags:

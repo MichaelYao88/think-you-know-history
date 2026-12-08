@@ -3,7 +3,7 @@ code: F069
 title: Older men in Hong Kong have more testosterone than older men in America
 chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
-order: 79
+order: 80
 tier: A
 theme: body
 tags:

@@ -3,7 +3,7 @@ code: F058
 title: Elementary
 chapter: Chapter 6 — That Quote Is Fake
 book: stocking
-order: 68
+order: 69
 tier: A
 theme: belief
 tags:

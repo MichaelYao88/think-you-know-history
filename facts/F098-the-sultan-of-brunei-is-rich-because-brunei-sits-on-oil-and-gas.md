@@ -3,7 +3,7 @@ code: F098
 title: The Sultan of Brunei is rich because Brunei sits on oil and gas
 chapter: Filler, for When You Need It
 book: stocking
-order: 108
+order: 109
 tier: A
 theme: filler
 tags:

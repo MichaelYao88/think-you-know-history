@@ -3,7 +3,7 @@ code: F107
 title: John D. Rockefeller's peak wealth was about 1.5–2% of US GDP
 chapter: Filler, for When You Need It
 book: stocking
-order: 117
+order: 118
 tier: A
 theme: filler
 tags:

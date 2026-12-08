@@ -3,7 +3,7 @@ code: F124
 title: Guatemala, 1954
 chapter: Part II — Coups and Client States
 book: receipts
-order: 127
+order: 128
 tier: A
 theme: empire
 tags:

@@ -3,7 +3,7 @@ code: F115
 title: Haiti was billed for its own freedom
 chapter: Filler
 book: receipts
-order: 152
+order: 153
 tier: A
 theme: filler
 tags:

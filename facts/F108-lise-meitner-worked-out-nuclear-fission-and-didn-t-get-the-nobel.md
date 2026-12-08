@@ -3,7 +3,7 @@ code: F108
 title: Lise Meitner worked out nuclear fission — and didn't get the Nobel
 chapter: Filler, for When You Need It
 book: stocking
-order: 118
+order: 119
 tier: A
 theme: filler
 tags:

@@ -3,7 +3,7 @@ code: F079
 title: Chinese girls are now taller than American girls.
 chapter: Chapter 9 — The Ones That Make You Think
 book: stocking
-order: 89
+order: 90
 tier: A
 theme: system
 tags:
