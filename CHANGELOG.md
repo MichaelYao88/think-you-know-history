@@ -280,3 +280,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the original explanation of why the pledge was dead and the legal fossil closing line, with a dry twist
 - **Facts added:** Ranulf de Glanvill (Tractatus, c. 1189) described the dead pledge as one where the creditor kept the land's income without the debt shrinking; Source for the Glanvill point added to the receipt line
 - **Flag for author:** The Glanvill date is given as around 1189, the usual date for his treatise (sources range roughly 1187 to 1189); author may want to confirm the exact dating style; The 'ended when paid or forfeited' explanation is the 17th-century Coke/Littleton view, not Glanvill's; kept as in the original without attribution, author may want to attribute it
+
+## 2026-12-08 — "Concrete" meant "real" before it meant the building material (F031)
+
+*Tone: playful*
+
+- Rewrote the opening and restructured the piece around the gap between the logic sense and the building material.
+- Added a wry line about the Romans building with concrete without a name for it, and a deadpan closing on abstract vs. concrete.
+- Added the Pantheon dome as a concrete example of Roman concrete and reworded the 1834 date as a print citation.
+- **Facts added:** Pantheon dome in Rome, rebuilt under Hadrian in the 120s AD, is the largest unreinforced concrete dome in the world.; The earliest OED citation for concrete as a building material is 1834, in the London Architectural Magazine, describing an artificial foundation.
+- **Flag for author:** Dating of the Pantheon rebuild (120s AD) and its status as the largest unreinforced concrete dome come from secondary web sources citing Masi et al. (2018); the author should confirm before publication.; Sources disagree on when the adjective 'concrete' entered English: Etymonline says late 14c., Grammarphobia says the 15th century. The original 'late 1300s' is kept; please check.; The 'abstract' late-1300s date and the 1520s/1650s noun dates were kept from the original and were not independently re-verified by me, except that Etymonline supports the 1520s and 1650s noun dates.; Added Lancaster (2006) to the receipt line; the citation was seen in search results but the author should confirm it is the intended source.
