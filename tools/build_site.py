@@ -38,6 +38,7 @@ FILLER_CODES = {
 # war chapter's keyword net.
 BOOK_ORDER = [
     "F191",
+    "F198",
     "F192",
     "F197",
     "F188",
@@ -192,6 +193,7 @@ THEME_OVERRIDES = {
     "F194": "ancient",# farming wheat
     "F195": "ancient",# founder crops
     "F197": "food",   # spaghetti by hand
+    "F198": "words",  # four-tine fork
 }
 
 TAG_EXTRAS = {
@@ -468,7 +470,7 @@ def main():
         ("billionaires", "Billionaires", lambda f: any(k in f["title"] for k in ["Buffett", "Sultan of Brunei", "Mansa Musa", "richest 1%"])),
         ("egypt", "Ancient Egypt", lambda f: "Egypt" in f["chapter"] or "Egypt" in f["title"] or "pyramid" in f["title"].lower() or "Cleopatra" in f["title"]),
         ("food-origins", "Food Origins", lambda f: any(k in f["title"].lower() for k in ["fortune cookie", "orange chicken", "mongolian beef", "hamburger", "tea", "coffee", "hawaiian pizza"])),
-        ("fork", "The Fork", lambda f: f["code"] in {"F191", "F192", "F197"}),
+        ("fork", "The Fork", lambda f: f["code"] in {"F191", "F198", "F192", "F197"}),
     ]
     special_cols = []
     for slug, title, pred in specials:

@@ -279,12 +279,12 @@ The table fork has a different lineage. It appears in the Byzantine Empire, spre
 
 *Receipt: Chinese archaeological finds; Byzantine and medieval table-fork histories.*
 
-### S22. Europeans used to think a real man used hands, and forks were "gay" and Italian.
+### S22. Real men don't use forks
 <!-- code: F192 -->
 
 Forks reached Italy through Byzantium in the Middle Ages, and by the sixteenth century Italian elites used them at table. English travelers found the custom absurd. A fork was a foreign, Italian affectation; a real man used his hands.
 
-Thomas Coryat brought a fork home from Italy in 1608 and was mocked for it. His nickname was "Furcifer" — fork-bearer. The insult was about manliness as much as manners: fork users were called effeminate, dainty, and unmanly. The modern word "gay" is our label, not theirs; the historical charge was that a man with a fork was not a proper man. The fork won anyway.
+Thomas Coryat brought a fork home from Italy in 1608 and was mocked for it. His nickname was "Furcifer" — fork-bearer. The insult was about manliness as much as manners: fork users were called effeminate, dainty, and unmanly. In the slang of the time, forks were "gay and Italian" — the modern words are ours, but the sneer was the same. A man with a fork was not a proper man. The fork won anyway.
 
 *Receipt: Thomas Coryat, Coryat's Crudities, 1611; histories of table manners.*
 
@@ -298,3 +298,12 @@ Forks existed in Italy for centuries, but they were not universal, and the poor 
 ![Two boys eating spaghetti with their hands, Naples, c. 1900](../assets/images/naples-spaghetti.jpg)
 
 *Two boys eating spaghetti, Naples, c. 1900. Library of Congress, public domain. Receipt: Bain News Service; Library of Congress.*
+
+### S24. Why does the fork have four tines? Not three or five?
+<!-- code: F198 -->
+
+Most table forks have four tines. Two tines spear; three tines spear and scoop; five are clumsy. Four is the compromise that holds food and still fits in the mouth.
+
+The pasta explanation is the fun one. Long noodles need to be twirled, and a four-tine fork gives you more surface to catch the strands without letting them slip off. As spaghetti became a mass food in the nineteenth century, the four-tine fork became the standard table fork. The history is not a clean patent story — fork designs varied by fashion and food — but pasta is why the four-tine fork feels obvious.
+
+*Receipt: histories of tableware; pasta and fork-design histories.*
