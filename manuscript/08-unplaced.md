@@ -291,13 +291,13 @@ Thomas Coryat brought a fork home from Italy in 1608 and was mocked for it. His 
 ### S23. Italians used to eat spaghetti with their hands
 <!-- code: F197 -->
 
-Spaghetti was street food in Naples, and street food was eaten with hands. Children would tip their heads back and lower the noodles in. The photograph shows two boys doing exactly that, barefoot on a Naples street around 1900.
+Spaghetti was street food in Naples, and street food was eaten by hand. The photograph catches the transaction: the macaroni seller behind his pots, his customers in front, each holding a plate and lifting the noodles with their fingers.
 
-Forks existed in Italy for centuries, but they were not universal, and the poor did not use them. The image is a late survival of an older habit, not proof that no Italian ever used a fork.
+Forks had existed in Italy for centuries, but they were not universal, and the poor rarely used them. The image is a late survival of an older habit, not evidence that no Italian ever used a fork.
 
-![Two boys eating spaghetti with their hands, Naples, c. 1900](../assets/images/naples-spaghetti.jpg)
+![Macaroni seller and customers eating spaghetti by hand, Naples, c. 1890s](../assets/images/naples-macaroni-brogi.jpg)
 
-*Two boys eating spaghetti, Naples, c. 1900. Library of Congress, public domain. Receipt: Bain News Service; Library of Congress.*
+*Macaroni seller and customers, Naples, c. 1890s. Carlo Brogi, public domain.*
 
 ### S24. Why does the fork have four tines? Not three or five?
 <!-- code: F198 -->
