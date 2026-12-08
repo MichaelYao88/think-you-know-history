@@ -1012,3 +1012,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** UNICEF 2017 report used 2015 data for boys aged 10 to 19 (verified in UNICEF DATA 'Violent deaths' and 'A Familiar Face'); Brazil's rate of about 9 per 100,000 under-20s is from WHO 2024 data via Our World in Data (verified)
 - **Facts removed:** China's child homicide rate comparison (no current figure in the WHO/OWID source; 2015 UNICEF value was 1); Venezuela ~21 and El Salvador ~15 rates (did not match UNICEF 2015 figures of 20 and 27); 'Ten to forty times Western Europe' range (the upper figure does not match current WHO country values)
 - **Flag for author:** Author's claim that guns are 'the main difference' between the US and rich peers is a causal argument, not checked against a source; please confirm or soften.; Source mismatch: the receipt originally cited UNICEF estimates for India, China and Nigeria, which do not appear in the article; I rewrote the receipt to match the sources actually used.; Venezuela and El Salvador figures are 2015 UNICEF values and are not comparable to the 2024 WHO US figure; the author may want current data (WHO 2024 has no value for either country).; The 'ten to twenty-five times' ratio is derived from OWID country values (US 4.8 vs roughly 0.2 to 0.5) and should be checked if the author wants a single figure.; The 'top ten most deadly countries' ranking is UNICEF's own hypothetical framing, now attributed to UNICEF.
+
+## 2026-12-08 — War Plan Red was the US plan to invade Canada (F082)
+
+*Tone: playful*
+
+- Opened with the shelf of color-coded war plans as a concrete image instead of a flat definition
+- Rewrote the Red/Crimson and Halifax paragraph as a short ambitious to-do list with a dry remark on revisions
+- Reworked the rivalry paragraph and added Canada's own counter-plan with a light aside on the two neighbors
+- Closed on the declassification and Japan's rising priority, ending on the contingency point without moralizing
+- **Facts added:** Plan completed in 1930 and revised through the mid-1930s (National Archives blog, Legion Magazine); Defence Scheme No. 1 was drawn up in 1921 by Lt. Col. James 'Buster' Sutherland Brown (National Archives blog, Legion Magazine); By the late 1930s Japan (War Plan Orange) had become the priority, per historian John Major (Legion Magazine)
+- **Flag for author:** Sources conflict on origin date: National Post says War Plan Red was first developed in 1925; National Archives and Legion say completed 1930. The text uses 1930. Author should confirm.; Left out for lack of full verification: McNaughton ordering Canadian Defence Scheme documents burned in 1933; three 1935 US airfields labelled civilian; the Halifax chemical-warfare directive. Only single sources reported these.
