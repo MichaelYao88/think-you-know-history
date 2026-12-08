@@ -1196,3 +1196,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Hunt lured about 20 Patuxet men aboard under the pretence of trade, and they were sold in Málaga, Spain; The Pokanoket-Pilgrim treaty of 1621 was brokered with Tisquantum interpreting; He died in 1622 of a fever contracted while guiding a trading voyage, with Governor Bradford at his side
 - **Facts removed:** The 1605 kidnapping by English explorers (historians consider it unlikely to be the same man)
 - **Flag for author:** Web search was rate-limited; facts were checked against the Wikipedia Squanto article only. The author should verify against primary sources (Bradford, Winslow, Gorges) and a scholarly source such as Philbrick or Salisbury.; The Málaga friars' ransom is given as 'reportedly' because the sources are secondhand.; The 'likely carried by earlier European visitors' cause of the epidemic is the standard historical view but is not a settled identification of the pathogen.; The existing receipt line 'early colonial records' is vague and was not changed; the author should supply specific sources.; Numbers such as 'about 20' men and '20 months' come from the original draft or secondary accounts and should be checked.
+
+## 2026-12-08 — R35. The US prison population (F149)
+
+*Tone: playful*
+
+- Rewrote all four paragraphs with new openings and sentence rhythms, replacing the stock academic phrasing
+- Added a dry aside on the US rate and a deadpan closing line about headcount versus rate
+- Recast the NRC finding and the crime-decline explanation in plainer, conversational prose
+- Kept the heading, code line, figures and conclusion unchanged; added one source to the receipt line
+- **Facts added:** US imprisonment rate was 93 per 100,000 in 1972 (Sentencing Project, 2026); Close to 6 million people under correctional supervision in total, including probation and parole (Sentencing Project, 2026)
+- **Flag for author:** China figure (fewer prisoners despite four times the population) and the ~600 per 100,000 US rate are carried over from the draft; I could not re-verify them against the current World Prison Brief in this session; Lead-removal reference is kept as the draft's causal claim; it is widely discussed but contested in size, so the author may want to soften it; Web search was rate-limited; the two facts added were checked on the Sentencing Project page only
