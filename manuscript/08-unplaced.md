@@ -241,3 +241,31 @@ Studies that follow the same people over time keep finding a small happiness dip
 The costs are concrete: sleep, money, housework, and lost free time. The benefits are less about moment-to-moment mood and more about meaning. Parents report more purpose and more moments of joy, even when their average happiness is lower. The costs and benefits simply sit in different columns.
 
 *Receipt: Glass, Simon, and Andersson, 2016; Baumeister et al., 2013; OECD family database.*
+
+### S19. If America's wealth were $10, the bottom 50% would own 2 cents
+<!-- code: F189 -->
+
+The top 1% of American adults own about 34.9% of the country's wealth. The bottom 50% own about 0.2%.
+
+Scale the country's wealth to $10. The top 1% hold about $3.49 of that $10. The bottom half hold about 2 cents.
+
+That is one of the widest gaps in the rich world, though not the widest at the top. Brazil's top 1% own 39.5% of wealth, and its bottom 50% own 2.0%. The UK's top 1% own 21.3% and its bottom 50% 4.6%; Germany 27.9% and 3.4%; Japan 24.6% and 4.6%; China 30.4% and 6.3%.
+
+The American combination is distinctive: a high top share and a bottom half with almost nothing. Wealth is not just unequal; at the bottom it is close to absent.
+
+![Top 1% and bottom 50% wealth shares](../assets/charts/wealth-top1-bottom50.svg)
+
+*Receipt: World Inequality Database, 2026 (US 2019; others 2024).*
+
+### S20. The richest American's wealth grew about five times faster than the median household's
+<!-- code: F190 -->
+
+Since 1990, the richest American's fortune has grown from about $12.5 billion (Sam Walton) to about $244 billion (Elon Musk) — roughly 20 times. Over the same period, median household net worth rose from about $47,000 to about $193,000 — roughly four times. The richest American's wealth grew about five times faster than the typical household's.
+
+The chart indexes both to 1990 = 100. The top line is the richest American; the bottom line is the median household. The gap is the story: the richest person's wealth is now about 1,300 times the median household's, up from about 270 times in 1990.
+
+These are estimates. The richest person changes; Forbes valuations move with markets; SCF medians are survey-based. The direction is robust.
+
+![Richest American vs median household wealth, indexed](../assets/charts/richest-vs-median.svg)
+
+*Receipt: Forbes; Federal Reserve Survey of Consumer Finances; historical net-worth series.*

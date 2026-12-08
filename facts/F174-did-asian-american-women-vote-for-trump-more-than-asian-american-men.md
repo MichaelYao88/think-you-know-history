@@ -3,7 +3,7 @@ code: F174
 title: Did Asian American women vote for Trump more than Asian American men?
 chapter: Appendix — Disputed / Do Not Publish As Fact
 book: extras
-order: 183
+order: 185
 tier: A
 theme: myths
 tags:

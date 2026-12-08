@@ -56,6 +56,8 @@ BOOK_ORDER = [
     "F002",
     "F001",
     "F034",
+    "F189",
+    "F190",
     "F003",
     "F004",
     "F006",
@@ -173,6 +175,8 @@ BOOK_ORDER = [
 THEME_OVERRIDES = {
     "F007": "money",  # AAirpass story is about money, not food/words
     "F188": "body",   # happiness/parenthood
+    "F189": "money",  # wealth inequality
+    "F190": "money",  # wealth growth
 }
 
 TAG_EXTRAS = {
