@@ -1357,3 +1357,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Gave the 1943 Bengal famine death range in place of the uncited reference to later famines
 - **Facts added:** East India Company charter granted by Elizabeth I on 31 December 1600 (verified: Britannica); Battle of Plassey fought 23 June 1757, Robert Clive commanding Company troops (verified: Britannica, National Army Museum); 1943 Bengal famine death estimates range from about 1.5 million (Famine Inquiry Commission) to about 3 million (Sen, Chattopadhyay) (verified: Wikipedia, Famine Inquiry Commission report)
 - **Flag for author:** The 1770 Bengal famine figure of 'perhaps ten million' is from the original draft and was not verified in my search; please check the source or soften it to a range.; The 23% (1700) and 4% (1950) Maddison figures were kept from the original and were not independently checked.; The 1876-78 and 1896-97 famine dates were kept from the original and were not independently checked.; The receipt line now cites the Famine Inquiry Commission report (1945) because of the added 1943 figures; confirm this is the edition you want.
+
+## 2026-12-08 — R9. The Gas Company BP hides a crazy past (F122)
+
+*Tone: playful*
+
+- Reopened the piece with a wry hook about the pump and rebuilt the sentence order throughout
+- Added a deadpan close (the company is the coup with a logo) and cut the stiff summary tone
+- Split the dense 1954 consortium paragraph into shorter, concrete facts and removed dashes
+- Kept the heading, code line, core argument and receipt line; added sources for the new facts
+- **Facts added:** Mossadegh sentenced in December 1953 to three years' solitary confinement, short of the death penalty sought by prosecutors; house arrest until his death in 1967; Churchill, as First Lord of the Admiralty in 1913, pushed the Royal Navy to switch from coal to oil; 1954 consortium: Shell 14%, Gulf 8%, French firm 6%, four American Aramco partners 8% each; Iran promised a 50-50 profit split without open books to Iranian auditors
+- **Flag for author:** Facts were checked against the Wikipedia article on the Anglo-Persian Oil Company (which cites Yergin and Kinzer); the web search tool was rate-limited, so primary sources were not checked directly; Shah fleeing to Rome is carried over from the original draft and was not verified; some accounts say he went via Baghdad first; Kermit Roosevelt's bribes, newspaper plants and street demonstrations are carried over from the original and were not re-verified; Churchill's 1913 role and the 1914 stake are described as 'controlling', consistent with Wikipedia's 51% figure; Receipt line now cites Yergin (1991) and Kinzer (2003), which are the sources Wikipedia gives for these facts; the author should confirm they match the page-level claims they are attached to
