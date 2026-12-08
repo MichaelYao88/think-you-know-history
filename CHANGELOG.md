@@ -943,3 +943,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the thesis, structure, heading, code line, and closing 'both things can be true' conclusion
 - **Facts added:** Nogales book opening example: Nogales, Arizona and Nogales, Sonora share geography and history, as the book's opening case (verified via MIT News, Nobel materials, NYRB review); North and South Korea have been separate states since 1948 (verified via MIT News); Chang's Kicking Away the Ladder was published in 2002 by Anthem Press and its title derives from Friedrich List's phrase (verified via Chang's paper and Wikipedia)
 - **Flag for author:** Coup descriptions (Iran 1953, Guatemala 1954, Chile 1973 as US-backed) kept from the original draft; not re-verified by search, widely documented but the author may want to confirm the 'helped engineer or back' wording; The 'one of the poorest countries on earth' description of North Korea and 'East and West Germany before 1990' are general, uncited characterizations; not separately verified with a figure
+
+## 2026-12-08 — Most Confederate monuments went up in the 1900s and 1920s (F073)
+
+*Tone: serious (Covers white-supremacist Jim Crow-era monument campaigns and the Lost Cause myth; kept a plain, respectful tone with no humor.)*
+
+- Replaced the opening fragment and restructured both main paragraphs around the timing argument
+- Reworked the UDC paragraph into a concrete textbook example, with the historian general's dates
+- Removed meta phrasing and the trailing em-dash style; sentences now vary in length
+- Updated the receipt line to cite the SPLC 2022 report and Cox's UDC history
+- **Facts added:** Peak year was 1911, with 50 new Confederate monuments dedicated (SPLC data), roughly the 50th anniversary of the war; Civil rights-era resurgence in the 1950s and 1960s (SPLC); UDC founded in 1894; Mildred Lewis Rutherford was historian general 1911 to 1916; she urged rejecting textbooks that said the South fought to keep its slaves
+- **Facts removed:** No substantive facts removed; the original's 1900s/1920s timing, Jim Crow framing and Lost Cause definition are all kept in rewritten form
+- **Flag for author:** The 1911 figure of 50 monuments is SPLC's count from its database, which excludes battlefield, cemetery and museum markers; the author may want to cite it as SPLC data rather than a total count.; The Rutherford textbook line paraphrases her instructions as reported by civilwarmonuments.org and secondary scholarship; the author may want to verify the wording against a primary source.; The UDC's estimated monument count (roughly 450 to 700) was found but not added because the sources vary; left out deliberately.; Article length is about 75 percent longer than the original, slightly above the 70 percent guideline but well under the double cap.
