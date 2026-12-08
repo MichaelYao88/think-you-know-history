@@ -528,7 +528,7 @@ def page(title, body, root=".", desc=""):
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="stylesheet" href="{root}/style.css"></head><body>
 <header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
-<nav><a href="{root}/index.html">Themes</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
+<nav><a href="{root}/index.html">Themes</a><a href="{root}/book.html">Book</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
 """ + NAV_SCRIPT + "</body></html>"
@@ -590,11 +590,19 @@ def build_site(all_facts, collections, tempo):
     body += f'<ul class="list">{items}</ul>'
     (DOCS / "tempo.html").write_text(page("Tempo — reading order", body, root=".", desc="A long/short reading order."), encoding="utf-8")
 
+    light = [f for f in all_facts if f["code"] in BOOK_ORDER]
+    items = "".join(f'<li><span class="c">{x["code"]}</span><a href="facts/{x["slug"]}.html">{html.escape(x["title"])}</a></li>' for x in light)
+    body = '<div class="meta"><span class="badge">Book</span></div><h1>Think You Know History?</h1>'
+    body += f'<p class="lede">The light book: {len(light)} facts, in reading order.</p>'
+    body += f'<ul class="list">{items}</ul>'
+    (DOCS / "book.html").write_text(page("Think You Know History? — the light book", body, root=".", desc="The light book reading order."), encoding="utf-8")
+
     theme_cols = [c for c in collections if c["kind"] == "Theme"]
     cards = "".join(f'<a class="card" href="collections/{c["slug"]}.html"><span class="t">{html.escape(c["title"])}</span><span class="c">{len(c["facts"])} facts</span></a>' for c in theme_cols)
     body = '<h1>Think You Know History</h1><p class="lede">A corpus of facts, organised by theme. Read by interest, by book, or by tempo.</p>'
     body += f'<h2>Themes</h2><div class="grid">{cards}</div>'
     body += '<h2>Reading paths</h2><div class="grid">'
+    body += '<a class="card" href="book.html"><span class="t">The Light Book</span><span class="c">123 facts in reading order</span></a>'
     body += '<a class="card" href="tempo.html"><span class="t">Tempo</span><span class="c">long / short alternation</span></a>'
     body += '<a class="card" href="collections/buffett.html"><span class="t">Warren Buffett</span><span class="c">collection</span></a>'
     body += '<a class="card" href="collections/egypt.html"><span class="t">Ancient Egypt</span><span class="c">collection</span></a>'
