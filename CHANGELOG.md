@@ -1334,3 +1334,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Cut the em dashes from the body text and extended the receipt line to cite the Popol Vuh entry
 - **Facts added:** Spanish picked up the word in the Caribbean after Columbus arrived in 1492; The Maya storm god Hunraqan/Huracán appears in the Popol Vuh, the K'iche' Maya creation book from the Guatemalan highlands
 - **Flag for author:** Could not verify the first English recorded use of 'hurricane' (OED date) because the search tool was rate-limited, so no date was added; The original claim that the Taíno used hurakán for a storm deity was kept as written; I did not independently verify it, so the author should confirm it; The Popol Vuh/Huracán link comes from Wikipedia's K'iche' mythology listing; the author may want a scholarly source before the book goes to print
+
+## 2026-12-08 — How many democracies has the US overthrown since WWII? (F092)
+
+*Tone: serious (Covers coups and regime change that led to mass killing (Indonesia 1965-67), repression and torture under dictatorships; written in a plain, non-joking register.)*
+
+- Rewrote the intro, lists and every table cell in plainer, varied sentences; cut em dashes and the 'not X but Y' and summary-tidy endings.
+- Replaced the meta-style 'the debate is about three things' and 'not all were democracies' lines with straight historical framing.
+- Added dates and outcomes for Guatemala 1954 and the Indonesian death toll range, plus the US role in supplying lists of suspected communists.
+- Reworded the Egypt row to explain why the US avoided the word 'coup' (aid-cutoff law), and split the Ukraine row into historian versus Russian positions.
+- **Facts added:** Guatemala 1954: Arbenz resigned 27 June 1954 after a CIA-trained exile force invaded from Honduras (Operation PBSUCCESS).; Indonesia 1965-67: commonly cited toll about 500,000 (estimates roughly 200,000 to over 1 million); US officials supplied lists of suspected communists to the army (Bevins, The Jakarta Method; declassified US files).; Iran 1953: Mossadegh's ouster was a coup the CIA helped organize (Operation Ajax).
+- **Facts removed:** None removed. The Haiti line keeps the original point but adds that Aristide was flown out of the country.
+- **Flag for author:** Indonesia row: the claim that US officials supplied lists is well sourced (Bevins; declassified memos), but the article's 'Why it is debated' wording about the US not running the takeover is the author's framing and remains contested. Author should confirm.; Estimates for Indonesia vary widely; the 500,000 figure is the usual scholarly consensus, not a settled count.; Haiti 2004: the flown-out detail is widely reported, but Aristide disputed his departure as forced. Author may want to add that dispute.; Ukraine 2014 and Bolivia 2019 remain contested in the sources; the rewrite describes both positions rather than choosing one.; Receipt line now lists Vincent Bevins (2020) and the FRUS 1952-1954 Guatemala volume; please confirm these citations match the book's bibliography.
