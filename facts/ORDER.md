@@ -157,20 +157,21 @@
 155. F155 — The US national anthem is set to a drinking song
 156. F156 — Most Mexicans do not celebrate Cinco de Mayo
 157. F157 — Texas and California were Mexico
-158. F158 — Canada tops cannabis; Australia tops cocaine
-159. F159 — Immigrants are less likely to be convicted than citizens — in Texas
-160. F160 — Immigrants commit less crime than native-born people — in most rich countries
-161. F161 — China's population is projected to roughly halve by 2100
-162. F162 — Revelation is apocalyptic literature about Rome
-163. F163 — The Trinity is not stated in the Bible
-164. F164 — The canon was contested
-165. F165 — There is no "original" Bible
-166. F166 — December 25 is not in the Bible
-167. F167 — Betsy Ross probably didn't make the first flag
-168. F168 — The Library of Alexandria did not burn in one fire
-169. F169 — Romans had public toilets
-170. F170 — The Titanic door could have held both of them
-171. F171 — Pearl Harbor compressed and invented its timeline
-172. F172 — Ada Lovelace wrote the first published algorithm — with a caveat
-173. F173 — Did Asian American women vote for Trump more than Asian American men?
-174. F174 — Samar: the "sex for food" claim
+158. F158 — Canada has the highest cannabis use in the world
+159. F159 — Australia has the highest cocaine use in the world
+160. F160 — Immigrants are less likely to be convicted than citizens — in Texas
+161. F161 — Immigrants commit less crime than native-born people — in most rich countries
+162. F162 — China's population is projected to roughly halve by 2100
+163. F163 — Revelation is apocalyptic literature about Rome
+164. F164 — The Trinity is not stated in the Bible
+165. F165 — The canon was contested
+166. F166 — There is no "original" Bible
+167. F167 — December 25 is not in the Bible
+168. F168 — Betsy Ross probably didn't make the first flag
+169. F169 — The Library of Alexandria did not burn in one fire
+170. F170 — Romans had public toilets
+171. F171 — The Titanic door could have held both of them
+172. F172 — Pearl Harbor compressed and invented its timeline
+173. F173 — Ada Lovelace wrote the first published algorithm — with a caveat
+174. F174 — Did Asian American women vote for Trump more than Asian American men?
+175. F175 — Samar: the "sex for food" claim

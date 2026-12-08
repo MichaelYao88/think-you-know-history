@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Georgia, serif">
+  <rect width="760" height="380" fill="#fbf9f4"/>
+  <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Who uses the most?</text>
+  <text x="24" y="54" font-size="13" fill="#666">Past-year use, % of population aged 15–64, 2024</text>
+
+  <text x="24" y="92" font-size="15" font-weight="bold" fill="#1c1a17">Cannabis</text>
+  <g font-size="13" fill="#222">
+    <text x="24" y="120">Canada</text>
+    <text x="24" y="150">United States</text>
+    <text x="24" y="180">World average</text>
+  </g>
+  <rect x="220" y="106" width="389" height="18" fill="#c9353a"/>
+  <rect x="220" y="136" width="317" height="18" fill="#9aa7b8"/>
+  <rect x="220" y="166" width="58"  height="18" fill="#9aa7b8"/>
+  <g font-size="12" fill="#333" font-variant-numeric="tabular-nums">
+    <text x="617" y="120">32.4%</text>
+    <text x="545" y="150">26.4%</text>
+    <text x="286" y="180">4.8%</text>
+  </g>
+
+  <text x="24" y="222" font-size="15" font-weight="bold" fill="#1c1a17">Cocaine</text>
+  <g font-size="13" fill="#222">
+    <text x="24" y="250">Australia</text>
+    <text x="24" y="280">Australia &amp; NZ</text>
+    <text x="24" y="310">World average</text>
+  </g>
+  <rect x="220" y="236" width="378" height="18" fill="#c9353a"/>
+  <rect x="220" y="266" width="353" height="18" fill="#9aa7b8"/>
+  <rect x="220" y="296" width="34"  height="18" fill="#9aa7b8"/>
+  <g font-size="12" fill="#333" font-variant-numeric="tabular-nums">
+    <text x="606" y="250">4.5%</text>
+    <text x="581" y="280">4.2%</text>
+    <text x="262" y="310">0.4%</text>
+  </g>
+
+  <text x="24" y="348" font-size="10.5" fill="#777">Source: UNODC World Drug Report 2026; Australian Institute of Health and Welfare, 2022–23.</text>
+  <text x="24" y="364" font-size="10.5" fill="#777">Australia's 4.5% is from the national household survey (14+); the 4.2% is the UNODC estimate (15–64).</text>
+</svg>

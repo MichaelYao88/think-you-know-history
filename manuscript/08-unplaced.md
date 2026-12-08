@@ -14,8 +14,7 @@ The big wave came between 1880 and 1920, mostly from Sicily, Campania, and Calab
 
 *Receipt: Italian regional cookery; immigration history.*
 
-
-### S3. "In God We Trust" is pretty recent
+### S2. "In God We Trust" is pretty recent
 
 It first appeared on paper money in 1957. It is not a founding-era motto.
 
@@ -23,7 +22,7 @@ The phrase had appeared on coins since the Civil War — on the two-cent piece i
 
 *Receipt: US Treasury; congressional record, 1956.*
 
-### S4. The Pledge of Allegiance is pretty recent
+### S3. The Pledge of Allegiance is pretty recent
 
 Francis Bellamy was a Baptist minister and a Christian socialist. The words "under God" were not added until 1954.
 
@@ -31,7 +30,7 @@ Bellamy wrote it in 1892 for a children's magazine campaign — the *Youth's Com
 
 *Receipt: Bellamy's original text; 1954 congressional record.*
 
-### S5. The US national anthem is set to a drinking song
+### S4. The US national anthem is set to a drinking song
 
 "The Star-Spangled Banner" was written by Francis Scott Key in 1814, but it did not become the national anthem until 1931. The tune is "To Anacreon in Heaven," from a London gentlemen's club.
 
@@ -41,7 +40,7 @@ Key wrote the words in 1814, after watching the British bombardment of Fort McHe
 
 *Receipt: Key's text; 1931 congressional record.*
 
-### S6. Most Mexicans do not celebrate Cinco de Mayo
+### S5. Most Mexicans do not celebrate Cinco de Mayo
 
 Independence Day is 16 September. Cinco de Mayo marks the 1862 victory over the French at the Battle of Puebla. It is celebrated far more in the United States than in most of Mexico — really only in Puebla.
 
@@ -51,7 +50,7 @@ Puebla is one state out of 32; the national holiday is independence day in Septe
 
 *Receipt: standard Mexican history.*
 
-### S7. Texas and California were Mexico
+### S6. Texas and California were Mexico
 
 Mexico abolished slavery in 1829. In the 1820s and 1830s, the Mexican government invited American settlers into Texas through empresario grants — cheap land, tax breaks, and a chance to farm. Stephen F. Austin brought the first large group in 1821.
 
@@ -65,15 +64,25 @@ Later migration added to those communities, but the oldest Mexican-American fami
 
 *Receipt: Mexican abolition decree, 1829; Texas Revolution scholarship; Treaty of Guadalupe Hidalgo, 1848.*
 
-### S8. Canada tops cannabis; Australia tops cocaine
+### S7. Canada has the highest cannabis use in the world
 
-International drug surveys consistently put Canada near the top for cannabis use and Australia near the top for cocaine. The rankings depend on the survey and the year.
+In 2024, 32.4% of Canadians aged 15–64 reported using cannabis in the past year, according to the UNODC. The United States was second at 26.4%. The global average was about 4.8%.
 
-Canada legalised cannabis in 2018, which makes self-reporting more reliable and use more visible. Australia's cocaine use is concentrated in cities and among young adults. The UNODC's World Drug Report and national household surveys are the main sources.
+Canada legalised cannabis in 2018, which made self-reporting more reliable and use more visible. The rate has roughly tripled since the early 2010s.
 
-The surveys measure self-reported use, so culture and legality shape the numbers. "Most" depends on what you measure and who answers the questionnaire.
+![Cannabis and cocaine use by country](../assets/charts/drug-use.svg)
 
-*Receipt: UNODC World Drug Report; national household surveys.*
+*Receipt: UNODC World Drug Report, 2026; Statistics Canada.*
+
+### S8. Australia has the highest cocaine use in the world
+
+In 2024, about 4.2% of people aged 15–64 in Australia and New Zealand used cocaine — the highest prevalence worldwide. Australia's own household survey put past-year use at 4.5% in 2022–23.
+
+Cocaine use is concentrated in cities and among young adults. Wastewater testing shows high consumption, especially in Sydney and Melbourne.
+
+![Cannabis and cocaine use by country](../assets/charts/drug-use.svg)
+
+*Receipt: UNODC World Drug Report, 2026; Australian Institute of Health and Welfare, 2022–23.*
 
 ### S9. Immigrants are less likely to be convicted than citizens — in Texas
 
@@ -85,7 +94,7 @@ It measures convictions, not all crime, and Cato is an advocacy-adjacent source.
 
 *Receipt: Cato Institute analysis of Texas DPS data.*
 
-### Immigrants commit less crime than native-born people — in most rich countries
+### S10. Immigrants commit less crime than native-born people — in most rich countries
 
 The pattern shows up again and again: in the US, the UK, Canada, and Australia, immigrants are convicted or incarcerated at lower rates than the native-born population.
 
@@ -105,7 +114,7 @@ The caveats: "immigrant" is a broad category; data quality varies; convictions m
 
 *Receipt: Butcher and Piehl, 2007; Sampson, "Rethinking Crime and Immigration," 2008; Light and Miller, 2018; Cato Institute Texas analysis.*
 
-### S10. China's population is projected to roughly halve by 2100
+### S11. China's population is projected to roughly halve by 2100
 
 The UN's medium variant puts China at about 770 million by 2100, down from about 1.4 billion. The low variant goes below half. Japan is projected at about 74 million, down from about 125 million.
 
@@ -113,7 +122,7 @@ The cause is a fertility rate well below replacement, a legacy of the one-child 
 
 *Receipt: UN World Population Prospects.*
 
-### S11. Revelation is apocalyptic literature about Rome
+### S12. Revelation is apocalyptic literature about Rome
 
 Most scholars read it as a coded critique of the Roman Empire — "Babylon," the seven hills — not a modern news forecast.
 
@@ -121,7 +130,7 @@ It was written near the end of the first century, probably by a Christian named 
 
 *Receipt: Revelation scholarship; historical-critical commentaries.*
 
-### S12. The Trinity is not stated in the Bible
+### S13. The Trinity is not stated in the Bible
 
 It is a fourth-century formulation: Nicaea in 325, Constantinople in 381.
 
@@ -131,7 +140,7 @@ The doctrine is a theological construction, not a biblical sentence. The later *
 
 *Receipt: Nicene and Constantinopolitan creeds.*
 
-### S13. The canon was contested
+### S14. The canon was contested
 
 The books of the Bible were argued over for centuries. Enoch was hugely influential and is quoted in Jude, but it did not make most canons.
 
@@ -141,7 +150,7 @@ The Protestant canon dropped the deuterocanonical books in the Reformation.
 
 *Receipt: canon history; Athanasius's 367 letter; councils of Hippo and Carthage.*
 
-### S14. There is no "original" Bible
+### S15. There is no "original" Bible
 
 We have copies of copies. The oldest complete Hebrew Bible, the Leningrad Codex, dates to about 1008 CE.
 
@@ -151,7 +160,7 @@ For the New Testament, the great early manuscripts are Sinaiticus and Vaticanus,
 
 *Receipt: Leningrad Codex; Dead Sea Scrolls; Sinaiticus and Vaticanus; textual criticism.*
 
-### S15. December 25 is not in the Bible
+### S16. December 25 is not in the Bible
 
 The date of Jesus's birth is not given. December 25 was settled centuries later, for reasons that are still argued about.
 
@@ -161,7 +170,7 @@ The Orthodox churches that use the Julian calendar still celebrate on January 7.
 
 *Receipt: early Christian calendars; liturgical history.*
 
-### S2. Betsy Ross probably didn't make the first flag
+### S17. Betsy Ross probably didn't make the first flag
 
 There is no contemporary evidence. The story was made public in 1870 by her grandson, William Canby, nearly a century after the fact.
 
