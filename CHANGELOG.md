@@ -1092,3 +1092,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Kept the title, code line, and receipt line, adding sources for the new facts
 - **Facts added:** Green was a Harlem postal carrier (verified: NPS, FHWA, NYC schools); Green modeled the guide on a guidebook for Jewish travelers (verified: NPS, NYC schools); The first edition covered only New York City and the guide went national within a year (verified: NPS, Smithsonian, BlackPast); The Civil Rights Act of 1964 outlawed discrimination in public accommodations, after which the book was discontinued (verified: Library of Congress, NPS)
 - **Flag for author:** Sources disagree on the final edition year (1964, 1966, or 1967); the article keeps the original 1966 end date. Author should confirm.; The Route 66 link is from the original draft and was not verified by my searches; no Route 66-specific facts were added. Author should confirm whether the book's listings covered Route 66 specifically.; The Jewish Vacation Guide comparison is sourced to NPS and NYC schools; the exact title of the guide was not used in the text.
+
+## 2026-12-08 — Is the US really the serial killer capital of the world? (F090)
+
+*Tone: playful*
+
+- Removed draft-commentary lines (Canada 'not second', '15x is wrong') and folded the corrected ranking and per-capita ratio into plain prose
+- Rewrote openings, bullets and closing with drier wit, aimed at the statistics and the myth rather than at victims
+- Reworked the table footnote into a plain methodology note; table values unchanged
+- Added ViCAP origin and the 1996 leaded-fuel ban date with sources checked
+- **Facts added:** ViCAP established 1985 (FBI), idea credited to LAPD homicide detective Pierce Brooks, who read out-of-town newspapers for similar murders; EPA banned leaded fuel for on-road vehicles effective January 1, 1996 (EPA release, Federal Register); Full 2026 top-eight ranking (England, Russia, Australia, Japan, India, South Africa, Canada) per Radford/FGCU as reported by Visual Capitalist
+- **Facts removed:** Draft-commentary sentences about the earlier '15x' figure and Canada's rank (meta, not history)
+- **Flag for author:** Table per-million figures (e.g., UK 3.0 vs England 3.3 in text) and population estimates were not re-verified against census data; check the UK row; Nevin (2007) and Reyes (2007) lead-crime findings and James Alan Fox's hitchhiking claim were kept from the draft but not independently verified; Radford 2026 counts were confirmed only through secondary coverage (Visual Capitalist, CRBC News); the primary report was not opened; Whether Radford's 'nearly 300 active in the 1970s' and 'fewer than 50 in the 2010s' are exact is unverified beyond the same secondary coverage
