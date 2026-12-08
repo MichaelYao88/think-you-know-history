@@ -701,3 +701,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Gjermundbu helmet made c. 950 to 975 CE (source gives this range; article previously said about 970); Gjermundbu grave contained chain mail, sword, spears and axes, indicating a high-status burial; Viksø horned bronze helmets found in a Danish peat bog in 1942, radiocarbon-dated to c. 900 BCE (Vandkilde et al., Praehistorische Zeitschrift, 2021); Doepler's helmets premiered at Bayreuth in 1876
 - **Facts removed:** Exact 'about 970 CE' date replaced by the documented 950 to 975 range; Original 'spectacle guard' wording replaced by 'guard for the eyes and nose' (same object, plainer description)
 - **Flag for author:** Viksø helmets date to c. 900 BCE, so 'roughly 1,700 years older than the first Vikings' is my arithmetic (Vikings from c. 793 CE); the author may prefer 'more than 1,500 years' as in Live Science's wording; Receipt now cites Vandkilde et al., Praehistorische Zeitschrift, 2021 for the Viksø dating; verified via Live Science and Snopes coverage, but the author should check the original paper citation; Gjermundbu grave goods list (chain mail, sword, spears, axes) comes from the museum summary; the original 'Museum of Cultural History, Oslo' receipt was kept as the author supplied it
+
+## 2026-12-08 — Salem's witches were hanged, not burned (F047)
+
+*Tone: playful*
+
+- Opened with a punchier hook and folded the hanging and Corey details into one paragraph
+- Rewrote the spectral evidence paragraph and softened the claim about how the panic ended
+- Rewrote the burning-at-the-stake point with a concrete image of the myth's afterlife
+- Updated the receipt line to name the sources checked
+- **Facts added:** Hangings took place between June and September 1692; Giles Corey was 71 and refused to enter a plea, which is why he was pressed to death
+- **Facts removed:** Flat claim that the panic ended when the governor's wife was accused, replaced by a note that historians cite several causes
+- **Flag for author:** Corey's age of 71 comes from the Salem Witch Museum chronology only; confirm against a primary or academic source before publication; The governor's wife was accused in October 1692 (Massachusetts Archives, Norton); the article now says the panic 'lost steam' then, since some trials continued into 1693
