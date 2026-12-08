@@ -159,7 +159,7 @@
 157. F157 — Texas and California were Mexico
 158. F158 — Canada has the highest cannabis use in the world
 159. F159 — Australia has the highest cocaine use in the world
-160. F160 — Immigrants are less likely to be convicted than citizens — in Texas
+160. F160 — Immigrants commit far less crimes than citizens in Texas
 161. F161 — Immigrants commit less crime than native-born people — in most rich countries
 162. F162 — China's population is projected to roughly halve by 2100
 163. F163 — Revelation is apocalyptic literature about Rome
