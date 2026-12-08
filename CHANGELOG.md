@@ -1301,3 +1301,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Recast the unemployment myth paragraph and the caveats paragraph with shorter, varied sentences and removed em dashes
 - Kept the heading, code line, structure, and receipt unchanged
 - **Flag for author:** Web verification failed (search returned 429, fetch timed out), so no new facts were added. Recommend the author check the Butcher and Piehl 2007 and Sampson 2008 citations and the Cato Texas analysis before publication, and consider adding verified context (for example, the 2007 paper's specific incarceration figures).; The Cato Institute Texas analysis in the receipt could not be checked; confirm it exists as cited.
+
+## 2026-12-08 — American Airlines sold a lifetime unlimited first-class pass for $250,000 (F007)
+
+*Tone: playful*
+
+- Rewrote every paragraph with new openings and sentence rhythm, adding dry asides (the reservations line, the fake-name and gate-handout details) in place of the flat recital
+- Removed the unverified Rothstein 'wishes he had never bought it' line and the commentary on the flight count and sourcing, folding the caveat into plain prose
+- Reworded the $1 million cost estimate to match the source (the pair combined, not each), and softened the settlement to 'appear to have settled'
+- Kept the heading, code comment, structure and receipt line; extended the receipt with the sources for the new facts
+- **Facts added:** About 66 passes sold under the unlimited terms (per Wikipedia, citing contemporary reporting); 2004 Neiman Marcus catalog offer of the unlimited pass for $3 million; no buyers (per Wikipedia); Rothstein's daughter Caroline wrote about the case in The Guardian, 2019 (headline quoted from Wikipedia's citation)
+- **Facts removed:** Unverified quote that Rothstein wishes he had never bought the pass; Statement that the $1 million annual cost applied to each pass holder (source says combined)
+- **Flag for author:** Original 'about $1 million a year each' conflicts with the Wikipedia wording ('more than $1 million annually' for the two combined); I used the combined reading. Author should check the primary source (Los Angeles Times, 2012).; The 10,000-plus flight count and the 'flew to Ontario for a sandwich' detail are retained from the draft and not independently verified by me; the author should confirm against the LA Times piece.; The Caroline Rothstein relationship ('daughter') is inferred from the Guardian headline ('My father...'); confirm before print.; The 2004 Neiman Marcus offer and the 66-pass count come from Wikipedia, not a primary source I could open; web search was rate-limited, so verify before print.; Original 'Rothstein has said he wishes...' quote was removed because I could not verify it.
