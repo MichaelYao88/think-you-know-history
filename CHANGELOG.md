@@ -932,3 +932,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Soviet declaration of war on 8 August 1945 and invasion of Manchuria on 9 August; US Strategic Bombing Survey concluded Japan would likely surrender before 31 December 1945 even without the bombs, Soviet entry or invasion; Hirohito's radio broadcast on 15 August and formal signing aboard USS Missouri on 2 September 1945
 - **Facts removed:** Claim that Eisenhower was 'Supreme Allied Commander in Europe' (his 1945 title was Supreme Commander, Allied Expeditionary Force); Claim that Eisenhower was 'briefed on the bomb' (not verified; removed)
 - **Flag for author:** Eisenhower's Mandate for Change publication year (1963) and the Stimson exchange are from memory; the author should confirm the Stimson recollection against the memoir; Asada Sadao and Richard Frank full names added from memory; confirm; Receipt line was extended with the USSBS 1946 report; confirm the citation details; Bernstein's work is cited without a title or year in the original; not added
+
+## 2026-12-08 — Why do some nations stay poor? (F072)
+
+*Tone: playful*
+
+- Reopened with a direct statement of the Acemoglu and Robinson thesis instead of a flat summary
+- Replaced the bare Nogales/Korea/Germany list with short narrative examples and a deadpan line about the fence as a natural experiment
+- Rewrote the critics paragraph to explain Chang's argument, and tightened the coups paragraph into a plain factual sentence
+- Kept the thesis, structure, heading, code line, and closing 'both things can be true' conclusion
+- **Facts added:** Nogales book opening example: Nogales, Arizona and Nogales, Sonora share geography and history, as the book's opening case (verified via MIT News, Nobel materials, NYRB review); North and South Korea have been separate states since 1948 (verified via MIT News); Chang's Kicking Away the Ladder was published in 2002 by Anthem Press and its title derives from Friedrich List's phrase (verified via Chang's paper and Wikipedia)
+- **Flag for author:** Coup descriptions (Iran 1953, Guatemala 1954, Chile 1973 as US-backed) kept from the original draft; not re-verified by search, widely documented but the author may want to confirm the 'helped engineer or back' wording; The 'one of the poorest countries on earth' description of North Korea and 'East and West Germany before 1990' are general, uncited characterizations; not separately verified with a figure
