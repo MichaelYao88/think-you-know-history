@@ -17,13 +17,15 @@ The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE, bu
 ### The Romans used a sponge on a stick
 <!-- code: F170 -->
 
-Public latrines, shared sponges on sticks, and sewer systems. The Cloaca Maxima still drains part of Rome.
+Picture a bathroom with no doors, a row of seats that sit shoulder to shoulder, and a single sponge on a stick passed along for the next person. That was the Roman public toilet, and the Romans didn't seem to mind. Their sewers, on the other hand, were serious engineering.
 
-The latrines were social: stone benches with holes, no partitions, and running water underneath. The sponge on a stick was rinsed in a channel of water after use. The Cloaca Maxima, built around the sixth century BCE, was a major engineering achievement — a covered sewer that drained the Forum and still carries water today.
+The seats were stone benches with holes cut into them, and a water channel ran along the floor below. Once you were finished, you dunked the sponge in the channel, which was the whole cleaning routine. The Romans called the tool a *tersorium*, roughly "a wiping thing," and it was probably shared by everyone who came through the door.
 
-Public latrines were often attached to baths. They were places to meet, gossip, and do business. The Romans had a word for the sponge stick, but not much shame about the setting.
+The great drain of the city was the Cloaca Maxima, traditionally dated to the sixth century BCE under Rome's Etruscan kings. It was built mainly to drain the marshy Forum, not to tidy up the city, and whatever it carried ended up in the Tiber. A stretch of it still carries water today.
 
-*Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima.*
+Public latrines were often attached to the baths, so a visit could double as a chat, a bit of business, or a dinner invitation. By the early fourth century CE, Rome had roughly 144 public latrines, which tells you the seats were always busy.
+
+*Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima; Koloski-Ostrow, "Talking heads," The Conversation (2015); Zeldovich, Smithsonian (2021); Taylor, "The Disposal of Human Waste" (ancient Rome vs. medieval London).*
 ### X3. The Titanic door could have held both of them
 <!-- code: F171 -->
 

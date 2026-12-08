@@ -816,3 +816,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Seneca's claim that 40,000 scrolls were lost in Caesar's fire, flagged as a disputed figure; Arab-conquest burning legend (642 CE) first recorded centuries later, e.g. by Ibn al-Qifti
 - **Facts removed:** Attribution of the 48 BCE fighting to Caesar versus Pompey
 - **Flag for author:** Verify Seneca's 40,000-scroll figure and its wording; it is a contested ancient claim and was not checked against a live source; Verify Ibn al-Qifti as the earliest or a representative source for the 642 Arab-conquest legend; date of first record stated as 'centuries after the fact' without a web check; Original text said the 48 BCE fighting was between Caesar and Pompey; changed to Caesar vs Ptolemy XIII's forces. Author should confirm; Humor kept light; the Serapeum mob is stated plainly with no jokes about the victims
+
+## 2026-12-08 — The Romans used a sponge on a stick (F170)
+
+*Tone: playful*
+
+- Rewrote the opening as a concrete picture of the doorless Roman latrine instead of a list of nouns
+- Restructured all four paragraphs and added dry asides about shared seats and the sponge routine
+- Named the sponge tool (tersorium) and explained the Cloaca's purpose as drainage rather than sanitation
+- Tied the latrine social scene to baths and the public-latrine count
+- **Facts added:** Sponge tool was called a tersorium, roughly 'a wiping thing' (Smithsonian, Zeldovich 2021); Cloaca Maxima was built mainly to drain the marshy Forum and emptied into the Tiber (Koloski-Ostrow 2015; Taylor); Rome had about 144 public latrines in the early 4th century CE (notitia regionum, cited by McKeown/OUP and Taylor)
+- **Facts removed:** Removed the claim that the Romans had no shame about the setting, replaced with the more defensible 'didn't seem to mind'
+- **Flag for author:** Cloaca Maxima date: sources say 'most sources' put it in the sixth century BCE; the article keeps the 'traditionally dated' hedge. Author may want to confirm the wording.; Sponge was probably shared, per Koloski-Ostrow and Taylor, but Taylor notes it is impossible to confirm whether sponges were communal. Wording is 'probably'; author may check.; Seneca's Ep. 70 anecdote about a sponge stick was left out because it is a suicide account and not in keeping with this chapter's detail level.
