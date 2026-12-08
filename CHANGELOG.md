@@ -152,3 +152,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Her name means 'high priestess, ornament of heaven' in Sumerian; scholars think it was likely a title-name taken on appointment.; The surviving texts were written down about six centuries after her lifetime, in a later Sumerian dialect.; Some Assyriologists doubt she wrote all works attributed to her.
 - **Facts removed:** Changed the date 'around 2280 BCE' to 'around 2300 BCE', the commonly given date for her floruit.
 - **Flag for author:** Excavation year of the Disk of Enheduanna: Penn Museum says 1926, Live Science and Wikipedia say 1927. Text says 'the 1920s'; author should confirm.; Date change from 2280 to 2300 BCE is based on web sources (Wikipedia gives fl. c. 2300 BCE); author should confirm.; Original receipt source J. R. Roberts, The Earliest Semitic Pantheon was not verified by me; kept as the author supplied it.; Added receipt sources Penn Museum Expedition Magazine and Wikipedia were checked via web search; author should confirm they belong in the citation list.
+
+## 2026-12-08 — Yankee means "John Cheese" (F184)
+
+*Tone: playful*
+
+- Reopened with a conversational hook and a wry 'cheesy' punchline, and restructured the etymology into a clearer ranking of theories
+- Replaced the Native American 'English' claim with a plain note that it is a less likely theory with no matching record form
+- Added the 1758 Wolfe letter as the word's first widely cited use as a term for colonists, with a deadpan close on folk etymology
+- Dropped the abstract 'not settled fact' framing in favor of a concrete explanation of why the cheese story spread
+- **Facts added:** First appearance in print in 1683, used by Dutch settlers in New York against English colonists in Connecticut; James Wolfe's 1758 letter ('two companies of Yankees') as an early insulting use during the French and Indian War; American colonists adopted the term after the fighting at Lexington and Concord in 1775
+- **Flag for author:** Sources for the 1683 date and the Connecticut target are the OED and Online Etymology Dictionary, which describe it as possibly the earliest attestation; author should confirm the exact wording against the OED entry; The Yankee Doodle 1755 surgeon origin story was NOT added because sources found say there is no evidence for it; The claim that Jan Kees was a Flemish nickname for the Dutch was omitted as too uncertain to add
