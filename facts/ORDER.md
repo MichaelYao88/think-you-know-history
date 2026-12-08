@@ -150,8 +150,8 @@
 148. F148 — Squanto
 149. F149 — The US prison population
 150. F150 — A quarter of cowboys may have been Black
-151. F151 — The Liberty Bell got its name from abolitionists
-152. F152 — Italians use less garlic than you think
+151. F151 — The Liberty Bell didn't get its name until 50 years later
+152. F152 — Italians use less garlic per person than Americans
 153. F153 — Betsy Ross probably didn't make the first flag
 154. F154 — "In God We Trust" became the motto in 1956
 155. F155 — The Pledge of Allegiance was written in 1892
