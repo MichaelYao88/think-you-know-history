@@ -1428,3 +1428,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Tiger Force was a platoon of the 1st Battalion, 327th Infantry, 101st Airborne Division; seven months from May 1967.; Toledo Blade series (2003, Sallah, Weiss, Mahr) won the 2004 Pulitzer Prize for investigative reporting.; Winter Soldier Investigation held in Detroit, January 31 to February 2, 1971; more than 100 veterans testified.; Name borrowed from Thomas Paine's 1776 The American Crisis.; Army investigation 1971-1975 declined prosecution; Kerry testified to the Senate Foreign Relations Committee in April 1971.
 - **Facts removed:** Removed the reversal phrasing that the testimony was public but the accountability was not; replaced with the plain statement that no one was punished.; Dropped the 'Winter Soldier' sentence that only named the hearings without dates or place, replaced by the verified date and location.
 - **Flag for author:** The claim that six soldiers were allowed to resign comes from Nicholas Turse's 2004 summary of the Blade series; the author should check it against the Blade or Sallah and Weiss's book.; I did not verify the Italy/Indian Army accounts or the Asian Age 2019 receipt; they were kept as in the original.; I did not verify the PLA execution detail or the quoted Winter Soldier testimony; both were kept as in the original.; The Pulitzer-winning series was published in October 2003; the article's 2003 date is consistent with that.
+
+## 2026-12-08 — R21. US soldiers and French women, 1944–45 (F134)
+
+*Tone: serious (Covers mass sexual violence (rape) by soldiers during the liberation of France; plainspoken tone, no humor.)*
+
+- Rewrote every paragraph with new sentence structure and openings while keeping the names, quotes and figures from the source.
+- Removed the defensive line about documented history and national character, and the reader-directed framing around the estimate.
+- Folded the Lilly estimate into a lead sentence and tightened the propaganda, justice and closing paragraphs.
+- Kept the heading, code line, receipt line and the overall argument and structure unchanged.
+- **Facts removed:** Removed the meta sentence stating the account is documented history and not a claim about national character.
+- **Flag for author:** Web search was unavailable (HTTP 429 from the search provider), so no new facts were added and the existing figures (about 3,500 rapes per Lilly; 139 of 152 and 25 of 29 soldiers by race per Roberts) were not independently verified. Please check them against the cited books.; The receipt cites France 24/AFP (2019 and 2024) but the article text does not clearly show which claims those sources support; author should confirm.; Dates and names (10 August 1944, Montours, Aimee Dupre, Jeanne and Catherine Pengam, Brest) were kept as given and not verified.
