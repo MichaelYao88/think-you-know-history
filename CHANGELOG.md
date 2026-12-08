@@ -1497,3 +1497,14 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - Removed the stiff colon-led openers and dash-heavy phrasing; structure and receipt kept
 - **Facts added:** Most scholars favour a date near 1000 BCE for Zoroaster (Wikipedia, 'Zoroaster'); Nietzsche named his Thus Spoke Zarathustra (1885) after Zoroaster, using the name ironically (Wikipedia, 'Zoroaster'); The Achaemenid Empire was the largest state the region had yet seen (general standard history; no specific figure given)
 - **Flag for author:** Dating range: the source text says 1500 to 600 BCE; Wikipedia mentions 1500 to 500 BCE as the outer range. Please confirm which end to use.; 'Largest state the region had yet seen' is a general characterization, not a sourced figure; check against your preferred history if you want it tighter.
+
+## 2026-12-08 — R32. Satan was a prosecutor (F140)
+
+*Tone: playful*
+
+- Reopened with the job-title angle and a concrete office-employee image; restructured the Job and Zechariah passages around it
+- Rewrote the 2 Samuel vs. 1 Chronicles contrast as a wry 'went freelance' punchline
+- Cut the closing moralizing line and reframed Persian dualism as a hedged 'possible influence'
+- Shortened sentences and varied rhythm; removed the em dash from the opening
+- **Facts added:** Septuagint translators rendered ha-satan as diabolos ('slanderer'), the source of the English word 'devil' (verified via Wikipedia's Satan article; a separate web search failed with a rate-limit error)
+- **Flag for author:** Persian/Zoroastrian influence is a scholarly hypothesis, not settled; rewritten as 'one possible influence'. Author may want a citation.; Belial as 'a chief of the dark spirits' follows the original wording; not independently re-checked against the Scrolls text.; Receipt line now lists Septuagint as a source for the added fact; author should confirm the source list.
