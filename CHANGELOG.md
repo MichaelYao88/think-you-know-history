@@ -1474,3 +1474,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Chariot is rebuilt new each year, about 14 m (45 ft) tall, taking roughly two months to build; Odoric of Pordenone, a Franciscan friar, visited India in the late 1310s and described the chariots (account dated 1321)
 - **Facts removed:** Parenthetical glosses of Rath Yatra and the Jagannath temple location were folded into prose, not removed
 - **Flag for author:** Chariot height and build time are from the Jagannath Temple, Puri Wikipedia article; the author should confirm against a primary or scholarly source before print; Odoric's visit is given as 1316 to 1318 in that source, so 'late 1310s' is a rounding; check if a precise date is wanted; The earliest English usage date of 'juggernaut' was not verified (web search was rate-limited), so no date was added
+
+## 2026-12-08 — R33. Israel was not always monotheistic (F138)
+
+*Tone: playful*
+
+- Reopened with a family-business analogy for henotheism and cut the stiff definitional opener
+- Folded the Kuntillet Ajrud evidence into the argument with a wry guest-book aside, dropping the separate archaeology sentence
+- Rewrote the exile, Second Temple and Zoroastrian-influence paragraphs in plainer, varied sentences with fewer dashes
+- Recast the closing line as a short punchline, with no moral
+- **Facts added:** Kuntillet Ajrud was excavated by Ze'ev Meshel in 1975-76 and is a caravan stop in northeastern Sinai dating to about 800 BCE; Its blessing inscriptions name 'Yahweh of Samaria' and 'Yahweh of Teman' alongside 'his Asherah'
+- **Facts removed:** Removed the 'safe statement' framing and the separate summary sentence about the site, folding the content into the narrative
+- **Flag for author:** Whether Kuntillet Ajrud was a religious shrine or a secular waystation is disputed (Judith Hadley argues it had no shrine or cult objects); the text states only the inscriptions and the caravan-stop function, so the author may want to confirm the wording; The 'dualistic cosmology' gloss and the 516 BCE Temple date were kept from the original and not independently re-verified in this pass
