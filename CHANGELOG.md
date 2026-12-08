@@ -1174,3 +1174,13 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Beverly Hills Oil Field first drilled in July 1900 (Wikipedia); About 97 active wells run from four drilling islands (Wikipedia); 2003 parents' lawsuit over the Beverly Hills High site, dismissed 2006-2007 after air samples showed nothing unusual (Wikipedia)
 - **Facts removed:** Em-dash aside describing Pico-Robertson as a historic Jewish enclave (reworded as a neighbourhood with a large Jewish community)
 - **Flag for author:** Could not verify the Cardiff Tower details: the synagogue styling, 1966 build date, 2001 rebuild and current ownership by Pacific Coast Energy. Web search was rate-limited and Wikipedia has no Cardiff Tower page. Author to check.; 'More than 40 wells' inside the Cardiff derrick is unverified; the Wikipedia field article gives no per-derrick count.; Packard Well Site and the Beverly Center rig are unverified; the Beverly Center is not in the Pico drilling-island locations I checked. Author to check or cut.; Tower of Hope details (derrick, sound-absorbing sheath, painted flowers) are from the draft and not confirmed by my source, which only links an illustrated article on it. Author to check.; The 'since the 1890s' opening relies on Wikipedia's LA City Oil Field history (oil discovered 1893), not checked against a primary source.
+
+## 2026-12-08 — R29. The real story of Pocahontas (F147)
+
+*Tone: serious (Article covers kidnapping, captivity and alleged rape of a real woman; plainspoken, no jokes.)*
+
+- Rewrote every paragraph with new sentence structure and openings, removing the em dashes.
+- Recast the rescue-story paragraph to lead with the documentary gap and the later source.
+- Tightened the closing paragraph into plain statements instead of a moral line.
+- **Facts added:** Matoaka was probably born around 1596.; The rescue story is absent from Smith's 1608 account and first appears in his 1624 Generall Historie.
+- **Flag for author:** Web search and fetch were unavailable (rate-limited/transport error), so the birth year c.1596 and the 1608/1624 Smith detail are unverified. Please check against Smith's texts or Encyclopedia Virginia before publication.; Receipt line now also cites Smith's 1608 and 1624 works; confirm these are the editions you want credited.
