@@ -409,3 +409,15 @@ One entry per article, in book order. Source of truth is `manuscript/*.md`; `doc
 - **Facts added:** Cyrus Cylinder dated to 539 BCE and excavated in Babylon in 1879 (Hormuzd Rassam).; Book of Esther's Ahasuerus is usually identified with Xerxes.; Xerxes crushed a Babylonian revolt in 484 BCE; Herodotus reports a statue removed from a Babylonian temple, and modern scholars dispute the extent of punishment and destruction.; Tyrannos was probably borrowed from an Asia Minor language (Lydian is the usual suggestion) and originally meant sole ruler without moral condemnation.
 - **Facts removed:** The claim that 'tyrant' was a Greek word about Persians specifically, presented as a neutral description (inaccurate as stated).
 - **Flag for author:** The Lydian origin of tyrannos is a common scholarly suggestion, not settled; an etymology dictionary (eDiAna) disputes the Anatolian loanword theory, so the text says 'probably borrowed from a language of Asia Minor'. Author should check.; Xerxes/Babylon 484 BCE: the Herodotus statue detail (Herodotus may refer to a statue of a man, not Marduk) is debated; the text attributes the claim to Herodotus. Author should check wording.; Esther's 'soap opera' and 'premise fits the period' are interpretive; author may wish to keep or cut.; Ezra 6 (temple completion c. 516 BCE under Darius) is taken from the original article; not re-verified here.
+
+## 2026-12-08 — Gladiators rarely fought to the death (F052)
+
+*Tone: playful*
+
+- Reopened with the missio mechanic (raised finger, sponsor decides) instead of the general claim that fights were usually bouts of skill
+- Replaced the generic high-carb diet line with the barley diet and the hordearii nickname, and tied it to the 2014 Ephesus bone study
+- Turned the day's schedule into a short, concrete sequence and added a wry closing beat in place of the flat summary
+- Dropped the unsupported claim that the sponsor paid for the losses and tightened the sentences throughout
+- **Facts added:** Pliny the Elder called gladiators hordearii (barley eaters); 2014 PLOS ONE isotope study of the Ephesus gladiator cemetery found a mostly plant-based, carbohydrate-rich diet and extra subcutaneous fat
+- **Facts removed:** Claim that the emperor or editor paid for the losses (not verified); Generic "high-carb diet" wording, replaced by the documented barley diet
+- **Flag for author:** Dropped the claim that the sponsor paid for the losses because I could not verify it; the author may want to source it if they want it back; Did not include the commonly cited ratio of defeated gladiators who died (roughly 1 in 5 early, 1 in 4 later), because it rests on a single secondary citation I could not check directly; Left out the debate over which direction the pollice verso thumb signal pointed, to keep the piece short; the author may want a sentence on it; Receipt line now adds Pliny the Elder and Lösch et al. (PLOS ONE, 2014); the author should confirm the citation format matches the book's house style
