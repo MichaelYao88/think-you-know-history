@@ -319,6 +319,11 @@ a {{ color: inherit; text-decoration: none; }}
   margin: 9pt 0 4pt;
   break-inside: avoid;
 }}
+.fact-body img[src*="assets/charts/"] {{
+  width: 82%;
+  margin-left: auto;
+  margin-right: auto;
+}}
 .fact-body table {{
   width: 100%;
   border-collapse: collapse;

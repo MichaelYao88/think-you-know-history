@@ -8,8 +8,8 @@ tier: A
 theme: words
 tags:
 - words
-sources: histories of tableware; pasta and fork-design histories; Coryate's Crudities
-  (1611); Enciclopedia Treccani on Spadaccini.
+sources: histories of tableware; pasta and fork-design histories; Enciclopedia Treccani
+  on Spadaccini.
 ---
 
 Ask someone how many tines a table fork has and they will say four without looking. Two tines spear. Three spear and scoop. Five turns your dinner into something a gardener would reach for. Four is the compromise that holds a pea and still fits in your mouth.
