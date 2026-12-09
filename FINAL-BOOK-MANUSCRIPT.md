@@ -184,7 +184,7 @@ It probably lost out on the popularity contest because it wasn't as delicious as
 ## F189 — If America's wealth were $10, the bottom 50% would own 2 cents
 <!-- code: F189 -->
 
-Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is basically one of those hypergamy charts on the internet, except even more extreme: ![American wealth distribution compared with a hypergamy chart](assets/images/wealth-hypergamy.png)
+Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is even more extreme than it looks.
 
 The gap is wide by rich-world standards, though not the widest. Brazil's top 1% share is higher, and South Africa's is higher still; its bottom half has negative net wealth. 
 

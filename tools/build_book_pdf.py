@@ -176,8 +176,8 @@ def build_html(
   --red: #9d3f42;
 }}
 @page {{
-  size: A4;
-  margin: 22mm 21mm 24mm 21mm;
+  size: 6in 9in;
+  margin: 0.7in;
 }}
 * {{ box-sizing: border-box; }}
 html, body {{
@@ -190,17 +190,17 @@ html, body {{
 }}
 body {{
   font-family: 'Source Serif 4', Georgia, serif;
-  font-size: 11pt;
-  line-height: 1.55;
+  font-size: 10.5pt;
+  line-height: 1.35;
 }}
 a {{ color: inherit; text-decoration: none; }}
 .cover {{
-  min-height: 235mm;
+  min-height: 180mm;
   display: flex;
   flex-direction: column;
   justify-content: center;
   break-after: page;
-  padding: 0 8mm;
+  padding: 0 5mm;
 }}
 .cover-kicker {{
   font-family: 'Source Serif 4', Georgia, serif;
@@ -213,25 +213,25 @@ a {{ color: inherit; text-decoration: none; }}
 .cover h1 {{
   font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
-  font-size: 39pt;
+  font-size: 31pt;
   line-height: 1.02;
-  margin: 0 0 8mm;
-  max-width: 150mm;
+  margin: 0 0 7mm;
+  max-width: 105mm;
 }}
 .cover-sub {{
   font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
-  font-size: 16pt;
+  font-size: 13pt;
   color: var(--red);
-  margin: 0 0 12mm;
+  margin: 0 0 10mm;
 }}
 .cover-rule {{
   display: flex;
   align-items: center;
-  gap: 10pt;
-  max-width: 90mm;
+  gap: 8pt;
+  max-width: 75mm;
   color: var(--red);
-  font-size: 13pt;
+  font-size: 11pt;
 }}
 .cover-rule::before, .cover-rule::after {{
   content: "";
@@ -250,8 +250,8 @@ a {{ color: inherit; text-decoration: none; }}
 .toc h1 {{
   font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
-  font-size: 25pt;
-  margin: 0 0 12pt;
+  font-size: 22pt;
+  margin: 0 0 10pt;
   color: var(--ink);
 }}
 .toc-list {{
@@ -282,28 +282,28 @@ a {{ color: inherit; text-decoration: none; }}
 .fact-number {{
   font-family: 'Abril Fatface', Georgia, serif;
   font-weight: 400;
-  font-size: 36pt;
+  font-size: 30pt;
   line-height: 0.95;
   color: var(--red);
-  margin: 0 0 4pt;
+  margin: 0 0 3pt;
   break-after: avoid;
 }}
 .fact-title {{
   font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
-  font-size: 21pt;
-  line-height: 1.12;
-  margin: 0 0 11pt;
+  font-size: 18pt;
+  line-height: 1.1;
+  margin: 0 0 8pt;
   color: var(--ink);
   break-after: avoid;
 }}
 .fact-body {{
   font-family: 'Source Serif 4', Georgia, serif;
-  font-size: 11pt;
-  line-height: 1.55;
+  font-size: 10.5pt;
+  line-height: 1.35;
 }}
 .fact-body p {{
-  margin: 0 0 7pt;
+  margin: 0 0 5pt;
   orphans: 3;
   widows: 3;
 }}
@@ -376,10 +376,10 @@ a {{ color: inherit; text-decoration: none; }}
 .divider {{
   display: flex;
   align-items: center;
-  gap: 10pt;
-  margin: 20pt 0 24pt;
+  gap: 8pt;
+  margin: 11pt 0 13pt;
   color: var(--red);
-  font-size: 12pt;
+  font-size: 10pt;
   break-inside: avoid;
   break-after: avoid;
 }}
@@ -393,7 +393,7 @@ a {{ color: inherit; text-decoration: none; }}
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 220mm;
+  min-height: 180mm;
   text-align: center;
   color: var(--muted);
   font-size: 9.5pt;
@@ -468,13 +468,18 @@ MEASURE_SCRIPT = """
 </script>
 """
 
-PAGE_CONTENT_HEIGHT = 930.0  # A4 content is ~949px; keep a small safety margin.
+PAGE_CONTENT_HEIGHT = 720.0  # 6x9 with 0.7in margins: ~730px; small safety margin.
 
 
 def measure_layout(print_html: Path, url: str, profile: Path) -> tuple[dict[str, float], float]:
     """Measure each fact at the exact print content width."""
     measure_html = print_html.with_name("book-measure.html")
     source = print_html.read_text(encoding="utf-8")
+    measure_css = (
+        "<style>html,body{width:442px!important;margin:0!important;}"
+        ".fact,.divider{width:442px!important;}</style>"
+    )
+    source = source.replace("</head>", measure_css + "</head>")
     measure_html.write_text(
         source.replace("</body>", MEASURE_SCRIPT + "</body>"), encoding="utf-8"
     )
@@ -485,7 +490,7 @@ def measure_layout(print_html: Path, url: str, profile: Path) -> tuple[dict[str,
         "--disable-gpu",
         "--no-sandbox",
         "--hide-scrollbars",
-        "--window-size=653,1200",
+        "--window-size=500,1200",
         "--force-device-scale-factor=1",
         "--virtual-time-budget=20000",
         f"--user-data-dir={profile}",
@@ -520,9 +525,9 @@ def paginate(
 ) -> set[str]:
     """Keep packing until roughly 70% of the page is used.
 
-    A new page starts only when less than 30% of the page would remain, or
-    when the next fact genuinely will not fit. This reduces trailing
-    whitespace compared with the old half-page rule.
+    A new page starts only when less than 30% of the page would remain.
+    Facts that do not fit are allowed to begin on the current page and
+    continue onto the next, which cuts trailing whitespace.
     """
     breaks: set[str] = set()
     used = 0.0
@@ -531,8 +536,6 @@ def paginate(
         if i > 0:
             remaining = page_h - used
             must_break = remaining < page_h * 0.3
-            if used > 0 and h + divider_h > remaining:
-                must_break = True
             if must_break:
                 breaks.add(code)
                 used = 0.0
