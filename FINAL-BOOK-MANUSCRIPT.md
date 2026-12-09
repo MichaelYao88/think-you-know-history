@@ -120,6 +120,17 @@ Then came 1942. The US government forced Japanese Americans into internment camp
 
 But Chinese people in China had no idea what a fortune cookie was. In the early 1990s, a New York company tried selling fortune cookies in China and gave up. Chinese diners, unsure what to do with the paper, reportedly kept eating it.
 
+## F515 — Karate originally meant "Chinese Hands"
+<!-- code: F515 -->
+
+Karate's original name is Tode or "Chinese Hands". Okinawan fighters blended their local art, te, with Chinese martial arts.
+
+Then Japan annexed Okinawa in 1879 and pushed its people to assimilate. Okinawan teachers like Itosu got karate into schools as PE, selling it as a way to build fit, disciplined kids ready for military service. It comes to mainland Japan in the 20s. 
+
+Then the 1930s hit, militarism and nationalism leads to an invasion of China. Calling a nationally popular martial art "Chinese Hands" is probably not great for nationalism. 
+
+It was renamed to Karate or "Empty Hand".
+
 ## F152 — Italians use less garlic per person than Americans
 <!-- code: F152 -->
 
