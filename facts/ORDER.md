@@ -1,41 +1,41 @@
 # Suggested order
 
 1. F203 — The History of Chess
-2. F188 — Having kids makes you less happy... in some ways
-3. F191 — Forks were invented in China
-4. F198 — Why does the fork have four tines? Not three or five?
-5. F192 — Real men don't use forks
-6. F197 — Italians used to eat spaghetti with their hands
-7. F080 — Australia has the highest gambling losses per person
-8. F159 — Australia has the highest cocaine use in the world
-9. F158 — Canada has the highest cannabis use in the world
-10. F015 — Fortune cookies aren't Chinese or even Chinese-American
-11. F152 — Italians use less garlic per person than Americans
-12. F038 — To boycott someone is to treat them like Captain Boycott
-13. F005 — The Founding Fathers' farewell party had an enormous tab
-14. F037 — "Vaccine" comes from cows
-15. F065 — The first author known by name was a woman
-16. F184 — Yankee means "John Cheese"
-17. F176 — Warren Buffett was polyamorous
-18. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
-19. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
-20. F034 — "Pineapple" first meant "pine cone"
-21. F189 — If America's wealth were $10, the bottom 50% would own 2 cents
-22. F190 — The richest American's wealth grew about five times faster than the median household's
-23. F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States
-24. F006 — George Washington ran one of America's biggest whiskey distilleries
-25. F033 — Mortgage means "death pledge"
-26. F031 — "Concrete" meant "real" before it meant the building material
-27. F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already ancient.
-28. F196 — Diseases from Columbus wiped out 96% of the population
-29. F009 — The pyramids were built by paid workers, not slaves
-30. F012 — Oxford was teaching before the Aztec Empire existed
-31. F013 — Tenochtitlan was cleaner and better planned than most European cities
-32. F014 — Every man who has walked on the Moon did it between 1969 and 1972. We never went back.
-33. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
-34. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
-35. F052 — Gladiators rarely fought to the death
-36. F053 — Roman gladiators were mostly vegetarian
+2. F191 — Forks were invented in China
+3. F198 — Why does the fork have four tines? Not three or five?
+4. F192 — Real men don't use forks
+5. F197 — Italians used to eat spaghetti with their hands
+6. F080 — Australia has the highest gambling losses per person
+7. F159 — Australia has the highest cocaine use in the world
+8. F158 — Canada has the highest cannabis use in the world
+9. F015 — Fortune cookies aren't Chinese or even Chinese-American
+10. F152 — Italians use less garlic per person than Americans
+11. F038 — To boycott someone is to treat them like Captain Boycott
+12. F005 — The Founding Fathers' farewell party had an enormous tab
+13. F037 — "Vaccine" comes from cows
+14. F065 — The first author known by name was a woman
+15. F184 — Yankee means "John Cheese"
+16. F176 — Warren Buffett was polyamorous
+17. F002 — Warren Buffett earned 99.9% of his wealth after age 50.
+18. F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
+19. F034 — "Pineapple" first meant "pine cone"
+20. F189 — If America's wealth were $10, the bottom 50% would own 2 cents
+21. F190 — The richest American's wealth grew about five times faster than the median household's
+22. F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not the United States
+23. F006 — George Washington ran one of America's biggest whiskey distilleries
+24. F033 — Mortgage means "death pledge"
+25. F031 — "Concrete" meant "real" before it meant the building material
+26. F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already ancient.
+27. F196 — Diseases from Columbus wiped out 96% of the population
+28. F009 — The pyramids were built by paid workers, not slaves
+29. F012 — Oxford was teaching before the Aztec Empire existed
+30. F013 — Tenochtitlan was cleaner and better planned than most European cities
+31. F014 — Every man who has walked on the Moon did it between 1969 and 1972. We never went back.
+32. F050 — Sparta ran on enslaved people — and trained to prevent a revolt
+33. F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
+34. F052 — Gladiators rarely fought to the death
+35. F053 — Roman gladiators were mostly vegetarian
+36. F188 — Does Having Kids make you happier?
 37. F027 — Muscle means little mouse
 38. F028 — Disaster means bad star
 39. F016 — Hawaiian Pizza is not from Hawaii

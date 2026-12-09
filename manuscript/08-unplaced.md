@@ -235,7 +235,7 @@ That is hardly a mystery once you read the paperwork. The Flag Resolution, passe
 
 *Receipt: Canby's 1870 account; flag scholarship.*
 
-### S18. Having kids makes you less happy... in some ways
+### S18. Does Having Kids make you happier?
 <!-- code: F188 -->
 
 Studies that follow the same people over time keep finding a small happiness dip after a first child. In many rich countries, parents report lower life satisfaction than non-parents, mostly in the early years. How deep the dip runs depends on policy: where parental leave, childcare and family support are generous, the gap shrinks or vanishes. A 2016 study of 22 OECD countries found the United States had the widest happiness gap, while in Norway and Hungary parents were happier than non-parents.

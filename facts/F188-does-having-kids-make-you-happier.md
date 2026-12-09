@@ -1,6 +1,6 @@
 ---
 code: F188
-title: Having kids makes you less happy... in some ways
+title: Does Having Kids make you happier?
 chapter: Part Three — Spare Facts
 book: spare
 order: 182

@@ -38,7 +38,6 @@ FILLER_CODES = {
 # war chapter's keyword net.
 BOOK_ORDER = [
     "F203",
-    "F188",
     "F191",
     "F198",
     "F192",
@@ -73,6 +72,7 @@ BOOK_ORDER = [
     "F051",
     "F052",
     "F053",
+    "F188",
     "F027",
     "F028",
     "F016",
@@ -548,6 +548,7 @@ td:not(:first-child),th:not(:first-child){text-align:right;font-variant-numeric:
 # Old slugs for facts that were merged into another page. These keep the
 # old URLs working instead of returning a 404.
 REDIRECTS = {
+    "F188-having-kids-makes-you-less-happy-in-some-ways": "F188-does-having-kids-make-you-happier",
     "F181-rickshaw-is-short-for-a-japanese-person-power-vehicle": "F181-rickshaw-is-from-japanese",
     "F123-the-oil-company-became-bp": "F122-the-gas-company-bp-hides-a-crazy-past",
     "F125-the-coup-led-to-a-civil-war-that-killed-about-200-000": "F124-guatemala-1954",
