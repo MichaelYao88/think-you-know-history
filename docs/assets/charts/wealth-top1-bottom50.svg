@@ -2,53 +2,84 @@
   <rect width="760" height="430" fill="none"/>
   <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Wealth share: top 1% vs bottom 50%</text>
   <text x="24" y="54" font-size="13" fill="#666">Share of total household wealth, latest available year</text>
-  <line x1="220" y1="78" x2="220" y2="360" stroke="#e3ddd0"/>
-  <text x="220" y="380" font-size="11" fill="#777" text-anchor="middle">0%</text>
-  <line x1="340" y1="78" x2="340" y2="360" stroke="#e3ddd0"/>
-  <text x="340" y="380" font-size="11" fill="#777" text-anchor="middle">10%</text>
-  <line x1="460" y1="78" x2="460" y2="360" stroke="#e3ddd0"/>
-  <text x="460" y="380" font-size="11" fill="#777" text-anchor="middle">20%</text>
-  <line x1="580" y1="78" x2="580" y2="360" stroke="#e3ddd0"/>
-  <text x="580" y="380" font-size="11" fill="#777" text-anchor="middle">30%</text>
-  <line x1="700" y1="78" x2="700" y2="360" stroke="#e3ddd0"/>
-  <text x="700" y="380" font-size="11" fill="#777" text-anchor="middle">40%</text>
-  <text x="24" y="115" font-size="14" fill="#222">Brazil</text>
-  <line x1="244.36" y1="110" x2="693.52" y2="110" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="244.36" cy="110" r="5" fill="#3d6b8e"/>
-  <circle cx="693.52" cy="110" r="5" fill="#c9353a"/>
-  <text x="236.36" y="114" font-size="11" fill="#3d6b8e" text-anchor="end">2.0%</text>
-  <text x="701.52" y="114" font-size="11" fill="#c9353a">39.5%</text>
-  <text x="24" y="157" font-size="14" fill="#222">United States</text>
-  <line x1="222.64" y1="152" x2="638.5600000000001" y2="152" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="222.64" cy="152" r="5" fill="#3d6b8e"/>
-  <circle cx="638.5600000000001" cy="152" r="5" fill="#c9353a"/>
-  <text x="214.64" y="156" font-size="11" fill="#3d6b8e" text-anchor="end">0.2%</text>
-  <text x="646.5600000000001" y="156" font-size="11" fill="#c9353a">34.9%</text>
-  <text x="24" y="199" font-size="14" fill="#222">China</text>
-  <line x1="295.84000000000003" y1="194" x2="585.04" y2="194" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="295.84000000000003" cy="194" r="5" fill="#3d6b8e"/>
-  <circle cx="585.04" cy="194" r="5" fill="#c9353a"/>
-  <text x="287.84000000000003" y="198" font-size="11" fill="#3d6b8e" text-anchor="end">6.3%</text>
-  <text x="593.04" y="198" font-size="11" fill="#c9353a">30.4%</text>
-  <text x="24" y="241" font-size="14" fill="#222">Germany</text>
-  <line x1="261.16" y1="236" x2="554.2" y2="236" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="261.16" cy="236" r="5" fill="#3d6b8e"/>
-  <circle cx="554.2" cy="236" r="5" fill="#c9353a"/>
-  <text x="253.16000000000003" y="240" font-size="11" fill="#3d6b8e" text-anchor="end">3.4%</text>
-  <text x="562.2" y="240" font-size="11" fill="#c9353a">27.9%</text>
-  <text x="24" y="283" font-size="14" fill="#222">Japan</text>
-  <line x1="275.44" y1="278" x2="515.44" y2="278" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="275.44" cy="278" r="5" fill="#3d6b8e"/>
-  <circle cx="515.44" cy="278" r="5" fill="#c9353a"/>
-  <text x="267.44" y="282" font-size="11" fill="#3d6b8e" text-anchor="end">4.6%</text>
-  <text x="523.44" y="282" font-size="11" fill="#c9353a">24.6%</text>
-  <text x="24" y="325" font-size="14" fill="#222">United Kingdom</text>
-  <line x1="275.68" y1="320" x2="475.6" y2="320" stroke="#c9c2b4" stroke-width="2"/>
-  <circle cx="275.68" cy="320" r="5" fill="#3d6b8e"/>
-  <circle cx="475.6" cy="320" r="5" fill="#c9353a"/>
-  <text x="267.68" y="324" font-size="11" fill="#3d6b8e" text-anchor="end">4.6%</text>
-  <text x="483.6" y="324" font-size="11" fill="#c9353a">21.3%</text>
-  <circle cx="520" cy="398" r="5" fill="#c9353a"/><text x="532" y="402" font-size="11.5" fill="#333">Top 1%</text>
-  <circle cx="610" cy="398" r="5" fill="#3d6b8e"/><text x="622" y="402" font-size="11.5" fill="#333">Bottom 50%</text>
-  <text x="24" y="422" font-size="10.5" fill="#777">Source: World Inequality Database, 2026. US 2019; others 2024.</text>
+
+  <!-- axis 0-60% -->
+  <g stroke="#e3ddd0">
+    <line x1="220" y1="78" x2="220" y2="320"/>
+    <line x1="300" y1="78" x2="300" y2="320"/>
+    <line x1="380" y1="78" x2="380" y2="320"/>
+    <line x1="460" y1="78" x2="460" y2="320"/>
+    <line x1="540" y1="78" x2="540" y2="320"/>
+    <line x1="620" y1="78" x2="620" y2="320"/>
+    <line x1="700" y1="78" x2="700" y2="320"/>
+  </g>
+  <g font-size="11" fill="#777" text-anchor="middle">
+    <text x="220" y="340">0%</text>
+    <text x="300" y="340">10%</text>
+    <text x="380" y="340">20%</text>
+    <text x="460" y="340">30%</text>
+    <text x="540" y="340">40%</text>
+    <text x="620" y="340">50%</text>
+    <text x="700" y="340">60%</text>
+  </g>
+
+  <!-- South Africa: -2.5% bottom, 54.7% top -->
+  <text x="24" y="100" font-size="14" fill="#222">South Africa</text>
+  <line x1="220" y1="96" x2="657.6" y2="96" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="220" cy="96" r="5" fill="#3d6b8e"/>
+  <circle cx="657.6" cy="96" r="5" fill="#c9353a"/>
+  <text x="212" y="100" font-size="11" fill="#3d6b8e" text-anchor="end">−2.5%</text>
+  <text x="665.6" y="100" font-size="11" fill="#c9353a">54.7%</text>
+
+  <!-- Brazil: 2.0% bottom, 39.5% top -->
+  <text x="24" y="134" font-size="14" fill="#222">Brazil</text>
+  <line x1="236" y1="130" x2="536" y2="130" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="236" cy="130" r="5" fill="#3d6b8e"/>
+  <circle cx="536" cy="130" r="5" fill="#c9353a"/>
+  <text x="228" y="134" font-size="11" fill="#3d6b8e" text-anchor="end">2.0%</text>
+  <text x="544" y="134" font-size="11" fill="#c9353a">39.5%</text>
+
+  <!-- United States: 0.2% bottom, 34.9% top -->
+  <text x="24" y="168" font-size="14" fill="#222">United States</text>
+  <line x1="221.6" y1="164" x2="499.2" y2="164" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="221.6" cy="164" r="5" fill="#3d6b8e"/>
+  <circle cx="499.2" cy="164" r="5" fill="#c9353a"/>
+  <text x="213.6" y="168" font-size="11" fill="#3d6b8e" text-anchor="end">0.2%</text>
+  <text x="507.2" y="168" font-size="11" fill="#c9353a">34.9%</text>
+
+  <!-- China: 6.3% bottom, 30.4% top -->
+  <text x="24" y="202" font-size="14" fill="#222">China</text>
+  <line x1="270.4" y1="198" x2="463.2" y2="198" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="270.4" cy="198" r="5" fill="#3d6b8e"/>
+  <circle cx="463.2" cy="198" r="5" fill="#c9353a"/>
+  <text x="262.4" y="202" font-size="11" fill="#3d6b8e" text-anchor="end">6.3%</text>
+  <text x="471.2" y="202" font-size="11" fill="#c9353a">30.4%</text>
+
+  <!-- Germany: 3.4% bottom, 27.9% top -->
+  <text x="24" y="236" font-size="14" fill="#222">Germany</text>
+  <line x1="247.2" y1="232" x2="443.2" y2="232" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="247.2" cy="232" r="5" fill="#3d6b8e"/>
+  <circle cx="443.2" cy="232" r="5" fill="#c9353a"/>
+  <text x="239.2" y="236" font-size="11" fill="#3d6b8e" text-anchor="end">3.4%</text>
+  <text x="451.2" y="236" font-size="11" fill="#c9353a">27.9%</text>
+
+  <!-- Japan: 4.6% bottom, 24.6% top -->
+  <text x="24" y="270" font-size="14" fill="#222">Japan</text>
+  <line x1="256.8" y1="266" x2="416.8" y2="266" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="256.8" cy="266" r="5" fill="#3d6b8e"/>
+  <circle cx="416.8" cy="266" r="5" fill="#c9353a"/>
+  <text x="248.8" y="270" font-size="11" fill="#3d6b8e" text-anchor="end">4.6%</text>
+  <text x="424.8" y="270" font-size="11" fill="#c9353a">24.6%</text>
+
+  <!-- United Kingdom: 4.6% bottom, 21.3% top -->
+  <text x="24" y="304" font-size="14" fill="#222">United Kingdom</text>
+  <line x1="256.8" y1="300" x2="390.4" y2="300" stroke="#c9c2b4" stroke-width="2"/>
+  <circle cx="256.8" cy="300" r="5" fill="#3d6b8e"/>
+  <circle cx="390.4" cy="300" r="5" fill="#c9353a"/>
+  <text x="248.8" y="304" font-size="11" fill="#3d6b8e" text-anchor="end">4.6%</text>
+  <text x="398.4" y="304" font-size="11" fill="#c9353a">21.3%</text>
+
+  <circle cx="520" cy="380" r="5" fill="#c9353a"/><text x="532" y="384" font-size="11.5" fill="#333">Top 1%</text>
+  <circle cx="610" cy="380" r="5" fill="#3d6b8e"/><text x="622" y="384" font-size="11.5" fill="#333">Bottom 50%</text>
+  <text x="24" y="414" font-size="10.5" fill="#777">Source: World Inequality Database, 2026. South Africa 2024; US 2019; others 2024.</text>
 </svg>

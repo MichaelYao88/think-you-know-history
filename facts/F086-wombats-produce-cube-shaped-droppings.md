@@ -1,7 +1,7 @@
 ---
 code: F086
 title: Wombats produce cube-shaped droppings
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 103
 tier: A

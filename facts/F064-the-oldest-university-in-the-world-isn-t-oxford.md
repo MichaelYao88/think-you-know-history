@@ -1,7 +1,7 @@
 ---
 code: F064
 title: The oldest university in the world isn't Oxford
-chapter: Chapter 7 — She Did It First
+chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 81
 tier: A

@@ -1,7 +1,7 @@
 ---
 code: F011
 title: Cleopatra lived closer to us than to the pyramids — and she was not Egyptian
-chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
+chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 16
 tier: A

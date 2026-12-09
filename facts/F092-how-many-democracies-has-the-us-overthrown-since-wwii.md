@@ -1,7 +1,7 @@
 ---
 code: F092
 title: How many democracies has the US overthrown since WWII?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 109
 tier: A

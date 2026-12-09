@@ -1,7 +1,7 @@
 ---
 code: F073
 title: Most Confederate monuments went up in the 1900s and 1920s
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 90
 tier: A

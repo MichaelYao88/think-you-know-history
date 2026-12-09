@@ -1,13 +1,13 @@
 ---
 code: F063
 title: A woman discovered the universe is left-handed
-chapter: Chapter 7 — She Did It First
+chapter: Chapter 6 — That Quote Is Fake
 book: stocking
 order: 80
 tier: A
-theme: myths
+theme: words
 tags:
-- myths
+- words
 sources: Wu et al., Physical Review, 1957; Nobel Prize 1957; NIST, "The Reversal of
   Parity Law in Nuclear Physics"; Wolf Foundation, Wolf Prize in Physics 1978.
 ---

@@ -1,7 +1,7 @@
 ---
 code: F072
 title: Why do some nations stay poor?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 89
 tier: A

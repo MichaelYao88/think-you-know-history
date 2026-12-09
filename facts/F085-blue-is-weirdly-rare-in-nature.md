@@ -1,7 +1,7 @@
 ---
 code: F085
 title: Blue is weirdly rare in nature
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 102
 tier: A

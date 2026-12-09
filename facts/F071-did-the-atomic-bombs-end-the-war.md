@@ -1,7 +1,7 @@
 ---
 code: F071
 title: Did the atomic bombs end the war?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 88
 tier: A

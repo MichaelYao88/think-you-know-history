@@ -1,8 +1,7 @@
 ---
 code: F019
 title: There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut,
-  Taco Bell, and Wendy's combined
-chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
+chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 24
 tier: A
@@ -15,6 +14,6 @@ sources: Committee of 100/Economist Intelligence Unit, 2021; IBISWorld, 2026; Te
 
 By 2016, the United States had somewhere around 45,000 Chinese restaurants, according to the Chinese American Restaurant Association. Put those five fast-food chains together and you still come up short.
 
-Those kitchens bring in roughly $28.7 billion a year. McDonald's does about $55 billion in US sales by itself. So the whole Chinese restaurant trade amounts to about half of the Golden Arches. Nobody will mistake it for a single empire, either. It is tens of thousands of small family operations, each with its own stove, its own menu and somebody's uncle hovering over the wok.
+Those kitchens bring in roughly $28.7 billion a year. McDonald's does about $55 billion in US sales by itself. So the whole Chinese restaurant trade amounts to about half of the Golden Arches. It is tens of thousands of small family operations, each with its own stove, its own menu and somebody's uncle hovering over the wok.
 
-How did it get so big? The first Chinese restaurant of note opened in San Francisco in 1849, during the Gold Rush, with room for 300 diners. The Chinese Exclusion Act of 1882 later shut out most Chinese laborers, but merchants still had a way in, and a restaurant was one route. Nixon's 1972 trip to Beijing then sent demand soaring. Most of these places are independent. That is why the count is so high: there is no single brand to grow, only tens of thousands of kitchens, each one a family's bet on dinner.
+How did it get so big? The first Chinese restaurant of note opened in San Francisco in 1849, during the Gold Rush, with room for 300 diners. The Chinese Exclusion Act of 1882 later shut out most Chinese laborers, but merchants still had a way in, and a restaurant was one route. Nixon's 1972 trip to Beijing then sent demand soaring. The signature independent small business of America is the Chinese restaurant, outnumbering even independently owned Mexican restaurants.

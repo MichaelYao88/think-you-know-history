@@ -1,7 +1,7 @@
 ---
 code: F195
 title: Eight crops built Western farming
-chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
+chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 12
 tier: A
@@ -14,4 +14,4 @@ sources: Zohary and Hopf on the founder crops; Arranz-Otaegui and Roe (2023), "R
 
 Western farming began with a short shopping list: eight plants, most of them humble. Between about 9500 and 8000 BCE, Neolithic farmers in the Fertile Crescent (the Levant, Anatolia, and the Zagros foothills) domesticated emmer wheat, einkorn wheat, barley, lentil, pea, chickpea, bitter vetch, and flax. Three cereals gave them storable calories, four legumes gave them protein, and flax gave them oil and fiber. Hard to argue with a starter kit like that. By about 7000 to 5000 BCE the package had traveled with farmers into Europe, where it became the foundation of Western agriculture. It was never the whole diet. This is what people ate as a core for eons.
 
-The label is younger than you might expect. Daniel Zohary and Maria Hopf coined "founder crops" in their 1988 book on Old World plant domestication, and it stuck. Later archaeobotany has roughed up the neat story. Barley and lentil appear to have been cultivated first. The other six turn up later, and chickpea stayed rare through the whole Neolithic. The eight were less a tidy starter kit than a shortlist of what mattered most.
+Barley and lentil appear to have been cultivated first. The other six turn up later, and chickpea stayed rare through the whole Neolithic. The eight were less a tidy starter kit than a shortlist of what mattered most.

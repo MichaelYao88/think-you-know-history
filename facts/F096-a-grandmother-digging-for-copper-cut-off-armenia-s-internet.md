@@ -1,7 +1,7 @@
 ---
 code: F096
 title: A grandmother digging for copper cut off Armenia's internet
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 113
 tier: A

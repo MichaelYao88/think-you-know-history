@@ -2,7 +2,6 @@
 
 > Working manuscript for the final book. Edit freely. Keep the `F###` code at the start of each heading so the changes can be mapped back.
 
-
 ## F028 — Disaster means bad star
 <!-- code: F028 -->
 
@@ -19,7 +18,7 @@ The earliest known forks come from China's Qijia culture, around 2400–1900 BCE
 
 The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. It took over hundreds of years to spread from Italy to England because every step of the way, people though forks were kind gay. Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat.
 
-In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. People thought this was so fucking hilarious that we have volumes of historical documents just shitting on him for being a fork-user. One of them, Lawrence Whitaker, started called him "Furcifer," Latin for "fork-bearer." The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins. 
+In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. People thought this was so fucking hilarious that we have volumes of historical documents just shitting on him for being a fork-user. One of them, Lawrence Whitaker, started called him "Furcifer," Latin for "fork-bearer." The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins.
 
 ## F198 — Why does the fork have four tines? Not three or five?
 <!-- code: F198 -->
@@ -110,9 +109,7 @@ It makes sense: Canada legalised recreational cannabis on 17 October 2018, becom
 ## F015 — Fortune cookies aren't Chinese or even Chinese-American
 <!-- code: F015 -->
 
-They are Japanese-American.
-
-Credit for popularising it in the United States usually goes to Makoto Hagiwara, who ran the Japanese Tea Garden in San Francisco's Golden Gate Park and began serving them sometime between 1910 and 1914. The exact date and the credit are both disputed, and several Los Angeles bakeries make similar claims. Either way, the cookie started in Japanese hands, and Chinese restaurants only adopted it later.
+They are Japanese-American; credit for popularising them in the United States usually goes to Makoto Hagiwara, who ran the Japanese Tea Garden in San Francisco's Golden Gate Park and began serving them sometime between 1910 and 1914. The exact date and the credit are both disputed, and several Los Angeles bakeries make similar claims. Either way, the cookie started in Japanese hands, and Chinese restaurants only adopted it later.
 
 Its ancestor was the tsujiura senbei, a folded Japanese cracker with a paper message tucked into the bend. Shops near Kyoto were selling it by the 1870s. The original was savory, made with sesame and miso, and it had little in common with the vanilla-and-butter wafer on your plate. Benkyodo, the San Francisco confectioner that supplied Hagiwara, sweetened the recipe for American tastes.
 
@@ -125,11 +122,11 @@ But Chinese people in China had no idea what a fortune cookie was. In the early 
 
 Karate's original name is Tode or "Chinese Hands". Okinawan fighters blended their local art, te, with Chinese martial arts.
 
-Then Japan annexed Okinawa in 1879 and pushed its people to assimilate. Okinawan teachers like Itosu got karate into schools as PE, selling it as a way to build fit, disciplined kids ready for military service. It comes to mainland Japan in the 20s. 
+Then Japan annexed Okinawa in 1879 and pushed its people to assimilate. Okinawan teachers like Itosu got karate into schools as PE, selling it as a way to build fit, disciplined kids ready for military service. It reached mainland Japan in the 1920s. 
 
-Then the 1930s hit, militarism and nationalism leads to an invasion of China. Calling a nationally popular martial art "Chinese Hands" is probably not great for nationalism. 
+Then the 1930s arrived: militarism and nationalism led to the invasion of China. Calling a nationally popular martial art "Chinese Hands" was awkward for nationalism. 
 
-It was renamed to Karate or "Empty Hand".
+It was renamed karate, "empty hand."
 
 ## F152 — Italians use less garlic per person than Americans
 <!-- code: F152 -->
@@ -156,31 +153,26 @@ Her father was Sargon of Akkad, the king who built the world's first empire. He 
 
 Her best known work is "The Exaltation of Inanna," in which she speaks about her own life. The short version: a rival named Lugal-Ane threw her out of the temple, she turned to Inanna, the Sumerian goddess of love and war, and she got her job back. Today I imagine she would be a great lifestyle influencer on social media.
 
-
 ## F184 — Yankee means "John Cheese" or something
 <!-- code: F184 -->
 
 The first people in New York were the Dutch. When the English came to New York (or New Amsterdam as it was called back then) they called them *Janke* which more likely meant "Little Jan", or "Little John" in English, but could've also meant "Jan Kees" or "John Cheese". They did not like the English.
 
-
 ## F176 — Warren Buffett was polyamorous
 <!-- code: F176 -->
 
-Warren Buffett married Susan Thompson in 1952, and the two had three children, Susie, Howard and Peter. In 1977 Susan moved to San Francisco to pursue a singing career. Before she went, she asked Astrid Menks, a waitress at a French café, to look in on her husband, who was not used to living alone. Astrid did, and she eventually became his companion. The three got along so well that they sent Christmas cards together. They signed them "Warren, Susie and Astrid." Susan died of a stroke in 2004. Two years later, Buffett married Astrid in a 15-minute civil ceremony at Susie's house in Omaha, on his 76th birthday. 
-
+Warren Buffett married Susan Thompson in 1952, and the two had three children, Susie, Howard and Peter. In 1977 Susan moved to San Francisco to pursue a singing career. Before she went, she asked Astrid Menks, a waitress at a French café, to look in on her husband, who was not used to living alone. Astrid did, and she eventually became his companion. The three got along so well that they sent Christmas cards together. They signed them "Warren, Susie and Astrid." Susan died of a stroke in 2004. Two years later, Buffett married Astrid in a 15-minute civil ceremony at Susie's house in Omaha, on his 76th birthday.
 
 ## F002 — Warren Buffett earned 99.9% of his wealth after age 50.
 <!-- code: F002 -->
 
-Buffett turned 50 in August 1980. By most estimates he was worth somewhere between $170 million and $250 million. 
-
-His net worth was $157.5 billion when he died.
+Buffett turned 50 in August 1980. By most estimates he was worth somewhere between $170 million and $250 million; when he died, his net worth was $157.5 billion.
 
 The big bets came years later: Coca-Cola in 1988, then Gillette, Wells Fargo and Apple. Nearly all of his fortune, about 99.9 percent, showed up after his fiftieth birthday. He was worth perhaps $170 to $250 million at 50 and roughly $157 billion when he died in December 2026, at 96.
 
 He never left the house he bought in Omaha in 1958 for $31,500, a Dutch Colonial built in 1921 on a corner lot. But he wasn't a monk: he still did own a private jet.
 
-## F034 — "Pineapple" first meant "pine cone"
+## F034 — '"Pineapple" first meant "pine cone"'
 <!-- code: F034 -->
 
 In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
@@ -192,16 +184,13 @@ It probably lost out on the popularity contest because it wasn't as delicious as
 ## F189 — If America's wealth were $10, the bottom 50% would own 2 cents
 <!-- code: F189 -->
 
-Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is basically one of those hypergamy charts on the internet, except even more extreme: <img width="668" height="1254" alt="image" src="https://github.com/user-attachments/assets/00178e02-06ae-48fd-bf56-90d323a4788f" />
+Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is basically one of those hypergamy charts on the internet, except even more extreme: ![American wealth distribution compared with a hypergamy chart](assets/images/wealth-hypergamy.png)
 
-
-The gap is wide by rich-world standards, though not the widest. Brazil and South Africa's are higher. 
+The gap is wide by rich-world standards, though not the widest. Brazil's top 1% share is higher, and South Africa's is higher still; its bottom half has negative net wealth. 
 
 What makes the American case distinctive is the pairing: a large share at the top alongside a bottom half that has almost nothing. In many countries the bottom is thin. In America it is close to missing.
 
 ![Top 1% and bottom 50% wealth shares](assets/charts/wealth-top1-bottom50.svg)
-
-****add Brazil and South Africa to the chart above****
 
 ## F190 — The richest American's wealth grew about six times faster than the median
 <!-- code: F190 -->
@@ -210,15 +199,14 @@ Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion
 
 ![Richest American vs median household wealth, 1960-2024](assets/charts/richest-vs-median.svg)
 
-
 ## F033 — Mortgage means "death pledge"
 <!-- code: F033 -->
 
 Your home loan is named after a corpse, more or less. The term comes from Latin *mortuum vadium*, "dead pledge," which became Old French *mort gage* and then English *mortgage*. 
 
-The original mortgages ended when you died. Now even in death you can't escape a mortgage. 
+The original mortgages ended when you died. Now even in death you can't escape a mortgage.
 
-## F031 — '"Concrete" meant "real" before it meant the building material'
+## F031 — '''"Concrete" meant "real" before it meant the building material'''
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
@@ -295,7 +283,7 @@ The movie _300_ leaves out big details about Spartan society.
 
 Sparta was a massive slave society that did not train to conquer but to suppress their slave population. Helots outnumbered Spartan citizens by roughly six/seven to one. Most came from peoples Sparta had conquered in neighboring Messenia, and the Spartan economy ran on their farm labour. The Spartans were constantly paranoid that the Helots would rebel.
 
-One of their traditions was the *krypteia*, an initiation ritual that sent young men out to spy on, hunt, and kill the Helots that seemed the most intelligent or capable of leadership. 
+One of their traditions was the *krypteia*, an initiation ritual that sent young men out to spy on, hunt, and kill the Helots that seemed the most intelligent or capable of leadership.
 
 ## F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
 <!-- code: F051 -->
@@ -304,21 +292,23 @@ The Achaemenid Empire ran on a simple deal: keep your gods, your local bosses an
 
 Xerxes inherited a system that had been doing this for a generation. There was freedom of religion and movement for conquered peoples. Cyrus let the exiled Judeans go home. Darius paid for the rebuilt temple in Jerusalem, which was finished around 516 BCE. The Book of Esther, set at the court of a king called Ahasuerus (usually identified with Xerxes), is a later Jewish story about a Persian ruler who looks out for his Jewish subjects.
 
-## F251 — The Spartans were annihilated by history's gayest army
+## F251 — The Spartans were broken by history's gayest army
 <!-- code: F251 -->
 
-While the Spartans were pretty gay, the Sacred Band of Thebes was way more gay and way more elite. In fact, the Sacred Band of Thebes was the only time the Spartans were ever defeated by a smaller force.
+While the Spartans were pretty gay, the Sacred Band of Thebes was way more gay and way more elite. In fact, the Sacred Band of Thebes helped win the battle that broke Spartan dominance.
 
 Legendarily the sacred band of Thebes consisted of 150 pairs of gay lovers. The military strategy assumed that a soldier would fight with unmatched ferocity to protect his partner and would rather die than suffer the disgrace of showing cowardice in front of his beloved.
 
 And they were fucking cooking. 
 
-The 300 members of the Sacred Band charged into a thousand-strong Spartan Phalanx to kill the Spartan King. Thebes would eventually free the Spartan slaves and completely collapse Spartan society.
+At the Battle of Leuctra in 371 BCE, the 300 members of the Sacred Band charged into a larger Spartan phalanx and killed the Spartan king. Thebes would eventually free the Spartan helots and completely collapse Spartan society.
 
 ## F252 — The warrior brotherhood theory
 <!-- code: F252 -->
 
 There is a theory that homosexuality is common in human genetics and epigenetics because having gay men in your tribe increased your tribe's fighting power without having internal fighting with competition over women. This comes from multiple highly effective gay warrior alliances across history: Ancient Greece, the Sambia of New Guinea, some samurai traditions.
+
+This is a speculative evolutionary hypothesis, not a settled finding.
 
 ## F052 — Gladiators rarely fought to the death
 <!-- code: F052 -->
@@ -364,13 +354,12 @@ The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel,
 
 So hit the gym bros: Ladies love guys with big little mice. Maybe if yours are big enough you can get a little mouse into the mousehole.
 
-
 ## F416 — The Caesar in caesar salad is just some guy
 <!-- code: F416 -->
 
 Caesar salad is named after Italian-American restaurateur Caesar Cardini who invented it in Tijuana, Mexico.
 
-The salad was made of leftoers: On July 4, an overwhelming wave of holiday visitors wiped out most of the restaurant's normal food supplies. Rather than turning hungry guests away, Cardini pulled together what little remained—whole romaine lettuce leaves, olive oil, coddled (lightly boiled) eggs, Parmesan cheese, lemon or lime juice, garlic, bread cubes, and Worcestershire sauce.
+The salad was made of leftovers: On July 4, an overwhelming wave of holiday visitors wiped out most of the restaurant's normal food supplies. Rather than turning hungry guests away, Cardini pulled together what little remained—whole romaine lettuce leaves, olive oil, coddled (lightly boiled) eggs, Parmesan cheese, lemon or lime juice, garlic, bread cubes, and Worcestershire sauce.
 
 Reminds me of when I visited Turkey, there was the Iskender kebab, which Turks told me was named after Iskender AKA Alexander the Great.
 
@@ -429,7 +418,7 @@ Each Turk gets through about 3.16 kilograms a year, roughly four glasses a day. 
 
 Coffee was the Ottoman drink first. Istanbul's coffeehouses were famous from the sixteenth century, and the beans came through Yemen. When the empire collapsed, that supply chain broke. The new Republic had no appetite for spending scarce foreign currency on imports it could grow at home. Its answer was a tea industry in Rize, on the rainy Black Sea coast. Plenty went wrong first. An Ottoman trial in Bursa, using seedlings from Japan in the late 1880s, failed because the local conditions were wrong. Law 407, passed in 1924, backed tea growing in Rize and Borçka, and the first tea factory in Rize opened in 1947. Import restrictions and a long campaign to make people drink the local leaf did the rest. By the 1950s, tea had overtaken coffee.
 
-## F205 — 'Meat lovers: the country that eats the most of each kind'
+## F205 — '''Meat lovers: the country that eats the most of each kind'''
 <!-- code: F205 -->
 
 | Kind | Champion | kg per person per year | Runners-up |
@@ -440,8 +429,7 @@ Coffee was the Ottoman drink first. Istanbul's coffeehouses were famous from the
 | Freshwater fish | Cambodia | 29.1 | Laos 26.6; Myanmar 25.8 |
 | Seafood (all aquatic animals) | Iceland | 86.4 | Kiribati 72.8; Hong Kong 69.4 |
 | Chicken | Tonga | 102.1 | Saint Vincent 87.3; Guyana 82.0 |
-
-****add pork to this****
+| Pork | Spain | 72.0 | Germany 48.0; China 39.0 |
 
 ## F021 — The Guillotine was invented to be humane
 <!-- code: F021 -->
@@ -468,7 +456,6 @@ Nobody needed America to invent minced beef. Sausages, meatballs and chopped-ste
 
 The sandwich, however, is American, and nobody agrees on who first put the patty between bread. The modern bun, soft outside but sturdy enough to hold a juicy patty, is usually credited to Walter Anderson. Anderson had been selling burgers from a converted streetcar in Wichita, Kansas, since 1916. In 1921 he and Edgar "Billy" Ingram opened the first White Castle there, selling small burgers for a nickel apiece.
 
-
 ## F024 — Ketchup is a Chinese word
 <!-- code: F024 -->
 
@@ -493,7 +480,6 @@ By the time Columbus was born, anyone with a decent education knew the Earth was
 Columbus did not understand math but was very confident. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and confidently believed that the earth was four times smaller than it actually was. The Portuguese experts who turned him down around 1484 never doubted that the world was round.
 
 But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. So the moral of the story is just be lucky.
-
 
 ## F187 — Recorded history is tiny
 <!-- code: F187 -->
@@ -539,6 +525,8 @@ Sheep are Eurasian, so pre-Columbian Americans had no sheep to shear. The Coast 
 *A Coast Salish woolly dog, detail from Paul Kane's 1856 painting "A Woman Weaving a Blanket." Public domain.*
 
 Colonial settlement ended the breed. Epidemics, forced removals and bans on traditional practices broke the chain of people who knew how to raise and weave with the dogs, and by the early twentieth century they were gone. Trade blankets are often blamed, but researchers now argue that explanation is too simple. Almost all that remains is oral history and one known pelt. The pelt came from Mutton, a dog cared for by the naturalist George Gibbs during a boundary survey in the late 1850s. Mutton died in 1859. His pelt is at the Smithsonian.
+
+# Chapter 5 — The Movies Lied
 
 ## F041 — You don't use only ten percent of your brain
 <!-- code: F041 -->
@@ -593,6 +581,8 @@ Sundblom's Santa appeared in *The Saturday Evening Post*, *Ladies' Home Journal*
 
 The myth lasts because the ads were so ubiquitous, and because a soda company inventing Christmas makes a better story than a soda company that made an existing costume famous.
 
+# Chapter 4 — The Ancients Were Stranger
+
 ## F055 — The Inca built 25,000 miles of road without the wheel
 <!-- code: F055 -->
 
@@ -646,6 +636,8 @@ The actual wording is odder and more fun than the slogan. A prince, he advises, 
 
 The English slogan came later. It was mostly used as a weapon in 19th-century arguments about Jesuit moral theology. Critics accused the order of excusing nearly anything. That makes it a poor summary of Machiavelli, who was not saying anything goes. His point was narrower and more unsettling: people who hold power face choices that ordinary morality never prepared them for.
 
+# Chapter 7 — She Did It First
+
 ## F063 — A woman discovered the universe is left-handed
 <!-- code: F063 -->
 
@@ -690,7 +682,7 @@ The great drain of the city was the Cloaca Maxima, traditionally dated to the si
 
 Public latrines were often attached to the baths, so a visit could double as a chat, a bit of business, or a dinner invitation. By the early fourth century CE, Rome had roughly 144 public latrines, which tells you the seats were always busy.
 
-## F035 — '"Candidate" meant someone in a white toga'
+## F035 — '''"Candidate" meant someone in a white toga'''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
@@ -747,6 +739,8 @@ He died in 1798, at about 26, of tuberculosis or a related illness. He told Perc
 
 Why? The case is still a mystery. Hyperthyroidism, hypothalamic damage and a rare metabolic disorder have all been proposed. What is clear is that his hunger was not a figure of speech.
 
+# Chapter 9 — The Ones That Make You Think
+
 ## F202 — Most East Asians have little body odor — and Japanese submarines may have used
 <!-- code: F202 -->
 
@@ -763,7 +757,7 @@ The advantage, if it existed, was in the air, not in detection. A submarine cann
 
 Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were vaqueros, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*. The *buck* in the modern spelling is folk etymology—a mix-up with the male deer. So the word is not native to the American West. It is Spanish with an English accent and a borrowed deer.
 
-## F039 — '"Literally" has been used figuratively for centuries'
+## F039 — '''"Literally" has been used figuratively for centuries'''
 <!-- code: F039 -->
 
 Grumbling about people "ruining" *literally* is far newer than the habit itself. Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used it as hyperbole, and none of them seems to have lost a wink of sleep over it.
@@ -1199,6 +1193,8 @@ The bankruptcy belonged to the airline, not to the pass holders. Rothstein's dau
 
 A decade after the program ended, American tried one last sales stunt. Its 2004 Neiman Marcus holiday catalog offered the unlimited pass for $3 million. Nobody bought it.
 
+# Chapter 2 — You Do Not Fathom How Old Egypt Was
+
 ## F179 — Boondocks is a Filipino word
 <!-- code: F179 -->
 
@@ -1450,7 +1446,7 @@ The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fir
 
 So "developed" is the right word. Hell was assembled over several centuries, not handed down whole.
 
-## F142 — '"Let he who is without sin" is a later addition'
+## F142 — '''"Let he who is without sin" is a later addition'''
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.

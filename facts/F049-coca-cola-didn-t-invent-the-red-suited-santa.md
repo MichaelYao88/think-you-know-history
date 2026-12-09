@@ -29,3 +29,5 @@ What Coca-Cola did was make one version famous. In 1931 the company hired Haddon
 Sundblom's Santa appeared in *The Saturday Evening Post*, *Ladies' Home Journal*, *National Geographic* and *The New Yorker* from 1931 to 1964. The ads were everywhere, so the picture stuck. Coca-Cola standardized the modern Santa. It did not invent him.
 
 The myth lasts because the ads were so ubiquitous, and because a soda company inventing Christmas makes a better story than a soda company that made an existing costume famous.
+
+# Chapter 4 — The Ancients Were Stranger

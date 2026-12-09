@@ -1,13 +1,13 @@
 ---
 code: F079
 title: Chinese girls are now taller than American girls.
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 96
 tier: A
-theme: system
+theme: body
 tags:
-- system
+- body
 sources: NCD-RisC, Lancet, 2020; World Bank, Four Decades of Poverty Reduction in
   China, 2022.
 ---

@@ -1,7 +1,7 @@
 ---
 code: F078
 title: Arabic numerals are not from the Middle East
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 95
 tier: A

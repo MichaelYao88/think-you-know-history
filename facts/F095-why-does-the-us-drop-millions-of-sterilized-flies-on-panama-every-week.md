@@ -1,7 +1,7 @@
 ---
 code: F095
 title: Why does the US drop millions of sterilized flies on Panama every week?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 112
 tier: A

@@ -24,3 +24,5 @@ Rothstein sued. American filed for Chapter 11 bankruptcy in 2011, freezing the c
 The bankruptcy belonged to the airline, not to the pass holders. Rothstein's daughter, Caroline, later wrote about the whole saga for The Guardian in 2019, under the headline "My father had a lifelong ticket to fly anywhere. Then they took it away."
 
 A decade after the program ended, American tried one last sales stunt. Its 2004 Neiman Marcus holiday catalog offered the unlimited pass for $3 million. Nobody bought it.
+
+# Chapter 2 — You Do Not Fathom How Old Egypt Was

@@ -1,7 +1,7 @@
 ---
 code: F090
 title: Is the US really the serial killer capital of the world?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 107
 tier: A

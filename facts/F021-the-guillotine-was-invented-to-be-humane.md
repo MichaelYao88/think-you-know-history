@@ -1,13 +1,13 @@
 ---
 code: F021
-title: The Guillotine
-chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
+title: The Guillotine was invented to be humane
+chapter: Chapter 1 — Rich People Are Weird
 book: stocking
 order: 26
 tier: A
-theme: ancient
+theme: money
 tags:
-- ancient
+- money
 sources: French Ministry of Justice; Reign of Terror records; abolition law, 1981;
   UPI archive, 9 July 1981.
 ---

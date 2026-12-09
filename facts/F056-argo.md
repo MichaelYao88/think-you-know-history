@@ -1,7 +1,7 @@
 ---
 code: F056
 title: Argo
-chapter: Chapter 5 — The Movies Lied
+chapter: Chapter 3 — School Was Wrong
 book: stocking
 order: 73
 tier: A

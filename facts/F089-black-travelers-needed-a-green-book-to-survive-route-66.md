@@ -1,7 +1,7 @@
 ---
 code: F089
 title: Black travelers needed a Green Book to survive Route 66
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 106
 tier: A

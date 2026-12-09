@@ -23,3 +23,5 @@ Percy's cures, from laudanum to soft-boiled eggs, did nothing. A 14-month-old to
 He died in 1798, at about 26, of tuberculosis or a related illness. He told Percy he had swallowed a golden fork, but no fork was found.
 
 Why? The case is still a mystery. Hyperthyroidism, hypothalamic damage and a rare metabolic disorder have all been proposed. What is clear is that his hunger was not a figure of speech.
+
+# Chapter 9 — The Ones That Make You Think

@@ -1,13 +1,13 @@
 ---
 code: F097
 title: There are fake buildings in LA hiding whaaat?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 114
 tier: A
-theme: system
+theme: body
 tags:
-- system
+- body
 sources: LAmag, 2018; Atlas Obscura; The New Yorker, 2022; CLUI; Wikipedia, "Beverly
   Hills Oil Field".
 ---

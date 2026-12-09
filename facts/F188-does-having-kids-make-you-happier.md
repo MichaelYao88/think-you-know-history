@@ -1,6 +1,6 @@
 ---
 code: F188
-title: Does Having Kids make you happier?
+title: Does having kids make you happier?
 chapter: Part Three — Spare Facts
 book: spare
 order: 182

@@ -5,13 +5,11 @@
 ### S1. Italians use less garlic per person than Americans
 <!-- code: F152 -->
 
-Ask an American to picture Italian food and you will likely get a bowl of garlicky pasta. That picture is really southern Italian food, filtered through the Italian-American kitchens that carried it across the Atlantic. Northern cooking, which runs on butter, cream, rice and polenta, uses very little garlic by comparison.
+We only think Italian food is full of garlic because Italians that immigrated to other parts of the world are from southern Italy. The North barely uses garlic and the North is the majority population of Italy. It would be like if everyone who immigrated to Europe was only from San Francisco, the Europeans would probably say, "wow, the USA is full of homeless gay people working in tech."
 
-So the reputation is backwards. Italians do not eat more garlic than the rest of us. According to ISMEA, the Italian agri-food market agency, Italy's per capita consumption came to about 0.75 to 0.82 kg a year in 2021 through 2023. USDA figures put the average American at roughly 2 pounds (about 0.9 kg) of garlic a year. The two sets of numbers are measured differently, so the gap is modest, but the direction holds. Americans find garlic in sauces, salad dressings and packaged food, and Italian-American cooking ended up using more of it than the homeland ever did.
+Northern cooking runs on butter, cream, rice and polenta, uses very little garlic.
 
-Geography helps explain the mismatch. The North is the most populous of Italy's macro-areas, or broad statistical regions, but it holds only about 47 percent of Italians (ISTAT, 2023), not quite a majority. The people who opened Italian restaurants in New York and Chicago mostly came from the south, and their menus took on the flavors of home.
-
-The big migration ran roughly from 1880 to 1920. Between 1880 and 1914, more than four million Italians arrived in the United States, and about four in five of them came from the south, mostly from Sicily, Campania and Calabria. Those were among the poorest parts of Italy, and their cooking leaned hard on garlic. Americans then adopted that cooking as "Italian" without ever tasting the other half of the country.
+Italy's per capita consumption came to about 0.8 kg a year in recent years. USDA figures put the average American at roughly 2 pounds (about 0.9 kg).
 
 *Receipt: Italian regional cookery; ISMEA and USDA ERS per capita figures; ISTAT 2023 population; immigration history.*
 
@@ -75,9 +73,9 @@ Plenty of later arrivals came north across the line, but the oldest Mexican-Amer
 ### S7. Canada has the highest cannabis use in the world
 <!-- code: F158 -->
 
-Canada is, by the numbers, the world's most enthusiastic cannabis nation. In the latest figures from the UN Office on Drugs and Crime (UNODC), 32.4% of Canadians aged 15 and over said they had used the drug in the past year.
+Canada is, by the numbers, the world's most enthusiastic cannabis nation, according to the UN.
 
-Canada legalised recreational cannabis on 17 October 2018, becoming the second country to do so after Uruguay. In the UNODC series, the national figure climbed from 14.8% in 2017 to 32.4% in 2023. Some of that rise is likely real. But Statistics Canada has suggested that part of it reflects a greater willingness to admit cannabis use after legalisation. Surveys are only as honest as the people filling them in. A question about getting high is one that many people will answer carefully.
+It makes sense: Canada legalised recreational cannabis on 17 October 2018, becoming the second country to do so after Uruguay. In the UNODC series, the national figure climbed from 14.8% in 2017 to 32.4% in 2023.
 
 | Country | Past-year cannabis use | Survey |
 |---|---:|---|
@@ -88,8 +86,6 @@ Canada legalised recreational cannabis on 17 October 2018, becoming the second c
 | Mexico | 2.1% | 2016, 12–65 |
 | World | 4.8% | 2024, 15–64 |
 
-Countries survey different age groups in different years, so treat the ranking as a rough guide rather than a verdict.
-
 *Receipt: UNODC World Drug Report, 2026; Statistics Canada, Health Reports (2021).*
 
 ### S8. Australia has the highest cocaine use in the world
@@ -97,7 +93,7 @@ Countries survey different age groups in different years, so treat the ranking a
 
 This seems like it's related to the last statistic, and maybe it is a little bit. Australians, by one widely cited measure, are the world's keenest cocaine users. In 2024, about 4.2% of people aged 15 to 64 had used the drug in the past year, the highest rate of any country in the global count. Australia's own household survey was a little higher still, at 4.5% for 2022–23.
 
-Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs in 2009, and the national monitoring program started in 2016. The samples show cocaine concentrated in the cities. New South Wales, especially Sydney, is consistently near the top. Darwin also ranked high in one later report. The people using it skew toward younger adults, which will surprise nobody who has ever been to a Sydney rooftop bar.
+Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs iand found cocaine concentrated in the cities. New South Wales, especially Sydney, is consistently near the top. This fact is probably unsurprising to Australians.
 
 | Country | Past-year cocaine use | Survey |
 |---|---:|---|
@@ -106,8 +102,6 @@ Sewage, it turns out, is a surprisingly honest witness. Queensland researchers b
 | Mexico | 0.8% | 2016, 12–65 |
 | Colombia | 0.7% | 2013, 12–65 |
 | World | 0.47% | 2024, 15–64 |
-
-The surveys were run in different years and cover different age groups, so treat the ranking as a rough guide rather than a photo finish.
 
 *Receipt: UNODC World Drug Report, 2026; Australian Institute of Health and Welfare, 2022–23; Australian Criminal Intelligence Commission, National Wastewater Drug Monitoring Program reports.*
 
@@ -224,6 +218,7 @@ One theory links the date to Sol Invictus, the Roman sun god, whose feast is lis
 Orthodox calendars are where things get properly tangled. Russia switched its civil calendar to the Gregorian system in 1918, but the Russian Church kept the Julian one, so its Christmas falls on January 7. The Church of Greece adopted the Revised Julian calendar in 1924. That keeps feasts tied to fixed calendar dates in step with the West, so Greeks celebrate Christmas on December 25. Easter is another matter. Both churches still work out its date under the old Julian rules. Russian and Greek Orthodox Christians usually share an Easter Sunday, and that Sunday usually differs from Western Easter.
 
 *Receipt: early Christian calendars; liturgical history; Russian (1918) and Greek (1924) calendar reform.*
+
 ### S17. Betsy Ross probably didn't make the first flag
 <!-- code: F168 -->
 
@@ -235,7 +230,7 @@ That is hardly a mystery once you read the paperwork. The Flag Resolution, passe
 
 *Receipt: Canby's 1870 account; flag scholarship.*
 
-### S18. Does Having Kids make you happier?
+### S18. Does having kids make you happier?
 <!-- code: F188 -->
 
 Studies that follow the same people over time keep finding a small happiness dip after a first child. In many rich countries, parents report lower life satisfaction than non-parents, mostly in the early years. How deep the dip runs depends on policy: where parental leave, childcare and family support are generous, the gap shrinks or vanishes. A 2016 study of 22 OECD countries found the United States had the widest happiness gap, while in Norway and Hungary parents were happier than non-parents.
@@ -255,13 +250,9 @@ The country picture is wider than the three-measure summary. The next chart uses
 ### S19. If America's wealth were $10, the bottom 50% would own 2 cents
 <!-- code: F189 -->
 
-Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents, which is roughly enough for a gumball if the machine is feeling generous.
+Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is basically one of those hypergamy charts on the internet, except even more extreme: ![American wealth distribution compared with a hypergamy chart](../assets/images/wealth-hypergamy.png)
 
-The gap is wide by rich-world standards, though not the widest. Brazil's top 1% own 39.5% of wealth, and its bottom 50% own 2.0%. The UK's top 1% hold 21.3% and its bottom half 4.6%. Germany comes in at 27.9% and 3.4%, Japan at 24.6% and 4.6%, and China at 30.4% and 6.3%.
-
-The top-heavy part of the American picture is not new. Around 1910, the richest 1% of Americans already held about 43% of the country's wealth. The share fell through the middle of the 20th century, then climbed back. By the 2010s, the US was almost back to where it started.
-
-Here "wealth" means net household wealth: financial assets such as stocks and bonds, plus non-financial assets such as homes and land, minus debts. A mortgage or a pile of student loans counts against you, which is how a large group of households can end up with almost nothing, or less.
+The gap is wide by rich-world standards, though not the widest. Brazil's top 1% share is higher, and South Africa's is higher still; its bottom half has negative net wealth. 
 
 What makes the American case distinctive is the pairing: a large share at the top alongside a bottom half that has almost nothing. In many countries the bottom is thin. In America it is close to missing.
 
@@ -269,14 +260,10 @@ What makes the American case distinctive is the pairing: a large share at the to
 
 *Receipt: World Inequality Database, 2026 (US 2019; others 2024); World Inequality Report 2022 (1910 US comparison and net wealth definition).*
 
-### S20. The richest American's wealth grew about five times faster than the median household's
+### S20. The richest American's wealth grew about six times faster than the median
 <!-- code: F190 -->
 
-Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at five or six times the pace of the typical family.
-
-The chart uses one linear scale, in 2024 dollars, running from zero to $250 billion. On that scale the richest American climbs from about $10.6 billion to $244 billion. The median household's net worth rises from about $53,000 to $193,000, but its line sits so close to the bottom of the chart that it looks flat. That is the point: the median family gained ground, and the top fortune gained much more. The richest person's wealth is now about 1,300 times the median household's, up from roughly 200 times in 1960.
-
-Treat all of these figures as estimates. The richest person changes from year to year, Forbes valuations swing with the stock market, and the median comes from the Federal Reserve's Survey of Consumer Finances, which is a sample survey and not a census. The early numbers are reconstructed: Forbes first published its 400 list in September 1982, and the Fed's survey began in 1983, with earlier precursor surveys from 1962 and 1963. The overall direction holds up anyway.
+Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at six times the pace of the typical family.
 
 ![Richest American vs median household wealth, 1960-2024](../assets/charts/richest-vs-median.svg)
 
@@ -285,11 +272,13 @@ Treat all of these figures as estimates. The richest person changes from year to
 ### S21. Forks were invented in China
 <!-- code: F191 -->
 
-Forks are older than the table. The earliest known ones come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. Nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen where it belonged.
+Chinese people invented and forks first. Are they just choosing to use chopsticks to flex on the rest of us?
 
-The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. The English were late to the party; they mocked the fork as an Italian affectation, then adopted it slowly over the next century. So China invented the fork, just not the one you eat with.
+The earliest known forks come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. To be fair, nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen and did all the cooking, just like me and my wife (I am the fork-- I do all the cooking)
 
-Chopsticks suited the way Chinese food was served. The kitchen cut everything into bite-size pieces before it reached the table, and dishes arrived family-style, with everyone reaching into shared plates. Chinese table chopsticks ran longer than the Japanese pairs most people picture, which gave you reach across a crowded table and let you pinch a dumpling or a slippery noodle. They were also cheap: a pair of sticks cost next to nothing, while a forged metal fork took real work. The fork stayed in the kitchen, and chopsticks became the tool on the table.
+The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. It took over hundreds of years to spread from Italy to England because every step of the way, people though forks were kind gay. Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat.
+
+In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. People thought this was so fucking hilarious that we have volumes of historical documents just shitting on him for being a fork-user. One of them, Lawrence Whitaker, started called him "Furcifer," Latin for "fork-bearer." The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins.
 
 *Receipt: Chinese archaeological finds; Byzantine and medieval table-fork histories.*
 
@@ -309,28 +298,24 @@ The fork won anyway, though slowly. Even in 1700 the English were notorious for 
 ### S23. Italians used to eat spaghetti with their hands
 <!-- code: F197 -->
 
-Spaghetti was street food in Naples, and street food, as a rule, comes without cutlery. Carlo Brogi's photograph catches the whole transaction. A macaroni seller is behind his steaming pots, with customers lined up in front. Each customer holds a plate and lifts noodles with their fingers, looking entirely unbothered about it.
-
-Forks had been around in Italy for centuries, though they got off to a rough start. In 1004, a Byzantine bride married into the family of the Venetian doge. She turned up at her wedding feast with golden forks, which the churchman Peter Damian later blamed for her early death. By the 14th century forks were common in Italy, partly because slippery strands of pasta were far easier to manage with a prong than with a spoon. Still, they were not universal, and the poor rarely used them. The photo shows a late survival of an older habit, not proof that no Italian ever touched a fork.
+Another reason chopsticks became more popular than forks in China was that metal forks were more expensive to make. It was mostly only aristocrats in Europe that could afford metal utensils. Up until very recently, most Italians ate spaghetti with their hands. Widespread use of forks among Europeans is very, very recent.
 
 ![Macaroni seller and customers eating spaghetti by hand, Naples, c. 1890s](../assets/images/naples-macaroni-brogi.jpg)
 
 *Macaroni seller and customers, Naples, c. 1890s. Carlo Brogi, public domain.*
 
+*Receipt: histories of pasta and table manners; Italian dining customs.*
+
 ### S24. Why does the fork have four tines? Not three or five?
 <!-- code: F198 -->
 
-Ask someone how many tines a table fork has and they will say four without looking. Two tines spear. Three spear and scoop. Five turns your dinner into something a gardener would reach for. Four is the compromise that holds a pea and still fits in your mouth.
+There are many reasons, but the biggest reason has to do with how it came to Europe. It came to Europe from Italy, and what do Italians love to eat? That's right, they love to eat sushi.
 
-The popular explanation is pasta. Long noodles need twirling, and four tines give you more surface to wind them around without the strands sliding off. Spaghetti became a mass food in Naples in the nineteenth century, and the four-tined fork started to look like the only sensible tool for it. It is a tidy story, which is a good reason to check it.
-
-But four-tined forks came first. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s, although the pasta link is more legend than paperwork.
-
-The shape took its time. Through the 1600s and 1700s, forks went from two tines to three and then to four, and the slight curve let them scoop soft food like peas. The four-tine fork was shaped by fashion and practicality long before anyone wound a noodle around it. Pasta explains why it feels so obvious at dinner today, even if pasta did not invent it.
+There were forks with many different numbers of tines, but spaghetti became a mass food in Naples in the nineteenth century, and three tines could not properly wrap the noodles. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s. The four-tine design just worked better for a variety of foods.
 
 *Receipt: histories of tableware; pasta and fork-design histories; Enciclopedia Treccani on Spadaccini.*
 
-### S25. Most East Asians have little body odor — and Japanese submarines may have used it
+### S25. Most East Asians have little body odor — and Japanese submarines may have used
 <!-- code: F202 -->
 
 Between 80 and 95 percent of East Asians have little to none of the usual acidic armpit smell. The main reason is a variant of the ABCC11 gene, called 538G>A. It changes what the apocrine sweat glands release and also gives people drier earwax. Sweat still happens, and smell depends on bacteria, diet and washing. The gene just lowers the background level.
@@ -346,17 +331,19 @@ The advantage, if it existed, was in the air, not in detection. A submarine cann
 ### The History of Chess
 <!-- code: F203 -->
 
-The queen used to be one of the weakest pieces in chess. That is the short version of the game's history: the pieces and the rules kept changing as chess travelled.
+It started in India 1500 years ago as *chaturanga*, meaning "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The Russians still call bishops elephants, but it's been renamed to "The Fool" in French or "The Runner" in German.
 
-It started in India as *chaturanga*, a war game played on an 8×8 board by the sixth century. The name means "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The king and his adviser sat beside them. The knight jumped just as it does now. The pawn moved one square at a time. The adviser moved one diagonal step, and the elephant moved two diagonal steps but could leap over a piece.
+The Queen wasn't a queen, it was an adviser. And it was terrible! It could only move one space at a time in only diagonally forward.
 
-Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily. By the year 1000 it was around Europe. Alfonso X's *Book of Games* (1283) contains chess problems a modern player can still read.
+Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily.
 
-The big change came in Valencia in 1475, when the poem *Scachs d'amor* shows the queen moving as she does today. Before that she had been a weak adviser, one diagonal square at a time. Now she could sweep the board. The bishop got its long diagonal move around the same time. This "mad queen chess" made the game faster and much more aggressive.
+The advisor got huge buffs and gender reassignment surgery in 1475 in Valencia. Before that she had been a weak adviser, one diagonal square at a time. Now she was the queen, an omnipresent, godlike being, just like most transgender people. This "mad queen chess" made the game faster and much more aggressive.
 
-Other rules arrived piecemeal. Pawns got a two-square opening move, and *en passant* followed so that the new jump was not a free pass. Castling began as a king's leap to safety and only later settled into the modern rook-and-king move. White did not always move first; that convention was fixed in the nineteenth century. Stalemate, which had counted as a win or a loss, became a draw by the eighteenth century.
+Europeans continued speedmaxxing the game. Pawns got a two-square opening move but *en passant* AKA the secret French move followed so that the new jump was not a free pass. You probably don't even know what *En Passant* is. 
 
-Then chess got a timer. A match at Bristol in 1861 used sandglasses, and the 1883 London tournament introduced proper chess clocks and a new way to lose: on time. FIDE, the international federation, was founded in Paris in 1924, and the world title had an official home. Computers changed the last part. Deep Blue beat Garry Kasparov in 1997, and now engines sit in every pocket, finding moves no human would try.
+Castling began because the meta was to spend your opening moves moving the king to a corner, so players agreed to just skip it.
+
+White did not always move first; that became convention suspiciously along the same time as scientific racism became mainstream, though it's probably unrelated.
 
 *Receipt: H. J. R. Murray, A History of Chess; Hooper and Whyld, The Oxford Companion to Chess; David Shenk, The Immortal Game; Scachs d'amor (1475); FIDE Laws of Chess.*
 
@@ -375,10 +362,8 @@ That is the English invention: not astrology itself, but the friendly, simplifie
 
 *Receipt: Kim Farnell on Alan Leo and early modern astrology; R. H. Naylor, Sunday Express, 24 August 1930; Smithsonian Magazine on the history of horoscopes; Linda Goodman, Sun Signs, 1968.*
 
-### S27. Meat lovers: the country that eats the most of each kind
+### S27. 'Meat lovers: the country that eats the most of each kind'
 <!-- code: F205 -->
-
-Per person, not total tonnage. These are FAO food-supply figures for 2024, which measure what is available to eat, not what actually lands on a plate. Small countries can be skewed by imports, tourism and a bad harvest, so treat the numbers as a ranking, not a diet diary.
 
 | Kind | Champion | kg per person per year | Runners-up |
 |---|---|---:|---|
@@ -388,16 +373,7 @@ Per person, not total tonnage. These are FAO food-supply figures for 2024, which
 | Freshwater fish | Cambodia | 29.1 | Laos 26.6; Myanmar 25.8 |
 | Seafood (all aquatic animals) | Iceland | 86.4 | Kiribati 72.8; Hong Kong 69.4 |
 | Chicken | Tonga | 102.1 | Saint Vincent 87.3; Guyana 82.0 |
-
-Mongolia's win makes more sense when you remember the livestock outnumber the people. Sheep and goats are not a special-occasion food there; they are the food system. The figure still swings from year to year, but it is far ahead of everyone else.
-
-Argentina is asado country: grass-fed cattle, weekend grills and a national preference for beef. Zimbabwe is close behind. The United States is third, which is high for a country that also eats a lot of chicken.
-
-Kazakhstan leads horse meat. Kazy, beshbarmak and kumis are not novelties there; they are ordinary food. The 7.6 kg figure is from 2025 national statistics. The FAO's broader "other meat" category hides horses inside game and camel, so it is worth naming separately.
-
-Cambodia and Laos are freshwater powers. The Mekong and Tonle Sap supply fish paste, dried fish and daily protein. That is why the fish category here is freshwater and diadromous fish, not all seafood.
-
-Iceland leads seafood overall. The fishing industry is enormous, but fish is also a normal part of the Icelandic diet. Tonga's chicken number is the one to be careful with. Tiny island states can be inflated by imports and tourism. Israel is the larger-country champion at 70.3 kg; the United States is 55.7 kg.
+| Pork | Spain | 72.0 | Germany 48.0; China 39.0 |
 
 *Receipt: FAOSTAT Food Balance Sheets, 2024, food supply quantity (kg/capita/yr); Kazakhstan national statistics via Xinhua, 2026. Beef means bovine meat; sheep means mutton and goat; fish means freshwater and diadromous fish; seafood means all aquatic animals.*
 
@@ -416,3 +392,50 @@ The ranking changes if you count only recorded sales. Then the European drinking
 
 *Receipt: WHO Global Information System on Alcohol and Health, total alcohol per capita, 2018; WHO estimates of unrecorded and tourist consumption; Czech beer-consumption statistics.*
 
+### Karate originally meant "Chinese Hands"
+<!-- code: F515 -->
+
+Karate's original name is Tode or "Chinese Hands". Okinawan fighters blended their local art, te, with Chinese martial arts.
+
+Then Japan annexed Okinawa in 1879 and pushed its people to assimilate. Okinawan teachers like Itosu got karate into schools as PE, selling it as a way to build fit, disciplined kids ready for military service. It reached mainland Japan in the 1920s. 
+
+Then the 1930s arrived: militarism and nationalism led to the invasion of China. Calling a nationally popular martial art "Chinese Hands" was awkward for nationalism. 
+
+It was renamed karate, "empty hand."
+
+*Receipt: Okinawan karate histories; Anko Itosu's 1908 letter; Gichin Funakoshi.*
+
+### The Spartans were broken by history's gayest army
+<!-- code: F251 -->
+
+While the Spartans were pretty gay, the Sacred Band of Thebes was way more gay and way more elite. In fact, the Sacred Band of Thebes helped win the battle that broke Spartan dominance.
+
+Legendarily the sacred band of Thebes consisted of 150 pairs of gay lovers. The military strategy assumed that a soldier would fight with unmatched ferocity to protect his partner and would rather die than suffer the disgrace of showing cowardice in front of his beloved.
+
+And they were fucking cooking. 
+
+At the Battle of Leuctra in 371 BCE, the 300 members of the Sacred Band charged into a larger Spartan phalanx and killed the Spartan king. Thebes would eventually free the Spartan helots and completely collapse Spartan society.
+
+*Receipt: Plutarch, Pelopidas; histories of the Sacred Band of Thebes; Battle of Leuctra scholarship.*
+
+### The warrior brotherhood theory
+<!-- code: F252 -->
+
+There is a theory that homosexuality is common in human genetics and epigenetics because having gay men in your tribe increased your tribe's fighting power without having internal fighting with competition over women. This comes from multiple highly effective gay warrior alliances across history: Ancient Greece, the Sambia of New Guinea, some samurai traditions.
+
+This is a speculative evolutionary hypothesis, not a settled finding.
+
+*Receipt: Evolutionary hypotheses about male homosexuality; Sambia ethnography; histories of Greek and samurai warrior bonds.*
+
+### The Caesar in caesar salad is just some guy
+<!-- code: F416 -->
+
+Caesar salad is named after Italian-American restaurateur Caesar Cardini who invented it in Tijuana, Mexico.
+
+The salad was made of leftovers: On July 4, an overwhelming wave of holiday visitors wiped out most of the restaurant's normal food supplies. Rather than turning hungry guests away, Cardini pulled together what little remained—whole romaine lettuce leaves, olive oil, coddled (lightly boiled) eggs, Parmesan cheese, lemon or lime juice, garlic, bread cubes, and Worcestershire sauce.
+
+Reminds me of when I visited Turkey, there was the Iskender kebab, which Turks told me was named after Iskender AKA Alexander the Great.
+
+No it's just named after some guy named Iskender, but this Iskender did actually invent the vertically-rotating spit that all kebab is served from today, so he was actually pretty great.
+
+*Receipt: Caesar Cardini accounts; Tijuana restaurant history; Iskender Efendi histories.*

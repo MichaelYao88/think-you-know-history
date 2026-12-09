@@ -17,3 +17,5 @@ The line is not in Machiavelli. It is a blunt shorthand for an argument he did m
 The actual wording is odder and more fun than the slogan. A prince, he advises, must learn "how not to be good," and should be as ready to use the lion's force as the fox's fraud. He also argued that cruelty, if it has to happen, should be done all at once and for a reason, not dribbled out over the years.
 
 The English slogan came later. It was mostly used as a weapon in 19th-century arguments about Jesuit moral theology. Critics accused the order of excusing nearly anything. That makes it a poor summary of Machiavelli, who was not saying anything goes. His point was narrower and more unsettling: people who hold power face choices that ordinary morality never prepared them for.
+
+# Chapter 7 — She Did It First

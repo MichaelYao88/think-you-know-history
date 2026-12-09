@@ -12,14 +12,16 @@ sources: H. J. R. Murray, A History of Chess; Hooper and Whyld, The Oxford Compa
   to Chess; David Shenk, The Immortal Game; Scachs d'amor (1475); FIDE Laws of Chess.
 ---
 
-The queen used to be one of the weakest pieces in chess. That is the short version of the game's history: the pieces and the rules kept changing as chess travelled.
+It started in India 1500 years ago as *chaturanga*, meaning "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The Russians still call bishops elephants, but it's been renamed to "The Fool" in French or "The Runner" in German.
 
-It started in India as *chaturanga*, a war game played on an 8×8 board by the sixth century. The name means "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The king and his adviser sat beside them. The knight jumped just as it does now. The pawn moved one square at a time. The adviser moved one diagonal step, and the elephant moved two diagonal steps but could leap over a piece.
+The Queen wasn't a queen, it was an adviser. And it was terrible! It could only move one space at a time in only diagonally forward.
 
-Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily. By the year 1000 it was around Europe. Alfonso X's *Book of Games* (1283) contains chess problems a modern player can still read.
+Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily.
 
-The big change came in Valencia in 1475, when the poem *Scachs d'amor* shows the queen moving as she does today. Before that she had been a weak adviser, one diagonal square at a time. Now she could sweep the board. The bishop got its long diagonal move around the same time. This "mad queen chess" made the game faster and much more aggressive.
+The advisor got huge buffs and gender reassignment surgery in 1475 in Valencia. Before that she had been a weak adviser, one diagonal square at a time. Now she was the queen, an omnipresent, godlike being, just like most transgender people. This "mad queen chess" made the game faster and much more aggressive.
 
-Other rules arrived piecemeal. Pawns got a two-square opening move, and *en passant* followed so that the new jump was not a free pass. Castling began as a king's leap to safety and only later settled into the modern rook-and-king move. White did not always move first; that convention was fixed in the nineteenth century. Stalemate, which had counted as a win or a loss, became a draw by the eighteenth century.
+Europeans continued speedmaxxing the game. Pawns got a two-square opening move but *en passant* AKA the secret French move followed so that the new jump was not a free pass. You probably don't even know what *En Passant* is. 
 
-Then chess got a timer. A match at Bristol in 1861 used sandglasses, and the 1883 London tournament introduced proper chess clocks and a new way to lose: on time. FIDE, the international federation, was founded in Paris in 1924, and the world title had an official home. Computers changed the last part. Deep Blue beat Garry Kasparov in 1997, and now engines sit in every pocket, finding moves no human would try.
+Castling began because the meta was to spend your opening moves moving the king to a corner, so players agreed to just skip it.
+
+White did not always move first; that became convention suspiciously along the same time as scientific racism became mainstream, though it's probably unrelated.

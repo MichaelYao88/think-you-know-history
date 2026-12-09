@@ -1,13 +1,13 @@
 ---
 code: F083
 title: In 1976 the US and North Korea almost went to war over a tree
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 101
 tier: A
-theme: system
+theme: body
 tags:
-- system
+- body
 - war
 sources: US Army records; contemporaneous reporting; Operation Paul Bunyan; ADST oral
   histories; US Army memorial article (2017).

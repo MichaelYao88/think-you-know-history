@@ -1,7 +1,6 @@
 ---
 code: F202
 title: Most East Asians have little body odor — and Japanese submarines may have used
-  it
 chapter: Part Three — Spare Facts
 book: spare
 order: 189

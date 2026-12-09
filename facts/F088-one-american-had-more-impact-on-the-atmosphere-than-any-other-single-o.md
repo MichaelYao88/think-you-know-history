@@ -1,14 +1,13 @@
 ---
 code: F088
 title: One American had "more impact on the atmosphere than any other single organism
-  in Earth history" — with two inventions
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 105
 tier: A
-theme: system
+theme: body
 tags:
-- system
+- body
 sources: 'McNeill, Something New Under the Sun; US Patent records; UNEP leaded fuel
   phase-out, 2021; Kovarik, "ETHYL: How a Classic Occupational Disease Became an International
   Public Health Disaster," Int J Occup Environ Health, 2005; BBC, 50 Things That Made

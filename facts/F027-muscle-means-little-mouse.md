@@ -12,8 +12,8 @@ sources: Oxford English Dictionary; Latin dictionaries; Etymonline (muscle, muss
   Merriam-Webster (muscle).
 ---
 
-Flex your biceps and you're technically flexing a rodent. Latin *musculus* means "little mouse," because a muscle moving under the skin looked like one scurrying.
+Latin *musculus* means "little mouse," because a muscle moving under the skin looked like one scurrying.
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-The metaphor stuck. So every trip to the gym is a rodent-lifting session.
+So hit the gym bros: Ladies love guys with big little mice. Maybe if yours are big enough you can get a little mouse into the mousehole.

@@ -11,8 +11,10 @@ tags:
 sources: Chinese archaeological finds; Byzantine and medieval table-fork histories.
 ---
 
-Forks are older than the table. The earliest known ones come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. Nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen where it belonged.
+Chinese people invented and forks first. Are they just choosing to use chopsticks to flex on the rest of us?
 
-The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. The English were late to the party; they mocked the fork as an Italian affectation, then adopted it slowly over the next century. So China invented the fork, just not the one you eat with.
+The earliest known forks come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. To be fair, nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen and did all the cooking, just like me and my wife (I am the fork-- I do all the cooking)
 
-Chopsticks suited the way Chinese food was served. The kitchen cut everything into bite-size pieces before it reached the table, and dishes arrived family-style, with everyone reaching into shared plates. Chinese table chopsticks ran longer than the Japanese pairs most people picture, which gave you reach across a crowded table and let you pinch a dumpling or a slippery noodle. They were also cheap: a pair of sticks cost next to nothing, while a forged metal fork took real work. The fork stayed in the kitchen, and chopsticks became the tool on the table.
+The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. It took over hundreds of years to spread from Italy to England because every step of the way, people though forks were kind gay. Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat.
+
+In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. People thought this was so fucking hilarious that we have volumes of historical documents just shitting on him for being a fork-user. One of them, Lawrence Whitaker, started called him "Furcifer," Latin for "fork-bearer." The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins.

@@ -1,7 +1,7 @@
 ---
 code: F186
 title: China was poorer than most of Africa 50 years ago
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 97
 tier: A

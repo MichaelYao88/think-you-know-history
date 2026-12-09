@@ -1,7 +1,7 @@
 ---
 code: F091
 title: People used to sing all the time — then recordings and radio changed the habit
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 108
 tier: A

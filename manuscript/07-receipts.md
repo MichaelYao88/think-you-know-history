@@ -23,7 +23,6 @@ Maddison's figures are debated in their details, but historians broadly agree on
 
 *Receipt: Maddison, The World Economy; Naoroji, Poverty and Un-British Rule in India; standard histories of the East India Company; Famine Inquiry Commission, Report on Bengal (1945).*
 
-
 ## Part II — Coups and Client States
 
 ### R9. The Gas Company BP hides a crazy past
@@ -223,7 +222,7 @@ So "developed" is the right word. Hell was assembled over several centuries, not
 
 *Receipt: 1 Enoch; Daniel 12; 2 Maccabees; 2 Kings 23:10; Dante, Inferno.*
 
-### R31. "Let he who is without sin" is a later addition
+### R31. '"Let he who is without sin" is a later addition'
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.
@@ -250,6 +249,7 @@ A 1931 letter shows the logic most clearly. Paul Popenoe, a social hygienist who
 The myth held until antibiotics made the question less pressing. It shows how a profession can protect itself by protecting the powerful.
 
 *Receipt: Sacco, Unspeakable, Johns Hopkins, 2009.*
+
 ### R26. Freud's seduction theory
 <!-- code: F144 -->
 
@@ -284,6 +284,7 @@ The image really hardened in the nineteenth and twentieth centuries. Warner Sall
 So the most familiar face in Christianity is less a portrait of Jesus than a European self-portrait that went global.
 
 *Receipt: art history; early Christian iconography; Sallman, Head of Christ, 1940; Wikipedia, "Warner Sallman."*
+
 ### R29. The real story of Pocahontas
 <!-- code: F147 -->
 

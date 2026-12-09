@@ -1,7 +1,7 @@
 ---
 code: F081
 title: Is America dangerous for children?
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 99
 tier: A

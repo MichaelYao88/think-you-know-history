@@ -14,6 +14,7 @@ The budget cuts were real. The Mouseion ran on royal money, and as the dynasty w
 The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE, but by then the institution had been shrinking for centuries. The single-blaze story is a later simplification. It was helped along by a legend that Arab conquerors burned what was left in 642, a tale first recorded centuries after the fact by writers such as Ibn al-Qifti.
 
 *Receipt: scholarship on the Mouseion and the Serapeum; Plutarch, Caesar; Seneca, De tranquillitate animi; Ammianus Marcellinus; Ibn al-Qifti.*
+
 ### The Romans used a sponge on a stick
 <!-- code: F170 -->
 
@@ -26,6 +27,7 @@ The great drain of the city was the Cloaca Maxima, traditionally dated to the si
 Public latrines were often attached to the baths, so a visit could double as a chat, a bit of business, or a dinner invitation. By the early fourth century CE, Rome had roughly 144 public latrines, which tells you the seats were always busy.
 
 *Receipt: Roman latrine remains at Ostia and Rome; the Cloaca Maxima; Koloski-Ostrow, "Talking heads," The Conversation (2015); Zeldovich, Smithsonian (2021); Taylor, "The Disposal of Human Waste" (ancient Rome vs. medieval London).*
+
 ### X3. The Titanic door could have held both of them
 <!-- code: F171 -->
 

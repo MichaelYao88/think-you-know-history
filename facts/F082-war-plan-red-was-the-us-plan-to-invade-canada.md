@@ -1,13 +1,13 @@
 ---
 code: F082
 title: War Plan Red was the US plan to invade Canada
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 100
 tier: A
-theme: system
+theme: body
 tags:
-- system
+- body
 - war
 sources: US War Department, War Plan Red, declassified 1974; Canadian Defence Scheme
   No. 1; National Archives "The Text Message" blog (2019); Legion Magazine.

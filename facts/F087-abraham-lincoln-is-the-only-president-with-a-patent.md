@@ -1,7 +1,7 @@
 ---
 code: F087
 title: Abraham Lincoln is the only president with a patent
-chapter: Chapter 9 — The Ones That Make You Think
+chapter: Chapter 8 — Your Body Is Lying to You
 book: stocking
 order: 104
 tier: A
