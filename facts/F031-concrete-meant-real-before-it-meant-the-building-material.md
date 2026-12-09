@@ -18,4 +18,4 @@ The material came later. The mix of cement, sand, gravel and water first appears
 
 The Romans never called their version "concrete" even though they made up the origins of the word and the material.
 
-"Abstract" never got a building material named after it, unfortunately.
+Abstract never got a material named after it. No one knows why.

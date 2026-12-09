@@ -215,7 +215,7 @@ The material came later. The mix of cement, sand, gravel and water first appears
 
 The Romans never called their version "concrete" even though they made up the origins of the word and the material.
 
-"Abstract" never got a building material named after it, unfortunately.
+Abstract never got a material named after it. No one knows why.
 
 ## F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already
 <!-- code: F008 -->
@@ -352,7 +352,7 @@ Latin *musculus* means "little mouse," because a muscle moving under the skin lo
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-So hit the gym bros: Ladies love guys with big little mice. Maybe if yours are big enough you can get a little mouse into the mousehole.
+So hit the gym bros: Ladies love guys with big little mice. (Whatever that means?)
 
 ## F416 — The Caesar in caesar salad is just some guy
 <!-- code: F416 -->
