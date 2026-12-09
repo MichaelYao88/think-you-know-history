@@ -2,80 +2,86 @@
 
 > Working manuscript for the final book. Edit freely. Keep the `F###` code at the start of each heading so the changes can be mapped back.
 
-## F203 — The History of Chess
-<!-- code: F203 -->
 
-The queen used to be one of the weakest pieces in chess. That is the short version of the game's history: the pieces and the rules kept changing as chess travelled.
+## F028 — Disaster means bad star
+<!-- code: F028 -->
 
-It started in India as *chaturanga*, a war game played on an 8×8 board by the sixth century. The name means "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The king and his adviser sat beside them. The knight jumped just as it does now. The pawn moved one square at a time. The adviser moved one diagonal step, and the elephant moved two diagonal steps but could leap over a piece.
+Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). A disaster was an ill-starred event, blamed on the planets. 
 
-Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily. By the year 1000 it was around Europe. Alfonso X's *Book of Games* (1283) contains chess problems a modern player can still read.
-
-The big change came in Valencia in 1475, when the poem *Scachs d'amor* shows the queen moving as she does today. Before that she had been a weak adviser, one diagonal square at a time. Now she could sweep the board. The bishop got its long diagonal move around the same time. This "mad queen chess" made the game faster and much more aggressive.
-
-Other rules arrived piecemeal. Pawns got a two-square opening move, and *en passant* followed so that the new jump was not a free pass. Castling began as a king's leap to safety and only later settled into the modern rook-and-king move. White did not always move first; that convention was fixed in the nineteenth century. Stalemate, which had counted as a win or a loss, became a draw by the eighteenth century.
-
-Then chess got a timer. A match at Bristol in 1861 used sandglasses, and the 1883 London tournament introduced proper chess clocks and a new way to lose: on time. FIDE, the international federation, was founded in Paris in 1924, and the world title had an official home. Computers changed the last part. Deep Blue beat Garry Kasparov in 1997, and now engines sit in every pocket, finding moves no human would try.
+Do not tell this to your friends who are into astrology, I did and they would not stop repeating this fact. This is your only warning.
 
 ## F191 — Forks were invented in China
 <!-- code: F191 -->
 
-Forks are older than the table. The earliest known ones come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. Nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen where it belonged.
+Chinese people invented and forks first. Are they just choosing to use chopsticks to flex on the rest of us?
 
-The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. The English were late to the party; they mocked the fork as an Italian affectation, then adopted it slowly over the next century. So China invented the fork, just not the one you eat with.
+The earliest known forks come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. To be fair, nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen and did all the cooking, just like me and my wife mirite guys hahaha (I am the fork-- her cooking is so bad the dog won't even eat it)
 
-Chopsticks suited the way Chinese food was served. The kitchen cut everything into bite-size pieces before it reached the table, and dishes arrived family-style, with everyone reaching into shared plates. Chinese table chopsticks ran longer than the Japanese pairs most people picture, which gave you reach across a crowded table and let you pinch a dumpling or a slippery noodle. They were also cheap: a pair of sticks cost next to nothing, while a forged metal fork took real work. The fork stayed in the kitchen, and chopsticks became the tool on the table.
+The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. It took over hundreds of years to spread from Italy to England because every step of the way, people though forks were kind gay. Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat.
+
+In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. People thought this was so fucking hilarious that we have volumes of historical documents just shitting on him for being a fork-user. One of them, Lawrence Whitaker, started called him "Furcifer," Latin for "fork-bearer." The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins. 
 
 ## F198 — Why does the fork have four tines? Not three or five?
 <!-- code: F198 -->
 
-Ask someone how many tines a table fork has and they will say four without looking. Two tines spear. Three spear and scoop. Five turns your dinner into something a gardener would reach for. Four is the compromise that holds a pea and still fits in your mouth.
+There are many reasons, but the biggest reason has to do with how it came to Europe. It came to Europe from Italy, and what do Italians love to eat? That's right, they love to eat sushi.
 
-The popular explanation is pasta. Long noodles need twirling, and four tines give you more surface to wind them around without the strands sliding off. Spaghetti became a mass food in Naples in the nineteenth century, and the four-tined fork started to look like the only sensible tool for it. It is a tidy story, which is a good reason to check it.
-
-But four-tined forks came first. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s, although the pasta link is more legend than paperwork.
-
-The shape took its time. Through the 1600s and 1700s, forks went from two tines to three and then to four, and the slight curve let them scoop soft food like peas. The four-tine fork was shaped by fashion and practicality long before anyone wound a noodle around it. Pasta explains why it feels so obvious at dinner today, even if pasta did not invent it.
-
-## F192 — Real men don't use forks
-<!-- code: F192 -->
-
-Forks made their way to Italy from Byzantium in the Middle Ages. By the sixteenth century, Italian gentlemen were using them at dinner. English visitors thought this was enormously funny. A fork was a continental affectation, and any sensible Englishman knew that the proper way to eat was with his hands.
-
-Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat, or too eager to ape Italian manners. Nobody was really arguing about hygiene. The objection was about manliness, dressed up as etiquette.
-
-In 1608 Thomas Coryat, a traveler from Somerset with a talent for showing off, came home from Italy and kept using his fork at meals. His friends were merciless. One of them, Lawrence Whitaker, started calling him "Furcifer," Latin for "fork-bearer." The joke was about nothing but the cutlery. Coryat wrote up the whole business in his 1611 travel book, *Crudities*. The playwright Ben Jonson also took a poke at forks in *The Devil Is an Ass* (1631), where the custom is mocked as a clever way to save on napkins. Forks were a punchline for a generation.
-
-The fork won anyway, though slowly. Even in 1700 the English were notorious for eating with their fingers. A century after Coryat, though, a knife, fork, and spoon set was standard in polite company, and the men who had laughed at him had quietly picked one up.
+There were forks with many different numbers of tines, but spaghetti became a mass food in Naples in the nineteenth century, and three tines could not properly wrap the noodles. The four-tine design is usually credited to Gennaro Spadaccini, a chamberlain at the court of Ferdinand IV of Naples in the late 1700s. The four-tine design just worked better for a variety of foods.
 
 ## F197 — Italians used to eat spaghetti with their hands
 <!-- code: F197 -->
 
-Spaghetti was street food in Naples, and street food, as a rule, comes without cutlery. Carlo Brogi's photograph catches the whole transaction. A macaroni seller is behind his steaming pots, with customers lined up in front. Each customer holds a plate and lifts noodles with their fingers, looking entirely unbothered about it.
-
-Forks had been around in Italy for centuries, though they got off to a rough start. In 1004, a Byzantine bride married into the family of the Venetian doge. She turned up at her wedding feast with golden forks, which the churchman Peter Damian later blamed for her early death. By the 14th century forks were common in Italy, partly because slippery strands of pasta were far easier to manage with a prong than with a spoon. Still, they were not universal, and the poor rarely used them. The photo shows a late survival of an older habit, not proof that no Italian ever touched a fork.
+Another reason chopsticks became more popular than forks in China was that metal forks were more expensive to make. It was mostly only aristocrats in Europe that could afford metal utensils. Up until very recently, most Italians ate spaghetti with their hands. Widespread use of forks among Europeans is very, very recent.
 
 ![Macaroni seller and customers eating spaghetti by hand, Naples, c. 1890s](assets/images/naples-macaroni-brogi.jpg)
 
 *Macaroni seller and customers, Naples, c. 1890s. Carlo Brogi, public domain.*
 
+## F037 — Do cows cause autism?
+<!-- code: F037 -->
+
+The word "vaccine" comes from the Latin *vaccinus*, "of a cow," from *vacca*, "cow."
+
+That's because the first smallpox vaccines came from cows.
+
+In 1796, English doctor Edward Jenner tested a belief that cowpox protected against smallpox. He took matter from a cowpox sore and put it into the arm of an eight-year-old. The boy felt poorly for a few days, then recovered.
+
+It is not recorded if the boy became autistic, but it is suspicious that the first trains came only a few years after this event.
+
+In July, Jenner exposed him to smallpox, and he stayed healthy. Jenner had called the material *variolae vaccinae*, "smallpox of the cow," and his 1798 inquiry helped the name stick.
+
+## F203 — The History of Chess
+<!-- code: F203 -->
+
+It started in India 1500 years ago as *chaturanga*, meaning "four divisions": infantry, cavalry, elephants and chariots. Those became the pawns, knights, bishops and rooks. The Russians still call bishops elephants, but it's been renamed to "The Fool" in French or "The Runner" in German.
+
+The Queen wasn't a queen, it was an adviser. And it was terrible! It could only move one space at a time in only diagonally forward.
+
+Persia turned the game into *chatrang*, then *shatranj*. Players called "Shah!" when they attacked the king and "Shah mat!" when he could not escape, which is where "checkmate" comes from. Muslim armies and traders carried the game through North Africa and into Spain and Sicily.
+
+The advisor got huge buffs and gender reassignment surgery in 1475 in Valencia. Before that she had been a weak adviser, one diagonal square at a time. Now she was the queen, an omnipresent, godlike being, just like most transgender people. This "mad queen chess" made the game faster and much more aggressive.
+
+Europeans continued speedmaxxing the game. Pawns got a two-square opening move but *en passant* AKA the secret French move followed so that the new jump was not a free pass. You probably don't even know what *En Passant* is. 
+
+Castling began because the meta was to spend your opening moves moving the king to a corner, so players agreed to just skip it.
+
+White did not always move first; that became convention suspiciously along the same time as scientific racism became mainstream, though it's probably unrelated.
+
 ## F080 — Australia has the highest gambling losses per person
 <!-- code: F080 -->
 
-On average, each Australian adult loses about A$1,635 (US$1,078) a year to gambling, which is more than anyone else manages. Hong Kong comes second at about A$1,284 (US$846), and Singapore takes third at roughly A$1,180 (US$778).
+On average, each Australian adult loses about US$1,078 a year to gambling, which is more than anyone else manages. Hong Kong comes second at about US$846, and Singapore takes third at roughly US$778.
 
-Australians have always enjoyed a bet. There's the punt on the horses, the footy tipping pool at work, and now the betting apps on every phone. Still, the biggest share of the money goes to the pokies, or poker machines, which sit in pubs and clubs with their flashing lights and cheerful chimes. Illegal machines had been running in New South Wales clubs since the early 1900s. In 1956 the state government faced a choice: ban the machines and lose many clubs, or legalise them. It picked legalisation. Within months, 800 licences had been issued. Other states followed over the decades, and by the late 1990s pokies were legal across the country, though Western Australia kept them mostly in casinos.
+You have to be a pretty rich country to lose so much, but there's something else that catapults the Aussies to first place, something that they have that the rest of us don't: poker machines in bars. Alcohol and gambling is basically a money-printing machine, or a money-losing machine, depending on which side you're on.
 
-Designers have spent the years since making the machines fast, absorbing and very hard to walk away from. A spin takes a fraction of a second, and near-misses come with the kind of celebratory noise usually reserved for winning.
-
-The upshot is that the house takes more per head here than anywhere else on Earth. Reformers have been trying to rein the pokies in for decades, with modest results.
+Illegal machines had been running in New South Wales clubs since the early 1900s. They've tried to ban and regulate them many times, but it's like guns for America-- it's just part of the culture.
 
 ## F159 — Australia has the highest cocaine use in the world
 <!-- code: F159 -->
 
 This seems like it's related to the last statistic, and maybe it is a little bit. Australians, by one widely cited measure, are the world's keenest cocaine users. In 2024, about 4.2% of people aged 15 to 64 had used the drug in the past year, the highest rate of any country in the global count. Australia's own household survey was a little higher still, at 4.5% for 2022–23.
 
-Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs in 2009, and the national monitoring program started in 2016. The samples show cocaine concentrated in the cities. New South Wales, especially Sydney, is consistently near the top. Darwin also ranked high in one later report. The people using it skew toward younger adults, which will surprise nobody who has ever been to a Sydney rooftop bar.
+Sewage, it turns out, is a surprisingly honest witness. Queensland researchers began testing wastewater for drugs iand found cocaine concentrated in the cities. New South Wales, especially Sydney, is consistently near the top. This fact is probably unsurprising to Australians.
 
 | Country | Past-year cocaine use | Survey |
 |---|---:|---|
@@ -85,14 +91,12 @@ Sewage, it turns out, is a surprisingly honest witness. Queensland researchers b
 | Colombia | 0.7% | 2013, 12–65 |
 | World | 0.47% | 2024, 15–64 |
 
-The surveys were run in different years and cover different age groups, so treat the ranking as a rough guide rather than a photo finish.
-
 ## F158 — Canada has the highest cannabis use in the world
 <!-- code: F158 -->
 
-Canada is, by the numbers, the world's most enthusiastic cannabis nation. In the latest figures from the UN Office on Drugs and Crime (UNODC), 32.4% of Canadians aged 15 and over said they had used the drug in the past year.
+Canada is, by the numbers, the world's most enthusiastic cannabis nation, according to the UN.
 
-Canada legalised recreational cannabis on 17 October 2018, becoming the second country to do so after Uruguay. In the UNODC series, the national figure climbed from 14.8% in 2017 to 32.4% in 2023. Some of that rise is likely real. But Statistics Canada has suggested that part of it reflects a greater willingness to admit cannabis use after legalisation. Surveys are only as honest as the people filling them in. A question about getting high is one that many people will answer carefully.
+It makes sense: Canada legalised recreational cannabis on 17 October 2018, becoming the second country to do so after Uruguay. In the UNODC series, the national figure climbed from 14.8% in 2017 to 32.4% in 2023.
 
 | Country | Past-year cannabis use | Survey |
 |---|---:|---|
@@ -103,204 +107,127 @@ Canada legalised recreational cannabis on 17 October 2018, becoming the second c
 | Mexico | 2.1% | 2016, 12–65 |
 | World | 4.8% | 2024, 15–64 |
 
-Countries survey different age groups in different years, so treat the ranking as a rough guide rather than a verdict.
-
 ## F015 — Fortune cookies aren't Chinese or even Chinese-American
 <!-- code: F015 -->
 
-Fortune cookies are a fixture of Chinese restaurants, but the cookie itself is neither Chinese nor Chinese-American. Credit for popularising it in the United States usually goes to Makoto Hagiwara, who ran the Japanese Tea Garden in San Francisco's Golden Gate Park and began serving them sometime between 1910 and 1914. The exact date and the credit are both disputed, and several Los Angeles bakeries make similar claims. Either way, the cookie started in Japanese hands, and Chinese restaurants only adopted it later.
+They are Japanese-American.
+
+Credit for popularising it in the United States usually goes to Makoto Hagiwara, who ran the Japanese Tea Garden in San Francisco's Golden Gate Park and began serving them sometime between 1910 and 1914. The exact date and the credit are both disputed, and several Los Angeles bakeries make similar claims. Either way, the cookie started in Japanese hands, and Chinese restaurants only adopted it later.
 
 Its ancestor was the tsujiura senbei, a folded Japanese cracker with a paper message tucked into the bend. Shops near Kyoto were selling it by the 1870s. The original was savory, made with sesame and miso, and it had little in common with the vanilla-and-butter wafer on your plate. Benkyodo, the San Francisco confectioner that supplied Hagiwara, sweetened the recipe for American tastes.
 
-Then came 1942. The US government forced Japanese Americans into internment camps. Many Japanese bakeries closed for good. Chinese American manufacturers filled the gap, selling cookies to restaurants that were glad to hand out a free dessert with the bill. Over the decades, diners came to assume the cookie was Chinese.
+Then came 1942. The US government forced Japanese Americans into internment camps. While white Americans stole their land and farms, Chinese-Americans stole their cookies. The Americans wanted their fortune cookies and Chinese-American manufacturers filled the gap, selling cookies to restaurants. Over the decades, diners came to assume the cookie was Chinese.
 
-China never bought the idea. In the early 1990s, the New York firm Wonton Food tried selling fortune cookies there and gave up. A company vice president reportedly concluded that they were "too American." Chinese diners, unsure what to do with the paper, reportedly kept eating it.
-
-So the next time a cookie lands beside your check, you can tell the table that it is a Japanese cracker that picked up a Chinese restaurant address along the way.
+But Chinese people in China had no idea what a fortune cookie was. In the early 1990s, a New York company tried selling fortune cookies in China and gave up. Chinese diners, unsure what to do with the paper, reportedly kept eating it.
 
 ## F152 — Italians use less garlic per person than Americans
 <!-- code: F152 -->
 
-Ask an American to picture Italian food and you will likely get a bowl of garlicky pasta. That picture is really southern Italian food, filtered through the Italian-American kitchens that carried it across the Atlantic. Northern cooking, which runs on butter, cream, rice and polenta, uses very little garlic by comparison.
+We only think Italian food is full of garlic because Italians that immigrated to other parts of the world are from southern Italy. The North barely uses garlic and the North is the majority population of Italy. It would be like if everyone who immigrated to Europe was only from San Francisco, the Europeans would probably say, "wow, the USA is full of homeless gay people working in tech."
 
-So the reputation is backwards. Italians do not eat more garlic than the rest of us. According to ISMEA, the Italian agri-food market agency, Italy's per capita consumption came to about 0.75 to 0.82 kg a year in 2021 through 2023. USDA figures put the average American at roughly 2 pounds (about 0.9 kg) of garlic a year. The two sets of numbers are measured differently, so the gap is modest, but the direction holds. Americans find garlic in sauces, salad dressings and packaged food, and Italian-American cooking ended up using more of it than the homeland ever did.
+Northern cooking runs on butter, cream, rice and polenta, uses very little garlic.
 
-Geography helps explain the mismatch. The North is the most populous of Italy's macro-areas, or broad statistical regions, but it holds only about 47 percent of Italians (ISTAT, 2023), not quite a majority. The people who opened Italian restaurants in New York and Chicago mostly came from the south, and their menus took on the flavors of home.
-
-The big migration ran roughly from 1880 to 1920. Between 1880 and 1914, more than four million Italians arrived in the United States, and about four in five of them came from the south, mostly from Sicily, Campania and Calabria. Those were among the poorest parts of Italy, and their cooking leaned hard on garlic. Americans then adopted that cooking as "Italian" without ever tasting the other half of the country.
+Italy's per capita consumption came to about 0.8 kg a year in recent years. USDA figures put the average American at roughly 2 pounds (about 0.9 kg).
 
 ## F038 — To boycott someone is to treat them like Captain Boycott
 <!-- code: F038 -->
 
-In 1880, the tenants of County Mayo decided that Charles Boycott, land agent for Lord Erne, needed a lesson in manners. Boycott would not lower the rents, so the Land League, an Irish tenant-farmers' movement, told the neighbourhood to freeze him out. The response was total. Nobody worked for him, nobody served him, and nobody chatted with him. The shops in Ballinrobe closed their doors to him. His blacksmith, laundress and postman all got the message. Even his twelve-year-old messenger was stopped on the road. The idea had come from Charles Stewart Parnell. At Ennis on 19 September 1880, he had urged a crowd to shun anyone who moved into an evicted tenant's farm.
+In 1880, the tenants of County Mayo decided that local landlord Charles Boycott needed a lesson in manners. Boycott would not lower the rents, so the Land League, an Irish tenant-farmers' movement, told the neighbourhood to freeze him out. The response was total. Nobody worked for him, nobody served him, and nobody chatted with him. The shops in Ballinrobe closed their doors to him. His blacksmith, laundress and postman all got the message. Even his twelve-year-old messenger was stopped on the road. The entire town just collectively cold-shouldered him.
 
-It worked, which was the trouble. Boycott wrote to *The Times* in October 1880 that "my ruin is openly avowed as the object of the Land League unless I throw up everything and leave the country." He added that he could hardly desert Lord Erne, and that his own money was sunk in the estate. Ulster Protestants raised a relief fund and sent fifty Orangemen to bring in his harvest. The government supplied the escort: a regiment of Hussars and more than 1,000 constables. The whole operation cost about £10,000 to save roughly £500 worth of crops, which is a poor return by any accountant's standard. Boycott left Ireland on 1 December 1880.
-
-He did not go quietly. He later asked Gladstone for compensation, claiming he had lost £6,000. He eventually settled in Suffolk, where he became a land agent again, and he died there in 1897. Meanwhile the campaign had given English its new verb, *to boycott*. It also strengthened the Land League and helped push land reform onto the British agenda. Boycott believed he had been ruined by a conspiracy. The tenants concluded they had found a weapon that worked.
-
-## F005 — The Founding Fathers' farewell party had an enormous tab
-<!-- code: F005 -->
-
-Three days before the Constitution was signed, the First Troop Philadelphia City Cavalry threw George Washington a farewell dinner at the City Tavern on 14 September 1787. The troop was a volunteer cavalry outfit that had crossed the Delaware with Washington during the Revolution. It had invited 55 gentlemen. Washington's own diary mentions the party, which suggests he was at least willing to be feted.
-
-The bill survives, and it reads less like an accounting record than a confession. The gentlemen went through 54 bottles of Madeira, 60 of claret, 8 of whiskey, 22 of porter (a dark beer), 8 of hard cider, 12 of beer, and 7 large bowls of punch. Dinner, fruit, relishes and olives were on the list too. So was a separate line for broken glassware, which tells you how the evening went.
-
-Tavern dinners of that era were long, formal and thoroughly soggy. Madeira was the prestige drink, claret the table wine, and the punch came in bowls and was ladled out by hand. Many of the guests were delegates who had spent about four months (the Convention opened in May) arguing in a sweltering room with the windows shut for secrecy. They drank like men who had finished a long job and meant to say so.
-
-## F037 — '"Vaccine" comes from cows'
-<!-- code: F037 -->
-
-Vaccine comes from the Latin *vaccinus*, "of a cow," from *vacca*, "cow." It is an odd origin for a word now stuck to everything from flu shots to rabies boosters.
-
-In 1796, English doctor Edward Jenner tested a dairy belief that cowpox protected against smallpox. He took matter from a cowpox sore on the hand of milkmaid Sarah Nelmes, who had caught cowpox from a cow named Blossom. He scratched the matter into the arm of eight-year-old James Phipps. The boy felt poorly for a few days, then recovered. In July, Jenner exposed him to smallpox, and he stayed healthy. Jenner had called the material *variolae vaccinae*, "smallpox of the cow," and his 1798 inquiry helped the name stick.
-
-Louis Pasteur widened "vaccination" in 1881 to cover inoculations against every sort of infection, partly as a nod to Jenner. By then the cow had quietly left the story, though the word still carries her around.
+It worked in part. Boycott went broke and left Ireland later that year for England, where he became a landlord again.
 
 ## F065 — The first author known by name was a woman
 <!-- code: F065 -->
 
-Around 2300 BCE, Enheduanna ran the big temple in Ur, a city in Mesopotamia. She is the first writer in history whose name we know. Plenty of ancient scribes wrote things down and took their names to the grave. Enheduanna signed hers.
+Around 2300 BCE, Enheduanna ran the big temple in Ur, a city in Mesopotamia. She is the first writer in history whose name we know. 
 
-Her father was Sargon of Akkad, the king who built the world's first empire. He gave her a plum job: high priestess of the moon god Nanna at Ur. It was a political post as much as a religious one. A king who had just brought a lot of city-states under his thumb liked having his own daughter in charge of the holiest address in one of them. Her name is a bit of a giveaway. In Sumerian it means "high priestess, ornament of heaven," which reads less like a personal name and more like a job title. Scholars think priestesses in this line of work were often given a new name on taking office. The title may have been the name she was stuck with.
+Her father was Sargon of Akkad, the king who built the world's first empire. He gave her a plum job: high priestess of the moon god Nanna at Ur. It was a political post as much as a religious one. A king who had just brought a lot of city-states under his thumb liked having his own daughter in charge of the holiest address in one of them.
 
-She wrote hymns and poems, the best known being "The Exaltation of Inanna," in which she speaks in the first person about her own life. The short version: a rival named Lugal-Ane threw her out of the temple, she turned to Inanna, the Sumerian goddess of love and war, and she got her job back. It is a hymn with a political grudge, and one of the earliest works in which a named author tells her own story. Reading it, you get the feeling she was a politician who happened to have a pen.
+Her best known work is "The Exaltation of Inanna," in which she speaks about her own life. The short version: a rival named Lugal-Ane threw her out of the temple, she turned to Inanna, the Sumerian goddess of love and war, and she got her job back. Today I imagine she would be a great lifestyle influencer on social media.
 
-Her works were copied and recopied for centuries. The surviving versions were written down about six centuries after she lived, in a later form of Sumerian than she would have spoken. Some scholars doubt she composed everything credited to her. The alabaster Disk of Enheduanna was found at Ur in the 1920s during excavations led by Leonard Woolley. It shows her in the middle of a ritual scene and carries an inscription naming her. The disk is now at the Penn Museum. So the first name on the list of authors belongs to a woman, and that alone is worth remembering.
 
-## F184 — Yankee means "John Cheese"
+## F184 — Yankee means "John Cheese" or something
 <!-- code: F184 -->
 
-Ask around and someone will tell you *Yankee* began as "John Cheese," a Dutch jab at English settlers (*Jan Kees*). It's a fine story, but it isn't the most popular explanation. That honor goes to *Janke* ("Little Jan"), a Dutch diminutive of the common name Jan. The word turns up in print in 1683, when Dutch settlers in New York used it to needle English colonists in Connecticut. A less likely theory credits a Native American mangling of "English," though no matching form has turned up in the records.
+The first people in New York were the Dutch. When the English came to New York (or New Amsterdam as it was called back then) they called them *Janke* which more likely meant "Little Jan", or "Little John" in English, but could've also meant "Jan Kees" or "John Cheese". They did not like the English.
 
-The word got its big break in 1758, when British General James Wolfe wrote that he could spare "two companies of Yankees." He meant it as an insult. American colonists took it anyway. After the fighting at Lexington and Concord in 1775, they wore it with pride. The "cheese" part is folk etymology—the kind of story too good to check.
 
 ## F176 — Warren Buffett was polyamorous
 <!-- code: F176 -->
 
-Warren Buffett married Susan Thompson in 1952, and the two had three children, Susie, Howard and Peter. In 1977 Susan moved to San Francisco to pursue a singing career. Before she went, she asked Astrid Menks, a waitress at a French café, to look in on her husband, who was not used to living alone. Astrid did, and she eventually became his companion. Susan reportedly approved. The three got along so well that they sent Christmas cards together. They signed them "Warren, Susie and Astrid," which is about as festive as a household arrangement gets. Susan died of a stroke in 2004. Two years later, Buffett married Astrid in a 15-minute civil ceremony at Susie's house in Omaha, on his 76th birthday. That is shorter than most Berkshire shareholder meetings.
+Warren Buffett married Susan Thompson in 1952, and the two had three children, Susie, Howard and Peter. In 1977 Susan moved to San Francisco to pursue a singing career. Before she went, she asked Astrid Menks, a waitress at a French café, to look in on her husband, who was not used to living alone. Astrid did, and she eventually became his companion. The three got along so well that they sent Christmas cards together. They signed them "Warren, Susie and Astrid." Susan died of a stroke in 2004. Two years later, Buffett married Astrid in a 15-minute civil ceremony at Susie's house in Omaha, on his 76th birthday. 
 
-The modern word is polyamory, which Buffett never used. In practice it was an open marriage that nobody advertised. The arrangement stayed out of public view until it became part of the Buffett legend: a famously frugal billionaire running two households, with a public image managed as carefully as his portfolio. Nobody could accuse the man of wasting money, though he did manage the whole arrangement with a perfectly straight face.
 
 ## F002 — Warren Buffett earned 99.9% of his wealth after age 50.
 <!-- code: F002 -->
 
-Buffett turned 50 in August 1980. By most estimates he was worth somewhere between $170 million and $250 million, which was serious money in 1980 and still is.
+Buffett turned 50 in August 1980. By most estimates he was worth somewhere between $170 million and $250 million. 
 
-He made it the slow way, by investing. As a young man he read Benjamin Graham's books, then enrolled at Columbia to study under Graham, the father of value investing. He asked Graham's firm for a job in 1951 and was turned down. He went home to Omaha and worked at his father's brokerage instead, and Graham finally hired him in 1954. When Graham-Newman closed in 1956, Buffett went back to Omaha again and started his own partnership with $100 of his own money and $105,000 from seven limited partners, mostly relatives and friends. It returned about 30 percent a year before fees. In 1969 he shut it down, because he thought stocks had gotten too expensive for his taste.
+His net worth was $157.5 billion when he died.
 
-During that same era, he started buying shares of Berkshire Hathaway, a struggling textile maker in New Bedford, Massachusetts. He took control in 1965. A dying mill is a poor place to make money, so he used the company's insurance float as capital for better businesses. That float was other people's premiums, sitting around before claims were paid. In 1972 he bought See's Candies, a West Coast chocolate company that taught him what a strong brand could do for a business.
+The big bets came years later: Coca-Cola in 1988, then Gillette, Wells Fargo and Apple. Nearly all of his fortune, about 99.9 percent, showed up after his fiftieth birthday. He was worth perhaps $170 to $250 million at 50 and roughly $157 billion when he died in December 2026, at 96.
 
-The big bets came later: Coca-Cola in 1988, then Gillette, Wells Fargo and Apple. Nearly all of his fortune, about 99.9 percent, showed up after his fiftieth birthday. He was worth perhaps $170 to $250 million at 50 and roughly $157 billion when he died in December 2026, at 96. Compounding is slow, right up until it isn't.
+He never left the house he bought in Omaha in 1958 for $31,500, a Dutch Colonial built in 1921 on a corner lot. But he wasn't a monk: he still did own a private jet.
 
-## F001 — Warren Buffett died in December 2026, still in the house he bought in 1958
-<!-- code: F001 -->
-
-Warren Buffett died on 1 December 2026 at the age of 96, and Berkshire Hathaway announced his death the same day.
-
-He never left the house he bought in Omaha in 1958 for $31,500, a Dutch Colonial built in 1921 on a corner lot. For a man worth about $157 billion, that is a striking choice, though he did own a private jet, so the thrift had its limits. In a 2010 shareholder letter he ranked the house third among his best investments, behind his two wedding rings.
-
-Berkshire gave no cause of death. Buffett had been treated for stage I prostate cancer in 2012, with 44 days of radiation that ended that September. Greg Abel, the executive he had picked as successor, had taken over as chief executive at the end of 2025. Buffett then stepped down as chairman in September 2026 and became chairman emeritus. His son Howard took the chair.
-
-Most of his Berkshire shares had been pledged to philanthropy. That made his estate less a giant inheritance than a very large transfer to foundations.
-
-## F034 — '"Pineapple" first meant "pine cone"'
+## F034 — "Pineapple" first meant "pine cone"
 <!-- code: F034 -->
 
-Long before anyone put one on a pizza, "pineapple" meant the cone of a pine tree. It was a plain compound, pine plus apple, and in those days "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
+In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
 
-Then Europeans reached the Americas and met the real pineapple. Columbus came across it on Guadeloupe in 1493, and the Spanish, who already had pine cones at home, called the new fruit *piña* because of the resemblance. The English adopted the spiky, segmented fruit and, in the process, took its name. The pine cone eventually got a word of its own, "pinecone," in the 1700s, leaving the fruit with the old one.
+Then Europeans reached the Americas and met the pineapple we know today. Columbus came across it on Guadeloupe in 1493, and the Spanish, who already had pine cones at home, called the new fruit *piña* because of the resemblance. The English thought it looked like a pine cone and called it a pineapple too. The pine cone eventually got a word of its own, "pinecone," in the 1700s. 
 
-Most languages went another way. Many use some form of "ananas," which comes from the Tupi word *nanas* (roughly "excellent fruit") by way of Portuguese *ananás*. Spanish still uses *piña*, which also means pine cone, and Brazilians mostly say *abacaxi*. English is the language where the fruit wears the pine cone's name in plain sight.
+It probably lost out on the popularity contest because it wasn't as delicious as a pineapple.
 
 ## F189 — If America's wealth were $10, the bottom 50% would own 2 cents
 <!-- code: F189 -->
 
-Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents, which is roughly enough for a gumball if the machine is feeling generous.
+Picture all of American wealth, every house, brokerage account and lake cabin, squeezed onto a single ten-dollar bill. The top 1% of American adults would be holding about $3.49 of it. The bottom half would be fighting over two cents. American wealth is basically one of those hypergamy charts on the internet, except even more extreme: <img width="668" height="1254" alt="image" src="https://github.com/user-attachments/assets/00178e02-06ae-48fd-bf56-90d323a4788f" />
 
-The gap is wide by rich-world standards, though not the widest. Brazil's top 1% own 39.5% of wealth, and its bottom 50% own 2.0%. The UK's top 1% hold 21.3% and its bottom half 4.6%. Germany comes in at 27.9% and 3.4%, Japan at 24.6% and 4.6%, and China at 30.4% and 6.3%.
 
-The top-heavy part of the American picture is not new. Around 1910, the richest 1% of Americans already held about 43% of the country's wealth. The share fell through the middle of the 20th century, then climbed back. By the 2010s, the US was almost back to where it started.
-
-Here "wealth" means net household wealth: financial assets such as stocks and bonds, plus non-financial assets such as homes and land, minus debts. A mortgage or a pile of student loans counts against you, which is how a large group of households can end up with almost nothing, or less.
+The gap is wide by rich-world standards, though not the widest. Brazil and South Africa's are higher. 
 
 What makes the American case distinctive is the pairing: a large share at the top alongside a bottom half that has almost nothing. In many countries the bottom is thin. In America it is close to missing.
 
 ![Top 1% and bottom 50% wealth shares](assets/charts/wealth-top1-bottom50.svg)
 
-## F190 — The richest American's wealth grew about five times faster than the median
+****add Brazil and South Africa to the chart above****
+
+## F190 — The richest American's wealth grew about six times faster than the median
 <!-- code: F190 -->
 
-Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at five or six times the pace of the typical family.
-
-The chart uses one linear scale, in 2024 dollars, running from zero to $250 billion. On that scale the richest American climbs from about $10.6 billion to $244 billion. The median household's net worth rises from about $53,000 to $193,000, but its line sits so close to the bottom of the chart that it looks flat. That is the point: the median family gained ground, and the top fortune gained much more. The richest person's wealth is now about 1,300 times the median household's, up from roughly 200 times in 1960.
-
-Treat all of these figures as estimates. The richest person changes from year to year, Forbes valuations swing with the stock market, and the median comes from the Federal Reserve's Survey of Consumer Finances, which is a sample survey and not a census. The early numbers are reconstructed: Forbes first published its 400 list in September 1982, and the Fed's survey began in 1983, with earlier precursor surveys from 1962 and 1963. The overall direction holds up anyway.
+Start with the 1960 benchmark, J. Paul Getty, whose fortune was about $1 billion. Today's top spot belongs to Elon Musk at roughly $244 billion. Adjusted for inflation, that is about 24 times as much money. Over the same period, the median household's net worth climbed from about $53,000 to about $193,000, which is roughly four times as much. Put plainly, the very top has been pulling away at six times the pace of the typical family.
 
 ![Richest American vs median household wealth, 1960-2024](assets/charts/richest-vs-median.svg)
 
-## F003 — The richest 1% own the most in Russia, South Africa, India, and Brazil — not
-<!-- code: F003 -->
-
-Americans tend to assume their country holds the title for the most lopsided wealth on earth. In fact, it's a respectable runner-up. The top 1% hold about 35% of household wealth in the US. That is plenty lopsided, but it isn't the top score.
-
-![Top 1% share of wealth, 2024](assets/charts/wealth-share-top1.svg)
-
-Here are the 2024 numbers. The top 1% share is about 14% in the Netherlands, 21% in the UK, 25% in Japan, 26% in South Korea, and 28% in Germany. The US comes in at 35%. Then the list overtakes it: 39% in Brazil, 40% in India, 49% in Russia, and 55% in South Africa, where the richest 1% hold more than half the wealth.
-
-Economists usually point to three culprits: what wealth is made of (homes and shares versus pension entitlements), how hard the tax system leans on the rich, and how much money comes out of the ground. Oil, gas, and mineral profits tend to pool with whoever holds the licenses.
-
-Russia is the textbook case. Starting in October 1992, the government handed out about 148 million privatization vouchers, which citizens could trade or spend on shares in state firms. Plenty of people sold theirs for cash, often cheaply. By the time the program wound down in 1994, insiders such as managers and workers had ended up with control of most of the firms. In 1995 the state, short of money, ran a "loans-for-shares" scheme: several big banks lent it cash and took its stakes in major oil, metals, and telephone companies as collateral. Nearly everyone understood the government would never repay the loans, and it didn't.
-
-South Africa's apartheid-era patterns of ownership still shape who holds what. In India, a small elite owns a large share of a fast-growing economy. The Netherlands looks low partly because its pension wealth is spread widely.
-
-Among rich democracies, the US is an outlier, but it sits a long way from the top of this table.
-
-## F006 — George Washington ran one of America's biggest whiskey distilleries
-<!-- code: F006 -->
-
-By 1799, Washington's distillery at Mount Vernon was producing nearly 11,000 gallons of whiskey a year, which made it one of the largest in the young United States.
-
-Washington started the operation in 1797, soon after leaving the presidency. He did it on the advice of his Scottish farm manager, James Anderson, an experienced distiller. Anderson ran the stills with his son John and a crew of six enslaved workers, who did the hot, exhausting work of cooking and fermenting the grain. The distillery was in full operation by spring 1798. Its whiskey was sold to neighboring farmers and merchants, and some was traded for services on the estate.
-
-Washington died in December 1799. His will freed the people he owned outright, though not until after Martha Washington's death.
-
-The man who led the Revolution also profited from a commercial distillery worked by enslaved labor. Yet his will freed the people he held in bondage.
 
 ## F033 — Mortgage means "death pledge"
 <!-- code: F033 -->
 
-Your home loan is named after a corpse, more or less. The term comes from Latin *mortuum vadium*, "dead pledge," which became Old French *mort gage* and then English *mortgage*. Ranulf de Glanvill described this kind of "dead pledge" around 1189: the lender kept the land's income, and the debt never shrank. The pledge was dead because it ended, either when the debt was paid or when the property was forfeited. The word is a legal fossil, still paying its bills.
+Your home loan is named after a corpse, more or less. The term comes from Latin *mortuum vadium*, "dead pledge," which became Old French *mort gage* and then English *mortgage*. 
+
+The original mortgages ended when you died. Now even in death you can't escape a mortgage. 
 
 ## F031 — '"Concrete" meant "real" before it meant the building material'
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
 
-The noun came along later. "That which is material or not abstract" turns up in the 1520s, and "a mass formed by concretion" in the 1650s. The building material—a mix of cement, sand, gravel and water—first appears in print in 1834. A London architecture magazine used the word while describing an artificial foundation made of it.
+The material came later. The mix of cement, sand, gravel and water first appears in print in 1834: a London architecture magazine used the word while describing an artificial foundation made of it.
 
-The Romans never called their version "concrete," yet they were the ones who figured out how to make it. Their lime-and-volcanic-ash mix held up so well that the dome of the Pantheon in Rome, rebuilt under Hadrian in the 120s AD, is still the largest unreinforced concrete dome in the world. So the philosophers got their word first, and the masons got theirs last.
+The Romans never called their version "concrete" even though they made up the origins of the word and the material.
 
-"Abstract" is the older partner, and it arrived in English in the late 1300s too, from Latin *abstrahere*, "to draw away." One word stayed in the mud, the other floated off into the air.
+"Abstract" never got a building material named after it, unfortunately.
 
 ## F008 — Ancient Egypt had archaeologists. They were studying an Egypt that was already
 <!-- code: F008 -->
 
-Ancient Egypt was old even to the Egyptians. That is hard to picture, but they knew it. And they did something about it.
+Ancient Egypt is so old even ancient Egyptians studied an even more ancient Egypt.
 
-Modern archaeologists keep turning up the sticky notes of those early restorers: inscriptions recording repairs, and cartouches (the oval frames around royal names) carved over older ones by officials fixing up monuments that were already venerable in their own day. The best known of these inscriptions belongs to Prince Khaemweset, a son of Ramesses II, who was active around 1250 BCE. He worked on the Step Pyramid of Djoser, which dates to the Third Dynasty and was already roughly 1,400 years old when he got to it.
+Modern archaeologists keep turning up the notes of these ancient archaeologists. The best known of these inscriptions belongs to Prince Khaemweset, a son of Ramesses II, who was active around 1250 BCE. He worked on the Step Pyramid of Djoser, which dates to the Third Dynasty and was already roughly 1,400 years old when he got to it. The distance from him to the pyramids is about the same from him to Jesus. And the distance from us to Jesus is only a bit longer than that.
 
-Khaemweset was high priest of Ptah, the creator god of Memphis, and a son of the pharaoh, so the job came with a royal pedigree and a long to-do list. He repaired the pyramid of Unas and the Serapeum, the burial place of the sacred Apis bulls, and he left inscriptions boasting about it. He was no hobbyist. He was a state official in charge of heritage, which is roughly what a museum director does today, minus the gift shop.
+The tradition went on much longer than that. The last dated hieroglyphic inscription was carved on the island of Philae on 24 August 394 CE by a priest named Esmet-Akhom. He asked the god Mandulis to protect the place "for all time and eternity," which is a generous request from a man who could not have known how his own handiwork would fare. The temple of Isis at Philae stayed in use until the sixth century, when Justinian ordered the pagan temples shut. The writing lasted until about 1,630 years ago. By then, roughly 2,950 years had passed since the Great Pyramid went up. 
 
-The tradition went on much longer than that. The last dated hieroglyphic inscription was carved on the island of Philae on 24 August 394 CE by a priest named Esmet-Akhom. He asked the god Mandulis to protect the place "for all time and eternity," which is a generous request from a man who could not have known how his own handiwork would fare. The temple of Isis at Philae stayed in use until the sixth century, when Justinian ordered the pagan temples shut. The writing lasted until about 1,630 years ago. By then, roughly 2,950 years had passed since the Great Pyramid went up. The last hieroglyph carver was, in the calendar sense, far closer to us than to the men who hauled the stones.
-
-## F196 — Diseases from Columbus wiped out 96% of the population
-<!-- code: F196 -->
-
-Diseases carried by Columbus and the Europeans who followed him killed most of the Indigenous people of the Americas. Estimates of the total loss run from roughly 90 to 96 percent, depending on the method and the region, but the scale of the catastrophe is not in serious doubt. Before 1492 the hemisphere held somewhere around 50 to 60 million people. By about 1650, perhaps 5 to 6 million were left.
-
-Smallpox, measles, influenza and other infections did most of the killing. They often arrived before the Europeans did, moving along trade routes and emptying towns that no settler had yet seen. In Mexico, smallpox came in 1520 with a Spanish expedition led by Pánfilo de Narváez. It spread through the Valley of Mexico that autumn and killed Cuitláhuac, the Mexica ruler, within months of his taking office.
-
-The reason was immunological, not racial. Eurasians had lived for millennia alongside cattle, pigs, sheep and chickens, and in dense cities. Many of the worst diseases had crossed over from those animals and settled into childhood illnesses that most people survived. Recovery left them immune. The Americas had few domesticated animals and no long exposure to those pathogens. When the diseases arrived, they met populations with no acquired immunity. Warfare, enslavement and famine added to the toll, but that gap in immunity is the main reason the mortality was so extreme.
+The last hieroglyph carver was, in the calendar sense, far closer to us than to the men who hauled the stones.
 
 ## F009 — The pyramids were built by paid workers, not slaves
 <!-- code: F009 -->
@@ -311,17 +238,6 @@ Estimates of the workforce vary, but most Egyptologists land somewhere between r
 
 The slave story traces back to Herodotus, who wrote roughly 2,000 years after the pyramids went up. He described the king forcing all Egyptians into gangs of 100,000 men, each gang working three months at a stretch. Few specialists think that many men could have worked on one pyramid at once. The workers left their own signatures, too. Graffiti on the monuments names work gangs such as the "Friends of Khufu" and the "Drunkards of Menkaure," which sounds less like a chain gang and more like a works outing.
 
-## F012 — Oxford was teaching before the Aztec Empire existed
-<!-- code: F012 -->
-
-Lecturing started at Oxford sometime before 1096. The Aztec Empire got going in 1428. Do the arithmetic and the university is more than three centuries older than the empire.
-
-Nobody in Oxford was looking east, and nobody in Tenochtitlan had any reason to look north. When the Mexica were still settling the islands of Lake Texcoco, the Oxford dons were already arguing about Aristotle and copying manuscripts by hand. They were charging students for the privilege, too. The city itself is traditionally dated to 1325, so Oxford had been teaching for roughly 230 years before Tenochtitlan existed.
-
-Early Oxford was not the tidy university of quads and bursars. It was a loose crowd of masters and students renting rooms around town, teaching Latin, theology, law and the liberal arts. The first colleges, University, Balliol and Merton, appeared between 1249 and 1264. The university never had a founding day, either. A royal ban in 1167, which stopped English students from going to Paris, gave the place a boost and sent more scholars its way.
-
-The two worlds had no idea the other existed, which makes the comparison more fun than it is useful.
-
 ## F013 — Tenochtitlan was cleaner and better planned than most European cities
 <!-- code: F013 -->
 
@@ -329,64 +245,91 @@ When Spanish forces reached Tenochtitlan in 1519, they found a city of perhaps 2
 
 By the standards of the day, the city was bigger than anything in Spain. Seville, the largest Spanish city of the period, held perhaps 70,000 to 100,000 people. The Spanish were not describing a village. They were describing a capital larger than their own.
 
-Fresh water arrived by aqueduct from Chapultepec, on the mainland, and the market at Tlatelolco was said to draw tens of thousands of visitors a day. Contemporary London and Paris were, by most accounts, far filthier. The Spanish wrote about Tenochtitlan with a mix of admiration and disbelief, and some likened it to Venice. Then they destroyed it and built Mexico City on its ruins.
+Fresh water arrived by aqueduct from Chapultepec, on the mainland, and the market at Tlatelolco was said to draw tens of thousands of visitors a day. Contemporary London and Paris were, by most accounts, far filthier. The Spanish wrote about Tenochtitlan with a mix of admiration and disbelief, and some likened it to Venice. 
 
-The conquistadors had steel, horses, guns, ships, and thousands of Indigenous allies who resented Mexica rule. They also carried smallpox, which did more damage than any of these. The disease reached Tenochtitlan in late 1520 and killed the emperor Cuitláhuac, who had ruled for only about eighty days. The city held out until 13 August 1521, when it fell after months of siege. Across the Americas, the population is generally thought to have fallen by roughly 90 to 95 percent after contact. In central Mexico alone it dropped from perhaps 20 million people to a couple of million within a century.
+Then they destroyed it and built Mexico City on its ruins. 
+
+The infrastructure was so bad that Mexico City faces water shortages today even though it floods regularly and was literally built on a lake.
+
+## F196 — Diseases from Columbus wiped out 96% of the population
+<!-- code: F196 -->
+
+Diseases carried by Columbus and the Europeans who followed him killed most of the Indigenous people of the Americas. Estimates of the total loss run from roughly 90 to 96 percent. Before 1492 the hemisphere held somewhere around 50 to 60 million people. By about 1650, perhaps 5 to 6 million were left.
+
+It wasn't superior technology but resistance to animal-borne diseases that conquered the Americas. Eurasians had lived for millennia alongside cattle, pigs, sheep and chickens, and in dense cities. The Americas had few domesticated animals and no long exposure to those pathogens. 
+
+In a sense they lived too hygienically, and that was their downfall. That's why I don't shower regularly. In case the Spanish invade.
 
 ## F014 — Every man who has walked on the Moon did it between 1969 and 1972. We never
 <!-- code: F014 -->
 
 Twelve men have walked on the Moon. All of them were American, and all of them managed it in a four-year window that closed more than fifty years ago. Nobody has been back since.
 
-Six missions landed: Apollo 11, 12, 14, 15, 16 and 17. Apollo 13 was supposed to be the third landing, but an oxygen tank blew up on the way out, and the crew spent the rest of the trip improvising their way home with a spacecraft that was never meant to carry them that far. They made it. The last man to leave a bootprint on the surface, Gene Cernan, commanded Apollo 17 and died in January 2017 at the age of 82.
+The last man to leave a bootprint on the surface, Gene Cernan, commanded Apollo 17 and died in January 2017 at the age of 82.
 
 Before climbing back into the lunar module for the last time, Cernan traced his daughter's initials, TDC, into the dust. As far as anyone knows, they are still there.
 
-So why did we stop? The Moon had been a Cold War trophy, and once it was on the shelf, nobody was in a hurry to dust it off. Congress trimmed the budget, and in 1970 the last three planned missions, Apollo 18, 19 and 20, were cancelled. The money drifted toward Skylab (America's first space station), the space shuttle and a growing fleet of satellites. The rockets had been built largely by hand, and the supply chain was fragile. At its peak, the program had employed more than 400,000 people across NASA and its contractors. That workforce was not easy to keep together once the finish line had been crossed.
+Why? Are the conspiracies true or is it just kinda boring up there?
 
-The price tag was about $25.4 billion in the money of the day. In today's dollars that comes to roughly $250 to $310 billion, depending on which inflation index you use. NASA's plan to return is called Artemis.
+It was mostly budget cuts. The Moon was just a Cold War trophy, and once it was on the shelf, nobody was in a hurry to dust it off. Congress trimmed the budget, and in 1970 the last three planned missions, Apollo 18, 19 and 20, were cancelled. The money drifted toward Skylab (America's first space station), the space shuttle and a growing fleet of satellites. The rockets had been built largely by hand, and the supply chain was fragile. At its peak, the program had employed more than 400,000 people across NASA and its contractors.
+
+The price tag was about $25.4 billion in the money of the day. In today's dollars that comes to roughly $250 to $310 billion, depending on which inflation index you use. The government has decided on more important ways to spend its money, like war or tax cuts or foreign aid to a specific country.
+
+NASA's plan to return is called Artemis.
 
 ## F050 — Sparta ran on enslaved people — and trained to prevent a revolt
 <!-- code: F050 -->
 
-The helots were a state-owned enslaved population tied to the land. Spartan authorities humiliated them as a matter of routine, and the *krypteia*, a secret Spartan initiation, sent young men out to hunt them.
+The movie _300_ leaves out big details about Spartan society.
 
-Helots outnumbered Spartan citizens by roughly six or seven to one. Most came from peoples Sparta had conquered in neighboring Messenia, and the Spartan economy ran on their farm labour. What looks like famous Spartan discipline was, at bottom, a garrison system: an army kept on permanent watch over a conquered population that might rise up at any time.
+Sparta was a massive slave society that did not train to conquer but to suppress their slave population. Helots outnumbered Spartan citizens by roughly six/seven to one. Most came from peoples Sparta had conquered in neighboring Messenia, and the Spartan economy ran on their farm labour. The Spartans were constantly paranoid that the Helots would rebel.
 
-Plutarch, writing some five centuries after the events, describes the *krypteia* as a practice in which young men were sent into the countryside with daggers and told to kill helots they judged dangerous. Historians still argue about how regular or how old the practice was. Thucydides, who wrote much closer to the time, records a grimmer episode in 424 BC. The Spartans invited helots who had distinguished themselves in war to claim their freedom. Around two thousand came forward and were crowned in celebration, then vanished without anyone learning how they died. Plutarch also reports, citing Aristotle, that the ephors, Sparta's senior magistrates, declared war on the helots when they took office, so that killing them would not count as impiety. This was not a boot camp. It was an occupation.
+One of their traditions was the *krypteia*, an initiation ritual that sent young men out to spy on, hunt, and kill the Helots that seemed the most intelligent or capable of leadership. 
 
 ## F051 — Xerxes' Persia was, by the standards of its time, more tolerant than Sparta
 <!-- code: F051 -->
 
-The Achaemenid Empire ran on a simple deal: keep your gods, your local bosses and your customs, and pay the tax. The Cyrus Cylinder, a clay document written in Babylon around 539 BCE and dug up there in 1879, has Cyrus taking credit for restoring damaged temples and sending deported peoples home. Whether he meant every word or not, it reads like a sales pitch, and it was a good one.
+The Achaemenid Empire ran on a simple deal: keep your gods, your local bosses and your customs, and pay the tax. The Cyrus Cylinder, a clay document written in Babylon around 539 BCE and dug up there in 1879, has Cyrus taking credit for restoring damaged temples and sending deported peoples home. They still had slaves, but slaves had rights and couldn't be beaten or killed without consequences.
 
-Xerxes inherited a system that had been doing this for a generation. Cyrus let the exiled Judeans go home. Darius paid for the rebuilt temple in Jerusalem, which was finished around 516 BCE. To a Persian king, a temple in a far-off province was part of the administration, not a plot against it. The Book of Esther, set at the court of a king called Ahasuerus (usually identified with Xerxes), is a later Jewish story about a Persian ruler who looks out for his Jewish subjects. The court in the book is more soap opera than record, but the premise fits the period.
+Xerxes inherited a system that had been doing this for a generation. There was freedom of religion and movement for conquered peoples. Cyrus let the exiled Judeans go home. Darius paid for the rebuilt temple in Jerusalem, which was finished around 516 BCE. The Book of Esther, set at the court of a king called Ahasuerus (usually identified with Xerxes), is a later Jewish story about a Persian ruler who looks out for his Jewish subjects.
 
-Running an empire that size meant delegating. Satraps, provincial governors, collected tribute and kept the peace while everyone else went on praying to whatever they had always prayed to. Persian kings described themselves as chosen by Ahura Mazda, the supreme god of Zoroastrianism, but they rarely tried to convert anyone.
+## F251 — The Spartans were annihilated by history's gayest army
+<!-- code: F251 -->
 
-Xerxes was no pushover. In 484 BCE he crushed a revolt in Babylon, and Herodotus claims he hauled a statue out of one of its temples. Historians now argue over how far the punishment went, and they find little evidence for wholesale destruction. So the picture is a loose, practical system, with the occasional ill-tempered boss at the top.
+While the Spartans were pretty gay, the Sacred Band of Thebes was way more gay and way more elite. In fact, the Sacred Band of Thebes was the only time the Spartans were ever defeated by a smaller force.
 
-The Greeks had their own problem with words. They called Persian kings "tyrants," but tyrannos was not a Persian word, and it did not start as an insult. It was probably borrowed from a language of Asia Minor and meant something like sole ruler, a man who had grabbed power outside the usual family lines. The moral baggage came later. Meanwhile the Greeks who fought Xerxes were hardly champions of liberty: Sparta ran on the labor of enslaved helots, and Athens owned slaves too. Women in both cities had few legal rights.
+Legendarily the sacred band of Thebes consisted of 150 pairs of gay lovers. The military strategy assumed that a soldier would fight with unmatched ferocity to protect his partner and would rather die than suffer the disgrace of showing cowardice in front of his beloved.
+
+And they were fucking cooking. 
+
+The 300 members of the Sacred Band charged into a thousand-strong Spartan Phalanx to kill the Spartan King. Thebes would eventually free the Spartan slaves and completely collapse Spartan society.
+
+## F252 — The warrior brotherhood theory
+<!-- code: F252 -->
+
+There is a theory that homosexuality is common in human genetics and epigenetics because having gay men in your tribe increased your tribe's fighting power without having internal fighting with competition over women. This comes from multiple highly effective gay warrior alliances across history: Ancient Greece, the Sambia of New Guinea, some samurai traditions.
 
 ## F052 — Gladiators rarely fought to the death
 <!-- code: F052 -->
 
-Most bouts ended in *missio*, a reprieve. A beaten fighter raised a finger to ask for mercy, and the sponsor of the games, called the *editor*, decided his fate after taking the crowd's mood into account. Killing a gladiator was an expensive way to end a fight.
+We see it in the movies: A beaten fighter raised a finger to ask for mercy, and the sponsor of the games, called the *editor*, decided his fate after taking the crowd's mood into account.
 
-Fighters trained in schools called *ludi* and ate a barley-heavy diet, which earned them the nickname *hordearii*, or "barley eaters," from Pliny the Elder. A 2014 study of bones from a gladiator cemetery in Ephesus, in modern Turkey, confirmed that the men ate mostly plants and carbohydrates. It also found that they carried extra fat, which padded them against cuts. A champion was worth a small fortune, and a promoter who killed his best earner every week would soon be out of business. Some fights really were to the death, especially in the late Republic and the empire, but the standard bout was a show of skill, not an execution.
+This rarely ever happened.
+
+Killing a gladiator was an expensive way to end a fight. A champion was worth a small fortune, and a promoter who killed his best earner every week would soon be out of business. Some fights really were to the death, especially in the late Republic and the empire, but the standard bout was a show of skill, not an execution.
 
 The day followed a schedule. Animal hunts ran in the morning, public executions filled the midday break, and the gladiator bouts came in the afternoon. Nobody wanted a corpse on the sand. The crowd wanted a fight it could talk about for a week.
 
 ## F053 — Roman gladiators were mostly vegetarian
 <!-- code: F053 -->
 
-Forget the steak-and-sinew image. A 2014 study of gladiator bones from a cemetery in Ephesus, in what is now Turkey, found that the fighters lived mostly on beans, barley, and wheat. They washed it down with a tonic made from plant ash.
+A 2014 study of gladiator bones from a cemetery in Ephesus, in what is now Turkey, found that the fighters lived mostly on beans, barley, and wheat.
 
-The cemetery was uncovered in 1993 and dates to the second and third centuries AD. The researchers examined the remains of 22 gladiators. Their bones carried unusually high levels of strontium, an element that tracks plant foods, and few of the isotope signals that point to meat. The ash drink, sometimes called *sagma*, was made by stirring charred wood or plant ash into water. It delivered calcium and magnesium, which a diet this heavy in carbohydrates did little to supply on its own.
+The researchers examined the remains of 22 gladiators. Their bones carried unusually high levels of strontium, an element that tracks plant foods, and few of the isotope signals that point to meat.
 
-The menu was built for bulk and stamina. Roman writers gave the fighters the nickname *hordearii*, or "barley men," and Pliny the Elder described the ash tonic in his *Natural History*. Nobody was going vegetarian for the animals' sake. It was a practical diet, filling and heavy on carbs, designed to keep a man padded enough to survive a fight.
+Roman writers gave the fighters the nickname *hordearii*, or "barley men,". It was a practical diet, filling and heavy on carbs, designed to keep a man padded enough to survive a fight.
 
-## F188 — Does Having Kids make you happier?
+## F188 — Does having kids make you happier?
 <!-- code: F188 -->
 
 Studies that follow the same people over time keep finding a small happiness dip after a first child. In many rich countries, parents report lower life satisfaction than non-parents, mostly in the early years. How deep the dip runs depends on policy: where parental leave, childcare and family support are generous, the gap shrinks or vanishes. A 2016 study of 22 OECD countries found the United States had the widest happiness gap, while in Norway and Hungary parents were happier than non-parents.
@@ -404,40 +347,47 @@ The country picture is wider than the three-measure summary. The next chart uses
 ## F027 — Muscle means little mouse
 <!-- code: F027 -->
 
-Flex your biceps and you're technically flexing a rodent. Latin *musculus* means "little mouse," because a muscle moving under the skin looked like one scurrying.
+Latin *musculus* means "little mouse," because a muscle moving under the skin looked like one scurrying.
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-The metaphor stuck. So every trip to the gym is a rodent-lifting session.
+So hit the gym bros: Ladies love guys with big little mice. Maybe if yours are big enough you can get a little mouse into the mousehole.
 
-## F028 — Disaster means bad star
-<!-- code: F028 -->
 
-Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). It reached English in the 1590s by way of French, still wearing its astrology. Back then, a disaster was an ill-starred event, blamed on the planets.
+## F416 — The Caesar in caesar salad is just some guy
+<!-- code: F416 -->
 
-The word is a fossil from a world where the heavens ran things down here. Shakespeare was still on board. In *King Lear*, the miserable Gloucester blames the sun, moon and stars for his troubles. Next time your coffee spills, you can blame Jupiter.
+Caesar salad is named after Italian-American restaurateur Caesar Cardini who invented it in Tijuana, Mexico.
+
+The salad was made of leftoers: On July 4, an overwhelming wave of holiday visitors wiped out most of the restaurant's normal food supplies. Rather than turning hungry guests away, Cardini pulled together what little remained—whole romaine lettuce leaves, olive oil, coddled (lightly boiled) eggs, Parmesan cheese, lemon or lime juice, garlic, bread cubes, and Worcestershire sauce.
+
+Reminds me of when I visited Turkey, there was the Iskender kebab, which Turks told me was named after Iskender AKA Alexander the Great.
+
+No it's just named after some guy named Iskender, but this Iskender did actually invent the vertically-rotating spit that all kebab is served from today, so he was actually pretty great.
 
 ## F016 — Hawaiian Pizza is not from Hawaii
 <!-- code: F016 -->
 
-In 1962, Sam Panopoulos, a Greek-born restaurateur in Chatham, Ontario, put pineapple on a pizza and started an argument that has never quite ended.
+In 1962, Sam Panopoulos, a Greek-born restaurateur in Chatham, Ontario, put pineapple on a pizza and now people will not shut the fuck up about it. "I hate pineapple on pizza" "I love pineapple on pizza". Who fucking cares.
 
 He and his brothers ran the Satellite Restaurant, a diner that served burgers, all-day breakfast, and Americanized Chinese food. Those sweet-and-sour dishes gave him the idea. Panopoulos had come to Canada from Greece in 1954, aged 20. He approached the kitchen like a lab. He opened a can of pineapple, added ham, and tried it.
 
-The name owed little to the islands themselves. It came from the can, which was labelled "Hawaiian." Hawaii had only become a state in 1959, and the tiki craze was at its height. The word suited the mood. Germany has a rival claim: Toast Hawaii, an open sandwich of ham, pineapple, and cheese, was popular there in the 1950s.
+Hawaii was the name of the brand of canned pineapple he used.
 
 Customers were sure he had lost his mind. A couple of months later, they were going crazy for it, so it went on the menu. Panopoulos never patented the pizza. He later said he wished he had, though mostly he was just glad people liked it.
 
-Then, in 2017, Iceland's president, Guðni Jóhannesson, told a group of schoolchildren that he was "fundamentally opposed" to pineapple on pizza and would ban it if he could. He later admitted he had gone too far, since he had no such power. Canadian Prime Minister Justin Trudeau declared himself on #TeamPineapple and praised "this delicious Southwestern Ontario creation." Panopoulos thought the Icelandic president was simply wrong, pointing out that Iceland doesn't grow many pineapples but has plenty of fish.
+In 2017, Iceland's president, Guðni Jóhannesson, told a group of schoolchildren that he was "fundamentally opposed" to pineapple on pizza and would ban it if he could. He later admitted he had gone too far, since he had no such power. 
+
+Canadian Prime Minister Justin Trudeau declared himself on #TeamPineapple and praised "this delicious Southwestern Ontario creation." Panopoulos thought the Icelandic president was simply wrong, pointing out that Iceland doesn't grow many pineapples but has plenty of fish.
 
 ## F017 — Orange Chicken is Hawaiian
 <!-- code: F017 -->
 
-Orange chicken feels thoroughly American, so its birthplace comes as a surprise: a Panda Express in Hawaii. In 1987, Andy Kao, a Taiwan-born chef with classical French training, invented it while on a business trip to open the state's first Panda Express. The chain had only opened its first store, in a Glendale, California mall, four years earlier.
+The signature Chinese-American dish was invented in 1987 by Andy Kao, a Taiwan-born chef with classical French training, invented it while on a business trip to open the state's first Panda Express. The chain had only opened its first store in California only four years earlier.
 
 Kao didn't start from scratch. He worked from a Hunan-style tangerine chicken and the sweet-spicy General Tso's chicken that American diners already knew. His first version was bone-in, which is fine until customers ask for the same flavour without the bones. Then you go boneless. He also dropped the whole dried chiles, on the reasoning that American palates wanted sweet more than heat. The tangerine idea has an older cousin too: chenpi niurou, a Chinese dish of beef cooked with tangerine peel. Kao swapped in chicken and, more importantly, turned the citrus up.
 
-Why it worked: it's cheap to make, it scales in a commercial kitchen, it freezes and reheats well, and it tastes like fried chicken that someone dipped in a sweet glaze. It's a chicken nugget with a Chinese-American accent, which is about the highest praise a fast-food item can get. The company has said it sells somewhere between 90 and 110 million pounds of orange chicken a year, depending on which year's figures you read. Orange chicken is still Panda Express's signature dish.
+The company has said it sells somewhere between 90 and 110 million pounds of orange chicken a year, depending on which year's figures you read. Orange chicken is still Panda Express's signature dish.
 
 ## F018 — Mongolian beef is not Mongolian
 <!-- code: F018 -->
@@ -455,25 +405,21 @@ Real Mongolian food leans on meat, dairy and root vegetables. The festive dish i
 
 By 2016, the United States had somewhere around 45,000 Chinese restaurants, according to the Chinese American Restaurant Association. Put those five fast-food chains together and you still come up short.
 
-Those kitchens bring in roughly $28.7 billion a year. McDonald's does about $55 billion in US sales by itself. So the whole Chinese restaurant trade amounts to about half of the Golden Arches. Nobody will mistake it for a single empire, either. It is tens of thousands of small family operations, each with its own stove, its own menu and somebody's uncle hovering over the wok.
+Those kitchens bring in roughly $28.7 billion a year. McDonald's does about $55 billion in US sales by itself. So the whole Chinese restaurant trade amounts to about half of the Golden Arches. It is tens of thousands of small family operations, each with its own stove, its own menu and somebody's uncle hovering over the wok.
 
-How did it get so big? The first Chinese restaurant of note opened in San Francisco in 1849, during the Gold Rush, with room for 300 diners. The Chinese Exclusion Act of 1882 later shut out most Chinese laborers, but merchants still had a way in, and a restaurant was one route. Nixon's 1972 trip to Beijing then sent demand soaring. Most of these places are independent. That is why the count is so high: there is no single brand to grow, only tens of thousands of kitchens, each one a family's bet on dinner.
+How did it get so big? The first Chinese restaurant of note opened in San Francisco in 1849, during the Gold Rush, with room for 300 diners. The Chinese Exclusion Act of 1882 later shut out most Chinese laborers, but merchants still had a way in, and a restaurant was one route. Nixon's 1972 trip to Beijing then sent demand soaring. The signature independent small business of America is the Chinese restaurant, outnumbering even independently owned Mexican restaurants.
 
 ## F020 — Who drinks the most tea? It's not India, China, or the UK.
 <!-- code: F020 -->
 
 Walk into almost any Turkish business and someone will offer you tea. Barbershop, tattoo parlor, nail salon, clothing store, PC café, sauna, or the mechanic's waiting room: the glass arrives before you've decided whether you want one. You are allowed to say no. Say no often enough, though, and it starts to look like a personal statement.
 
-India and China drink more tea in total. The UK is the country most people picture with a teapot. Per head, though, Turkey wins easily. Each person gets through about 3.16 kilograms a year, roughly four glasses a day. About 96 percent of the population drinks tea daily, and the country goes through around 245 million cups a day.
+Each Turk gets through about 3.16 kilograms a year, roughly four glasses a day. About 96 percent of the population drinks tea daily, and the country goes through around 245 million cups a day.
 
 Coffee was the Ottoman drink first. Istanbul's coffeehouses were famous from the sixteenth century, and the beans came through Yemen. When the empire collapsed, that supply chain broke. The new Republic had no appetite for spending scarce foreign currency on imports it could grow at home. Its answer was a tea industry in Rize, on the rainy Black Sea coast. Plenty went wrong first. An Ottoman trial in Bursa, using seedlings from Japan in the late 1880s, failed because the local conditions were wrong. Law 407, passed in 1924, backed tea growing in Rize and Borçka, and the first tea factory in Rize opened in 1947. Import restrictions and a long campaign to make people drink the local leaf did the rest. By the 1950s, tea had overtaken coffee.
 
-The tea arrives in a tulip-shaped glass, strong and dark, with sugar cubes on the side. The popular story that Atatürk, Turkey's founding president, personally ordered the nation to switch is not documented. The paperwork that does survive is about farm policy and money, which is less romantic and a good deal more likely to be true.
-
 ## F205 — 'Meat lovers: the country that eats the most of each kind'
 <!-- code: F205 -->
-
-Per person, not total tonnage. These are FAO food-supply figures for 2024, which measure what is available to eat, not what actually lands on a plate. Small countries can be skewed by imports, tourism and a bad harvest, so treat the numbers as a ranking, not a diet diary.
 
 | Kind | Champion | kg per person per year | Runners-up |
 |---|---|---:|---|
@@ -484,30 +430,9 @@ Per person, not total tonnage. These are FAO food-supply figures for 2024, which
 | Seafood (all aquatic animals) | Iceland | 86.4 | Kiribati 72.8; Hong Kong 69.4 |
 | Chicken | Tonga | 102.1 | Saint Vincent 87.3; Guyana 82.0 |
 
-Mongolia's win makes more sense when you remember the livestock outnumber the people. Sheep and goats are not a special-occasion food there; they are the food system. The figure still swings from year to year, but it is far ahead of everyone else.
+****add pork to this****
 
-Argentina is asado country: grass-fed cattle, weekend grills and a national preference for beef. Zimbabwe is close behind. The United States is third, which is high for a country that also eats a lot of chicken.
-
-Kazakhstan leads horse meat. Kazy, beshbarmak and kumis are not novelties there; they are ordinary food. The 7.6 kg figure is from 2025 national statistics. The FAO's broader "other meat" category hides horses inside game and camel, so it is worth naming separately.
-
-Cambodia and Laos are freshwater powers. The Mekong and Tonle Sap supply fish paste, dried fish and daily protein. That is why the fish category here is freshwater and diadromous fish, not all seafood.
-
-Iceland leads seafood overall. The fishing industry is enormous, but fish is also a normal part of the Icelandic diet. Tonga's chicken number is the one to be careful with. Tiny island states can be inflated by imports and tourism. Israel is the larger-country champion at 70.3 kg; the United States is 55.7 kg.
-
-## F206 — The biggest drinkers — and why they drink so much
-<!-- code: F206 -->
-
-On the WHO's total-alcohol measure, the top three in 2018 were Seychelles at 20.5 litres of pure alcohol per adult, Uganda at 15.1, and the Czech Republic at 14.45. That is pure alcohol, not litres of beer. A standard drink contains about 14 grams of it.
-
-Seychelles is a small island state with a lot of visitors. The total includes unrecorded alcohol and tourist consumption, so a busy tourist year can push a small country up the table. It is not proof that every resident drinks twice as much as the next person.
-
-Uganda's number is powered by home brewing. Banana beer, millet beer and waragi, a strong banana spirit, are made and sold outside the formal market. The WHO tries to estimate unrecorded alcohol, and Uganda has a lot of it. The drinks are local, cheap and often strong.
-
-Czechia is beer. The country has the highest beer consumption per person in the world, and the pub is a daily institution rather than a special occasion. Pilsner Urquell and Budvar are the famous names, but the important part is the culture: beer is cheap, widely available and drunk with food.
-
-The ranking changes if you count only recorded sales. Then the European drinking countries crowd the top. The top three are not one story. One is tourism, one is home brewing, and one is beer.
-
-## F021 — The Guillotine
+## F021 — The Guillotine was invented to be humane
 <!-- code: F021 -->
 
 Before the guillotine, French commoners were hanged, burned, or broken on the wheel, a method that smashed the limbs of the condemned. Nobles were generally given the sword. In October 1789, the physician Joseph-Ignace Guillotin told the National Assembly that every condemned person should be beheaded by a simple mechanical device. That way, the sentence would no longer depend on rank. He did not build the machine. It was designed by the physician Antoine Louis and built by the German piano maker Tobias Schmidt. The name stuck anyway. Guillotin, who opposed the death penalty, died in 1814 of natural causes.
@@ -528,62 +453,45 @@ The bill read like a jukebox that had been left running: Jimi Hendrix, Janis Jop
 ## F023 — Is the Hamburger German or American?
 <!-- code: F023 -->
 
-Nobody needed America to invent minced beef. Sausages, meatballs and chopped-steak dishes have been around for centuries. The hamburger's direct ancestor is the Hamburg steak. German immigrants brought it over in the 1800s: a patty of hand-chopped beef, lightly salted and often smoked. The German port city of Hamburg was known for its beef, and by the 1870s "Hamburg steak" was on American menus in New York and San Francisco. The only thing missing was a bun, which turned out to be the important part.
+Nobody needed America to invent minced beef. Sausages, meatballs and chopped-steak dishes have been around for centuries. The hamburger's direct ancestor is the Hamburg steak. German immigrants brought it over in the 1800s: a patty of hand-chopped beef, lightly salted and often smoked. The German port city of Hamburg was known for its beef, and by the 1870s "Hamburg steak" was on American menus in New York and San Francisco.
 
-The sandwich, however, is American, and nobody agrees on who first put the patty between bread. Louis' Lunch in New Haven, Connecticut, says 1900. Fletcher Davis of Athens, Texas, claims the 1880s. Charlie Nagreen of Seymour, Wisconsin, and the Menches brothers of Akron, Ohio, both claim 1885. Davis is the name most often tied to the 1904 St. Louis World's Fair, where the sandwich finally reached a mass audience. Hamburg steak had already been served at the 1876 Centennial Exposition in Philadelphia, so it was well known before anyone thought to add bread. The modern bun, soft outside but sturdy enough to hold a juicy patty, is usually credited to Walter Anderson. Anderson had been selling burgers from a converted streetcar in Wichita, Kansas, since 1916. In 1921 he and Edgar "Billy" Ingram opened the first White Castle there, selling small burgers for a nickel apiece.
+The sandwich, however, is American, and nobody agrees on who first put the patty between bread. The modern bun, soft outside but sturdy enough to hold a juicy patty, is usually credited to Walter Anderson. Anderson had been selling burgers from a converted streetcar in Wichita, Kansas, since 1916. In 1921 he and Edgar "Billy" Ingram opened the first White Castle there, selling small burgers for a nickel apiece.
 
-Then there's the Tatar story: Mongol horsemen supposedly tenderized raw meat under their saddles during a long ride. It's a great tale, and there's no evidence for it.
 
 ## F024 — Ketchup is a Chinese word
 <!-- code: F024 -->
 
-Ketchup began as a salty fermented fish sauce in southern China. The word probably comes from Hokkien, where a term close to *kê-tsiap* meant the brine from pickled fish. Traders carried it into Southeast Asia, where Malay speakers called it *kicap*. By 1711, an English merchant was praising the "best Ketchup" from Tonkin.
+Ketchup began as a salty fermented fish sauce in southern China. The word probably comes from Hokkien, where a term close to *kê-tsiap* meant the brine from pickled fish. Traders carried it into Southeast Asia, where Malay speakers called it *kicap*. By 1711, an English merchant was praising the "best catsup" from Tonkin.
 
-English ketchups were made from mushrooms, walnuts, and anchovies, not tomatoes. Tomato recipes appeared in America in 1801, and the red version took off from there.
+The English wanted ketchup back home but couldn't figure out how to remake it with local ingredients. English ketchups were made from mushrooms, walnuts, and anchovies. Then arrived the tomato: Tomato recipes appeared in America in 1801, and the red version took off from there.
 
-It won because it was cheap, lasted on the shelf, and was sweet enough to win over children. Heinz sold its first tomato ketchup in 1876, called "catsup," and switched to "ketchup" in the 1880s. The popular claim that the word comes from a Cantonese phrase for "tomato sauce" is a folk etymology. The Hokkien origin is the better bet.
-
-## F025 — The sandwich is named after a gambler
-<!-- code: F025 -->
-
-John Montagu, the fourth Earl of Sandwich, supposedly wanted to keep playing cards without stopping to eat, so he asked for meat tucked between two slices of bread. It's a great story, and the evidence for it is thin.
-
-The date usually given is 1762. The earl was a gambler and a politician, and the card table was half his office. The name stuck because the food was cheap, portable and needed no cutlery.
-
-The first known use of the word for food appears in the journal of historian Edward Gibbon. On 24 November 1762, he watched gentlemen at a London coffee house eating "a bit of cold meat, or a Sandwich." The famous tale of a minister who spent twenty-four hours at the tables comes from a French traveler's 1770 book, which never names the earl. Captain James Cook also named the Sandwich Islands after the earl in 1778, and they are now called Hawaii, so he has a bit more claim to fame than lunch.
-
-Filling between bread is far older than the earl, who merely got his name attached to it. Flatbreads wrapped around fillings were eaten in the eastern Mediterranean long before he was born.
+It won because it was cheap, lasted on the shelf, and was sweet enough to win over children. Heinz sold its first tomato ketchup in 1876, called "catsup," and switched to "ketchup" in the 1880s.
 
 ## F199 — Häagen-Dazs isn't European.
 <!-- code: F199 -->
 
-Reuben and Rose Mattus, two Polish-Jewish immigrants, opened Häagen-Dazs in the Bronx in 1960. Reuben had been in the ice cream trade since the 1920s. His family sold ice pops and chocolate-covered bars from a horse-drawn wagon under the name Senator Frozen Products. By the late 1950s the big manufacturers were fighting a price war that squeezed small makers like him. So he went the other way: richer ice cream, with less air whipped in and fewer ingredients, sold in a small pint at a premium price.
+Reuben and Rose Mattus, two Polish-Jewish immigrants, opened Häagen-Dazs in the Bronx in 1960. Reuben had been in the ice cream trade since the 1920s. By the late 1950s the big manufacturers were fighting a price war that squeezed small makers like him. So he went the other way: richer ice cream, with less air whipped in and fewer ingredients, sold in a small pint at a premium price.
 
-The name was pure marketing, and a shaky one. "Häagen-Dazs" means nothing in Danish or any other language, and an umlaut and a "zs" would puzzle any Dane who saw it. Mattus said he picked a Danish-sounding name to honor Denmark's treatment of its Jews during the Second World War. The early cartons carried a map of Denmark. Whatever the reasoning, the trick worked. New Yorkers were buying a pint made in the Bronx and treating it like an import from Scandinavia.
+The name was pure marketing. The early cartons carried a map of Denmark. Mattus said he picked a Danish-sounding name to honor Denmark's treatment of its Jews during the Second World War. Whatever the reasoning, the trick worked. New Yorkers were buying a pint made in the Bronx and treating it like an import from Scandinavia.
 
-Rose did much of the selling, handing out samples at supermarkets and on college campuses, and the brand climbed into upscale grocers and scoop shops. The first Häagen-Dazs store opened on Montague Street in Brooklyn Heights on November 15, 1976, and it is still there. Pillsbury bought the company in 1983 for about $70 million. Today General Mills owns the brand, while Froneri, a joint venture of Nestlé and PAI Partners, sells it in the US and Canada under license.
-
-The company eventually went to court over the kind of copycat branding it had pioneered. In 1980 it sued Frusen Glädjé, a newcomer whose name is Swedish for "frozen joy," for using a fake-Scandinavian look. The judge refused to stop the sales. In his opinion he noted that Häagen-Dazs had dressed up its own American-made product as Scandinavian, so its "hands are similarly unclean" and it could not expect equitable relief. Häagen-Dazs had pioneered the fake-foreign pitch, and the copycat got to keep it.
-
-## F040 — Columbus didn't prove the Earth was round — and he never set foot in the United
+## F040 — Columbus didn't prove the Earth was round
 <!-- code: F040 -->
 
-By the time Columbus was born, anyone with a decent education knew the Earth was a ball. The Greeks had worked that out centuries earlier, and around 240 BCE Eratosthenes measured the planet's circumference by comparing the shadows cast at noon in two Egyptian cities. He landed remarkably close to the real figure, with nothing but a stick, some geometry and a lot of patience.
+By the time Columbus was born, anyone with a decent education knew the Earth was a ball. The Greeks had worked that out centuries earlier, and around 240 BCE Eratosthenes measured the planet's circumference by comparing the shadows cast at noon in two Egyptian cities.
 
-Columbus was not arguing about shape. He was arguing about size. The Portuguese experts who turned him down around 1484 never doubted that the world was round. They simply believed the westward trip to Asia was far too long, and they were right. Columbus thought it was short. He was badly wrong, but he got lucky, because two large continents were sitting in the way.
+Columbus did not understand math but was very confident. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and confidently believed that the earth was four times smaller than it actually was. The Portuguese experts who turned him down around 1484 never doubted that the world was round.
 
-His arithmetic was the real problem. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and shrank the planet to roughly three-quarters of its actual size. By his reckoning, Japan was only about 2,400 nautical miles west of the Canary Islands. The real distance is closer to four times that. Had the Americas not been in the way, his crew would likely have run out of food somewhere in the Atlantic, and the voyage would be remembered as a bad estimate.
+But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. So the moral of the story is just be lucky.
 
-The idea that Columbus proved the world was round is largely a myth, and a fairly young one. Washington Irving invented much of it in his 1828 biography of the explorer. He included a dramatic showdown with churchmen who supposedly mocked Columbus for claiming the Earth was a sphere. No such confrontation is on record. Irving's book sold well, and the story stuck.
-
-Columbus never set foot in what is now the continental United States. His ships reached the Bahamas, Cuba, Hispaniola and the coasts of Central and South America. He died in 1506, still convinced he had found a route to Asia.
 
 ## F187 — Recorded history is tiny
 <!-- code: F187 -->
 
-Our species is older than most textbooks let on, and the part we've written down is a blink by comparison. The oldest Homo sapiens fossils so far, from Jebel Irhoud in Morocco, date to about 315,000 years ago. The older guess of 200,000 years is now looking thin. Writing showed up in southern Mesopotamia around 3300 to 3200 BCE. Do the arithmetic and recorded history covers roughly the last 5,000 years, which is about 2 percent of the time our species has been around. The other 98 percent was a long, unsupervised stretch of hunting, wandering, building, and making things up.
+The oldest Homo sapiens fossils so far, from Jebel Irhoud in Morocco, date to about 315,000 years ago. 
 
-Prehistoric people left no names, no dates, and no memos. What they left behind is stone tools, bones, cave paintings, and DNA, which amounts to a lot of physical evidence and no testimony. When writing finally arrived, it wasn't epic poetry or royal chronicles. The earliest tablets from Uruk, in what is now southern Iraq, are mostly bookkeeping: barley rations, beer, and who got how much. So recorded history is less a grand chronicle than a receipt book, and a partial one. It captures the paperwork of the past. That is handy to have, but it is a poor stand-in for the whole human story.
+Writing showed up in southern Mesopotamia around 5000 years ago, eons after farming.
+
+98 percent of human history is a long, unsupervised stretch of hunting, wandering, building, and making things up.
 
 ## F194 — Farming wheat made life harder for the average person
 <!-- code: F194 -->
@@ -594,25 +502,21 @@ Hunter-gatherers went hungry too, but they had more ways to spread the risk. A f
 
 The skeletons tell the story. In the same regions, early farmers tended to be shorter, and they show more tooth decay, more anemia, and more infections than the hunter-gatherers living nearby. A 1984 review by Mark Cohen and George Armelagos found health declining in 19 of 21 societies that switched to farming. Crowded villages and piles of stored grain were a buffet for disease and vermin. Farming won anyway, because it squeezed more calories out of each acre and supported bigger populations. It did not make the average person healthier.
 
-The picture was not identical everywhere. Still, the typical early farmer often traded a varied diet for a population boom, and took home a new fear of famine as a souvenir.
-
 ## F195 — Eight crops built Western farming
 <!-- code: F195 -->
 
 Western farming began with a short shopping list: eight plants, most of them humble. Between about 9500 and 8000 BCE, Neolithic farmers in the Fertile Crescent (the Levant, Anatolia, and the Zagros foothills) domesticated emmer wheat, einkorn wheat, barley, lentil, pea, chickpea, bitter vetch, and flax. Three cereals gave them storable calories, four legumes gave them protein, and flax gave them oil and fiber. Hard to argue with a starter kit like that. By about 7000 to 5000 BCE the package had traveled with farmers into Europe, where it became the foundation of Western agriculture. It was never the whole diet. This is what people ate as a core for eons.
 
-The label is younger than you might expect. Daniel Zohary and Maria Hopf coined "founder crops" in their 1988 book on Old World plant domestication, and it stuck. Later archaeobotany has roughed up the neat story. Barley and lentil appear to have been cultivated first. The other six turn up later, and chickpea stayed rare through the whole Neolithic. The eight were less a tidy starter kit than a shortlist of what mattered most.
+Barley and lentil appear to have been cultivated first. The other six turn up later, and chickpea stayed rare through the whole Neolithic. The eight were less a tidy starter kit than a shortlist of what mattered most.
 
 ## F201 — Cannabis may be the first plant ever domesticated
 <!-- code: F201 -->
 
-Cannabis might have been the first plant people ever domesticated. The genetic evidence points to East Asia roughly 12,000 years ago. That would put it ahead of the Fertile Crescent crops (wheat, barley, lentils and their friends), which usually get the credit for starting farming. A 2021 study in *Science Advances* sequenced 110 cannabis genomes and traced every modern hemp and drug variety back to one ancestral gene pool in China. That result overturned the older idea that the plant was first domesticated in Central Asia. The date is a model estimate with a very wide margin: the study's 95 percent confidence interval runs from about 6,500 to nearly 15,700 years ago, which is why "may" is earning its keep.
+Cannabis might have been the first plant people ever domesticated. The genetic evidence points to East Asia roughly 12,000 years ago. That would put it ahead of the Fertile Crescent crops (wheat, barley, lentils and their friends), which usually get the credit for starting farming. A 2021 study in *Science Advances* sequenced 110 cannabis genomes and traced every modern hemp and drug variety back to one ancestral gene pool in China. 
 
-Archaeology backs this up, if loosely. Cord-impressed pottery from South China and Taiwan dates to about 12,000 years ago. Cannabis seeds turn up in Japanese pottery from about 10,000 years ago, and hemp fibers from China and Japan date to around 7,500 years ago. What nobody has found is a 12,000-year-old cannabis field, which is the archaeological equivalent of finding the recipe but no kitchen.
+Cord-impressed pottery from South China and Taiwan dates to about 12,000 years ago. Cannabis seeds turn up in Japanese pottery from about 10,000 years ago, and hemp fibers from China and Japan date to around 7,500 years ago.
 
 Why cannabis? It was the Swiss Army knife of plants. Its fiber made rope and cloth, its oily seeds fed people and fueled lamps, and its resin served as medicine and ritual material. Early farmers probably selected tall stalks with strong fiber first, and the intoxicating types came later, once people started breeding for resin. Cannabis is wind-pollinated and easy to grow from seed, so growers could save seed from their best plants and spread the crop quickly. Ritual use of the plant is documented in western China at least 2,500 years ago, which means people were getting high in religious settings long before anyone had a dispensary.
-
-The claim is plausible, not proven. It rests on genomics plus a scattering of early pottery and plant remains, and there is no single smoking gun, which is a fitting thing to say about this plant.
 
 ## F193 — Indigenous Americans got wool from a dog, not a sheep
 <!-- code: F193 -->
