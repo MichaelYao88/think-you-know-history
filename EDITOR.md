@@ -1,10 +1,27 @@
 # Fact editor
 
-A local browser editor for the manuscript. It lists every fact, lets you edit
-the title, body, and receipt, preview the Markdown, and saves directly back to
-the manuscript source.
+There are two ways to edit.
 
-Run:
+## Browser editor on GitHub Pages
+
+Open:
+
+<https://michaelyao88.github.io/think-you-know-history/editor.html>
+
+Create a **fine-grained GitHub token** limited to this repository with
+**Contents: Read and write**, paste it into the editor, and save. The token is
+kept in that browser tab only.
+
+Saving commits the manuscript change to GitHub. A GitHub Action
+(`.github/workflows/rebuild.yml`) then runs `tools/build_site.py` and commits
+the regenerated `docs/` and `facts/`, so GitHub Pages updates automatically.
+
+The editor can change the title, body, and receipt. It does not rebuild the
+PDF; use the local PDF builder for that.
+
+## Local editor
+
+A local server is still available:
 
 ```text
 edit.bat
@@ -16,13 +33,8 @@ or:
 python tools/edit_server.py
 ```
 
-Then open <http://127.0.0.1:8765>. The browser should open automatically.
-
-- Edits are written to the manuscript blocks in `manuscript/`, not to the
-  generated `facts/` files.
-- Saving rebuilds the site automatically.
-- Each save keeps a copy of the previous block in `manuscript/.editor-backups/`.
-- The server binds to `127.0.0.1` only.
+Then open <http://127.0.0.1:8765>. It edits the manuscript in place, rebuilds
+the site immediately, and keeps backups in `manuscript/.editor-backups/`.
 
 To use a different port:
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build one page per fact + theme collections + tempo path for GitHub Pages."""
-import re, shutil, html
+import re, shutil, html, json
 from pathlib import Path
 import yaml
 import markdown
@@ -416,6 +416,7 @@ def main():
         if not p.exists():
             print("missing", p); continue
         for f in parse_file(p, book):
+            f["source"] = fname
             n += 1
             code = f.get("code") or ""
             if not code or code in used_codes:
@@ -578,7 +579,7 @@ def page(title, body, root=".", desc=""):
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="stylesheet" href="{root}/style.css"></head><body>
 <header class="site"><div class="wrap"><div class="brand"><a href="{root}/index.html">Think You Know History</a></div>
-<nav><a href="{root}/index.html">Themes</a><a href="{root}/book.html">Book</a><a href="{root}/final-book.html">Final Book</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a></nav></div></header>
+<nav><a href="{root}/index.html">Themes</a><a href="{root}/book.html">Book</a><a href="{root}/final-book.html">Final Book</a><a href="{root}/tempo.html">Tempo</a><a href="{root}/index.html#all">All facts</a><a href="{root}/collections/buffett.html">Buffett</a><a href="{root}/editor.html">Edit</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Fact repository · <a href="https://github.com/MichaelYao88/think-you-know-history">source on GitHub</a></div></footer>
 """ + NAV_SCRIPT + "</body></html>"
@@ -595,6 +596,22 @@ def build_site(all_facts, collections, tempo):
     images_src = ROOT / "assets" / "images"
     if images_src.exists():
         shutil.copytree(images_src, DOCS / "assets" / "images")
+
+    editor_src = ROOT / "assets" / "editor.html"
+    if editor_src.exists():
+        shutil.copy2(editor_src, DOCS / "editor.html")
+
+    payload = [{
+        "id": f'{f["source"]}|{f["code"]}',
+        "code": f["code"],
+        "title": f["title"],
+        "body": f["body"],
+        "receipt": f["receipt"],
+        "source": f["source"],
+        "book": f["book"],
+        "chapter": f["chapter"],
+    } for f in all_facts]
+    (DOCS / "facts.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     pdf_src = ROOT / "books" / "think-you-know-history.pdf"
     if pdf_src.exists():
         (DOCS / "books").mkdir(parents=True, exist_ok=True)
@@ -739,6 +756,7 @@ main.wrap{max-width:1120px}
     body += '<h2>Reading paths</h2><div class="grid">'
     body += f'<a class="card" href="book.html"><span class="t">The Light Book</span><span class="c">{len(light)} facts in reading order</span></a>'
     body += f'<a class="card" href="final-book.html"><span class="t">Final Book</span><span class="c">{len(light)} facts, arrow-key reading</span></a>'
+    body += '<a class="card" href="editor.html"><span class="t">Edit facts</span><span class="c">browser editor · GitHub token</span></a>'
     body += '<a class="card" href="collections/fork.html"><span class="t">The Fork</span><span class="c">3 facts</span></a>'
     body += '<a class="card" href="tempo.html"><span class="t">Tempo</span><span class="c">long / short alternation</span></a>'
     body += '<a class="card" href="collections/buffett.html"><span class="t">Warren Buffett</span><span class="c">collection</span></a>'

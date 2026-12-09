@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit facts — Think You Know History</title>
+<style>
+:root{--bg:#faf7f0;--ink:#1c1a17;--muted:#6f6a61;--line:#e3ddd0;--accent:#b23a2e;--panel:#fffdf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);padding:16px 0;margin-bottom:28px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.brand{font-weight:bold;font-size:18px}.brand a{color:var(--ink)}
+header nav a{color:var(--muted);font-size:13px;margin-left:14px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 22px}
+.tokenbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px}
+.tokenbar input{flex:1;min-width:260px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;font:14px Georgia,serif}
+button{border:0;border-radius:8px;padding:10px 16px;font:14px Georgia,serif;cursor:pointer;background:var(--accent);color:#fff}
+button.ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+input[type=search],input[type=text],textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:8px;background:#fff;font:16px/1.6 Georgia,serif;color:var(--ink)}
+textarea{resize:vertical}
+label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:18px 0 5px}
+#list{list-style:none;padding:0;margin:0}
+#list li{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.code{font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--muted);min-width:44px}
+.meta{color:var(--muted);font-size:12px;margin-left:auto;text-align:right}
+.status{font-size:13px;color:var(--muted);margin-left:6px}
+.status.err{color:#a33a2e}
+.hidden{display:none!important}
+#previewBox{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+#previewBox img{max-width:100%;height:auto}
+#previewBox h1,#previewBox h2,#previewBox h3{margin-top:0}
+.foot{color:var(--muted);font-size:12px;margin-top:38px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><a href="./">Think You Know History</a></div>
+<nav><a href="./">Themes</a><a href="final-book.html">Final Book</a><a href="index.html#all">All facts</a></nav></div></header>
+<main class="wrap">
+
+<section id="listView">
+  <h1>Edit facts</h1>
+  <p class="sub">Edit the manuscript. Saving commits to GitHub; the rebuild workflow updates the site.</p>
+
+  <div class="tokenbar">
+    <input id="token" type="password" autocomplete="off" placeholder="Fine-grained GitHub token (Contents: read and write)">
+    <button id="useToken" class="ghost">Use token</button>
+    <button id="forgetToken" class="ghost">Forget</button>
+    <span id="tokenState" class="status">No token</span>
+  </div>
+  <p class="sub" style="font-size:12px;margin-top:-6px">Create one at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → fine-grained tokens</a>, limited to this repository with <strong>Contents: Read and write</strong>. It is kept in this tab only.</p>
+
+  <input id="search" type="search" placeholder="Filter by code, title, chapter, or file">
+  <ul id="list"></ul>
+</section>
+
+<section id="editView" class="hidden">
+  <p><a href="#" id="back">← All facts</a></p>
+  <h1 id="editTitle">Fact</h1>
+  <p class="sub" id="editMeta"></p>
+
+  <form id="editForm">
+    <label for="title">Title</label>
+    <input id="title" type="text" autocomplete="off">
+
+    <label for="body">Body (Markdown)</label>
+    <textarea id="body" rows="24"></textarea>
+
+    <label for="receipt">Receipt / sources</label>
+    <textarea id="receipt" rows="3"></textarea>
+
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px">
+      <button type="submit" id="save">Save to GitHub</button>
+      <button type="button" id="preview" class="ghost">Preview</button>
+      <span id="status" class="status"></span>
+    </div>
+  </form>
+  <div id="previewBox" class="hidden"></div>
+  <p class="foot">Edits go to the manuscript file. The GitHub Action rebuilds <code>docs/</code> after the commit.</p>
+</section>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+const OWNER = 'MichaelYao88';
+const REPO = 'think-you-know-history';
+const BRANCH = 'main';
+const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+
+let facts = [];
+let current = null;
+let token = sessionStorage.getItem('gh_token') || '';
+
+const $ = (id) => document.getElementById(id);
+const listView = $('listView');
+const editView = $('editView');
+const list = $('list');
+const search = $('search');
+const statusEl = $('status');
+
+function setStatus(text, isError = false) {
+  statusEl.textContent = text;
+  statusEl.className = 'status' + (isError ? ' err' : '');
+}
+
+function updateTokenState() {
+  $('token').value = token;
+  $('tokenState').textContent = token ? 'Token loaded for this tab' : 'No token';
+}
+
+function b64encode(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin);
+}
+function b64decode(b64) {
+  const bin = atob(b64.replace(/\s/g, ''));
+  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+function apiPath(path) {
+  return path.split('/').map(encodeURIComponent).join('/');
+}
+
+function findBlock(text, code, source) {
+  const lines = text.replace(/\r\n/g, '\n').split('\n');
+  const marker = `<!-- code: ${code} -->`;
+  let mi = -1;
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i].trim() === marker) { mi = i; break; }
+  }
+  if (mi < 1) throw new Error(`Code marker ${code} not found in ${source}.`);
+  let hi = mi - 1;
+  while (hi >= 0 && !/^#{1,4}\s/.test(lines[hi])) hi--;
+  if (hi < 0) throw new Error(`Heading for ${code} not found.`);
+  const level = (lines[hi].match(/^#+/) || [''])[0].length;
+  let end = mi + 1;
+  while (end < lines.length) {
+    const m = lines[end].match(/^(#{1,4})\s/);
+    if (m && m[1].length <= level) break;
+    end++;
+  }
+  return { lines, start: hi, end };
+}
+
+function replaceFact(text, fact, title, body, receipt) {
+  const { lines, start, end } = findBlock(text, fact.code, fact.source);
+  const hm = lines[start].match(/^(#{1,4})\s+((?:[RSXD]\d+\.)\s+)?(.*)$/);
+  if (!hm) throw new Error(`Could not parse heading for ${fact.code}.`);
+  const heading = `${hm[1]} ${hm[2] || ''}${title.trim()}`;
+  const block = [heading, `<!-- code: ${fact.code} -->`, '', body.trim()];
+  if (receipt.trim()) block.push('', `*Receipt: ${receipt.trim()}*`);
+  block.push('');
+  return [...lines.slice(0, start), ...block, ...lines.slice(end)].join('\n');
+}
+
+function renderList() {
+  const q = search.value.toLowerCase();
+  list.innerHTML = '';
+  for (const f of facts) {
+    const hay = `${f.code} ${f.title} ${f.chapter} ${f.source} ${f.book}`.toLowerCase();
+    if (q && !hay.includes(q)) continue;
+    const li = document.createElement('li');
+    li.innerHTML = `<span class="code">${f.code}</span><a href="#" data-id="${encodeURIComponent(f.id)}">${escapeHtml(f.title)}</a><span class="meta">${escapeHtml(f.book)} · ${escapeHtml(f.source)}</span>`;
+    li.querySelector('a').addEventListener('click', (e) => {
+      e.preventDefault();
+      openFact(f.id);
+    });
+    list.appendChild(li);
+  }
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function openFact(id) {
+  current = facts.find(f => f.id === id);
+  if (!current) return;
+  $('editTitle').textContent = `${current.code} — ${current.title}`;
+  $('editMeta').textContent = `${current.book} · ${current.chapter} · ${current.source}`;
+  $('title').value = current.title;
+  $('body').value = current.body;
+  $('receipt').value = current.receipt;
+  setStatus('');
+  $('previewBox').classList.add('hidden');
+  listView.classList.add('hidden');
+  editView.classList.remove('hidden');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function showList() {
+  editView.classList.add('hidden');
+  listView.classList.remove('hidden');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+async function save() {
+  if (!token) {
+    setStatus('Add a GitHub token first.', true);
+    return;
+  }
+  if (!current) return;
+  setStatus('Committing…');
+  try {
+    const path = `manuscript/${current.source}`;
+    const url = `${API}/contents/${apiPath(path)}?ref=${BRANCH}`;
+    const headers = {
+      'Authorization': `Bearer ${token}`,
+      'Accept': 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28'
+    };
+    const get = await fetch(url, { headers });
+    if (!get.ok) throw new Error(`GitHub read failed (${get.status}). Check the token and its Contents permission.`);
+    const data = await get.json();
+    const oldText = b64decode(data.content);
+    const newText = replaceFact(oldText, current, $('title').value, $('body').value, $('receipt').value);
+    if (newText === oldText) {
+      setStatus('No changes to save.');
+      return;
+    }
+    const put = await fetch(`${API}/contents/${apiPath(path)}`, {
+      method: 'PUT',
+      headers: { ...headers, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: `Edit ${current.code}: ${$('title').value.trim()}`,
+        content: b64encode(newText),
+        sha: data.sha,
+        branch: BRANCH
+      })
+    });
+    if (!put.ok) {
+      const err = await put.json().catch(() => ({}));
+      throw new Error(`GitHub write failed (${put.status}). ${err.message || ''}`);
+    }
+    const result = await put.json();
+    setStatus(`Committed ${result.commit?.sha?.slice(0, 7) || ''}. The site rebuilds automatically.`);
+    current.title = $('title').value.trim();
+    current.body = $('body').value;
+    current.receipt = $('receipt').value;
+    renderList();
+  } catch (e) {
+    setStatus(e.message || String(e), true);
+  }
+}
+
+$('useToken').addEventListener('click', () => {
+  token = $('token').value.trim();
+  if (token) sessionStorage.setItem('gh_token', token);
+  else sessionStorage.removeItem('gh_token');
+  updateTokenState();
+});
+$('forgetToken').addEventListener('click', () => {
+  token = '';
+  sessionStorage.removeItem('gh_token');
+  updateTokenState();
+});
+$('back').addEventListener('click', (e) => { e.preventDefault(); showList(); });
+search.addEventListener('input', renderList);
+$('preview').addEventListener('click', () => {
+  const box = $('previewBox');
+  box.classList.remove('hidden');
+  if (window.marked) box.innerHTML = marked.parse($('body').value);
+  else box.textContent = $('body').value;
+  box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+$('editForm').addEventListener('submit', (e) => { e.preventDefault(); save(); });
+document.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+    e.preventDefault();
+    if (!editView.classList.contains('hidden')) save();
+  }
+});
+
+fetch('facts.json').then(r => {
+  if (!r.ok) throw new Error('facts.json not found — run the site build first.');
+  return r.json();
+}).then(data => {
+  facts = data;
+  updateTokenState();
+  renderList();
+}).catch(e => {
+  list.innerHTML = `<li class="status err">${escapeHtml(e.message)}</li>`;
+});
+</script>
+</body>
+</html>
