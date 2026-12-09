@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="690" viewBox="0 0 780 690" font-family="Georgia, serif">
-  <rect width="780" height="690" fill="#fbf9f4"/>
+  <rect width="780" height="690" fill="none"/>
   <text x="24" y="32" font-size="20" font-weight="bold" fill="#1a1a1a">Child homicide rate by country</text>
   <text x="24" y="54" font-size="13" fill="#666">Deaths per 100,000 children aged 0–19, latest available year</text>
   <text x="24" y="100" font-size="13.5" fill="#222">Venezuela</text>

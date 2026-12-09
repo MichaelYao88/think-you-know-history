@@ -80,6 +80,8 @@ BOOK_ORDER = [
     "F018",
     "F019",
     "F020",
+    "F205",
+    "F206",
     "F021",
     "F022",
     "F023",
@@ -171,6 +173,7 @@ BOOK_ORDER = [
     "F143",
     "F144",
     "F146",
+    "F204",
     "F183",
     "F185",
     "F167",
@@ -192,6 +195,9 @@ THEME_OVERRIDES = {
     "F194": "ancient",# farming wheat
     "F195": "ancient",# founder crops
     "F202": "body",   # ABCC11 body odor and submarines
+    "F204": "belief", # modern horoscope astrology
+    "F205": "food",   # meat consumption by country
+    "F206": "food",   # alcohol consumption by country
     "F197": "food",   # spaghetti by hand
     "F198": "words",  # four-tine fork
     "F199": "food",   # Haagen-Dazs marketing history

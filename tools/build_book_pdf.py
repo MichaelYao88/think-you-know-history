@@ -172,7 +172,7 @@ def build_html(
   --ink: #1d1d1d;
   --muted: #666;
   --line: #d8d0c2;
-  --paper: #fbf9f4;
+  --paper: #ffffff;
   --red: #9d3f42;
 }}
 @page {{

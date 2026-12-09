@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="580" viewBox="0 0 860 580" font-family="Georgia, serif">
-  <rect width="860" height="580" fill="#fbf9f4"/>
+  <rect width="860" height="580" fill="none"/>
   <text x="24" y="32" font-size="21" font-weight="bold" fill="#1a1a1a">The parenthood happiness gap, 22 countries</text>
   <text x="24" y="54" font-size="13" fill="#666">Parents vs. non-parents, adjusted happiness difference (percentage points, approx.)</text>
   <rect x="180" y="72" width="12" height="4" fill="#3d6b8e"/>
