@@ -15,7 +15,7 @@ Do not tell this to your friends who are into astrology, I did and they would no
 
 Chinese people invented and forks first. Are they just choosing to use chopsticks to flex on the rest of us?
 
-The earliest known forks come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. To be fair, nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen and did all the cooking, just like me and my wife mirite guys hahaha (I am the fork-- her cooking is so bad the dog won't even eat it)
+The earliest known forks come from China's Qijia culture, around 2400–1900 BCE. They were kitchen gear for hauling meat out of a pot. To be fair, nobody was using them to eat peas. Chopsticks did the eating, and the fork stayed in the kitchen and did all the cooking, just like me and my wife (I am the fork-- I do all the cooking)
 
 The table fork has a different family tree. It shows up in the Byzantine Empire, spreads to Italy in the Middle Ages, and reaches England in the seventeenth century. It took over hundreds of years to spread from Italy to England because every step of the way, people though forks were kind gay. Hands, after all, were the manly tool. They could tear bread, heave a joint onto the plate, and grab whatever looked good. A fork suggested a man too dainty to touch his own meat.
 
