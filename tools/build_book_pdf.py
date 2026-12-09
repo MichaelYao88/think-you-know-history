@@ -518,11 +518,11 @@ def paginate(
     divider_h: float,
     page_h: float = PAGE_CONTENT_HEIGHT,
 ) -> set[str]:
-    """Start a new page when less than half the page would remain.
+    """Keep packing until roughly 70% of the page is used.
 
-    If the next fact still fits in the top half, keep it on the same page
-    with a divider. If less than half a page remains, omit the divider and
-    start the next fact at the top of a fresh page.
+    A new page starts only when less than 30% of the page would remain, or
+    when the next fact genuinely will not fit. This reduces trailing
+    whitespace compared with the old half-page rule.
     """
     breaks: set[str] = set()
     used = 0.0
@@ -530,7 +530,7 @@ def paginate(
         h = heights[code]
         if i > 0:
             remaining = page_h - used
-            must_break = remaining < page_h * 0.5
+            must_break = remaining < page_h * 0.3
             if used > 0 and h + divider_h > remaining:
                 must_break = True
             if must_break:
