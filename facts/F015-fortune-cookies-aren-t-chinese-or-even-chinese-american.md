@@ -1,7 +1,7 @@
 ---
 code: F015
 title: Fortune cookies aren't Chinese or even Chinese-American
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 20
 tier: A

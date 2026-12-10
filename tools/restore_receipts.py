@@ -64,7 +64,7 @@ for fn in FILES:
         receipt = old_receipts.get(code) or NEW_RECEIPTS.get(code, "")
         if not receipt:
             continue
-        b2 = b.rstrip() + f"\n\n*Receipt: {receipt}*"
+        b2 = b.rstrip() + f"\n\n*Receipt: {receipt}*\n\n"
         s = s[:m.start()] + b2 + s[m.end():]
         changed = True
         added += 1

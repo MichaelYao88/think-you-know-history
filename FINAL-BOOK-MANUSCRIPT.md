@@ -11,7 +11,6 @@ Planet literally meant "wanderer" in Greek, named because ancient astronomers no
 
 Do not tell this to your friends who are into astrology, I did and they would not stop talking about how great astrology is. This is your only warning.
 
-
 ## F191 — Forks were invented in China
 <!-- code: F191 -->
 
@@ -186,7 +185,7 @@ The big bets came years later: Coca-Cola in 1988, then Gillette, Wells Fargo and
 
 He never left the house he bought in Omaha in 1958 for $31,500, a Dutch Colonial built in 1921 on a corner lot. But he wasn't a monk: he still did own a private jet.
 
-## F034 — '"Pineapple" first meant "pine cone"'
+## F034 — '''"Pineapple" first meant "pine cone"'''
 <!-- code: F034 -->
 
 In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
@@ -220,7 +219,7 @@ Your home loan is named after a corpse, more or less. The term comes from Latin 
 
 The original mortgages ended when you died. Now even in death you can't escape a mortgage.
 
-## F031 — '''"Concrete" meant "real" before it meant the building material'''
+## F031 — '''''''"Concrete" meant "real" before it meant the building material'''''''
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
@@ -321,6 +320,8 @@ At the Battle of Leuctra in 371 BCE, the 300 members of the Sacred Band charged 
 <!-- code: F252 -->
 
 There is a theory that homosexuality is common in human genetics and epigenetics because having gay men in your tribe increased your tribe's fighting power without having internal fighting with competition over women. This comes from multiple highly effective gay warrior alliances across history: Ancient Greece, the Sambia of New Guinea, some samurai traditions.
+
+This is a speculative evolutionary hypothesis, not a settled finding.
 
 This is a speculative evolutionary hypothesis, not a settled finding.
 
@@ -556,7 +557,6 @@ Einstein's school records show top marks in mathematics and physics. He eventual
 
 I think people like to repeat this to say that even if you fail at first, you could still be a genius in another way. Einstein _did_ fail the Zurich Polytechnic entrance exam the first time he took it because of French and general subjects, so it is kind of true. If you don't speak French you could also be a genius.
 
-
 ## F043 — Your brain doesn't stop developing at 25
 <!-- code: F043 -->
 
@@ -605,8 +605,7 @@ Under Roman rule funding for the library dwindled even further. The Serapeum, it
 
 The library was already gone centuries before Arab conquerors every reached Alexandria.
 
-
-## F035 — '''"Candidate" meant someone in a white toga'''
+## F035 — '''''''"Candidate" meant someone in a white toga'''''''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
@@ -652,7 +651,7 @@ Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were work
 
 Buckaroo is just a white dude trying to say "cowboy" in Spanish.
 
-## F039 — '''"Literally" has been used figuratively for centuries'''
+## F039 — '''''''"Literally" has been used figuratively for centuries'''''''
 <!-- code: F039 -->
 
 There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
@@ -1074,8 +1073,6 @@ The bankruptcy belonged to the airline, not to the pass holders. Rothstein's dau
 
 A decade after the program ended, American tried one last sales stunt. Its 2004 Neiman Marcus holiday catalog offered the unlimited pass for $3 million. Nobody bought it.
 
-# Chapter 2 — You Do Not Fathom How Old Egypt Was
-
 ## F179 — Boondocks is a Filipino word
 <!-- code: F179 -->
 
@@ -1116,7 +1113,6 @@ There are many examples: North and South Korea are the same geography, resources
 Critics, including Ha-Joon Chang and the dependency school (which holds that rich countries keep poorer ones dependent), say the book fixes its gaze on internal rules and says too little about outside power. Chang's 2002 book *Kicking Away the Ladder* makes a sharper point: today's rich countries got rich behind high tariffs and subsidies, then told poorer countries to skip those tools.
 
 Outside power has a record of its own, especially if that power is the USA, as we will see.
-
 
 ## F092 — How many democracies has the US overthrown since WWII?
 <!-- code: F092 -->
@@ -1340,7 +1336,7 @@ The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fir
 
 So "developed" is the right word. Hell was assembled over several centuries, not handed down whole.
 
-## F142 — '''"Let he who is without sin" is a later addition'''
+## F142 — '''''''"Let he who is without sin" is a later addition'''''''
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.

@@ -1,7 +1,7 @@
 ---
 code: F018
 title: Mongolian beef is not Mongolian
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 23
 tier: A

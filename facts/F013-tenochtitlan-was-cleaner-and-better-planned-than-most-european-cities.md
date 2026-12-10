@@ -1,7 +1,7 @@
 ---
 code: F013
 title: Tenochtitlan was cleaner and better planned than most European cities
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 18
 tier: A

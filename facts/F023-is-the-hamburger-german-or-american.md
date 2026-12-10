@@ -1,7 +1,7 @@
 ---
 code: F023
 title: Is the Hamburger German or American?
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 28
 tier: A

@@ -315,16 +315,12 @@ There were forks with many different numbers of tines, but spaghetti became a ma
 
 *Receipt: histories of tableware; pasta and fork-design histories; Enciclopedia Treccani on Spadaccini.*
 
-### S25. Most East Asians have little body odor — and Japanese submarines may have used
+### S25. Japanese WWII submarines had an advantage because East Asians lack body odor
 <!-- code: F202 -->
 
-Between 80 and 95 percent of East Asians have little to none of the usual acidic armpit smell. The main reason is a variant of the ABCC11 gene, called 538G>A. It changes what the apocrine sweat glands release and also gives people drier earwax. Sweat still happens, and smell depends on bacteria, diet and washing. The gene just lowers the background level.
+Between 80 and 95 percent of East Asians have little to none of the usual acidic armpit smell. They have a variant of the ABCC11 gene, called 538G>A. It changes their sweat glands to have less background odor. In Korea, this gene is especially common reaching up to 98% of the population and it's nearly impossible to find deodorant there.
 
-A submarine is the sort of place where that matters. The air is recycled, the bunks are close, and diesel, cooking and sweat share the same narrow space. A crew with less body odor gets a small quality-of-life advantage.
-
-The wartime claim is that the Imperial Japanese Navy selected men with low body odor for submarine crews. That story fits the conditions neatly, but the primary record is thin. It is usually repeated without an order, manual or memoir to back it up. The genetics are solid. The selection story is an anecdote, not a demonstrated military advantage.
-
-The advantage, if it existed, was in the air, not in detection. A submarine cannot be smelled through the water.
+Japanese submarines did not have showers like western submarines. A crew could go longer without the body odor becoming suffocating. As a result, Japanese submarines could carry more fuel and weapons and go further distances than their western counterparts.
 
 *Receipt: Nakano et al., BMC Genetics (2009), on ABCC11 and axillary osmidrosis; NBC News (2024) on prevalence; submarine crew-selection anecdote, with primary documentation lacking.*
 
@@ -425,6 +421,8 @@ There is a theory that homosexuality is common in human genetics and epigenetics
 
 This is a speculative evolutionary hypothesis, not a settled finding.
 
+This is a speculative evolutionary hypothesis, not a settled finding.
+
 *Receipt: Evolutionary hypotheses about male homosexuality; Sambia ethnography; histories of Greek and samurai warrior bonds.*
 
 ### The Caesar in caesar salad is just some guy
@@ -439,3 +437,4 @@ Reminds me of when I visited Turkey, there was the Iskender kebab, which Turks t
 No it's just named after some guy named Iskender, but this Iskender did actually invent the vertically-rotating spit that all kebab is served from today, so he was actually pretty great.
 
 *Receipt: Caesar Cardini accounts; Tijuana restaurant history; Iskender Efendi histories.*
+

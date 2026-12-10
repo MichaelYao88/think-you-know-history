@@ -222,7 +222,7 @@ So "developed" is the right word. Hell was assembled over several centuries, not
 
 *Receipt: 1 Enoch; Daniel 12; 2 Maccabees; 2 Kings 23:10; Dante, Inferno.*
 
-### R31. '"Let he who is without sin" is a later addition'
+### R31. '''"Let he who is without sin" is a later addition'''
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.

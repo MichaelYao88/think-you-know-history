@@ -17,8 +17,8 @@ sources: Tony Mendez, The Master of Disguise; CIA declassified account; contempo
 
 Mendez was Mexican-American, and Ben Affleck, who directed the film, cast himself as the lead. The film says the surname "Mendez" only once and has the character claim he is from New York. The real Mendez was born in Nevada.
 
-The reasons mostly come down to Hollywood. Studios default to white leads, and a film built around a movie star has little room for anyone else. The operation was also a joint US-Canadian effort, and the film squeezes the timeline and gives Canada more credit than the record supports. Still, the movie won Best Picture at the 85th Academy Awards in 2013.
-
-The fake movie was not pulled from thin air. Mendez worked with makeup artist John Chambers, who had earned an honorary Oscar for his work on *Planet of the Apes*. The cover project was styled as a space adventure in the mold of *Star Wars*, then a hot property.
+The reasons mostly come down to Hollywood. Studios at the time believed people wouldn't watch a movie about a Mexican-American hero. It was the right choice, I guess, because the movie won Best Picture at the 85th Academy Awards in 2013.
 
 The hostages walked free on January 20, 1981, minutes after Ronald Reagan was sworn in as president. The Algiers Accords, an agreement brokered by Algeria, had been signed the day before.
+
+<img width="250" height="154" alt="image" src="https://github.com/user-attachments/assets/3a34e60b-959d-411f-86fc-1341743b1eb6" />

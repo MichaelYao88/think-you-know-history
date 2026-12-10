@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MS = ROOT / "manuscript"
-UPDATED = Path(r"C:\Users\Crims\AppData\Local\Temp\opencode\FINAL-BOOK-MANUSCRIPT-updated.md")
+UPDATED = ROOT / "FINAL-BOOK-MANUSCRIPT.md"
 SOURCES = [
     "01-ch1-2.md", "01b-words.md", "02-ch3-5.md", "03-ch6-7.md",
     "04-ch8-9.md", "04b-filler.md", "07-receipts.md",

@@ -1,13 +1,13 @@
 ---
 code: F014
 title: Every man who has walked on the Moon did it between 1969 and 1972. We never
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 19
 tier: A
-theme: money
+theme: ancient
 tags:
-- money
+- ancient
 sources: NASA Apollo mission records; The Planetary Society, "How much did the Apollo
   program cost?"; U.S. Navy All Hands, "Goodbye to a Legend" (2017).
 ---

@@ -1,6 +1,6 @@
 ---
 code: F039
-title: '''"Literally" has been used figuratively for centuries'''
+title: '''''''"Literally" has been used figuratively for centuries'''''''
 chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 45
@@ -13,6 +13,10 @@ sources: Oxford English Dictionary; Frances Brooke, The History of Emily Montagu
   English Usage (1926); citations in Austen, Brontë, Dickens, and Twain.
 ---
 
-Grumbling about people "ruining" *literally* is far newer than the habit itself. Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used it as hyperbole, and none of them seems to have lost a wink of sleep over it.
+There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
 
-The word has always liked turning the volume up. The literal sense is still there, but the figurative one has been around since at least 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." The objections arrived only in the early twentieth century. Ambrose Bierce (1909) found the practice intolerable, and H.W. Fowler (1926) was just as cross. So the figurative sense is no recent corruption. It is simply older than the complaints.
+Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used the word literally to exaggerate something that wasn't literally true.
+
+The first record of using literally to mean 'figuratively' is from 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." 
+
+But complaining about using literally wrong didn't just start on _Reddit_. Complaining about it is also over a hundred years old. Ambrose Bierce (1909) found the practice literally intolerable, and H.W. Fowler (1926) also hated it so much he could literally explode, literally.

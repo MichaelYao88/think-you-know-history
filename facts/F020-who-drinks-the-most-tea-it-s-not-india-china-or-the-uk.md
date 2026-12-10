@@ -1,13 +1,13 @@
 ---
 code: F020
 title: Who drinks the most tea? It's not India, China, or the UK.
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 25
 tier: A
-theme: money
+theme: ancient
 tags:
-- money
+- ancient
 sources: International Tea Committee; Turkish Ministry of Agriculture; BBC Türkçe;
   Anadolu Agency; Turkish Tea Board (tb.org.tr) history page; Wikipedia, "Tea in Turkey".
 ---

@@ -324,6 +324,13 @@ a {{ color: inherit; text-decoration: none; }}
   margin-left: auto;
   margin-right: auto;
 }}
+.fact-body img[src*="assets/images/"] {{
+  width: auto;
+  max-width: 100%;
+  max-height: 2.7in;
+  margin-left: auto;
+  margin-right: auto;
+}}
 .fact-body table {{
   width: 100%;
   border-collapse: collapse;
@@ -523,9 +530,9 @@ def paginate(
     divider_h: float,
     page_h: float = PAGE_CONTENT_HEIGHT,
 ) -> set[str]:
-    """Keep packing until roughly 70% of the page is used.
+    """Keep packing until roughly 80% of the page is used.
 
-    A new page starts only when less than 30% of the page would remain.
+    A new page starts only when less than 20% of the page would remain.
     Facts that do not fit are allowed to begin on the current page and
     continue onto the next, which cuts trailing whitespace.
     """
@@ -535,7 +542,7 @@ def paginate(
         h = heights[code]
         if i > 0:
             remaining = page_h - used
-            must_break = remaining < page_h * 0.3
+            must_break = remaining < page_h * 0.2
             if must_break:
                 breaks.add(code)
                 used = 0.0

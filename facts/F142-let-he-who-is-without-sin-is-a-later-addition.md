@@ -1,6 +1,6 @@
 ---
 code: F142
-title: '''"Let he who is without sin" is a later addition'''
+title: '''''''"Let he who is without sin" is a later addition'''''''
 chapter: Part IV — The Machinery of Denial
 book: receipts
 order: 146

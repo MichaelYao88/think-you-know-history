@@ -1,7 +1,7 @@
 ---
 code: F019
 title: There are more Chinese restaurants in America than McDonald's, KFC, Pizza Hut,
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 24
 tier: A

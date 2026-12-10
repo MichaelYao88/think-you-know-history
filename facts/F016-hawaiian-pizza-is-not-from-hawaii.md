@@ -1,7 +1,7 @@
 ---
 code: F016
 title: Hawaiian Pizza is not from Hawaii
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 21
 tier: A

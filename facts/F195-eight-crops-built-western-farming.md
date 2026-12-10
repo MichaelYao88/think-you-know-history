@@ -1,7 +1,7 @@
 ---
 code: F195
 title: Eight crops built Western farming
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 12
 tier: A

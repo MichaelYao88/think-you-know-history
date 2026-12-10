@@ -17,4 +17,4 @@ By the time Columbus was born, anyone with a decent education knew the Earth was
 
 Columbus did not understand math but was very confident. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and confidently believed that the earth was four times smaller than it actually was. The Portuguese experts who turned him down around 1484 never doubted that the world was round.
 
-But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. So the moral of the story is just be lucky.
+But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. The moral of the story is that if you're overly confident, you also need to be lucky.

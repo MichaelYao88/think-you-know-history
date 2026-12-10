@@ -1,13 +1,13 @@
 ---
 code: F201
 title: Cannabis may be the first plant ever domesticated
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 13
 tier: A
-theme: money
+theme: ancient
 tags:
-- money
+- ancient
 sources: Ren et al., Science Advances, 2021; Nature news coverage, July 2021; early
   East Asian pottery and hemp remains.
 ---

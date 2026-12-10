@@ -1,7 +1,7 @@
 ---
 code: F012
 title: Oxford was teaching before the Aztec Empire existed
-chapter: Chapter 1 — Rich People Are Weird
+chapter: Chapter 2 — You Do Not Fathom How Old Egypt Was
 book: stocking
 order: 17
 tier: A

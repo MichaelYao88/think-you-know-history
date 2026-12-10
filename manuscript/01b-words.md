@@ -44,12 +44,14 @@ So hit the gym bros: Ladies love guys with big little mice. (Whatever that means
 
 *Receipt: Oxford English Dictionary; Latin dictionaries; Etymonline (muscle, mussel); Merriam-Webster (muscle).*
 
-## Disaster means bad star
+## Disaster means bad star. Planet meant wanderer
 <!-- code: F028 -->
 
-Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). A disaster was an ill-starred event, blamed on the planets. 
+Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). Misfortune was blamed on bad alignments of stars and planets.
 
-Do not tell this to your friends who are into astrology, I did and they would not stop repeating this fact. This is your only warning.
+Planet literally meant "wanderer" in Greek, named because ancient astronomers noticed these special stars moving across the night sky while the others stayed fixed.
+
+Do not tell this to your friends who are into astrology, I did and they would not stop talking about how great astrology is. This is your only warning.
 
 *Receipt: Oxford English Dictionary.*
 
@@ -73,7 +75,7 @@ That is why the insult works: the animal is small, and the word already meant "s
 
 *Receipt: Oxford English Dictionary; Chaucer, The Canterbury Tales; Etymonline.*
 
-## '"Concrete" meant "real" before it meant the building material'
+## '''"Concrete" meant "real" before it meant the building material'''
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
@@ -102,7 +104,7 @@ The original mortgages ended when you died. Now even in death you can't escape a
 
 *Receipt: Oxford English Dictionary; Ranulf de Glanvill, Tractatus de legibus et consuetudinibus regni Angliae (c. 1189).*
 
-## "Pineapple" first meant "pine cone"
+## '"Pineapple" first meant "pine cone"'
 <!-- code: F034 -->
 
 In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
@@ -113,12 +115,12 @@ It probably lost out on the popularity contest because it wasn't as delicious as
 
 *Receipt: Oxford English Dictionary; Merriam-Webster, "A Word History of 'Pineapple'"; Biodiversity Heritage Library, "The Prickly Meanings of the Pineapple" (2021); Wiktionary.*
 
-## '"Candidate" meant someone in a white toga'
+## '''"Candidate" meant someone in a white toga'''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
 
-The word stuck to the man, not the laundry. English picked it up around 1600, by which point the color symbolism had mostly faded. The white toga did not make anyone honest, but it made politicians easy to spot in a crowd. That is still the main job of a candidate. Nobody has worn chalky laundry to a rally in two thousand years, yet we still call them candidates.
+The word stuck to the man (and probably his race), but not his laundry when adopted into English.
 
 *Receipt: Oxford English Dictionary; Oxford Classical Dictionary (candidatus); Merriam-Webster (first known use, 1600); Roman electoral practice.*
 
@@ -155,19 +157,27 @@ It worked in part. Boycott went broke and left Ireland later that year for Engla
 
 *Receipt: Oxford English Dictionary; Land League records; contemporaneous press; Dictionary of Irish Biography.*
 
-## '"Literally" has been used figuratively for centuries'
+## '''"Literally" has been used figuratively for centuries'''
 <!-- code: F039 -->
 
-Grumbling about people "ruining" *literally* is far newer than the habit itself. Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used it as hyperbole, and none of them seems to have lost a wink of sleep over it.
+There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
 
-The word has always liked turning the volume up. The literal sense is still there, but the figurative one has been around since at least 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." The objections arrived only in the early twentieth century. Ambrose Bierce (1909) found the practice intolerable, and H.W. Fowler (1926) was just as cross. So the figurative sense is no recent corruption. It is simply older than the complaints.
+Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used the word literally to exaggerate something that wasn't literally true.
+
+The first record of using literally to mean 'figuratively' is from 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." 
+
+But complaining about using literally wrong didn't just start on _Reddit_. Complaining about it is also over a hundred years old. Ambrose Bierce (1909) found the practice literally intolerable, and H.W. Fowler (1926) also hated it so much he could literally explode, literally.
 
 *Receipt: Oxford English Dictionary; Frances Brooke, The History of Emily Montague (1769); Ambrose Bierce, Write It Right (1909); H.W. Fowler, Dictionary of Modern English Usage (1926); citations in Austen, Brontë, Dickens, and Twain.*
 
 ## Buckaroo is from Spanish
 <!-- code: F177 -->
 
-Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were vaqueros, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*. The *buck* in the modern spelling is folk etymology—a mix-up with the male deer. So the word is not native to the American West. It is Spanish with an English accent and a borrowed deer.
+In Spanish, the word for cowboy is _vaquero_.
+
+Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were _vaqueros_, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*.
+
+Buckaroo is just a white dude trying to say "cowboy" in Spanish.
 
 *Receipt: Oxford English Dictionary; Spanish vaquero; Green's Dictionary of Slang (Dewees, 1827); Merriam-Webster (folk etymology).*
 
@@ -238,3 +248,4 @@ Juke joints were never fancy. By the late nineteenth and early twentieth centuri
 The name came later. It appears in print around 1939, when *Time* quoted Glenn Miller crediting the "juke-box" with his rising popularity. The machine had taken its name from the places it played in, and the word has outlasted nearly every one of those juke joints.
 
 *Receipt: Oxford English Dictionary (juke, jukebox entries); Gullah, Wolof, and Bambara etymologies; histories of juke joints; Britannica and Hagley accounts of the 1889 Palais Royal phonograph; Time magazine (1939).*
+
