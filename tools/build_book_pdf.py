@@ -274,7 +274,7 @@ a {{ color: inherit; text-decoration: none; }}
 }}
 .fact {{
   margin: 0;
-  break-inside: avoid;
+  break-inside: auto;
 }}
 .fact.long {{
   break-inside: auto;
@@ -289,12 +289,12 @@ a {{ color: inherit; text-decoration: none; }}
   break-after: avoid;
 }}
 .fact-title {{
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 600;
+  font-family: 'Abril Fatface', Georgia, serif;
+  font-weight: 400;
   font-size: 18pt;
   line-height: 1.1;
   margin: 0 0 8pt;
-  color: var(--ink);
+  color: var(--red);
   break-after: avoid;
 }}
 .fact-body {{
@@ -337,7 +337,7 @@ a {{ color: inherit; text-decoration: none; }}
   margin: 8pt 0 10pt;
   font-size: 9.2pt;
   line-height: 1.32;
-  break-inside: avoid;
+  break-inside: auto;
 }}
 .fact-body th, .fact-body td {{
   border-bottom: 0.5pt solid var(--line);
