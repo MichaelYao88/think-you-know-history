@@ -318,6 +318,7 @@ a {{ color: inherit; text-decoration: none; }}
   height: auto;
   margin: 9pt 0 4pt;
   break-inside: avoid;
+  break-after: avoid;
 }}
 .fact-body img[src*="assets/charts/"] {{
   width: 82%;
@@ -327,7 +328,7 @@ a {{ color: inherit; text-decoration: none; }}
 .fact-body img[src*="assets/images/"] {{
   width: auto;
   max-width: 100%;
-  max-height: 2.7in;
+  max-height: 1.7in;
   margin-left: auto;
   margin-right: auto;
 }}
@@ -594,7 +595,10 @@ def build_pdf(out_pdf: Path = OUT_PDF) -> None:
     profile = Path(tempfile.mkdtemp(prefix="book-pdf-"))
     try:
         heights, divider_h = measure_layout(print_html, url, profile)
-        long_facts = {c for c in order if heights[c] > PAGE_CONTENT_HEIGHT}
+        long_facts = {
+            c for c in order
+            if heights[c] > PAGE_CONTENT_HEIGHT or "assets/images/" in facts[c]["body"]
+        }
         print(f"long facts allowed to split: {len(long_facts)}")
         print_html.write_text(
             build_html(order, facts, font_css, long_facts=long_facts),
