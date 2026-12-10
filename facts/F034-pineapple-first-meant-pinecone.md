@@ -1,6 +1,6 @@
 ---
 code: F034
-title: '''"Pineapple" first meant "pine cone"'''
+title: Pineapple first meant pinecone
 chapter: Chapter 1b — Words Are Weird
 book: stocking
 order: 40

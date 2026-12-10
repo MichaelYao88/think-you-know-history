@@ -16,4 +16,4 @@ Latin *musculus* means "little mouse," because a muscle moving under the skin lo
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-So hit the gym bros: Ladies love guys with big little mice. (Whatever that means?)
+So hit the gym bros: Ladies love guys with big little mice.

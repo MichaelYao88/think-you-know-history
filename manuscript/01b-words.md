@@ -40,7 +40,7 @@ Latin *musculus* means "little mouse," because a muscle moving under the skin lo
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-So hit the gym bros: Ladies love guys with big little mice. (Whatever that means?)
+So hit the gym bros: Ladies love guys with big little mice.
 
 *Receipt: Oxford English Dictionary; Latin dictionaries; Etymonline (muscle, mussel); Merriam-Webster (muscle).*
 
@@ -75,7 +75,7 @@ That is why the insult works: the animal is small, and the word already meant "s
 
 *Receipt: Oxford English Dictionary; Chaucer, The Canterbury Tales; Etymonline.*
 
-## '''"Concrete" meant "real" before it meant the building material'''
+## Concrete meant "real" before it meant the building material
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
@@ -104,7 +104,7 @@ The original mortgages ended when you died. Now even in death you can't escape a
 
 *Receipt: Oxford English Dictionary; Ranulf de Glanvill, Tractatus de legibus et consuetudinibus regni Angliae (c. 1189).*
 
-## '"Pineapple" first meant "pine cone"'
+## Pineapple first meant pinecone
 <!-- code: F034 -->
 
 In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
@@ -115,7 +115,7 @@ It probably lost out on the popularity contest because it wasn't as delicious as
 
 *Receipt: Oxford English Dictionary; Merriam-Webster, "A Word History of 'Pineapple'"; Biodiversity Heritage Library, "The Prickly Meanings of the Pineapple" (2021); Wiktionary.*
 
-## '''"Candidate" meant someone in a white toga'''
+## '''''''"Candidate" meant someone in a white toga'''''''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
@@ -157,7 +157,7 @@ It worked in part. Boycott went broke and left Ireland later that year for Engla
 
 *Receipt: Oxford English Dictionary; Land League records; contemporaneous press; Dictionary of Irish Biography.*
 
-## '''"Literally" has been used figuratively for centuries'''
+## '''''''"Literally" has been used figuratively for centuries'''''''
 <!-- code: F039 -->
 
 There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!

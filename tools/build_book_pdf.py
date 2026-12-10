@@ -128,7 +128,6 @@ def fact_html(code: str, fact: dict, number: int, total: int, new_page: bool = F
     cls = "fact new-page" if new_page else "fact"
     return f"""
 <section class="{cls}" id="{code}">
-  <div class="fact-number">{display_code}</div>
   <h1 class="fact-title">{title}</h1>
   <div class="fact-body">{body_html}</div>
 </section>
@@ -149,7 +148,7 @@ def build_html(
         title = html.escape(str(fact["meta"].get("title", code)))
         display_code = code[1:] if code.startswith("F") else code
         toc.append(
-            f'<li><a href="#{code}"><span class="toc-code">{display_code}</span> {title}</a></li>'
+            f'<li><a href="#{code}">{title}</a></li>'
         )
         sections.append(
             fact_html(code, fact, i, len(order), new_page=code in page_break_before)

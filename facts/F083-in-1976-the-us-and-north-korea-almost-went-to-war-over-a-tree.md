@@ -13,9 +13,9 @@ sources: US Army records; contemporaneous reporting; Operation Paul Bunyan; ADST
   histories; US Army memorial article (2017).
 ---
 
-In August 1976, a work party of American and South Korean soldiers went to trim a poplar tree in the Joint Security Area at Panmunjom, inside the Korean Demilitarized Zone. The tree blocked the view between a UN checkpoint and a North Korean one. Most trees in that situation get a trim and a grumble. This one set off a crisis.
+In August 1976, a work party of American and South Korean soldiers went to trim a poplar tree in the Joint Security Area at Panmunjom, inside the Korean Demilitarized Zone. The tree blocked the view between a UN checkpoint and a North Korean one.
 
-On August 18, North Korean soldiers attacked the party with axes and clubs. Two US Army officers, Captain Arthur Bonifas and Lieutenant Mark Barrett, were killed, and four Americans and four South Koreans were hurt. Pyongyang called the tree work a US provocation, which is a creative reading of a tree that everyone could see was in the way.
+On August 18, North Korean soldiers attacked the party with axes and clubs. Two US Army officers, Captain Arthur Bonifas and Lieutenant Mark Barrett, were killed, and four Americans and four South Koreans were hurt. Pyongyang called the tree work a US provocation.
 
 Washington's answer was Operation Paul Bunyan, named for the giant lumberjack of American folklore. The tree came down three days later, on August 21, under a show of force that would make any lumberjack nervous. B-52 and F-111 bombers circled overhead, the aircraft carrier USS Midway was deployed nearby, and heavily armed troops guarded the crew. North Korean troops set up machine gun positions and watched in silence as the poplar fell in about 40 minutes. The message was that the US would not be deterred.
 

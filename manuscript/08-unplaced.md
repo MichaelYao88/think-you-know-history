@@ -423,6 +423,8 @@ This is a speculative evolutionary hypothesis, not a settled finding.
 
 This is a speculative evolutionary hypothesis, not a settled finding.
 
+This is a speculative evolutionary hypothesis, not a settled finding.
+
 *Receipt: Evolutionary hypotheses about male homosexuality; Sambia ethnography; histories of Greek and samurai warrior bonds.*
 
 ### The Caesar in caesar salad is just some guy

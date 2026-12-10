@@ -325,6 +325,8 @@ This is a speculative evolutionary hypothesis, not a settled finding.
 
 This is a speculative evolutionary hypothesis, not a settled finding.
 
+This is a speculative evolutionary hypothesis, not a settled finding.
+
 ## F052 — Gladiators rarely fought to the death
 <!-- code: F052 -->
 
@@ -605,7 +607,7 @@ Under Roman rule funding for the library dwindled even further. The Serapeum, it
 
 The library was already gone centuries before Arab conquerors every reached Alexandria.
 
-## F035 — '''''''"Candidate" meant someone in a white toga'''''''
+## F035 — '''''''''''''''"Candidate" meant someone in a white toga'''''''''''''''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
@@ -651,7 +653,7 @@ Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were work
 
 Buckaroo is just a white dude trying to say "cowboy" in Spanish.
 
-## F039 — '''''''"Literally" has been used figuratively for centuries'''''''
+## F039 — '''''''''''''''"Literally" has been used figuratively for centuries'''''''''''''''
 <!-- code: F039 -->
 
 There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
@@ -1318,7 +1320,7 @@ The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fir
 
 So "developed" is the right word. Hell was assembled over several centuries, not handed down whole.
 
-## F142 — '''''''"Let he who is without sin" is a later addition'''''''
+## F142 — '''''''''''''''"Let he who is without sin" is a later addition'''''''''''''''
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.

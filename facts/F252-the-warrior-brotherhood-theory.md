@@ -17,3 +17,5 @@ There is a theory that homosexuality is common in human genetics and epigenetics
 This is a speculative evolutionary hypothesis, not a settled finding.
 
 This is a speculative evolutionary hypothesis, not a settled finding.
+
+This is a speculative evolutionary hypothesis, not a settled finding.
