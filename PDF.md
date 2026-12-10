@@ -18,5 +18,4 @@ Choose a different output path:
 python tools/make_pdf.py --out books/my-edition.pdf
 ```
 
-The tool builds the print HTML, measures the articles at the print width, applies the
-half-page pagination rule, and prints the PDF with the local fonts.
+The tool builds the print HTML, measures the articles at the print width, keeps short facts on one page, lets long facts split naturally, and prints the PDF with the local fonts.
