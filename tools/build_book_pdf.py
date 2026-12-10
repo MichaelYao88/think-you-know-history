@@ -117,7 +117,7 @@ def ensure_fonts() -> str:
     return text
 
 
-def fact_html(code: str, fact: dict, number: int, total: int, new_page: bool = False) -> str:
+def fact_html(code: str, fact: dict, number: int, total: int, long_fact: bool = False) -> str:
     meta = fact["meta"]
     title = html.escape(str(meta.get("title", code)))
     body_md = fact["body"]
@@ -125,7 +125,7 @@ def fact_html(code: str, fact: dict, number: int, total: int, new_page: bool = F
         body_md, extensions=["extra", "tables", "sane_lists"]
     )
     display_code = code[1:] if code.startswith("F") else code
-    cls = "fact new-page" if new_page else "fact"
+    cls = "fact long" if long_fact else "fact"
     return f"""
 <section class="{cls}" id="{code}">
   <h1 class="fact-title">{title}</h1>
@@ -138,9 +138,9 @@ def build_html(
     order: list[str],
     facts: dict[str, dict],
     font_css: str,
-    page_break_before: set[str] | None = None,
+    long_facts: set[str] | None = None,
 ) -> str:
-    page_break_before = page_break_before or set()
+    long_facts = long_facts or set()
     toc = []
     sections = []
     for i, code in enumerate(order, 1):
@@ -151,9 +151,9 @@ def build_html(
             f'<li><a href="#{code}">{title}</a></li>'
         )
         sections.append(
-            fact_html(code, fact, i, len(order), new_page=code in page_break_before)
+            fact_html(code, fact, i, len(order), long_fact=code in long_facts)
         )
-        if i != len(order) and order[i] not in page_break_before:
+        if i != len(order):
             sections.append('<div class="divider"><span>❧</span></div>')
 
     toc_html = "\n".join(toc)
@@ -274,9 +274,10 @@ a {{ color: inherit; text-decoration: none; }}
 }}
 .fact {{
   margin: 0;
+  break-inside: avoid;
 }}
-.fact.new-page {{
-  break-before: page;
+.fact.long {{
+  break-inside: auto;
 }}
 .fact-number {{
   font-family: 'Abril Fatface', Georgia, serif;
@@ -496,7 +497,7 @@ def measure_layout(print_html: Path, url: str, profile: Path) -> tuple[dict[str,
         "--disable-gpu",
         "--no-sandbox",
         "--hide-scrollbars",
-        "--window-size=500,1200",
+        "--window-size=460,1200",
         "--force-device-scale-factor=1",
         "--virtual-time-budget=20000",
         f"--user-data-dir={profile}",
@@ -542,18 +543,22 @@ def paginate(
         if i > 0:
             remaining = page_h - used
             must_break = remaining < page_h * 0.2
+            # If the fact cannot finish on this page, move it rather than
+            # leaving a nearly empty continuation page behind.
+            if used > 0 and h + divider_h > remaining and h <= page_h:
+                must_break = True
             if must_break:
                 breaks.add(code)
                 used = 0.0
             elif used > 0:
                 used += divider_h
 
-        if h > page_h:
-            used = h % page_h
-            if used == 0:
-                used = page_h
-        else:
-            used += h
+        # Account for the page position where this fact actually starts.
+        # The old code used h % page_h for long facts, which discarded the
+        # fact's starting offset and produced nearly empty continuation pages.
+        used = (used + h) % page_h
+        if used == 0:
+            used = page_h
 
     return breaks
 
@@ -589,10 +594,10 @@ def build_pdf(out_pdf: Path = OUT_PDF) -> None:
     profile = Path(tempfile.mkdtemp(prefix="book-pdf-"))
     try:
         heights, divider_h = measure_layout(print_html, url, profile)
-        breaks = paginate(order, heights, divider_h)
-        print(f"page breaks before {len(breaks)} facts")
+        long_facts = {c for c in order if heights[c] > PAGE_CONTENT_HEIGHT}
+        print(f"long facts allowed to split: {len(long_facts)}")
         print_html.write_text(
-            build_html(order, facts, font_css, page_break_before=breaks),
+            build_html(order, facts, font_css, long_facts=long_facts),
             encoding="utf-8",
         )
 
