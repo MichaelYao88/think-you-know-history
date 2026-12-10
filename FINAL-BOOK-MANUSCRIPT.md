@@ -185,7 +185,7 @@ The big bets came years later: Coca-Cola in 1988, then Gillette, Wells Fargo and
 
 He never left the house he bought in Omaha in 1958 for $31,500, a Dutch Colonial built in 1921 on a corner lot. But he wasn't a monk: he still did own a private jet.
 
-## F034 — '''"Pineapple" first meant "pine cone"'''
+## F034 — Pineapple first meant pinecone
 <!-- code: F034 -->
 
 In middle English "apple" could mean nearly any fruit or nut. Medieval English speakers tacked it onto whatever unfamiliar thing grew on a tree and looked roughly round.
@@ -219,7 +219,7 @@ Your home loan is named after a corpse, more or less. The term comes from Latin 
 
 The original mortgages ended when you died. Now even in death you can't escape a mortgage.
 
-## F031 — '''''''"Concrete" meant "real" before it meant the building material'''''''
+## F031 — Concrete meant "real" before it meant the building material
 <!-- code: F031 -->
 
 Long before anyone poured a sidewalk with it, "concrete" was a word for logic professors. It reached English in the late 1300s to mean "actual, solid, particular," in contrast to "abstract." The Latin *concretus* means "grown together," which is a fair description of how the word would later get used.
@@ -367,7 +367,7 @@ Latin *musculus* means "little mouse," because a muscle moving under the skin lo
 
 The Greeks got there first: *mys* meant both "mouse" and "muscle." Even "mussel," the shellfish, shares the Latin root.
 
-So hit the gym bros: Ladies love guys with big little mice. (Whatever that means?)
+So hit the gym bros: Ladies love guys with big little mice.
 
 ## F416 — The Caesar in caesar salad is just some guy
 <!-- code: F416 -->
@@ -724,38 +724,33 @@ Nobody's genes changed. After China's market reforms began in 1978, per-person o
 ## F186 — China was poorer than most of Africa 50 years ago
 <!-- code: F186 -->
 
-In 1980, the average Chinese person produced goods and services worth about $195 a year, by World Bank figures. That was lower than almost every country in Africa. Only Guinea-Bissau and Uganda were poorer. By 2023 the figure had climbed to roughly $12,600, about sixty times higher in current dollars. That is one of the fastest sustained growth runs on record.
+In 1980, the average Chinese person produced goods and services worth about $195 a year, by World Bank figures. That was lower than almost every country in Africa. Only Guinea-Bissau and Uganda were poorer. People saw China as a place of only poverty and famine.
 
-Deng Xiaoping's market reforms, launched in 1978, set the whole thing in motion. The World Bank estimates that close to 800 million people were pulled out of extreme poverty over the following decades. China became the world's largest manufacturer and largest exporter, and it is now the second-largest economy. In 1980 its entire economy was smaller than Italy's, a country better known for espresso and Renaissance painting. Coastal cities boomed while inland provinces lagged, and inequality rose right alongside the average. The growth was lopsided, but the scale is hard to exaggerate.
+By 2023 the figure had climbed to roughly $12,600, about sixty times higher in current dollars. That is one of the fastest sustained growth runs on record.
 
-## F081 — Is America dangerous for children?
-<!-- code: F081 -->
-
-Among rich countries, yes, and by a wide margin.
-
-In the latest WHO data, the US child homicide rate is about 4.8 per 100,000 children under 20. The rate in France, Germany and the UK runs roughly 0.2 to 0.5, so America's figure is about ten to twenty-five times higher. It is about ten times Russia's, too. Look at the Americas instead and the picture changes. Brazil's rate is about 9. In 2015, UNICEF put El Salvador at 27 and Venezuela at 20 per 100,000 children. Next to its neighbours, the United States looks almost ordinary.
-
-![Child homicide rate by country](assets/charts/child-homicide.svg)
-
-The national average also hides a wide gap. UNICEF's 2017 report, using 2015 data for boys aged 10 to 19, found that the homicide rate for Black adolescent boys in the US was almost nineteen times the rate for white adolescent boys. UNICEF calculated that if that rate applied across the whole country, the United States would rank among the ten most deadly countries in the world. Guns are the main difference between the US and its rich-country peers.
+Deng Xiaoping's market reforms, launched in 1978, set the whole thing in motion. The World Bank estimates that close to 800 million people were pulled out of extreme poverty over the following decades. China became the world's largest manufacturer and largest exporter, and it is now the second-largest economy. Coastal cities boomed while inland provinces lagged, and inequality rose right alongside the average.
 
 ## F082 — War Plan Red was the US plan to invade Canada
 <!-- code: F082 -->
 
-Between the world wars, the US War Department kept a shelf of color-coded war plans, one for nearly every country that might conceivably give it trouble. War Plan Red was the one for Britain. Its most elaborate chapter, the one with all the maps, was an invasion of Canada.
+Between the world wars, the US War Department kept a shelf of color-coded war plans, one for nearly every country that might conceivably give it trouble. War Plan Red was the one for Britain. Its most elaborate chapter was full of maps and a planned invasion of Canada.
 
-Britain was Red and Canada was Crimson. The plan's to-do list was short and ambitious: seize Halifax, choke off the British Empire's Atlantic route, and occupy the key Canadian ports and rail lines. Planners finished the plan in 1930 and kept revising it through the mid-1930s, which suggests they were in no hurry to retire it.
+Britain was Red and Canada was Crimson. The plan's to-do list was short and ambitious: seize Halifax, choke off the British Empire's Atlantic route, and occupy the key Canadian ports and rail lines. Planners finished the plan in 1930 and kept revising it through the mid-1930s. 
 
-It was a contingency, not a policy. The two countries bumped into each other constantly in the 1920s, over naval building, trade, and the long memory of the Revolution. The military was paid to imagine the worst. Canada was not idle either. In 1921, Lieutenant Colonel James "Buster" Sutherland Brown drew up Defence Scheme No. 1, a plan for a pre-emptive Canadian strike into the northern United States. Two neighbors, each with a sharpened pencil and a map of the other.
+Did they see the UK and Canada as a real threat?
 
-The plans stayed secret until 1974, when they were declassified and got a brief flurry of newspaper attention. Nobody invaded anyone. By the late 1930s, Japan had become the bigger worry, and Washington and London had more reason to cooperate than to fight. Allies plan for each other too, and a contingency, as the word says, is not an intention.
+The two countries bumped into each other constantly in the 1920s, over naval building, trade, and the long memory of the Revolution and the military was paid to imagine the worst, so it's not inconceivable that there was a contingency plan.
+
+The Candians did the same. In 1921, Lieutenant Colonel James "Buster" Sutherland Brown drew up Defence Scheme No. 1, a plan for a pre-emptive Canadian strike into the northern United States.
+
+The plans stayed secret until 1974, when they were declassified and got a brief flurry of newspaper attention. Nobody invaded anyone. By the late 1930s, Japan had become the bigger worry, and Washington and London had more reason to cooperate than to fight.
 
 ## F083 — In 1976 the US and North Korea almost went to war over a tree
 <!-- code: F083 -->
 
-In August 1976, a work party of American and South Korean soldiers went to trim a poplar tree in the Joint Security Area at Panmunjom, inside the Korean Demilitarized Zone. The tree blocked the view between a UN checkpoint and a North Korean one. Most trees in that situation get a trim and a grumble. This one set off a crisis.
+In August 1976, a work party of American and South Korean soldiers went to trim a poplar tree in the Joint Security Area at Panmunjom, inside the Korean Demilitarized Zone. The tree blocked the view between a UN checkpoint and a North Korean one.
 
-On August 18, North Korean soldiers attacked the party with axes and clubs. Two US Army officers, Captain Arthur Bonifas and Lieutenant Mark Barrett, were killed, and four Americans and four South Koreans were hurt. Pyongyang called the tree work a US provocation, which is a creative reading of a tree that everyone could see was in the way.
+On August 18, North Korean soldiers attacked the party with axes and clubs. Two US Army officers, Captain Arthur Bonifas and Lieutenant Mark Barrett, were killed, and four Americans and four South Koreans were hurt. Pyongyang called the tree work a US provocation.
 
 Washington's answer was Operation Paul Bunyan, named for the giant lumberjack of American folklore. The tree came down three days later, on August 21, under a show of force that would make any lumberjack nervous. B-52 and F-111 bombers circled overhead, the aircraft carrier USS Midway was deployed nearby, and heavily armed troops guarded the crew. North Korean troops set up machine gun positions and watched in silence as the poplar fell in about 40 minutes. The message was that the US would not be deterred.
 
@@ -793,17 +788,6 @@ Lincoln knew the problem firsthand. In 1831 he was a hired hand on a flatboat lo
 The patent model, a small wooden boat with adjustable floats, now sits in the Smithsonian. Lincoln built it with help from Walter Davis, a Springfield mechanic. Historians doubt the full-size idea would have worked well. Paul Johnston, a maritime curator at the Smithsonian, concluded that the design needed far too much force to operate as intended, so it never went into real use.
 
 Lincoln is the only US president to hold a patent, which makes him a useful answer to anyone who asks what he did before the presidency.
-
-## F088 — One American had "more impact on the atmosphere than any other single organism
-<!-- code: F088 -->
-
-In 1921, an American engineer named Thomas Midgley Jr. discovered that adding tetraethyllead to gasoline stopped engines from knocking, which made carmakers very happy. In 1930 he helped develop chlorofluorocarbons (CFCs), the refrigerants and propellants that kept fridges cold and spray cans spraying for decades.
-
-Midgley was not much of a worrier about his own exposure. He spent part of 1923 in Florida recovering from lead poisoning, which he got on the job. Ethyl gasoline had already gone on sale in Dayton, Ohio, on February 1, 1923. In October 1924, with several workers at a Standard Oil plant in New Jersey dying of lead poisoning, Midgley faced a room of reporters. He poured tetraethyllead over his hands, dried them on a handkerchief and said he would not mind doing it every day. It was a bold move for a man who had recently been on a rest cure from the stuff.
-
-Leaded gasoline poisoned people for decades before the world finally phased it out. Algeria, the last country still selling it, stopped in July 2021. CFCs, meanwhile, were chewing through the ozone layer until the 1987 Montreal Protocol, the ozone treaty, largely banned them.
-
-The historian J. R. McNeill put the verdict in a single line: Midgley had "more impact on the atmosphere than any other single organism in Earth history."
 
 ## F089 — Black travelers needed a Green Book to survive Route 66
 <!-- code: F089 -->
@@ -846,17 +830,15 @@ So the US is the clear leader in *documented* serial killers. Whether it leads i
 ## F091 — People used to sing all the time — then recordings and radio changed the habit
 <!-- code: F091 -->
 
-Before the phonograph, if you wanted music, you made it yourself. Families sang after supper the way people now flop in front of the telly, except nobody was recording it, nobody was watching, and nobody was waiting for the good bit.
+Before the phonograph people were constantly singing. Spotify came from you. Families sang after supper as an evening activity. People sang at work, in church, at home, at school and out in the street. Work songs set the rhythm for hauling, harvesting and rowing, because a crew that couldn't keep time got nothing done. 
 
-People sang at work, in church, at home, at school and out in the street. Work songs set the rhythm for hauling, harvesting and rowing, because a crew that couldn't keep time got nothing done. Hymns were something congregations did, not something they sat back and listened to. Parlour songs gathered people around the piano, and lullabies came out of a parent's mouth, not a speaker.
+Hymns were something congregations did, not something they sat back and listened to. Parlour songs gathered people around the piano, and lullabies came out of a parent's mouth, not a speaker.
 
-The piano was the household appliance of its day, the thing in the parlour that behaved like a sofa with ambitions. Sheet music was big business. Tin Pan Alley, the cluster of New York publishers on West 28th Street, churned out songs for people to play and sing at home. The name is usually traced to the racket of cheap upright pianos being hammered all at once in those offices, which sounded, to a newspaper man at least, like a fistful of tin pans in an alley. Shops that sold the sheet music hired song pluggers, pianists who played new tunes all day until customers bought them. George Gershwin was one of them. A family evening might be a few people around an instrument, working out the harmonies.
+The piano was like the TV or family PC. Sheet music was big business. Tin Pan Alley, the cluster of New York publishers on West 28th Street, churned out songs for people to play and sing at home. The name is usually traced to the racket of cheap upright pianos being hammered all at once in those offices, which sounded, to a newspaper man at least, like a fistful of tin pans in an alley. Shops that sold the sheet music hired song pluggers, pianists who played new tunes all day until customers bought them. George Gershwin was one of them.
 
 Then the phonograph (1877) and radio (1920s) made professional music cheap and constant. Television (1950s) added yet another glowing rectangle to the room. Music went from something you did to something you consumed. Amateur music-making lost its central place in the culture. Professionals took the stage, where the crowd could listen but not join in.
 
-What disappeared was not music. It was participation: the ordinary habit of singing together, in harmony, without needing a recording. What survived is church, ballgames, national anthems, choirs, and campfire songs. Karaoke is the parlour sing-along with a lyrics screen and a lot more nerve.
-
-Saying radio and TV killed singing overstates it. They pushed it out of the living room. Nobody lost the ability to carry a tune. The evening when everyone did it just got rare.
+Church, ballgames, national anthems, choirs, and campfire songs are all that remains of what once was constant.
 
 ## F093 — FEMA uses the Waffle House Index to judge hurricane damage
 <!-- code: F093 -->
