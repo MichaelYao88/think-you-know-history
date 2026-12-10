@@ -2,12 +2,15 @@
 
 > Working manuscript for the final book. Edit freely. Keep the `F###` code at the start of each heading so the changes can be mapped back.
 
-## F028 — Disaster means bad star
+## F028 — Disaster means bad star. Planet meant wanderer
 <!-- code: F028 -->
 
-Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). A disaster was an ill-starred event, blamed on the planets. 
+Disaster comes from the Italian *disastro*: *dis-* (bad) glued onto *astro* (star). Misfortune was blamed on bad alignments of stars and planets.
 
-Do not tell this to your friends who are into astrology, I did and they would not stop repeating this fact. This is your only warning.
+Planet literally meant "wanderer" in Greek, named because ancient astronomers noticed these special stars moving across the night sky while the others stayed fixed.
+
+Do not tell this to your friends who are into astrology, I did and they would not stop talking about how great astrology is. This is your only warning.
+
 
 ## F191 — Forks were invented in China
 <!-- code: F191 -->
@@ -65,6 +68,17 @@ Europeans continued speedmaxxing the game. Pawns got a two-square opening move b
 Castling began because the meta was to spend your opening moves moving the king to a corner, so players agreed to just skip it.
 
 White did not always move first; that became convention suspiciously along the same time as scientific racism became mainstream, though it's probably unrelated.
+
+## F170 — We used some crazy shit before toilet paper
+<!-- code: F170 -->
+
+Picture a bathroom with no doors, a row of shoulder-to-shoulder seats, and a single sponge on a stick passed along for the next person. That was the Roman public toilet, and the Romans didn't seem to mind. A water channel ran along the floor below, and once you were finished, you dunked the sponge in it. That was the whole cleaning routine. 
+
+The Romans called the tool a *tersorium*, roughly "a wiping thing," shared by everyone who came through the door.
+
+Later Europeans would use moss or hay, or reusable cloths or sponges to wipe. Americans even used corn cobs and newspapers until toilet paper became mass-produced and commercially available in the 1857.
+
+The Chinese were using toilet paper at least by the 600s, and mass-producing toilet paper by the 1300s.
 
 ## F080 — Australia has the highest gambling losses per person
 <!-- code: F080 -->
@@ -418,19 +432,6 @@ Each Turk gets through about 3.16 kilograms a year, roughly four glasses a day. 
 
 Coffee was the Ottoman drink first. Istanbul's coffeehouses were famous from the sixteenth century, and the beans came through Yemen. When the empire collapsed, that supply chain broke. The new Republic had no appetite for spending scarce foreign currency on imports it could grow at home. Its answer was a tea industry in Rize, on the rainy Black Sea coast. Plenty went wrong first. An Ottoman trial in Bursa, using seedlings from Japan in the late 1880s, failed because the local conditions were wrong. Law 407, passed in 1924, backed tea growing in Rize and Borçka, and the first tea factory in Rize opened in 1947. Import restrictions and a long campaign to make people drink the local leaf did the rest. By the 1950s, tea had overtaken coffee.
 
-## F205 — '''Meat lovers: the country that eats the most of each kind'''
-<!-- code: F205 -->
-
-| Kind | Champion | kg per person per year | Runners-up |
-|---|---|---:|---|
-| Sheep and goat | Mongolia | 58.1 | Bahrain 23.5; Tonga 19.8 |
-| Beef | Argentina | 47.6 | Zimbabwe 46.7; United States 38.2 |
-| Horse | Kazakhstan | 7.6 (2025) | Central Asia dominates |
-| Freshwater fish | Cambodia | 29.1 | Laos 26.6; Myanmar 25.8 |
-| Seafood (all aquatic animals) | Iceland | 86.4 | Kiribati 72.8; Hong Kong 69.4 |
-| Chicken | Tonga | 102.1 | Saint Vincent 87.3; Guyana 82.0 |
-| Pork | Spain | 72.0 | Germany 48.0; China 39.0 |
-
 ## F021 — The Guillotine was invented to be humane
 <!-- code: F021 -->
 
@@ -479,7 +480,7 @@ By the time Columbus was born, anyone with a decent education knew the Earth was
 
 Columbus did not understand math but was very confident. He borrowed a medieval astronomer's figure for the length of a degree, misread the unit of measure, and confidently believed that the earth was four times smaller than it actually was. The Portuguese experts who turned him down around 1484 never doubted that the world was round.
 
-But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. So the moral of the story is just be lucky.
+But Columbus believed the world was small and found land and the rest of the story we know. If the Americas didn't exist he would've died a horrible death. The moral of the story is that if you're overly confident, you also need to be lucky.
 
 ## F187 — Recorded history is tiny
 <!-- code: F187 -->
@@ -518,70 +519,15 @@ Why cannabis? It was the Swiss Army knife of plants. Its fiber made rope and clo
 ## F193 — Indigenous Americans got wool from a dog, not a sheep
 <!-- code: F193 -->
 
-Sheep are Eurasian, so pre-Columbian Americans had no sheep to shear. The Coast Salish of the Pacific Northwest improvised. They bred a small, white, woolly dog, the Coast Salish wool dog, and spun its hair with plant fibers into blankets, often blended with mountain goat wool. To keep the breed pure, the dogs were isolated from ordinary hunting and village dogs, on islands, in pens or indoors.
+Before Columbus, the Americas had no sheep. The indigenous people around Seattle bred a small, white, woolly dog, the Coast Salish wool dog, and spun its hair with plant fibers into blankets, often blended with mountain goat wool. To keep the breed pure, the dogs were isolated from ordinary hunting and village dogs, on islands, in pens or indoors.
 
 ![Coast Salish woolly dog](assets/images/salish-wool-dog.jpg)
 
 *A Coast Salish woolly dog, detail from Paul Kane's 1856 painting "A Woman Weaving a Blanket." Public domain.*
 
-Colonial settlement ended the breed. Epidemics, forced removals and bans on traditional practices broke the chain of people who knew how to raise and weave with the dogs, and by the early twentieth century they were gone. Trade blankets are often blamed, but researchers now argue that explanation is too simple. Almost all that remains is oral history and one known pelt. The pelt came from Mutton, a dog cared for by the naturalist George Gibbs during a boundary survey in the late 1850s. Mutton died in 1859. His pelt is at the Smithsonian.
+The Europeans ended the breed. Between epidemics, forced removals, and bans on traditional practices, the chain of people who knew how to raise and weave with the dogs disappeared. All that remains is oral history and one known pelt. The pelt came from Mutton, a dog cared for by the naturalist George Gibbs during a boundary survey in the late 1850s. Mutton died in 1859. His pelt is at the Smithsonian.
 
-# Chapter 5 — The Movies Lied
-
-## F041 — You don't use only ten percent of your brain
-<!-- code: F041 -->
-
-You use virtually all of it, and most of it stays busy even while you sleep. Brain scans light up far more than a tenth of the organ for something as humble as clenching a fist. The brain weighs about 2 percent of your body but burns roughly 20 percent of your energy, and evolution is stingy about waste. Nobody has found a spare 90 percent sitting idle in a corner, waiting for a motivational speaker to wake it up.
-
-The myth has no peer-reviewed source, because nobody ever measured it. It grew from a real remark by William James, the Harvard psychologist, who wrote in *The Energies of Men* (1907) that we use only a small part of our possible mental and physical resources. He was talking about potential, not gray matter, and he never gave a percentage. The number appeared in 1936. In the preface to Dale Carnegie's bestseller *How to Win Friends and Influence People*, Lowell Thomas claimed that James had said the average person develops only 10 percent of his latent mental ability. Einstein gets blamed too, but the Einstein Archives has never been able to locate the quote. By 2013, about two-thirds of Americans in a Michael J. Fox Foundation survey still believed it.
-
-## F042 — Einstein never failed math
-<!-- code: F042 -->
-
-Einstein was good at math. Very good, as it turns out. The "he flunked school" story is a fabrication, and it survives because a genius who couldn't pass a test makes a better yarn than the truth.
-
-His school records show top marks in mathematics and physics. He eventually got into the Zurich Polytechnic, and after graduating he spent years at the Swiss patent office in Bern, evaluating other people's inventions by day.
-
-The myth has a few real seeds. At 16, Einstein sat the Zurich Polytechnic entrance exam and failed it, mostly because of languages and general subjects. The math and physics sections went well. He spent a year at a cantonal school in Aarau to catch up. The Aarau school also briefly reversed its grading scale, which muddied the record for later readers.
-
-In 1905, while still at the patent office, he published four papers that changed physics: the photoelectric effect, Brownian motion, special relativity, and mass-energy equivalence. He was 26, and he wrote them in his spare time.
-
-## F043 — Your brain doesn't stop developing at 25
-<!-- code: F043 -->
-
-Somewhere around your 25th birthday, the brain is supposed to clock out and head home for good. It's a tidy story, and it grew out of real research. The number traces back to MRI studies led by Jay Giedd at the US National Institute of Mental Health. Those studies followed young people only until about age 20. Once the data stopped, 25 became the best guess for an endpoint, then a repeated guess, then a fact that nobody checked. What the studies did show is that the insulation of certain nerve fibres (myelination) keeps going into the mid-twenties. They never found a switch that flips off.
-
-The part of the brain at the centre of the myth is the prefrontal cortex, which handles planning and impulse control. It matures later than most regions, and myelin makes its connections faster and more efficient. But the brain keeps changing through learning, injury, practice and plain old age. A 2025 study that tracked brain development across the lifespan found that the closest thing to a grown-up milestone came around age 32, and even that marked a shift in focus rather than a finish line. Your brain, it turns out, is not done at 25, or at 32 either.
-
-## F047 — Salem's witches were hanged, not burned
-<!-- code: F047 -->
-
-Salem did its witch killing with rope. Between June and September 1692, nineteen people were hanged. The lone exception was Giles Corey, a 71-year-old who refused to enter a plea. The court had him pressed to death under stones. Nobody was burned.
-
-The trials ran on "spectral evidence," meaning testimony that the accused had appeared to the accuser in a dream or vision. Once that was allowed, nobody was safe from a neighbor's nightmare. The panic lost steam in October 1692, when the governor's own wife was accused. Historians see several causes, but that accusation is the moment it stopped.
-
-Burning at the stake was the European pattern, especially in Germany and Scotland. American imagination borrowed the image and pinned it on the wrong trial, where it has been setting Salem's witches alight ever since.
-
-## F049 — Coca-Cola didn't invent the red-suited Santa
-<!-- code: F049 -->
-
-Ask most people who gave Santa his look and they'll say Coca-Cola, sometime in the 1930s, to sell soda in the winter months. It's a tidy story. The company itself says it isn't true, and the real history is messier and more fun.
-
-Santa started out as Saint Nicholas, a fourth-century bishop of Myra, in what is now Turkey. Dutch settlers carried their Sinterklaas to New York. In 1809 Washington Irving, writing a satirical *A History of New York*, turned him into a pipe-smoking old fellow who bounced a wagon over the rooftops. Then came the poem.
-
-In 1823 the *Troy Sentinel* ran "A Visit from St. Nicholas" with no byline. Clement Clarke Moore later claimed it, admitting authorship in 1844, though some scholars argue that Henry Livingston Jr. wrote it. Either way, the poem handed Santa his sleigh, his eight reindeer, his chimney entrance, and his stockings. It also made him a "jolly old elf" small enough to fit down a flue.
-
-The modern body came from Thomas Nast, the political cartoonist at *Harper's Weekly*. His first Santa ran on the magazine's January 3, 1863 cover, handing out gifts to Union soldiers in camp. That Santa wore a star-spangled suit, not red. Nast drew him 33 times between 1863 and 1886, and he is credited with the North Pole workshop and the naughty-or-nice list. Later versions of the suit settled into red.
-
-By the 1880s, the red suit was already standard. An 1885 Ivory Soap advertisement shows a red-suited Santa. The color was not a Coke invention. It was already in the culture.
-
-What Coca-Cola did was make one version famous. In 1931 the company hired Haddon Sundblom, an illustrator at the D'Arcy agency, to paint a "wholesome and realistic" Santa for its Christmas ads. Sundblom drew on Moore's poem and his own Scandinavian background. His Santa was plump, cheerful and rosy-cheeked. The red-and-white suit already belonged to Santa; it just happened to match the brand.
-
-Sundblom's Santa appeared in *The Saturday Evening Post*, *Ladies' Home Journal*, *National Geographic* and *The New Yorker* from 1931 to 1964. The ads were everywhere, so the picture stuck. Coca-Cola standardized the modern Santa. It did not invent him.
-
-The myth lasts because the ads were so ubiquitous, and because a soda company inventing Christmas makes a better story than a soda company that made an existing costume famous.
-
-# Chapter 4 — The Ancients Were Stranger
+<img width="1920" height="1133" alt="image" src="https://github.com/user-attachments/assets/17aa782d-9a5e-400d-b48f-36ba0566b7de" />
 
 ## F055 — The Inca built 25,000 miles of road without the wheel
 <!-- code: F055 -->
@@ -594,6 +540,41 @@ The Incas knew the wheel. They made wheeled toys. They just never put it to work
 
 It was an instrument of empire, and it moved armies and news faster than most roads in Europe of the time. Parts of it still survive, and UNESCO listed the network as a World Heritage site in 2014. The coastal route roughly follows the line of the modern Pan-American Highway in places, so a road trip down the western side of South America can be an accidental tour of Inca engineering.
 
+## F041 — You don't use only ten percent of your brain
+<!-- code: F041 -->
+
+What would happen if we used one hundred percent of our brains?! Well we do. If we used only ten percent of them we would probably be dead.
+
+The myth came from a real remark by William James, the Harvard psychologist, who wrote in *The Energies of Men* (1907) that we use only a small part of our possible mental and physical resources. He was talking about potential, not gray matter, and he never gave a percentage. 
+
+The number ironically appeared in 1936 in the preface to the bestseller *How to Win Friends and Influence People* and the myth became sold. People should really fact-check books. Not this one though, I'm always right.
+
+## F042 — Einstein never failed math
+<!-- code: F042 -->
+
+Einstein's school records show top marks in mathematics and physics. He eventually got into the Zurich Polytechnic, and after graduating he spent years at the Swiss patent office in Bern, evaluating other people's inventions by day. While still at the patent office, he published four papers that changed physics: the photoelectric effect, Brownian motion, special relativity, and mass-energy equivalence. He was 26, and he wrote them in his spare time.
+
+I think people like to repeat this to say that even if you fail at first, you could still be a genius in another way. Einstein _did_ fail the Zurich Polytechnic entrance exam the first time he took it because of French and general subjects, so it is kind of true. If you don't speak French you could also be a genius.
+
+
+## F043 — Your brain doesn't stop developing at 25
+<!-- code: F043 -->
+
+The number traces back to MRI studies led by Jay Giedd at the US National Institute of Mental Health. Those studies followed young people only until about age 20. Once the data stopped, 25 became the best guess for an endpoint, then a repeated guess, then a fact that nobody checked.
+
+A 2025 study that tracked brain development across the lifespan found that the closest thing to a grown-up milestone came around age 32, and even that marked a shift in focus rather than a finish line. Your brain, it turns out, is not done at 25, or at 32 either, as long as you don't do too much cocaine like the Australians..
+
+## F049 — Coca-Cola didn't invent the red-suited Santa
+<!-- code: F049 -->
+
+Santa started out as Saint Nicholas, a fourth-century bishop of Myra, in what is now Turkey. It spread to Europe where Dutch settlers carried their Sinterklaas to New York. In 1809 a writer writing a satirical *A History of New York* turned Santa into a pipe-smoking old fellow who bounced a wagon over the rooftops.
+
+A few years later, an American poem gave Santa his sleigh, his eight reindeer, his chimney entrance, and his stockings. It also made him a "jolly old elf" small enough to fit down a flue.
+
+He was drawn in *Harper's Weekly* in a star-spangled suit that slowly became red.
+
+In 1931 Coca Cola hired an illustrator to paint a "wholesome and realistic" Santa for its Christmas ads. This is where the obesity got added. His Santa was plump, cheerful and rosy-cheeked. The red-and-white suit just happened to match the brand.
+
 ## F056 — Argo
 <!-- code: F056 -->
 
@@ -601,223 +582,125 @@ It was an instrument of empire, and it moved armies and news faster than most ro
 
 Mendez was Mexican-American, and Ben Affleck, who directed the film, cast himself as the lead. The film says the surname "Mendez" only once and has the character claim he is from New York. The real Mendez was born in Nevada.
 
-The reasons mostly come down to Hollywood. Studios default to white leads, and a film built around a movie star has little room for anyone else. The operation was also a joint US-Canadian effort, and the film squeezes the timeline and gives Canada more credit than the record supports. Still, the movie won Best Picture at the 85th Academy Awards in 2013.
-
-The fake movie was not pulled from thin air. Mendez worked with makeup artist John Chambers, who had earned an honorary Oscar for his work on *Planet of the Apes*. The cover project was styled as a space adventure in the mold of *Star Wars*, then a hot property.
+The reasons mostly come down to Hollywood. Studios at the time believed people wouldn't watch a movie about a Mexican-American hero. It was the right choice, I guess, because the movie won Best Picture at the 85th Academy Awards in 2013.
 
 The hostages walked free on January 20, 1981, minutes after Ronald Reagan was sworn in as president. The Algiers Accords, an agreement brokered by Algeria, had been signed the day before.
 
-## F058 — Elementary
-<!-- code: F058 -->
-
-Holmes says "elementary" all the time and calls Watson "my dear Watson" nearly as often. But Conan Doyle never puts the two together. The full catchphrase, pipe and smirk included, is not in the books.
-
-The nearest he gets is "The Adventure of the Crooked Man" (1893). Watson gushes "Excellent!" and Holmes, who has been chuckling to himself, replies simply, "Elementary," said he.
-
-The line was already floating around before any film touched it. P. G. Wodehouse used it in *Psmith, Journalist*, serialized in 1909 and 1910.
-
-Then the movies took it up. *The Return of Sherlock Holmes* (1929), the first Holmes talkie, closes with Holmes saying, "Elementary, my dear Watson, elementary."
-
-Basil Rathbone and Nigel Bruce repeated it through the Universal films of 1939 to 1946, until it felt like Holmes's own. The screen wrote the line the books never did, and audiences have been assuming the books had it ever since.
-
-## F059 — Beam Me Up Scotty
-<!-- code: F059 -->
-
-Not in that exact form, at least not on screen. The closest lines in the original series were "Beam us up, Scotty" and "Scotty, beam me up." The full line took shape later, through parody and fan repetition, and it was in print by the mid-1970s. Nobody on the bridge ever said it, which hasn't stopped anyone else.
-
-The transporter was a budget fix. Gene Roddenberry admitted the show couldn't afford to land a starship on every alien world, so the crew got beamed down instead. That also got the story moving by page two. The sparkle was cheap too: a sprinkle of aluminum powder filmed against black, then faded in and out.
-
-## F061 — Machiavelli never wrote "the ends justify the means"
-<!-- code: F061 -->
-
-The line is not in Machiavelli. It is a blunt shorthand for an argument he did make. In *The Prince* (1513), he says a ruler will sometimes have to act against conventional virtue if that is what keeps the state standing. That might mean being cruel, breaking a promise, or using force. He wrote the book while out of a job and living on his farm outside Florence. Before that, the Medici government had him arrested and tortured. It wasn't published until 1532, five years after he died. He also wrote *The Discourses*, a long and admiring look at republican government and the rule of law. That is hardly the work of a man who thought principles were optional.
-
-The actual wording is odder and more fun than the slogan. A prince, he advises, must learn "how not to be good," and should be as ready to use the lion's force as the fox's fraud. He also argued that cruelty, if it has to happen, should be done all at once and for a reason, not dribbled out over the years.
-
-The English slogan came later. It was mostly used as a weapon in 19th-century arguments about Jesuit moral theology. Critics accused the order of excusing nearly anything. That makes it a poor summary of Machiavelli, who was not saying anything goes. His point was narrower and more unsettling: people who hold power face choices that ordinary morality never prepared them for.
-
-# Chapter 7 — She Did It First
-
-## F063 — A woman discovered the universe is left-handed
-<!-- code: F063 -->
-
-In 1956, Chien-Shiung Wu ran an experiment that rearranged physics. The question sounds like something you'd ask a bored undergraduate: does nature treat a process and its mirror image the same way? Most physicists assumed it did, at least for the weak force. Wu set out to check.
-
-Her subject was cobalt-60, a radioactive isotope that spits out electrons as it decays. To make the experiment work, the nuclei had to line up. That meant chilling them to about 0.003 degrees above absolute zero and sitting them in a magnetic field. The work happened at the National Bureau of Standards in Washington, which had the low-temperature lab the job required. Then she counted where the electrons went. Far more flew out in one direction than the other. The mirror image did not match. At the level of the weak force, the universe has a handedness.
-
-"Left-handed" is physics shorthand. The direction the electrons fly out is tied to the direction the nuclei are spinning. That connection is what gives the process its handedness. Before Wu, physicists took for granted that parity was conserved. In plain terms, physics would look the same in a mirror. After Wu, that comfortable assumption was gone.
-
-Tsung-Dao Lee and Chen-Ning Yang came up with the theory and suggested the experiment. They got the 1957 Nobel Prize. Wu, who did the hard part, did not. The Wolf Prize in Physics finally came her way in 1978, twenty-one years later. It was a long wait for a consolation prize.
-
-## F064 — The oldest university in the world isn't Oxford
-<!-- code: F064 -->
-
-Fatima al-Fihri founded al-Qarawiyyin in Fez in 859. Oxford, for all its robes and ivy, arrived late by comparison. UNESCO and Guinness both recognise al-Qarawiyyin as the oldest continuously operating university in the world.
-
-Fatima's father was a merchant who had moved his family from Kairouan in Tunisia to Fez. When he died, she and her sister Mariam inherited a fortune, and Fatima spent hers on a mosque with a school attached. The school grew into a serious centre of learning, with lessons in theology, law, grammar and astronomy. Some modern historians suspect the tidy story of two sisters each building one of Fez's famous mosques is partly legend. The founding date is still argued over.
-
-The campus started as a mosque with a library. The teaching grew up around both. That library is among the oldest still running anywhere. Its shelves hold about 4,000 manuscripts, including the original manuscript of Ibn Khaldun's history, which contains his *Muqaddimah*.
-
-Bologna, usually called Europe's first university, opened in 1088. Oxford began teaching around 1096. By then al-Qarawiyyin had been operating for more than two centuries, so Oxford showed up to a party that had been going for a very long time.
+<img width="250" height="154" alt="image" src="https://github.com/user-attachments/assets/3a34e60b-959d-411f-86fc-1341743b1eb6" />
 
 ## F169 — The Library of Alexandria was destroyed by budget cuts, not a fire
 <!-- code: F169 -->
 
-Nobody struck one dramatic match and watched the Library of Alexandria go up. Its decline ran for roughly five centuries, from the 140s BCE to 391 CE, and it looked more like a slow leak than a blaze: shrinking budgets, neglect, a vanished royal sponsor, and a few rough episodes of violence along the way.
+Nobody struck one dramatic match and watched the Library of Alexandria go up. Its decline took 500 years, from the 140s BCE to 391 CE.
 
-The library was part of the Mouseion, a research institute attached to the royal court, where scholars were housed and fed at the crown's expense. They collected scrolls and produced serious work in astronomy, geography, and mathematics. As the Ptolemies lost their grip, the Mouseion lost its footing too. The damage came in bursts. In 48 BCE, during Caesar's fighting in Alexandria against the forces of Ptolemy XIII, a fire reportedly spread from the docks, where a store of books was kept. Seneca puts the loss at 40,000 scrolls, a figure historians treat cautiously. There was further damage during Aurelian's campaign in the 270s CE and in later conflicts.
+The library was part of the Mouseion, a research institute attached to the royal court, where scholars were housed and fed at the crown's expense. They collected scrolls and produced serious work in astronomy, geography, and mathematics. As the Ptolemies lost their grip, the Mouseion lost its footing too. 
 
-The budget cuts were real. The Mouseion ran on royal money, and as the dynasty weakened, the stipends that paid scholars and bought scrolls dwindled. In 145 BCE, Ptolemy VIII purged Alexandria's intellectual class, and many scholars left for good. Under Roman rule the institution became a public one with less patronage. Acquisitions slowed, and the collection was no longer kept up at the same scale. The rot set in before anyone reached for a torch, so the decline was administrative first and physical second.
+The damage came in bursts. In 48 BCE, during Caesar's fighting in Alexandria against the forces of Ptolemy XIII, a fire reportedly spread from the docks, where a store of books was kept. Seneca puts the loss at 40,000 scrolls.
 
-The Serapeum, a daughter library, was destroyed by a Christian mob in 391 CE, but by then the institution had been shrinking for centuries. The single-blaze story is a later simplification. It was helped along by a legend that Arab conquerors burned what was left in 642, a tale first recorded centuries after the fact by writers such as Ibn al-Qifti.
+The Mouseion ran on royal money, and as the dynasty weakened, the stipends that paid scholars and bought scrolls dwindled. 
 
-## F170 — The Romans used a sponge on a stick
-<!-- code: F170 -->
+In 145 BCE, Ptolemy VIII purged Alexandria's intellectual class, and many scholars left for good. 
 
-Picture a bathroom with no doors, a row of shoulder-to-shoulder seats, and a single sponge on a stick passed along for the next person. That was the Roman public toilet, and the Romans didn't seem to mind. Their sewers, on the other hand, were serious engineering.
+Under Roman rule funding for the library dwindled even further. The Serapeum, its daughter library, was destroyed by a Christian mob in 391 CE, but by then the institution had been shrinking for centuries.
 
-The seats were stone benches with holes cut into them. A water channel ran along the floor below, and once you were finished, you dunked the sponge in it. That was the whole cleaning routine. The Romans called the tool a *tersorium*, roughly "a wiping thing," and it was probably shared by everyone who came through the door.
+The library was already gone centuries before Arab conquerors every reached Alexandria.
 
-The great drain of the city was the Cloaca Maxima, traditionally dated to the sixth century BCE under Rome's Etruscan kings. It was built mainly to drain the marshy Forum, not to tidy up the city, and whatever it carried ended up in the Tiber. A stretch of it still carries water today.
-
-Public latrines were often attached to the baths, so a visit could double as a chat, a bit of business, or a dinner invitation. By the early fourth century CE, Rome had roughly 144 public latrines, which tells you the seats were always busy.
 
 ## F035 — '''"Candidate" meant someone in a white toga'''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
 
-The word stuck to the man, not the laundry. English picked it up around 1600, by which point the color symbolism had mostly faded. The white toga did not make anyone honest, but it made politicians easy to spot in a crowd. That is still the main job of a candidate. Nobody has worn chalky laundry to a rally in two thousand years, yet we still call them candidates.
-
-## F066 — The tongue taste map is fake
-<!-- code: F066 -->
-
-Remember the tongue map? Sweet at the tip, bitter at the back, sour and salty along the sides, usually drawn on a pink tongue. Your science teacher probably pinned one up. It is wrong, and the mistake starts with a German doctoral student, D. P. Hänig, who worked in Wilhelm Wundt's lab in 1901. Hänig dripped solutions onto different spots around the edge of the tongue and recorded how faint a taste could get before someone noticed it. The thresholds did shift a little from spot to spot. That was the whole finding.
-
-Enter Edwin Boring, a Harvard psychologist, who redrew Hänig's graphs for his 1942 history of the senses. He divided each set of numbers by its maximum, squashing the scale until tiny differences looked like cliffs. Then he labelled the peaks with tastes. Boring's own numbers showed the differences were small. The drawing made them look like territory. A 1952 Scientific American article by the Caltech chemist Arie Haagen-Smit carried the map into popular print, and textbooks did the rest.
-
-![The tongue taste map](assets/charts/tongue-map.svg)
-
-Virginia Collings tested sugar, salt, citric acid and two bitter compounds on different spots in 1974. She found that every taste could be detected everywhere on the tongue, though the threshold varied slightly from spot to spot. Modern taste biology agrees. Every region with taste buds picks up all five basic tastes, including umami. The tongue has mild regional differences in sensitivity, but nothing like the hard map you were taught, and a lollipop has no idea it is supposed to be sweet only at the front.
+The word stuck to the man (and probably his race), but not his laundry when adopted into English.
 
 ## F068 — Humans have more than five senses
 <!-- code: F068 -->
 
-Aristotle gave us the school list (sight, hearing, smell, taste, touch) in his treatise *De Anima*, around 350 BC, and it has been stuck to our textbooks ever since. It is a simplification. Proprioception, the sense of where your body parts are, is how you can touch your nose with your eyes shut. Balance comes from the vestibular system in the inner ear, which is why you know you are tilting even in a dark room. Proprioception didn't even have a name until 1906, when the English physiologist Charles Sherrington coined it, so the body's "sixth sense" was filed under "nobody's business" for a very long time.
+Aristotle gave us the school list (sight, hearing, smell, taste, touch) in his treatise *De Anima*, around 350 BC, and it has been stuck to our textbooks ever since. 
+But we have a bunch of others: 
 
-The list keeps growing. Nociception (pain), thermoception (temperature), and interoception (the state of your internal organs) all get a vote. So do hunger and thirst, which most people would happily count as senses at four in the afternoon. Some lists go further and add magnetoreception, the sense of magnetic fields that birds appear to use for navigation. Whether humans have it is still disputed. Others add the sense of time, which is less a sense than a rumor.
+Hunger and thirst are obvious, as are nociception (pain), thermoception (temperature), and interoception (the state of your internal organs). Balance comes from the vestibular system in the inner ear, which is why you know you are tilting even in a dark room. 
 
-Where you draw the line depends on how you define a sense, and some lists run past twenty. Aristotle himself flatly rejected any sixth sense, so the five-sense list is best thought of as a handy teaching shortcut, not a head count.
+Proprioception might be the hardest to explain? The sense of where your body parts are, is how you can touch your nose with your eyes shut. 
 
-## F069 — Older men in Hong Kong have more testosterone than older men in America
+Depending on how you define a sense, there are probably an unlimited number: a sense of humor, guilt, or empathy. I saw a movie once about a kid with a sense that allowed him to detect Bruce Willis.
+
+## F069 — Americans are low testosterone?
 <!-- code: F069 -->
 
-Here is a fact for your next pub quiz. In a 2010 international study of 5,003 men aged 65 and over, the men in Hong Kong and Japan had total testosterone roughly 16 to 20 percent higher than men in the United States, Sweden, or Tobago.
+In a 2010 international study of 5,003 men aged 65 and over, the men in Hong Kong and Japan had total testosterone roughly 16 to 20 percent higher than men in the United States, Sweden, or Tobago.
 
 ![Total testosterone in older men](assets/charts/testosterone.svg)
 
-The gap is not subtle. Hong Kong men averaged 5.29 ng/ml, while white American men averaged 4.54. The study also included Asian men living in the United States, and they did not get the bump. Their average was 4.41, indistinguishable from their American neighbors. Whatever gave the Hong Kong men their edge apparently did not survive the flight.
+That's a huge gap! Hong Kong men averaged 5.29 ng/ml, while white American men averaged 4.54. The study also included Asian men living in the United States, and they did not get the bump. Their average was similar to other Americans.
 
-Body composition does most of the explaining. Fat tissue contains aromatase, an enzyme that converts testosterone into estradiol, a form of estrogen. Excess fat also pushes down SHBG (sex hormone-binding globulin), the protein that parks testosterone in the bloodstream. The Hong Kong men had a mean BMI of about 23. The American white men averaged about 27. Once the researchers adjusted for BMI, the differences in total testosterone mostly vanished. The authors were careful, though: BMI did not account for every gap between the groups, and the cause of the rest is still unclear.
+Turns out being fat is pretty bad for testosterone. When they adjusted for BMI, differences in testosterone mostly vanished, but not completely. The jury is still out on why.
 
-The difference also shows up in clinical terms. About 3 percent of the Hong Kong and Japanese men had testosterone below 230 ng/dl, the study's cutoff for hypogonadism, compared with 5 to 6 percent of white American and Swedish men. Most of the participants came from existing observational studies, several of them about bone health and fractures, so nobody was recruiting for a virility survey.
-
-Diet and activity sit upstream of all this. They shape body composition, and body composition shapes the hormone profile.
-
-## F070 — Tarrare could not stop eating
-<!-- code: F070 -->
-
-Tarrare was born near Lyon around 1772, and nobody recorded the exact date. As a teenager his appetite was more than his parents could handle, so he left home and joined a travelling act, swallowing corks, stones and live animals for crowds. He joined the French army in 1792, where his hunger turned into a public spectacle. Army rations could not fill him, so he scavenged garbage from gutters. At the military hospital in Soultz-sous-Forêts, Alsace, Baron Percy studied him closely.
-
-Percy's team once set out a meal meant for 15 labourers. Tarrare ate it all: two meat pies, grease, salt and four gallons of milk. Then he fell asleep with his belly swollen like a balloon.
-
-The army then had a bright idea. A message went into a sealed wooden box, the box went into Tarrare, and the documents came out intact a day or two later. His first mission was a disaster. He was captured by the Prussians, whipped and nearly hanged. The "vital intelligence" turned out to be a memo asking a colonel whether the previous memo had arrived.
-
-Percy's cures, from laudanum to soft-boiled eggs, did nothing. A 14-month-old toddler then vanished from the ward, and staff suspected Tarrare because of his habits. He was never convicted of anything, but he was chased out for good.
-
-He died in 1798, at about 26, of tuberculosis or a related illness. He told Percy he had swallowed a golden fork, but no fork was found.
-
-Why? The case is still a mystery. Hyperthyroidism, hypothalamic damage and a rare metabolic disorder have all been proposed. What is clear is that his hunger was not a figure of speech.
-
-# Chapter 9 — The Ones That Make You Think
-
-## F202 — Most East Asians have little body odor — and Japanese submarines may have used
+## F202 — Japanese WWII submarines had an advantage because East Asians lack body odor
 <!-- code: F202 -->
 
-Between 80 and 95 percent of East Asians have little to none of the usual acidic armpit smell. The main reason is a variant of the ABCC11 gene, called 538G>A. It changes what the apocrine sweat glands release and also gives people drier earwax. Sweat still happens, and smell depends on bacteria, diet and washing. The gene just lowers the background level.
+Between 80 and 95 percent of East Asians have little to none of the usual acidic armpit smell. They have a variant of the ABCC11 gene, called 538G>A. It changes their sweat glands to have less background odor. In Korea, this gene is especially common reaching up to 98% of the population and it's nearly impossible to find deodorant there.
 
-A submarine is the sort of place where that matters. The air is recycled, the bunks are close, and diesel, cooking and sweat share the same narrow space. A crew with less body odor gets a small quality-of-life advantage.
-
-The wartime claim is that the Imperial Japanese Navy selected men with low body odor for submarine crews. That story fits the conditions neatly, but the primary record is thin. It is usually repeated without an order, manual or memoir to back it up. The genetics are solid. The selection story is an anecdote, not a demonstrated military advantage.
-
-The advantage, if it existed, was in the air, not in detection. A submarine cannot be smelled through the water.
+Japanese submarines did not have showers like western submarines. A crew could go longer without the body odor becoming suffocating. As a result, Japanese submarines could carry more fuel and weapons and go further distances than their western counterparts.
 
 ## F177 — Buckaroo is from Spanish
 <!-- code: F177 -->
 
-Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were vaqueros, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*. The *buck* in the modern spelling is folk etymology—a mix-up with the male deer. So the word is not native to the American West. It is Spanish with an English accent and a borrowed deer.
+In Spanish, the word for cowboy is _vaquero_.
+
+Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were working cattle across Mexico and the Southwest. They were _vaqueros_, from vaca, "cow." English speakers, who never met a word they couldn't mangle, sanded it down to buckaroo. An 1827 letter from Texas spells it *bakhara*.
+
+Buckaroo is just a white dude trying to say "cowboy" in Spanish.
 
 ## F039 — '''"Literally" has been used figuratively for centuries'''
 <!-- code: F039 -->
 
-Grumbling about people "ruining" *literally* is far newer than the habit itself. Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used it as hyperbole, and none of them seems to have lost a wink of sleep over it.
+There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
 
-The word has always liked turning the volume up. The literal sense is still there, but the figurative one has been around since at least 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." The objections arrived only in the early twentieth century. Ambrose Bierce (1909) found the practice intolerable, and H.W. Fowler (1926) was just as cross. So the figurative sense is no recent corruption. It is simply older than the complaints.
+Jane Austen, Charlotte Brontë, Charles Dickens, and Mark Twain all used the word literally to exaggerate something that wasn't literally true.
 
-## F178 — Hunky-dory comes from Japan
-<!-- code: F178 -->
+The first record of using literally to mean 'figuratively' is from 1769. That year, Frances Brooke wrote that a man was "literally to feed among the lilies." 
 
-Ask around and someone will tell you that *hunky-dory* comes from Japanese *honcho-dori*, roughly "main street," which American sailors supposedly picked up in Yokohama. It is a fine yarn, with sailors, a port and a street full of bars. The trouble is the paper trail. The Oxford English Dictionary's earliest evidence dates to 1866, in *The Galaxy*, where a writer on slang admits he cannot make sense of the word. Most etymologists now favor a homegrown origin. The starting point is *hunky*, American slang for "safe" or "fine," probably from the Dutch *honk*, the home base in New York children's games. The *-dory* was tacked on for the rhyme. As for the Yokohama link, one etymologist has pointed out that *honcho-dori* means something closer to "the street where the head honcho lives" than a proper street name. Treat the Japanese story as a theory, not a fact.
+But complaining about using literally wrong didn't just start on _Reddit_. Complaining about it is also over a hundred years old. Ambrose Bierce (1909) found the practice literally intolerable, and H.W. Fowler (1926) also hated it so much he could literally explode, literally.
 
 ## F071 — Did the atomic bombs end the war?
 <!-- code: F071 -->
 
-The traditional account holds that the atomic bombs dropped on Hiroshima (6 August 1945) and Nagasaki (9 August 1945) forced Japan to surrender. A revisionist case, made most forcefully by Tsuyoshi Hasegawa in *Racing the Enemy*, holds that the Soviet declaration of war on 8 August, and the invasion of Manchuria that followed within hours, was the decisive shock.
+This was the story that came out when the war ended, but it's hotly debated among modern scholars.
 
-Hasegawa argues that the bombs alone would not have forced a surrender. He says Soviet entry alone might have ended the war before the planned invasion of Japan. Japan's leadership was already looking for a way out, hoping Moscow could broker a negotiated peace. Soviet entry ended that hope. The bombs added urgency; the invasion removed the options.
+The traditional account holds that the atomic bombs dropped on Hiroshima (6 August 1945) and Nagasaki (9 August 1945) forced Japan to surrender.
 
-The question is not settled. Asada Sadao and Richard Frank, among others, argue that the bombs mattered more. Barton Bernstein has complicated the findings of the US Strategic Bombing Survey, a postwar study that concluded Japan would almost certainly have surrendered before the end of 1945 even without the bombs, Soviet entry or an invasion. Other commanders disagreed with that conclusion, and the debate is still live.
+A new and now more popular school of thought holds that the Soviet declaration of war on 8 August, and the invasion of Manchuria that followed within hours, was the decisive shock. It's well documented that Japan's leadership was already looking for a way out had asked Moscow to broker a negotiated peace and that the atomic bombs were not mentioned in the meeting where surrender was decided. 
 
-Eisenhower's memoir gives the skeptical case in his own words. In *Mandate for Change* (1963), he recalled that Secretary of War Henry Stimson, visiting his headquarters in Germany, told him the government was preparing to drop an atomic bomb on Japan. Eisenhower wrote that he had been "conscious of a feeling of depression" and told Stimson: "I voiced to him my grave misgivings, first on the basis of my belief that Japan was already defeated and that dropping the bomb was completely unnecessary, and secondly, because I thought that our country should avoid shocking world opinion by the use of a weapon whose employment was, I thought, no longer mandatory as a measure to save American lives." The account was written years later, and historians treat it as a retrospective recollection rather than a contemporaneous record. But it is not a later invention by critics.
+Some scholarship believe an even more complicated story, where the invasion of Manchuria forced Truman to implictly accept surrender on Japanese terms so that the Soviets would not control Japan.
+
+And there's an even more extreme belief among academics that neither the bombs nor the invasion was necessary for Japanese surrender.
+
+Eisenhower's memoir gives the skeptical case in his own words. In *Mandate for Change* (1963), he recalled that Secretary of War Henry Stimson, visiting his headquarters in Germany, told him the government was preparing to drop an atomic bomb on Japan. Eisenhower wrote that he had been "conscious of a feeling of depression" and told Stimson: "I voiced to him my grave misgivings, first on the basis of my belief that Japan was already defeated and that dropping the bomb was completely unnecessary, and secondly, because I thought that our country should avoid shocking world opinion by the use of a weapon whose employment was, I thought, no longer mandatory as a measure to save American lives."
 
 Japan's surrender was announced by Emperor Hirohito in a radio broadcast on 15 August, and the formal signing took place aboard the USS Missouri in Tokyo Bay on 2 September.
 
-## F072 — Why do some nations stay poor?
-<!-- code: F072 -->
-
-Daron Acemoglu and James Robinson have a tidy answer, and they wrote a whole book to explain it: institutions. Countries with inclusive institutions tend to get rich. By inclusive, they mean property rights you can count on, a rule of law, and politics that voters can actually change. Countries with extractive institutions, where a small elite runs things for its own benefit, tend to stay poor.
-
-They are not saying luck and geography are irrelevant. They are saying those factors can't carry the whole load. Their favorite evidence is a town cut in two by a fence. Nogales, Arizona, and Nogales, Sonora, share a desert, a climate and plenty of family trees, yet the American side is far richer. The rules on each side of that fence account for the difference, and economists have been happily treating it as a natural experiment ever since.
-
-The pattern shows up elsewhere. North and South Korea share a history and a peninsula, but they have been separate states since 1948, and the North has become one of the poorest countries on earth while the South grew rich. East and West Germany before 1990 show a similar gap. The theory explains a lot: why some former colonies diverged, why some resource-rich countries stagnate, and why some poor countries take off once their rules change.
-
-Critics, including Ha-Joon Chang and the dependency school (which holds that rich countries keep poorer ones dependent), say the book fixes its gaze on internal rules and says too little about outside power. Chang's 2002 book *Kicking Away the Ladder* makes a sharper point: today's rich countries got rich behind high tariffs and subsidies, then told poorer countries to skip those tools. The title borrows a phrase from the German economist Friedrich List.
-
-Outside power has a record of its own. Iran in 1953, Guatemala in 1954 and Chile in 1973 all saw elected governments toppled in coups that the United States helped engineer or back.
-
-Both things can be true. A country's institutions matter, and a foreign power can smash them.
-
-## F073 — Most Confederate monuments went up in the 1900s and 1920s
+## F073 — Most Confederate monuments went up long after the war
 <!-- code: F073 -->
 
-Most were not raised in the years right after the Civil War. The big wave came decades later, during the Jim Crow era (legally enforced racial segregation). Another wave followed during the civil rights struggle of the 1950s and 1960s. The "Lost Cause" (the romanticized myth of a noble South) was a campaign built over those decades, not a spontaneous outpouring of grief.
+Most were not raised in the years right after the Civil War. The big wave came decades later, during the Jim Crow era, to memorialize the society lost by the end of slavery. Another wave followed during the civil rights struggle of the 1950s and 1960s. The monuments came to tell a cultural story of the "Lost Cause", the romanticized myth of a noble South.
 
-The timing is the evidence. If the monuments were about mourning, they would have appeared in the 1860s and 1870s. Instead, the peak came in 1911, when 50 new Confederate monuments went up in a single year, roughly on the war's 50th anniversary, just as Southern states were writing segregation into law.
-
-The United Daughters of the Confederacy, founded in 1894, raised money for many of these monuments and went after school textbooks too. Its historian general, Mildred Lewis Rutherford (in office 1911 to 1916), urged members to examine the books in their local schools and reject any that said the South fought to keep its slaves.
+The biggest year was 1911, when 50 new Confederate monuments went up in a single year, just as Southern states were writing segregation into law.
 
 ## F076 — Martin Luther King Jr. was not a national hero in his lifetime
 <!-- code: F076 -->
 
-Picture the most beloved American of the twentieth century. Now consider a 1966 Gallup poll asking the public about him. Gallup used a scale from -5 (very unfavourable) to +5 (very favourable). Some 63% of Americans landed on the unfavourable side. About a third liked him.
+In 1966 Gallup did a poll asking Americans about Martin Luther King. Gallup used a scale from -5 (very unfavourable) to +5 (very favourable). Some 63% of Americans landed on the unfavourable side. About a third liked him.
 
-King was a lightning rod, and J. Edgar Hoover's FBI treated him as a threat. The bureau tapped his phones and tried to discredit him, which is an odd way to treat a future national icon. The holiday came much later. Congress passed it, and Ronald Reagan signed it in 1983 after a long campaign. The first observance was in 1986.
+Many white Americans saw King as a troublemaker who would not sit down. Some Black activists saw him as too cautious, a preacher who wanted the marches to stay polite.
 
-The poll landed after the Selma marches and the Voting Rights Act. Many white Americans saw King as a troublemaker who would not sit down. Some Black activists saw him as too cautious, a preacher who wanted the marches to stay polite.
+Making him a national hero took a campaign, and a slow one. Representative John Conyers introduced the holiday bill in 1968, days after the assassination, with Coretta Scott King's backing. 
 
-Making him a national hero took a campaign, and a slow one. Representative John Conyers introduced the holiday bill in 1968, days after the assassination, with Coretta Scott King's backing. It then sat in committee for fifteen years. Supporters built a coalition of unions, churches, and civil-rights groups, and Congress finally passed the bill in 1983. Reagan signed it, despite having opposed it earlier. Arizona proved the stubborn holdout. Voters narrowly rejected a paid holiday in a November 1990 referendum. The NFL responded by pulling the 1993 Super Bowl from Tempe and moving it to Pasadena in 1991. Arizona approved the holiday in 1992, having paid for its earlier no with a lost football game. South Carolina waited until 2000. The memorial on the National Mall opened in 2011.
+It then sat in committee for fifteen years. 
 
-The King that the country made official was the safe one: "I Have a Dream," nonviolence, the mountaintop. His opposition to the Vietnam War and his Poor People's Campaign, the parts that had irritated the establishment, were quietly filed away. Sanitizing a rebel is apparently a national pastime. He became a hero by being remembered selectively.
+Supporters built a coalition of unions, churches, and civil-rights groups, and Congress finally passed the bill in 1983. Reagan signed it, despite having opposed it earlier. Arizona proved the stubborn holdout. Voters narrowly rejected a paid holiday in a November 1990 referendum. The NFL responded by pulling the 1993 Super Bowl from Tempe and moving it to Pasadena in 1991. Arizona approved the holiday in 1992, having paid for its earlier no with a lost football game. South Carolina waited until 2000. The memorial on the National Mall opened in 2011.
+
+The King that the country made official was the safe one: "I Have a Dream," nonviolence, the mountaintop. His opposition to the Vietnam War and his Poor People's Campaign, the parts that had irritated the establishment, were quietly filed away. He became a hero by being remembered selectively.
 
 ## F078 — Arabic numerals are not from the Middle East
 <!-- code: F078 -->
@@ -833,13 +716,11 @@ Zero got its formal rules in 628 CE, when the Indian mathematician Brahmagupta w
 ## F079 — Chinese girls are now taller than American girls.
 <!-- code: F079 -->
 
-In 2019 the average 19-year-old Chinese woman stood 163.5 cm, a hair taller than her American counterpart at 163.3 cm. Chinese men trailed American men by barely over a centimetre. Nobody is going to lose sleep over a 0.2 cm margin, but it is a fine thing to bring up at a barbecue.
+In 2019 the average 19-year-old Chinese woman stood 163.5 cm, a hair taller than her American counterpart at 163.3 cm. Chinese men trailed American men by barely over a centimetre.
 
-Thirty-four years earlier, the gap was not a rounding error. In 1985 the typical 19-year-old Chinese man measured 167.6 cm, while American men his age averaged 175.7 cm, about 8 cm taller. Chinese women averaged about 157.4 cm to America's 163.0 cm.
+In 1985 the typical 19-year-old Chinese man measured 167.6 cm, while American men his age averaged 175.7 cm, about 8 cm taller. Chinese women averaged about 157.4 cm to America's 163.0 cm.
 
-By 2019 Chinese men had reached 175.7 cm, which is roughly where American men stood in 1985. American men, for their part, had crept up only about a centimetre, to 176.9 cm. China posted the largest male height gain of any country in the study. For scale, the Netherlands, the tallest nation, averaged about 184 cm for men that year.
-
-Nobody's genes changed. The explanation is mostly lunch. After China's market reforms began in 1978, per-person output grew roughly eightfold by 2005, by one World Bank estimate. Close to 800 million people left extreme poverty, about three-quarters of the global total. Diets moved away from rice and vegetables toward meat, dairy, eggs and processed food. Rural health care, sanitation and childhood disease control improved, and stunting dropped. Girls grew about 6 cm, a little less than boys' 8 cm, but they started from a lower base. As incomes rose and families got smaller, daughters got more food and more school, which is how a lot of very short girls ended up eye to eye with a lot of Americans.
+Nobody's genes changed. After China's market reforms began in 1978, per-person output grew roughly eightfold by 2005, by one World Bank estimate. Close to 800 million people left extreme poverty, about three-quarters of the global total. Diets moved away from rice and vegetables toward meat, dairy, eggs and processed food. Rural health care, sanitation and childhood disease control improved, and stunting dropped, which is how a lot of very short girls ended up eye to eye with a lot of Americans.
 
 ## F186 — China was poorer than most of Africa 50 years ago
 <!-- code: F186 -->
@@ -1223,6 +1104,19 @@ The drain was financial as well as industrial. Dadabhai Naoroji argued that Brit
 By 1950, India's share of world output had fallen to about 4%.
 
 Maddison's figures are debated in their details, but historians broadly agree on the direction of the change.
+
+## F072 — Why do some nations stay poor?
+<!-- code: F072 -->
+
+Daron Acemoglu and James Robinson have a tidy answer, and they wrote a whole book to explain it: institutions. Countries with inclusive institutions tend to get rich. By inclusive, they mean property rights you can count on, a rule of law, and politics that voters can actually change. Countries with extractive institutions, where a small elite runs things for its own benefit, tend to stay poor.
+
+They are not saying resources and geography are irrelevant, but they are overemphasized. Their favorite evidence is a town cut in two by a fence. Nogales, Arizona, and Nogales, Sonora, share a desert, a climate and plenty of family trees, yet the American side is far richer. The rules on each side of that fence account for the difference, and economists have been happily treating it as a natural experiment ever since.
+There are many examples: North and South Korea are the same geography, resources, and culture, but the North has become one of the poorest countries on earth while the South grew rich. East and West Germany showed a similar gap.
+
+Critics, including Ha-Joon Chang and the dependency school (which holds that rich countries keep poorer ones dependent), say the book fixes its gaze on internal rules and says too little about outside power. Chang's 2002 book *Kicking Away the Ladder* makes a sharper point: today's rich countries got rich behind high tariffs and subsidies, then told poorer countries to skip those tools.
+
+Outside power has a record of its own, especially if that power is the USA, as we will see.
+
 
 ## F092 — How many democracies has the US overthrown since WWII?
 <!-- code: F092 -->
