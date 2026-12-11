@@ -126,10 +126,21 @@ def fact_html(code: str, fact: dict, number: int, total: int, long_fact: bool = 
     )
     display_code = code[1:] if code.startswith("F") else code
     cls = "fact long" if long_fact else "fact"
+    lead_html = ""
+    rest_html = body_html
+    m = re.match(r"\s*(<p>.*?</p>)(.*)$", body_html, re.S)
+    if m:
+        lead_html, rest_html = m.group(1), m.group(2)
+    else:
+        lead_html, rest_html = body_html, ""
+    lead = (
+        f'<div class="fact-lead"><h1 class="fact-title">{title}</h1>{lead_html}</div>'
+    )
+    rest = f'<div class="fact-body">{rest_html}</div>' if rest_html else ""
     return f"""
 <section class="{cls}" id="{code}">
-  <h1 class="fact-title">{title}</h1>
-  <div class="fact-body">{body_html}</div>
+  {lead}
+  {rest}
 </section>
 """
 
@@ -297,10 +308,14 @@ a {{ color: inherit; text-decoration: none; }}
   color: var(--red);
   break-after: avoid;
 }}
+.fact-lead {{
+  break-inside: avoid;
+}}
 .fact-body {{
   font-family: 'Source Serif 4', Georgia, serif;
   font-size: 10.5pt;
   line-height: 1.35;
+  break-before: auto;
 }}
 .fact-body p {{
   margin: 0 0 5pt;
