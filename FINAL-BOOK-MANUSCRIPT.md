@@ -653,7 +653,7 @@ Long before anyone wore a ten-gallon hat, Spanish-speaking ranch hands were work
 
 Buckaroo is just a white dude trying to say "cowboy" in Spanish.
 
-## F039 — '''''''''''''''"Literally" has been used figuratively for centuries'''''''''''''''
+## F039 — "Literally" has been used figuratively for centuries
 <!-- code: F039 -->
 
 There's always people crying about how the word literally has lost its meaning. But it's been lost for centuries!
@@ -877,6 +877,20 @@ The fly's barrier sits at the Darién Gap, the thick jungle neck of land between
 
 Then the pest started moving north again. By 2023 and 2024 it had spread through Central America, and in November 2024 it turned up on farms in southern Mexico, prompting the USDA to halt cattle imports from there. Critics, including some Democrats and reporting in Scientific American, point to two contributing factors. One involves the Department of Government Efficiency (DOGE): early 2025 cuts to the USDA's Animal and Plant Health Inspection Service (APHIS). The other is the end of a USAID monitoring program. The USDA denies that DOGE caused the outbreak, and Snopes left the claim unrated for lack of official confirmation. Whether the funding and staffing changes mattered is disputed. The biology is not.
 
+## F666 — Morality comes down to feeling
+<!-- code: F666 -->
+
+Researcher Jonathan Haidt was curious why so many people can't see eye to eye on issues and he began researching the differences between people's moral beliefs. He found six universal building blocks of human morality that cultures and individuals weight differently:
+
+• Care / Harm: Protecting the vulnerable and avoiding cruelty.
+• Fairness / Cheating: Justice, reciprocity, and fair treatment (or proportionality/equality).
+• Loyalty / Betrayal: Standing by your group, family, or country.
+• Authority / Subversion: Respecting legitimate leadership, order, and tradition.
+• Sanctity / Degradation: Treating certain things, ideas, or bodies as sacred or pure rather than disgusting/degraded.
+• Liberty / Oppression: Resisting domination and tyranny.
+
+He found that American liberals tend to value Care / Harm and Fairness / Cheating to be far more important than the other values on average. He found conservatives felt all five about equally, feeling more strongly about their own group over others, as well as more likely to prefer hierarchy and find things that were disgusting to be immoral. What was interesting was Libertarians, who scored low on all the measures he initially tracked. They seemed to be completely immoral or have a strange sense of fairness. To rememedy this, he added Liberty / Oppression, which captures the libertarian ideal of personal autonomy.
+
 ## F096 — A grandmother digging for copper cut off Armenia's internet
 <!-- code: F096 -->
 
@@ -884,39 +898,28 @@ In March 2011, a 75-year-old Georgian woman named Hayastan Shakarian went diggin
 
 That cable carried a large share of Armenia's internet traffic. Armenia is landlocked, and its borders with Turkey and Azerbaijan have been shut by blockades for decades, so Georgia is its main route to the outside world. The cut knocked out service across much of Armenia and parts of Georgia for several hours. Police questioned the woman. The repair bill was put in the millions of dollars.
 
-Infrastructure is mostly invisible until someone with a shovel makes it visible. In this case, a whole country's connection rested on a buried wire, a scrap-metal market, and one pair of hands that were after copper.
 
-Video: Half as Interesting, ~2.7M views. Verdict: true.
-
-## F097 — There are fake buildings in LA hiding whaaat?
+## F097 — Fake buildings in LA
 <!-- code: F097 -->
 
-Los Angeles has been sitting on oil since the 1890s, and a good deal of it is still being pumped. Thousands of wells still run inside city limits. A surprising number of those wells have been dressed up as something else. That way, the neighbours never have to look at a pumpjack over their breakfast.
+Los Angeles has been sitting on oil since the 1890s, and a good deal of it is still being pumped. Thousands of wells still run inside city limits. A surprising number of those wells have been dressed up as something else so that neighbors don't know how much pumping is happening next door.
 
-Take the Cardiff Tower at 9101 West Pico Boulevard, the most famous of the bunch. Occidental Petroleum put it up in 1966, styled to look like a synagogue, in a neighbourhood with a large Jewish community. Inside, a derrick on tracks rolls back and forth to reach more than 40 wells. The building was rebuilt in 2001 and is now owned by Pacific Coast Energy. From the sidewalk, the petroleum business looks a lot like good landscaping.
+Take the Cardiff Tower at 9101 West Pico Boulevard, the most famous of the bunch. Occidental Petroleum put it up in 1966, styled to look like a synagogue, in a neighbourhood with a large Jewish community. Inside, a derrick on tracks rolls back and forth to reach more than 40 wells. The building was rebuilt in 2001 and is now owned by Pacific Coast Energy.
 
-The other disguises are just as committed. The Packard Well Site passes for a windowless office block. The Beverly Center hides a rig behind walls and foliage. And at Beverly Hills High, the so-called "Tower of Hope" is a derrick wrapped in a sound-absorbing sheath and painted with flowers, so students get a mural where a machine should be.
-
-The oil under all this is old news. The Beverly Hills Oil Field was first drilled in July 1900, and it still has around 97 active wells, all run from four drilling islands tucked into the middle of one of the wealthiest cities in the country. Those islands are the reason for the scenery. In 2003, parents at the high school sued to have the Beverly Hills site shut down, claiming a cluster of cancers was linked to it. The cases were thrown out in 2006 and 2007, after air samples taken nearby showed nothing unusual.
-
-Dense cities leave oil companies few options. Zoning rules, noise complaints and nervous neighbours push the rigs out of sight, so the wells stay put and the buildings do the hiding. The oil is real. The architecture is only the cover story.
-
-Video: Half as Interesting, ~3.8M views. Verdict: true.
+The other disguises are just as committed. The Packard Well Site passes for a windowless office block. The Beverly Center hides a rig behind walls and foliage. And at Beverly Hills High, the so-called "Tower of Hope" is a derrick wrapped in a sound-absorbing sheath and painted with flowers to look like mural.
 
 ## F147 — The real story of Pocahontas
 <!-- code: F147 -->
 
-The real story of Pocahontas begins with her name. Matoaka was her birth name, and "Pocahontas" was a childhood nickname. Her father was Wahunsenaca, the paramount chief whom the English called Powhatan. She was probably born around 1596.
+The English told a story in which she saved John Smith from execution. In that story, she later fell in love with John Rolfe. This story was completely made up. The real records actually document is a kidnapping.
 
-The English told a story in which she saved John Smith from execution. In that story, she later fell in love with John Rolfe. The rescue does not appear in Smith's own 1608 account of the colony. It surfaces only in his 1624 *Generall Historie*, years after the events, and historians doubt it. The romance with Rolfe was a later invention. What the records actually document is a kidnapping.
+The Powhatan people had helped the colony survive, trading corn in its early years. By 1613 relations had broken down into the First Anglo-Powhatan War. That April, Captain Samuel Argall learned that Matoaka was visiting the Patawomeck town of Passapatanzy, on the Potomac. He pressured the local chief, Iopassus (Japazaws), to help him seize her. Iopassus's wife lured her onto Argall's ship, and Argall then refused to let her leave. The English paid Iopassus with a copper kettle. According to Mattaponi oral history, Argall's men also killed her husband, Kocoum, before the ship sailed.
 
-The Powhatan had helped the colony survive, trading corn in its early years. By 1613 relations had broken down into the First Anglo-Powhatan War. That April, Captain Samuel Argall learned that Matoaka was visiting the Patawomeck town of Passapatanzy, on the Potomac. He pressured the local chief, Iopassus (Japazaws), to help him seize her. Iopassus's wife lured her onto Argall's ship, and Argall then refused to let her leave. The English paid Iopassus with a copper kettle. According to Mattaponi oral history, Argall's men also killed her husband, Kocoum, before the ship sailed.
-
-Argall sent word to Powhatan that he would return his daughter in exchange for all English prisoners, every weapon and tool the Powhatan had taken, and a large quantity of corn. Powhatan sent part of the ransom: seven men, each carrying a gun that had by then become useless, and an offer of 500 bushels of corn. He asked that she be treated well. The English refused and kept her.
+Argall sent word to Powhatan that he would return his daughter in exchange for all English prisoners, every weapon and tool the Powhatan had taken, and a large quantity of corn. Powhatan sent part of the ransom: seven men, each carrying a gun that had by then become useless, and an offer of 500 bushels of corn. He asked that she be treated well. The English took the ransom and kept her.
 
 When Thomas Dale later sailed up the York with 150 armed men and Matoaka aboard, the English burned houses and killed several men. Powhatan agreed to the rest of the ransom, but she still was not returned. Matoaka was sent ashore to meet two of her "brothers." She told them she was being treated well, but she asked why, if her father loved her, he valued her "lesse then old Swords, Peeces, or Axes."
 
-She was held at Jamestown and then Henrico, converted to Christianity, and baptized "Rebecca." In April 1614 she married John Rolfe. Powhatan consented, and the marriage helped bring the First Anglo-Powhatan War to an end. In 1616 the Rolfes sailed to England, where she was presented as a converted Indian princess. She died at Gravesend in 1617, probably of disease, at about 21.
+She was held at Jamestown and then Henrico, converted to Christianity, and baptized "Rebecca." In April 1614 she married John Rolfe. In 1616 the Rolfes sailed to England, where she was presented as a converted Indian princess. She died at Gravesend in 1617, probably of disease, at about 21.
 
 The English records do not mention rape. The Mattaponi oral history does. In the account recorded by Linwood Custalow and Angela Daniel, Matoaka told her sister Mattachanna that she had been raped during her captivity, repeatedly and possibly by more than one man. The oral history also holds that she became pregnant and was moved to Henrico to conceal it, and that her death was not natural. These claims do not appear in the English documents. They come from the people who lost her.
 
@@ -1023,7 +1026,7 @@ Arrests point the same way. This takes some air out of the "immigrant privilege"
 
 The numbers come with fine print. They measure convictions, not crime, and convictions reflect policing and prosecution as well as what people actually did. The population estimates for undocumented and legal immigrants are modelled, and Cato's "legal immigrant" group includes naturalized citizens and temporary visa holders. Cato is a libertarian think tank that favors looser immigration limits, so its work deserves a second look. The Center for Immigration Studies, which favors tighter limits, disputed the analysis in 2022. It argued that the undocumented population was undercounted and some convictions were left out. Cato's robustness check, using Texas Department of Criminal Justice data, raised the undocumented rate to 756.4 per 100,000. That is still below the native-born rate. Several peer-reviewed studies have reported similar patterns nationally.
 
-## F161 — Immigrants commit less crime than native-born people — in most rich countries
+## F161 — Immigrants commit less crime than native-born people in most rich countries
 <!-- code: F161 -->
 
 Here is a pattern that keeps turning up. In the US, the UK, Canada and Australia, immigrants are convicted and locked up at lower rates than people born in the country. It is a stubborn result, and an awkward one for anyone who prefers the story of the dangerous newcomer.
@@ -1320,7 +1323,7 @@ The timeline is the real surprise. The Hebrew Bible has Sheol, not hell. The fir
 
 So "developed" is the right word. Hell was assembled over several centuries, not handed down whole.
 
-## F142 — '''''''''''''''"Let he who is without sin" is a later addition'''''''''''''''
+## F142 — "Let he who is without sin" is a later addition
 <!-- code: F142 -->
 
 The Pericope Adulterae (John 7:53–8:11) is not in the earliest manuscripts. Somebody added it later.
