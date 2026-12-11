@@ -18,4 +18,4 @@ Choose a different output path:
 python tools/make_pdf.py --out books/my-edition.pdf
 ```
 
-The tool builds the print HTML, measures the articles at the print width, packs pages tightly, lets long facts and tables split naturally, and prints the PDF with the local fonts.
+The tool builds the print HTML, measures the articles at the print width, packs pages tightly, keeps table rows from splitting across pages, lets long facts split naturally, and prints the PDF with the local fonts.

@@ -336,15 +336,19 @@ a {{ color: inherit; text-decoration: none; }}
   width: 100%;
   border-collapse: collapse;
   margin: 8pt 0 10pt;
-  font-size: 9.2pt;
-  line-height: 1.32;
-  break-inside: auto;
+  font-size: 8pt;
+  line-height: 1.25;
+  break-before: avoid;
+  break-inside: avoid;
 }}
 .fact-body th, .fact-body td {{
   border-bottom: 0.5pt solid var(--line);
-  padding: 3.5pt 5pt;
+  padding: 2.5pt 4pt;
   text-align: left;
   vertical-align: top;
+}}
+.fact-body tr {{
+  break-inside: avoid;
 }}
 .fact-body th {{
   font-weight: 600;
