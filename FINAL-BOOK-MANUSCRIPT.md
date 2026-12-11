@@ -607,7 +607,7 @@ Under Roman rule funding for the library dwindled even further. The Serapeum, it
 
 The library was already gone centuries before Arab conquerors every reached Alexandria.
 
-## F035 — "Candidate" meant someone in a white toga
+## F035 — '''''''''''''''"Candidate" meant someone in a white toga'''''''''''''''
 <!-- code: F035 -->
 
 Plenty of Romans wore plain white togas, so ambitious politicians went one better. Those running for office had theirs whitened, reportedly with chalk, until they gleamed. They wore this *toga candida* when they strolled through the Forum shaking hands. The Latin *candidatus* means "clothed in white," from *candidus*, "bright white," and the glare was meant to suggest spotless intentions and a willingness to be looked at.
@@ -754,11 +754,31 @@ In August 1976, a work party of American and South Korean soldiers went to trim 
 
 On August 18, North Korean soldiers attacked the party with axes and clubs. Two US Army officers, Captain Arthur Bonifas and Lieutenant Mark Barrett, were killed, and four Americans and four South Koreans were hurt. Pyongyang called the tree work a US provocation.
 
-Washington's answer was Operation Paul Bunyan. The tree came down three days later under a show of force that would make any lumberjack nervous. B-52 and F-111 bombers circled overhead, the aircraft carrier USS Midway was deployed nearby, and heavily armed troops guarded the crew. North Korean troops set up machine gun positions and watched in silence as the poplar fell in about 40 minutes. The message was that the US would not be deterred.
+Washington's answer was Operation Paul Bunyan, named for the giant lumberjack of American folklore. The tree came down three days later, on August 21, under a show of force that would make any lumberjack nervous. B-52 and F-111 bombers circled overhead, the aircraft carrier USS Midway was deployed nearby, and heavily armed troops guarded the crew. North Korean troops set up machine gun positions and watched in silence as the poplar fell in about 40 minutes. The message was that the US would not be deterred.
 
 North Korea backed down. Within hours it passed along a message of regret from Kim Il Sung, though it stopped short of accepting responsibility. For Pyongyang, that was an unusually conciliatory gesture. The stump was left standing, about 20 feet high, on purpose.
 
-US forces in Korea raised their alert level to DEFCON 3 the next morning. It was one of the closest moments to renewed war on the peninsula since the 1953 armistice.
+US forces in Korea raised their alert level to DEFCON 3 the next morning. It was one of the closest moments to renewed war on the peninsula since the 1953 armistice. Nobody went to war over the tree, which is just as well. For a haircut, it had attracted a lot of firepower.
+
+## F085 — Blue is weirdly rare in nature
+<!-- code: F085 -->
+
+Go looking for blue in the wild and you will come up short. Most of the blue you see in nature is not paint. The blue morpho butterfly, the blue jay and your own blue eyes all get their color from microscopic structures. These structures bounce light around until only the blue bits are left. There is no blue chemical anywhere in sight.
+
+Why bother with structure? Blue light is high-energy and short-wavelength, and a pigment that soaks up red and yellow while throwing back blue is awkward for chemistry to build. Structure is the cheaper trick. Stack a few thin layers or carve some ridges, and the unwanted wavelengths cancel out, leaving blue behind.
+
+Then came 2016, when researchers reported the first known true blue pigment in an animal, found in the obrina olivewing butterfly. So the rule still mostly holds: blue in nature is an optical trick, with a rare chemical exception or two.
+
+Blue is also often the last basic color a language gets around to naming. Homer's sea is "wine-dark" rather than blue, and scholars have long pointed out that ancient Greek lacked a basic word for it. Japanese took a different route. *Ao* (青) covers blue and green alike, so traffic lights are *ao* and so are unripe apples, while *midori* (緑) is the newer, narrower word for green. Japan's first electric traffic light went up in Hibiya, Tokyo, in 1930, and the public insisted on calling the go signal *ao* anyway. The name stuck, and it was written into law in 1947. Languages tend to add color words in a rough order, and blue usually shows up late in the line.
+
+## F086 — Wombats produce cube-shaped droppings
+<!-- code: F086 -->
+
+Bare-nosed wombats of Australia make their poop in the shape of dice. Each cube is roughly two centimetres on a side, and one wombat can turn out dozens of them in a single night.
+
+Nobody squeezes these into shape on the way out. A 2018 study found that the wall of the wombat's intestine is not equally stiff all the way round. As the contents move through the distal colon (the final stretch of the large intestine), that uneven firmness molds them into cubes. They come out already square. As far as anyone has found, no other animal does this.
+
+Why bother? Wombats use their droppings to mark territory, usually on rocks, logs, and other raised spots where a passing wombat will notice them. A cube stays where it is put, while a round dropping would roll off the log. The shape turns out to be a handy fix for a very specific problem: how to leave a sign that stays put.
 
 ## F087 — Abraham Lincoln is the only president with a patent
 <!-- code: F087 -->
@@ -768,6 +788,8 @@ In May 1849, a few weeks after leaving Congress, Abraham Lincoln received U.S. P
 Lincoln knew the problem firsthand. In 1831 he was a hired hand on a flatboat loaded with merchandise, headed down the Sangamon River. The boat snagged on a milldam, so Lincoln unloaded some cargo, drilled a hole in the bow with a borrowed auger to drain the water, plugged it back up, and dragged the empty boat over the dam with help from the locals.
 
 The patent model, a small wooden boat with adjustable floats, now sits in the Smithsonian. Lincoln built it with help from Walter Davis, a Springfield mechanic. Historians doubt the full-size idea would have worked well. Paul Johnston, a maritime curator at the Smithsonian, concluded that the design needed far too much force to operate as intended, so it never went into real use.
+
+Lincoln is the only US president to hold a patent, which makes him a useful answer to anyone who asks what he did before the presidency.
 
 ## F089 — Black travelers needed a Green Book to survive Route 66
 <!-- code: F089 -->
@@ -783,7 +805,7 @@ The guide was a survival tool disguised as a directory. The Civil Rights Act of 
 
 By a mile. The Radford/FGCU Report on Serial Killer Statistics (2026) counts 3,803 documented US serial killers since 1900, about 63 percent of the world total. England comes next with 188, then Russia (172), Australia (153), Japan (145), India (135), South Africa (132) and Canada (130). Canada ranks eighth.
 
-The US works out to about 11.5 documented killers per million people, over three times higher than England.
+Per head, the gap shrinks but does not disappear. The US works out to about 11.5 documented killers per million people, against roughly 3.2 per million in Canada and 3.3 in England. That makes the US figure about 3.5 times Canada's or England's. Americans make up roughly 4 percent of the world's population, yet account for most of its documented cases.
 
 | Country | Documented serial killers since 1900 | Per million people |
 |---|---:|---:|
@@ -792,6 +814,8 @@ The US works out to about 11.5 documented killers per million people, over three
 | United Kingdom* | 202 | 3.0 |
 | Japan | 145 | 1.2 |
 | India | 135 | 0.09 |
+
+*The UK row combines England (188) and Scotland (14). The report does not list Wales or Northern Ireland separately. Per-million figures use current population estimates. The counts span more than a century, so read them as a rough comparison, not a measure of how many killers were at large at any one time.
 
 Nobody can cleanly separate the causes of the American lead, but a handful of explanations keep coming up:
 
@@ -802,6 +826,8 @@ Nobody can cleanly separate the causes of the American lead, but a handful of ex
 - **The hitchhiking era.** Criminologist James Alan Fox points to the 1970s, when hitchhikers were common, databases were thin, and it was easier to prey on strangers.
 
 The American count has dropped sharply. Radford's data shows nearly 300 active serial killers in the 1970s and fewer than 50 in the 2010s. The "golden age" of the American serial killer looks to be over, which is either good news or an odd thing to be nostalgic about.
+
+So the US is the clear leader in *documented* serial killers. Whether it leads in actual serial murder, and by how much, depends on how you count.
 
 ## F091 — People used to sing all the time — then recordings and radio changed the habit
 <!-- code: F091 -->
@@ -826,6 +852,8 @@ Craig Fugate came up with the idea in August 2004, after Hurricane Charley hit F
 The trick was not entirely new. After Hurricane Katrina in 2005, journalist Matt Dellinger wrote in The Oxford American in 2006 that he had "found a way to map the destruction": look for Waffle Houses. When the Joplin tornado tore through Missouri in 2011, the city's two Waffle Houses stayed open, and Fugate cited them as a sign of how the town was holding up.
 
 It is not an official FEMA statistic. It is a heuristic, a fast, local signal that the supply chain and the building are still working.
+
+Video: Sam O'Nella Academy, ~14M views. Verdict: true.
 
 ## F094 — There is an 18-mile wire around Manhattan for one Jewish reason.
 <!-- code: F094 -->
